@@ -504,5 +504,23 @@
       "url": "https://www.ntt.com/about-us/press-releases/news/article/2026/1109.html",
       "date": "2026-11-09"
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2026-11-29-0546/00.mp3",
+      "audio/2026-11-29-0546/01.mp3",
+      "audio/2026-11-29-0546/02.mp3",
+      "audio/2026-11-29-0546/03.mp3",
+      "audio/2026-11-29-0546/04.mp3",
+      "audio/2026-11-29-0546/05.mp3",
+      "audio/2026-11-29-0546/06.mp3",
+      "audio/2026-11-29-0546/07.mp3",
+      "audio/2026-11-29-0546/08.mp3"
+    ],
+    "voice": "Leda",
+    "bytes": 252588,
+    "model": "gemini-3.1-flash-tts-preview",
+    "madeAt": "2026-11-28T20:53:30.531Z",
+    "trimmed": true
+  }
 }
