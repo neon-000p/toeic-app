@@ -1,0 +1,508 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-11-29-0546",
+  "date": "2026-11-29",
+  "time": "05:46",
+  "createdAt": "2026-11-29T05:46:00+09:00",
+  "genre": "生成AI",
+  "genreEn": "Generative AI",
+  "sample": false,
+  "title": {
+    "en": "U.S. Regulator Approves SpaceX Plan for AI Data Centers in Space",
+    "ja": "米FCC、SpaceXの宇宙AIデータセンター計画を承認"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "The Federal Communications Commission (FCC) has approved a SpaceX plan to launch up to one million satellites working as data centers in space.",
+            "ja": "米連邦通信委員会（FCC）は、宇宙でデータセンターとして機能する衛星を最大100万基打ち上げるというSpaceXの計画を承認した。"
+          },
+          {
+            "en": "The satellites would run computers for artificial intelligence (AI) on solar power.",
+            "ja": "これらの衛星は、人工知能（AI）用のコンピューターを太陽光発電で動かす。"
+          },
+          {
+            "en": "The agency said the plan would help meet the growing demand for AI computing.",
+            "ja": "同委員会は、この計画が高まるAI計算処理の需要を満たす助けになると述べた。"
+          },
+          {
+            "en": "Under the 15-year license, SpaceX must put its first satellite into operation by November 2033.",
+            "ja": "期間15年の免許のもとで、SpaceXは2033年11月までに最初の衛星を運用開始しなければならない。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "SpaceX argued that space is the most efficient place to meet this demand, citing plentiful solar power and low operating costs.",
+            "ja": "SpaceXは、豊富な太陽光発電と低い運用コストを挙げ、宇宙こそこの需要を満たす最も効率的な場所だと主張していた。"
+          },
+          {
+            "en": "However, the approval does not mean the centers will appear soon.",
+            "ja": "ただし、今回の承認はデータセンターがすぐに実現することを意味するわけではない。"
+          },
+          {
+            "en": "Amazon, a rival satellite operator, had urged the agency to reject the application, calling it a lofty ambition rather than a real plan.",
+            "ja": "競合の衛星事業者であるアマゾンは、この申請を「現実の計画ではなく壮大な野心にすぎない」として、却下するよう同委員会に強く求めていた。"
+          },
+          {
+            "en": "Astronomers oppose the project because the satellites could crowd the night sky and add to space debris.",
+            "ja": "天文学者たちは、それらの衛星が夜空を埋め尽くし、宇宙ごみを増やしかねないとして計画に反対している。"
+          },
+          {
+            "en": "The agency also delayed a decision on disposing of some old satellites.",
+            "ja": "同委員会は、使い終えた衛星の一部の処分方法についての判断も先送りした。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "By when must SpaceX put its first satellite into operation?",
+      "promptJa": "SpaceXはいつまでに最初の衛星を運用開始しなければなりませんか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Within 15 months",
+          "ja": "15か月以内"
+        },
+        {
+          "key": "B",
+          "text": "By November 2033",
+          "ja": "2033年11月まで"
+        },
+        {
+          "key": "C",
+          "text": "By the end of 2026",
+          "ja": "2026年末まで"
+        },
+        {
+          "key": "D",
+          "text": "By November 2040",
+          "ja": "2040年11月まで"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落最後の文に \"SpaceX must put its first satellite into operation by November 2033\" とあります。(A) は本文の「15-year license（15年の免許）」の数字を「15か月」にすり替えた引っかけです。(C) の2026年末は本文に書かれていません。(D) の2040年も本文に登場しない情報です。",
+      "evidence": {
+        "p": 0,
+        "s": 3
+      },
+      "tip": "期限を問う設問は by（〜までに）や within（〜以内に）を手がかりに本文を探します。15-year のような別の数字が選択肢に形を変えて紛れ込むので、単位（年・月）まで照合しましょう。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why did Amazon urge the agency to reject the application?",
+      "promptJa": "アマゾンはなぜ同委員会に申請を却下するよう求めたのですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "It believed the satellites could not use solar power.",
+          "ja": "衛星は太陽光を使えないと考えた"
+        },
+        {
+          "key": "B",
+          "text": "It saw the plan as an ambition, not a real plan.",
+          "ja": "計画を現実でなく野心と見た"
+        },
+        {
+          "key": "C",
+          "text": "It wanted the license for its own satellites.",
+          "ja": "自社衛星の免許が欲しかった"
+        },
+        {
+          "key": "D",
+          "text": "It worried about the night sky.",
+          "ja": "夜空への影響を心配した"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第2段落3文目で、アマゾンは申請を \"a lofty ambition rather than a real plan\"（現実の計画ではなく壮大な野心）と呼んで却下を求めたとあり、(B) はその言い換えです。(A) は本文と逆で、太陽光発電はSpaceX側が利点として挙げた点です。(C) は本文にない情報です。(D) の夜空への影響は、アマゾンではなく天文学者（Astronomers）の反対理由なので、主語のすり替えです。",
+      "evidence": {
+        "p": 1,
+        "s": 2
+      },
+      "tip": "理由を問う設問では、誰の意見かを必ず確認します。Part 7 では別の人物・団体の意見を選択肢に混ぜる「主語のすり替え」がよく使われます。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "approve",
+      "pos": "動",
+      "ja": "承認する",
+      "gloss": "",
+      "example": {
+        "en": "The manager approved the new travel budget on Monday.",
+        "ja": "部長は月曜日に新しい出張予算を承認した。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "demand",
+      "pos": "名",
+      "ja": "需要",
+      "gloss": "",
+      "example": {
+        "en": "Demand for our cleaning service rose sharply this year.",
+        "ja": "今年は当社の清掃サービスの需要が急増した。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "license",
+      "pos": "名",
+      "ja": "免許、許可証",
+      "gloss": "",
+      "example": {
+        "en": "You need a business license to open a shop in this city.",
+        "ja": "この市で店を開くには営業許可証が必要だ。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "efficient",
+      "pos": "形",
+      "ja": "効率的な",
+      "gloss": "",
+      "example": {
+        "en": "The new printer is more efficient and uses less paper.",
+        "ja": "新しいプリンターはより効率的で、紙の使用量も少ない。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "urge",
+      "pos": "動",
+      "ja": "強く促す、求める",
+      "gloss": "",
+      "example": {
+        "en": "The CEO urged all staff to complete the safety training.",
+        "ja": "CEOは全従業員に安全研修を修了するよう強く求めた。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "reject",
+      "pos": "動",
+      "ja": "却下する、拒否する",
+      "gloss": "",
+      "example": {
+        "en": "The client may reject the proposal if the price is too high.",
+        "ja": "価格が高すぎると、顧客は提案を却下するかもしれない。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "application",
+      "pos": "名",
+      "ja": "申請、申込書",
+      "gloss": "",
+      "example": {
+        "en": "Please submit your application by the end of the month.",
+        "ja": "今月末までに申込書を提出してください。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "debris",
+      "pos": "名",
+      "ja": "破片、ごみ",
+      "gloss": "（＝宇宙ごみ space debris は、使い終えた衛星やロケットの破片など軌道上に残る不要物のこと）",
+      "example": {
+        "en": "Workers removed the debris from the parking lot after the storm.",
+        "ja": "嵐の後、作業員が駐車場のがれきを片づけた。"
+      }
+    }
+  ],
+  "glossary": {
+    "approved": {
+      "lemma": "approve",
+      "pos": "動",
+      "ja": "承認した",
+      "note": ""
+    },
+    "launch": {
+      "lemma": "launch",
+      "pos": "動",
+      "ja": "打ち上げる",
+      "note": "新製品の「発売する」の意味でも頻出"
+    },
+    "satellites": {
+      "lemma": "satellite",
+      "pos": "名",
+      "ja": "人工衛星",
+      "note": ""
+    },
+    "solar": {
+      "lemma": "solar",
+      "pos": "形",
+      "ja": "太陽の",
+      "note": "solar power＝太陽光発電"
+    },
+    "artificial": {
+      "lemma": "artificial",
+      "pos": "形",
+      "ja": "人工の",
+      "note": "artificial intelligence＝人工知能"
+    },
+    "agency": {
+      "lemma": "agency",
+      "pos": "名",
+      "ja": "（政府の）機関",
+      "note": "旅行代理店 travel agency の意味も"
+    },
+    "meet": {
+      "lemma": "meet",
+      "pos": "動",
+      "ja": "（需要を）満たす",
+      "note": "meet demand＝需要を満たす"
+    },
+    "demand": {
+      "lemma": "demand",
+      "pos": "名",
+      "ja": "需要",
+      "note": ""
+    },
+    "computing": {
+      "lemma": "computing",
+      "pos": "名",
+      "ja": "計算処理",
+      "note": ""
+    },
+    "license": {
+      "lemma": "license",
+      "pos": "名",
+      "ja": "免許、許可",
+      "note": ""
+    },
+    "operation": {
+      "lemma": "operation",
+      "pos": "名",
+      "ja": "運用、稼働",
+      "note": "put ... into operation＝〜を稼働させる"
+    },
+    "argued": {
+      "lemma": "argue",
+      "pos": "動",
+      "ja": "主張した",
+      "note": ""
+    },
+    "efficient": {
+      "lemma": "efficient",
+      "pos": "形",
+      "ja": "効率的な",
+      "note": ""
+    },
+    "citing": {
+      "lemma": "cite",
+      "pos": "動",
+      "ja": "〜を挙げて",
+      "note": "理由・根拠として挙げる"
+    },
+    "plentiful": {
+      "lemma": "plentiful",
+      "pos": "形",
+      "ja": "豊富な",
+      "note": ""
+    },
+    "operating": {
+      "lemma": "operating",
+      "pos": "形",
+      "ja": "運用の",
+      "note": "operating costs＝運用コスト"
+    },
+    "approval": {
+      "lemma": "approval",
+      "pos": "名",
+      "ja": "承認",
+      "note": ""
+    },
+    "rival": {
+      "lemma": "rival",
+      "pos": "形",
+      "ja": "競合の",
+      "note": "名詞「競争相手」としても使う"
+    },
+    "operator": {
+      "lemma": "operator",
+      "pos": "名",
+      "ja": "事業者",
+      "note": ""
+    },
+    "urged": {
+      "lemma": "urge",
+      "pos": "動",
+      "ja": "強く求めた",
+      "note": "urge O to do＝Oに〜するよう促す"
+    },
+    "reject": {
+      "lemma": "reject",
+      "pos": "動",
+      "ja": "却下する",
+      "note": ""
+    },
+    "application": {
+      "lemma": "application",
+      "pos": "名",
+      "ja": "申請",
+      "note": ""
+    },
+    "lofty": {
+      "lemma": "lofty",
+      "pos": "形",
+      "ja": "壮大な、高尚な",
+      "note": ""
+    },
+    "ambition": {
+      "lemma": "ambition",
+      "pos": "名",
+      "ja": "野心、大望",
+      "note": ""
+    },
+    "rather": {
+      "lemma": "rather than",
+      "pos": "熟",
+      "ja": "〜ではなく",
+      "note": ""
+    },
+    "oppose": {
+      "lemma": "oppose",
+      "pos": "動",
+      "ja": "反対する",
+      "note": ""
+    },
+    "crowd": {
+      "lemma": "crowd",
+      "pos": "動",
+      "ja": "埋め尽くす",
+      "note": "名詞「群衆」が基本の意味"
+    },
+    "debris": {
+      "lemma": "debris",
+      "pos": "名",
+      "ja": "破片、ごみ",
+      "note": "space debris＝宇宙ごみ"
+    },
+    "disposing": {
+      "lemma": "dispose",
+      "pos": "動",
+      "ja": "処分する",
+      "note": "dispose of ...＝〜を処分する"
+    }
+  },
+  "grammar": {
+    "topic": "A rather than B（BではなくA：対比・選択の表現）",
+    "quote": "Amazon, a rival satellite operator, had urged the agency to reject the application, calling it a lofty ambition rather than a real plan.",
+    "quoteJa": "競合の衛星事業者であるアマゾンは、この申請を「現実の計画ではなく壮大な野心にすぎない」として、却下するよう同委員会に強く求めていた。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "A rather than B は「BではなくA」「BよりむしろA」という意味で、話し手が選ぶ・重視するほうを A、退けるほうを B に置きます。引用文では a lofty ambition（壮大な野心）が A、a real plan（現実の計画）が B で、「現実の計画ではなく野心にすぎない」とアマゾンが評価したことを表しています。A と B には名詞・形容詞・動詞・前置詞句など、同じ形のものを並べるのが原則です（並列構造）。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "calling it a lofty ambition rather than a real plan ＝ calling it not a real plan but a lofty ambition。not B but A（BではなくA）と語順が逆になる点に注意。また、would rather A than B（BするよりむしろAしたい）は動詞の原形を並べる別の構文です。例：I would rather take the train than drive.（車で行くより電車に乗りたい）。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では rather than の後ろの形を問う問題が出ます。A と B の形をそろえるのが基本で、動詞なら原形・-ing のどちらも見かけますが、前の動詞に合わせるのが安全です（例：We decided to email the file rather than print it.）。また rather（むしろ）と rather than（〜ではなく）、instead of（〜の代わりに）の使い分けも狙われます。Part 7 では、rather than の後ろ（B）が「否定された内容」なので、選択肢の正誤判断に直結します。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "We will hold the meeting online rather than in the office.（会議はオフィスではなくオンラインで行います）／ The company chose to lease the equipment rather than buy it.（その会社は機器を購入せずリースすることにした）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "米連邦通信委員会（FCC）は2026年11月25日、SpaceXが最大100万基の衛星で宇宙にAI用のデータセンターを築く計画を条件付きで承認した。免許期間は15年で、最初の1基を2033年11月までに運用開始することが条件になる。"
+    },
+    {
+      "heading": "📌 2. なぜ宇宙なのか",
+      "body": "AIの計算には大量の電力と冷却が要り、地上では送電網や用地の確保が新設の足かせになっている。宇宙なら太陽光で発電できる一方、打ち上げ費用(launch cost)が高く、熱を逃がす仕組みや衛星同士の高速通信はまだ課題だ。使い終えた衛星の処分方法についても、FCCは判断を先送りした。"
+    },
+    {
+      "heading": "📌 3. 他社の宇宙データセンター",
+      "body": "米新興のStarcloudは2025年11月、市販のAI向け半導体（GPU）1基を積んだ冷蔵庫ほどの大きさの衛星を打ち上げ、軌道上で小型AIモデルの学習に成功したと発表した。2027年には出力100キロワット級の衛星を目指す。グーグルは2026年10月1日に試作衛星を打ち上げたが、電力の制約で4基の専用チップは同時に1基、1回約20分しか動かせない「最小限の実証実験(proof of concept)」だった。Starcloudは市販品で速さを、グーグルは段階的な検証を優先している。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "NTTドコモビジネス、三菱電機、NTT、三菱UFJ銀行、日本政策投資銀行の5社は2026年11月6日、多数の衛星を連携させるメガコンステレーションの協業検討で覚書(memorandum of understanding)を結んだ。宇宙データセンターも事業化の検討対象とし、3社が技術設計を、銀行2社が供給網づくりなどを担う。具体的な投資額はまだ示されていない。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "launch cost",
+      "pos": "名",
+      "ja": "打ち上げ費用",
+      "gloss": "（＝ロケットで衛星などを宇宙へ運ぶのにかかる費用のこと）",
+      "example": {
+        "en": "Lower launch costs have helped small companies send satellites into space.",
+        "ja": "打ち上げ費用の低下が、小さな企業の衛星打ち上げを後押ししている。"
+      }
+    },
+    {
+      "term": "proof of concept",
+      "pos": "名",
+      "ja": "実証実験、概念実証",
+      "gloss": "（＝アイデアが実際に機能するかを小規模に確かめること）",
+      "example": {
+        "en": "The team finished a proof of concept before asking for a larger budget.",
+        "ja": "チームはより大きな予算を求める前に実証実験を終えた。"
+      }
+    },
+    {
+      "term": "memorandum of understanding",
+      "pos": "名",
+      "ja": "覚書",
+      "gloss": "（＝正式な契約の前に、協力の方針を確認し合う文書のこと。MOUと略す）",
+      "example": {
+        "en": "The two firms signed a memorandum of understanding to study a joint project.",
+        "ja": "両社は共同事業を検討する覚書に署名した。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "FCC approves SpaceX plan to put AI data centers in space",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
+      "date": "2026-11-25"
+    },
+    {
+      "title": "US authorizes SpaceX to deploy 1 million satellites for AI data centers in space",
+      "publisher": "CNN",
+      "url": "https://www.cnn.com/2026/11/26/business/spacex-satellites-space-data-centers-intl",
+      "date": "2026-11-26"
+    },
+    {
+      "title": "Starcloud Launches Orbital AI Data Center With NVIDIA H100 GPU",
+      "publisher": "Data Center Frontier",
+      "url": "https://www.datacenterfrontier.com/site-selection/article/55337494/starcloud-launches-orbital-ai-data-center-with-nvidia-h100-gpu",
+      "date": "2025-11"
+    },
+    {
+      "title": "Project Suncatcher prototype",
+      "publisher": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-prototype/",
+      "date": "2026-10-01"
+    },
+    {
+      "title": "メガコンステレーション構想実現に向けた5社協業に関する覚書を締結",
+      "publisher": "NTTドコモビジネス",
+      "url": "https://www.ntt.com/about-us/press-releases/news/article/2026/1109.html",
+      "date": "2026-11-09"
+    }
+  ]
+}
