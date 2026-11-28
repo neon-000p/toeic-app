@@ -1,0 +1,297 @@
+{
+  "schemaVersion": 1,
+  "type": "part3",
+  "id": "2026-11-29-0409-2",
+  "date": "2026-11-29",
+  "time": "04:09",
+  "scene": "顧客対応｜大口注文の在庫不足と分納・値引きの調整",
+  "speakers": [
+    {
+      "tag": "M",
+      "role": "男性",
+      "accent": "en-CA"
+    },
+    {
+      "tag": "W",
+      "role": "女性",
+      "accent": "en-AU"
+    }
+  ],
+  "lines": [
+    {
+      "tag": "M",
+      "en": "This is Daniel at Corvin Dental. We'd like to order forty office chairs for our new clinic.",
+      "ja": "コービン歯科のダニエルです。新しい診療所用に、事務用の椅子を40脚注文したいのですが。"
+    },
+    {
+      "tag": "W",
+      "en": "Thank you for calling. That model is popular, so we only have twenty-five in stock right now.",
+      "ja": "お電話ありがとうございます。そのモデルは人気があり、現在の在庫は25脚しかございません。"
+    },
+    {
+      "tag": "M",
+      "en": "Hmm, our clinic opens on March tenth, and we need all of them by then.",
+      "ja": "うーん、診療所は3月10日に開業するので、それまでに全部必要なんです。"
+    },
+    {
+      "tag": "W",
+      "en": "We could ship the twenty-five this week and send the rest once our next shipment comes in.",
+      "ja": "今週25脚を発送し、残りは次の入荷があり次第お送りすることができます。"
+    },
+    {
+      "tag": "M",
+      "en": "When would that be?",
+      "ja": "それはいつ頃になりますか。"
+    },
+    {
+      "tag": "W",
+      "en": "Around March fifth. I can't promise an exact date, but our supplier has never let us down.",
+      "ja": "3月5日頃です。正確な日付はお約束できませんが、仕入れ先が期待を裏切ったことは一度もありません。"
+    },
+    {
+      "tag": "M",
+      "en": "All right. Since it's a large order, is there any chance you could lower the price?",
+      "ja": "わかりました。大口の注文なので、値段を下げていただくことはできませんか。"
+    },
+    {
+      "tag": "W",
+      "en": "For orders over thirty units, we can take ten percent off and waive the delivery fee.",
+      "ja": "30脚を超えるご注文でしたら、10パーセント値引きし、配送料も無料にいたします。"
+    },
+    {
+      "tag": "M",
+      "en": "That sounds fair. Could you send me a written quote so I can run it by my manager?",
+      "ja": "妥当ですね。上司に確認してもらいたいので、見積書を送っていただけますか。"
+    },
+    {
+      "tag": "W",
+      "en": "Of course. I'll e-mail it to you within the hour.",
+      "ja": "かしこまりました。1時間以内にメールでお送りします。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "What problem does the woman mention?",
+      "promptJa": "女性はどんな問題について述べていますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Not enough chairs are currently available.",
+          "ja": "現在、椅子の数が足りない。"
+        },
+        {
+          "key": "B",
+          "text": "A chair model has been discontinued.",
+          "ja": "椅子のモデルが製造中止になった。"
+        },
+        {
+          "key": "C",
+          "text": "The clinic opening has been postponed.",
+          "ja": "診療所の開業が延期された。"
+        },
+        {
+          "key": "D",
+          "text": "A delivery fee has recently gone up.",
+          "ja": "配送料が最近値上がりした。"
+        }
+      ],
+      "answer": "A",
+      "evidence": [
+        0,
+        1
+      ],
+      "explanation": "男性が40脚を注文したいと言ったのに対し、女性は we only have twenty-five in stock right now と答えています。在庫が足りないことを Not enough chairs are currently available と言い換えた A が正解です。B の model は本文に出ますが、人気があると言っているだけで製造中止ではありません。C の開業日（March tenth）は変わっていません。",
+      "tip": "問題を問う設問では、注文した数（forty）と在庫の数（twenty-five）のように、2つの数字のずれが答えになることがあります。数字が2つ出たら差に注目しましょう。"
+    },
+    {
+      "id": "q2",
+      "type": "intent",
+      "prompt": "What does the woman imply when she says, \"our supplier has never let us down\"?",
+      "promptJa": "女性が \"our supplier has never let us down\" と言う際、何を示唆していますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "She expects the shipment to arrive on time.",
+          "ja": "入荷が予定どおりに届くと見込んでいる。"
+        },
+        {
+          "key": "B",
+          "text": "She plans to change to a new supplier.",
+          "ja": "新しい仕入れ先に変えるつもりだ。"
+        },
+        {
+          "key": "C",
+          "text": "She will contact the supplier today.",
+          "ja": "今日、仕入れ先に連絡する。"
+        },
+        {
+          "key": "D",
+          "text": "She is unable to offer a discount.",
+          "ja": "値引きはできない。"
+        }
+      ],
+      "answer": "A",
+      "evidence": [
+        4,
+        5
+      ],
+      "explanation": "男性に残りの入荷時期を聞かれた女性は、Around March fifth. I can't promise an exact date と前置きしたうえで、この発言をしています。正確な日付は約束できないが、これまで遅れたことはないので3月5日頃には届くだろう、と安心させる意図なので A が正解です。D の値引きは、この後の話題で、実際には値引きに応じています。",
+      "tip": "意図の設問は、引用の直前に but があるかを確かめましょう。「保証はできない。でも…」の後ろの発言は、相手を安心させる意図であることが多いです。"
+    },
+    {
+      "id": "q3",
+      "type": "next",
+      "prompt": "What does the man ask the woman to do?",
+      "promptJa": "男性は女性に何をするよう頼んでいますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Lower the price a little further",
+          "ja": "さらに少し値段を下げる"
+        },
+        {
+          "key": "B",
+          "text": "Ship all of the chairs together",
+          "ja": "椅子をすべてまとめて発送する"
+        },
+        {
+          "key": "C",
+          "text": "Call his manager directly",
+          "ja": "彼の上司に直接電話する"
+        },
+        {
+          "key": "D",
+          "text": "Provide a price estimate in writing",
+          "ja": "書面で見積もりを出す"
+        }
+      ],
+      "answer": "D",
+      "evidence": [
+        8
+      ],
+      "explanation": "男性は Could you send me a written quote so I can run it by my manager? と頼んでいます。written quote を a price estimate in writing と言い換えた D が正解です。C の manager は本文に出ますが、上司に見せるのは男性自身で、女性に電話を頼んではいません。A の値引きは、すでに10パーセントで合意しています。",
+      "tip": "依頼の設問は Could you ...? の直後が答えです。so 以下の理由に出てくる人（manager）を使った誤答に引っかからないようにしましょう。"
+    }
+  ],
+  "glossary": {
+    "in stock": {
+      "lemma": "in stock",
+      "pos": "熟",
+      "ja": "在庫がある",
+      "note": "反対は out of stock",
+      "example": {
+        "en": "The blue version of this jacket is not in stock at the moment.",
+        "ja": "このジャケットの青色は、現在在庫がありません。"
+      }
+    },
+    "shipment": {
+      "lemma": "shipment",
+      "pos": "名",
+      "ja": "入荷品、発送品",
+      "note": "",
+      "example": {
+        "en": "We are expecting a new shipment of printer paper on Monday.",
+        "ja": "月曜日にコピー用紙が新たに入荷する予定です。"
+      }
+    },
+    "comes in": {
+      "lemma": "come in",
+      "pos": "熟",
+      "ja": "（商品が）入荷する、届く",
+      "note": "",
+      "example": {
+        "en": "I'll call you as soon as your order comes in.",
+        "ja": "ご注文の品が届き次第、お電話します。"
+      }
+    },
+    "let us down": {
+      "lemma": "let down",
+      "pos": "熟",
+      "ja": "（人の）期待を裏切る、がっかりさせる",
+      "note": "",
+      "example": {
+        "en": "The new caterer let us down by arriving an hour late.",
+        "ja": "新しいケータリング業者は1時間遅れて来て、私たちの期待を裏切った。"
+      }
+    },
+    "is there any chance": {
+      "lemma": "is there any chance",
+      "pos": "熟",
+      "ja": "〜していただける可能性はありますか",
+      "note": "控えめな依頼の定型",
+      "example": {
+        "en": "Is there any chance we could move the meeting to Friday?",
+        "ja": "会議を金曜日に移していただくことはできますか。"
+      }
+    },
+    "take ten percent off": {
+      "lemma": "take ~ off",
+      "pos": "熟",
+      "ja": "（価格から）〜を値引きする",
+      "note": "選択肢では discount に置き換わる",
+      "example": {
+        "en": "The store will take twenty percent off all winter coats this week.",
+        "ja": "その店は今週、冬物コートを全品2割引きにする。"
+      }
+    },
+    "waive": {
+      "lemma": "waive",
+      "pos": "動",
+      "ja": "（料金・規則を）免除する",
+      "note": "waive the fee は選択肢で free / at no charge に置き換わる",
+      "example": {
+        "en": "The bank agreed to waive the late payment fee this time.",
+        "ja": "銀行は今回、延滞料を免除することに同意した。"
+      }
+    },
+    "quote": {
+      "lemma": "quote",
+      "pos": "名",
+      "ja": "見積もり（額）",
+      "note": "written quote ⇔ estimate in writing",
+      "example": {
+        "en": "We received three quotes for repainting the lobby.",
+        "ja": "ロビーの塗り替えについて、3社から見積もりを受け取った。"
+      }
+    },
+    "run it by": {
+      "lemma": "run ~ by",
+      "pos": "熟",
+      "ja": "（人）に見せて意見を聞く、確認してもらう",
+      "note": "",
+      "example": {
+        "en": "Let me run this schedule by the team before we confirm it.",
+        "ja": "確定する前に、この日程をチームに確認してもらいます。"
+      }
+    },
+    "within the hour": {
+      "lemma": "within the hour",
+      "pos": "熟",
+      "ja": "1時間以内に",
+      "note": "",
+      "example": {
+        "en": "A technician will contact you within the hour.",
+        "ja": "1時間以内に技術者からご連絡します。"
+      }
+    }
+  },
+  "point": {
+    "flow": "依頼 → 制約（在庫不足） → 妥協案（分納） → 追加の依頼（値引き） → 合意と次の手順",
+    "items": [
+      {
+        "title": "依頼と制約の数字を並べて聞く",
+        "body": "依頼と調整の型は、相手の希望（数量・期日）とこちらの制約が数字でぶつかるところから始まる。両方の数字を押さえておくと、問題点の設問と妥協案の設問がまとめて解ける。"
+      },
+      {
+        "title": "妥協案の後の「保証はできないが」に注目する",
+        "body": "分納や延期のような妥協案には、不確かさを認めたうえで相手を安心させる一言が続きやすい。意図の設問はこの一言から作られるので、前置きの but と合わせて聞く。"
+      },
+      {
+        "title": "条件付きの申し出は、条件まで聞き取る",
+        "body": "For orders over ... のような条件の後に、値引きや料金の免除が続く。条件と特典を対で覚えておくと、言い換えた選択肢（discount、free）にすぐ反応できる。"
+      }
+    ]
+  }
+}

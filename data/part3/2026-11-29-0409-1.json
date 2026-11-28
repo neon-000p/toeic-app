@@ -1,0 +1,317 @@
+{
+  "schemaVersion": 1,
+  "type": "part3",
+  "id": "2026-11-29-0409-1",
+  "date": "2026-11-29",
+  "time": "04:09",
+  "scene": "設備トラブル｜顧客向け発表前のプロジェクター故障と会議室の変更",
+  "speakers": [
+    {
+      "tag": "W",
+      "role": "女性",
+      "accent": "en-US"
+    },
+    {
+      "tag": "M",
+      "role": "男性",
+      "accent": "en-GB"
+    },
+    {
+      "tag": "M2",
+      "role": "男性",
+      "accent": "en-AU"
+    }
+  ],
+  "lines": [
+    {
+      "tag": "W",
+      "en": "The projector in Conference Room B keeps shutting off, and our client presentation starts at two.",
+      "ja": "B会議室のプロジェクターが何度も勝手に切れてしまうんです。顧客向けの発表は2時に始まるのに。"
+    },
+    {
+      "tag": "M",
+      "en": "I noticed that this morning. The bulb is wearing out, and a new one won't arrive until Thursday.",
+      "ja": "今朝、私も気づきました。電球が寿命に近づいていて、新しいものは木曜まで届きません。"
+    },
+    {
+      "tag": "M2",
+      "en": "Sorry to cut in. I'm with facilities, and we have a spare portable projector in storage.",
+      "ja": "話に割り込んですみません。施設管理の者ですが、倉庫に予備の携帯型プロジェクターがありますよ。"
+    },
+    {
+      "tag": "W",
+      "en": "That would be great. How long would it take to set up?",
+      "ja": "それは助かります。設置にはどのくらいかかりますか。"
+    },
+    {
+      "tag": "M2",
+      "en": "About twenty minutes, but it's fairly dim, so you'd have to lower the blinds.",
+      "ja": "20分ほどですが、かなり暗めなので、ブラインドを下ろす必要があります。"
+    },
+    {
+      "tag": "M",
+      "en": "Actually, Room D has a large screen built into the wall. Why don't we move there?",
+      "ja": "そういえば、D会議室には壁に大きなスクリーンが組み込まれています。そちらに移りませんか。"
+    },
+    {
+      "tag": "M2",
+      "en": "Room D is booked until one-thirty, but it's free after that.",
+      "ja": "D会議室は1時半まで予約が入っていますが、その後は空いています。"
+    },
+    {
+      "tag": "W",
+      "en": "That gives us thirty minutes to get ready.",
+      "ja": "それなら準備に30分取れますね。"
+    },
+    {
+      "tag": "M",
+      "en": "I'll go ahead and let the client know about the room change.",
+      "ja": "では、私から顧客に部屋の変更を伝えておきます。"
+    },
+    {
+      "tag": "M2",
+      "en": "And I'll put in a request to get the bulb in Room B replaced.",
+      "ja": "私はB会議室の電球交換の依頼を出しておきます。"
+    },
+    {
+      "tag": "W",
+      "en": "Thanks. I'll bring my laptop over and test the connection first.",
+      "ja": "ありがとうございます。私はノートパソコンを持って行って、先に接続を試してみます。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "gist",
+      "prompt": "What are the speakers mainly discussing?",
+      "promptJa": "話し手たちは主に何について話していますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Rescheduling a client presentation",
+          "ja": "顧客向け発表の日程を変更すること"
+        },
+        {
+          "key": "B",
+          "text": "A piece of equipment that is not working",
+          "ja": "正常に動かない機器"
+        },
+        {
+          "key": "C",
+          "text": "Ordering new laptops for a meeting",
+          "ja": "会議用に新しいノートパソコンを注文すること"
+        },
+        {
+          "key": "D",
+          "text": "Cleaning out a storage room",
+          "ja": "倉庫を片付けること"
+        }
+      ],
+      "answer": "B",
+      "evidence": [
+        0,
+        1
+      ],
+      "explanation": "冒頭で女性が The projector ... keeps shutting off と言い、男性が電球の寿命（The bulb is wearing out）を説明しているので、正常に動かない機器の話です。projector を a piece of equipment と言い換えた B が正解です。A の client presentation は本文に出ますが、2時の開始時刻は変わっておらず、日程の変更の話ではありません。",
+      "tip": "1問目は冒頭2行の「何が困っているか」で決まります。本文の語（presentation、storage）をそのまま使った選択肢は、それが話の中心かどうかを確かめてから選びましょう。"
+    },
+    {
+      "id": "q2",
+      "type": "detail",
+      "prompt": "When will the speakers most likely be able to use Room D?",
+      "promptJa": "話し手たちはいつD会議室を使えると考えられますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "At one o'clock",
+          "ja": "1時"
+        },
+        {
+          "key": "B",
+          "text": "At two o'clock",
+          "ja": "2時"
+        },
+        {
+          "key": "C",
+          "text": "On Thursday",
+          "ja": "木曜日"
+        },
+        {
+          "key": "D",
+          "text": "At one-thirty",
+          "ja": "1時半"
+        }
+      ],
+      "answer": "D",
+      "evidence": [
+        6,
+        7
+      ],
+      "explanation": "施設管理の男性が Room D is booked until one-thirty, but it's free after that と言い、女性が That gives us thirty minutes to get ready と応じています。2時の発表の30分前、つまり1時半から使えるので D が正解です。B の2時は発表の開始時刻で、部屋が空く時刻ではありません。C の木曜は新しい電球が届く日です。",
+      "tip": "3人会話では、ある話者が出した時刻を別の話者が受けて計算することがあります。「until 〜」と「〜 minutes」が続いたら、2つを足し引きして答えを出しましょう。"
+    },
+    {
+      "id": "q3",
+      "type": "next",
+      "prompt": "What does the woman say she will do?",
+      "promptJa": "女性は何をすると言っていますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Inform a client of a change",
+          "ja": "顧客に変更を知らせる"
+        },
+        {
+          "key": "B",
+          "text": "Lower the blinds in a room",
+          "ja": "部屋のブラインドを下ろす"
+        },
+        {
+          "key": "C",
+          "text": "Check her computer setup",
+          "ja": "自分のパソコンの接続を確認する"
+        },
+        {
+          "key": "D",
+          "text": "Submit a repair request",
+          "ja": "修理の依頼を出す"
+        }
+      ],
+      "answer": "C",
+      "evidence": [
+        10
+      ],
+      "explanation": "最後に女性が I'll bring my laptop over and test the connection first と言っています。test the connection を Check her computer setup と言い換えた C が正解です。A の顧客への連絡は男性（I'll ... let the client know）、D の修理依頼は施設管理の男性（put in a request）が引き受けた仕事なので誤りです。",
+      "tip": "終盤で全員が分担を宣言する会話では、「誰が」何をするかを取り違えさせる誤答が並びます。設問の主語（the woman）の I'll だけを拾いましょう。"
+    }
+  ],
+  "glossary": {
+    "shutting off": {
+      "lemma": "shut off",
+      "pos": "熟",
+      "ja": "（機械が）止まる、電源が切れる",
+      "note": "keep -ing で「何度も〜する」",
+      "example": {
+        "en": "The printer keeps shutting off in the middle of a job.",
+        "ja": "そのプリンターは印刷の途中で何度も止まってしまう。"
+      }
+    },
+    "wearing out": {
+      "lemma": "wear out",
+      "pos": "熟",
+      "ja": "すり減る、寿命が来る",
+      "note": "",
+      "example": {
+        "en": "The tires on the delivery van are wearing out quickly.",
+        "ja": "配送用バンのタイヤがすぐにすり減ってきている。"
+      }
+    },
+    "cut in": {
+      "lemma": "cut in",
+      "pos": "熟",
+      "ja": "（話に）割り込む",
+      "note": "Sorry to cut in. は会話に入るときの定型",
+      "example": {
+        "en": "May I cut in with a quick question about the budget?",
+        "ja": "予算について、少し質問を挟んでもよろしいですか。"
+      }
+    },
+    "facilities": {
+      "lemma": "facilities",
+      "pos": "名",
+      "ja": "施設管理（部門）",
+      "note": "「設備」のほか、社内では施設管理の担当部署を指す",
+      "example": {
+        "en": "Please contact facilities if the heater in your office stops working.",
+        "ja": "オフィスの暖房が止まったら、施設管理に連絡してください。"
+      }
+    },
+    "spare": {
+      "lemma": "spare",
+      "pos": "形",
+      "ja": "予備の",
+      "note": "extra とほぼ同じ意味",
+      "example": {
+        "en": "We always keep a spare key at the front desk.",
+        "ja": "受付には常に予備の鍵を置いています。"
+      }
+    },
+    "in storage": {
+      "lemma": "in storage",
+      "pos": "熟",
+      "ja": "保管されて、倉庫にしまって",
+      "note": "",
+      "example": {
+        "en": "The old display stands have been in storage since last year.",
+        "ja": "古い展示台は昨年から倉庫に保管されている。"
+      }
+    },
+    "dim": {
+      "lemma": "dim",
+      "pos": "形",
+      "ja": "薄暗い、明るさが足りない",
+      "note": "選択肢では not bright と言い換えられやすい",
+      "example": {
+        "en": "The lighting in the hallway is too dim for visitors.",
+        "ja": "廊下の照明は来客には暗すぎる。"
+      }
+    },
+    "built into": {
+      "lemma": "built into",
+      "pos": "熟",
+      "ja": "〜に組み込まれた、作り付けの",
+      "note": "",
+      "example": {
+        "en": "Each hotel room has a safe built into the closet.",
+        "ja": "各客室にはクローゼットに作り付けの金庫がある。"
+      }
+    },
+    "booked": {
+      "lemma": "book",
+      "pos": "動",
+      "ja": "予約する",
+      "note": "be booked で「予約が入っている」。reserved に置き換わる",
+      "example": {
+        "en": "The main hall is booked for a training session all afternoon.",
+        "ja": "大ホールは午後いっぱい研修で予約が入っている。"
+      }
+    },
+    "go ahead and": {
+      "lemma": "go ahead and",
+      "pos": "熟",
+      "ja": "さっそく〜する、先に〜しておく",
+      "note": "",
+      "example": {
+        "en": "I'll go ahead and order lunch for the whole team.",
+        "ja": "チーム全員分の昼食を先に注文しておきます。"
+      }
+    },
+    "put in a request": {
+      "lemma": "put in a request",
+      "pos": "熟",
+      "ja": "依頼を出す、申請する",
+      "note": "submit a request の言い換え",
+      "example": {
+        "en": "I put in a request for two days off next month.",
+        "ja": "来月2日間の休暇申請を出しました。"
+      }
+    }
+  },
+  "point": {
+    "flow": "問題の発生 → 原因 → 代替案2つ → 条件の確認と決定 → 3人の分担",
+    "items": [
+      {
+        "title": "3人会話は「誰の発言か」をセットで聞く",
+        "body": "3人目は途中から割って入り、別の案や条件を出すことが多い。案・時刻・担当を、話者と結び付けてメモすると、突き合わせの設問と分担の設問の両方に対応できる。"
+      },
+      {
+        "title": "代替案が2つ出たら、決め手の条件を待つ",
+        "body": "1つ目の案（予備の機器）の欠点と、2つ目の案（別の部屋）の空き時間のように、各案には条件が付く。どの条件で決まったかが中盤の設問になり、決まった案の段取りが終盤の設問になる。"
+      },
+      {
+        "title": "終盤の I'll は全員分を聞き分ける",
+        "body": "問題と解決の型は、最後に複数人が I'll ... で役割を引き受けて終わる。誤答は他の人の担当で作られるので、設問の主語に合う発言だけを選ぶ。"
+      }
+    ]
+  }
+}
