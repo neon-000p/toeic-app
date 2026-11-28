@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "type": "part4",
+  "id": "2026-11-29-0409-1",
+  "date": "2026-11-29",
+  "time": "04:09",
+  "createdAt": "2026-11-29T04:09:00+09:00",
+  "sample": false,
+  "scene": "会議｜顧客サポート窓口の受付時間延長と夜間シフトの募集",
+  "talkType": "meeting",
+  "intro": "Questions 1 through 3 refer to the following excerpt from a meeting.",
+  "speaker": {
+    "tag": "W",
+    "role": "女性",
+    "accent": "en-GB"
+  },
+  "lines": [
+    {
+      "en": "Before we wrap up today's meeting, I want to talk about a change to our customer support hours.",
+      "ja": "今日の会議を締めくくる前に、顧客サポートの受付時間の変更についてお話ししたいと思います。"
+    },
+    {
+      "en": "In our latest survey, many customers said it's hard to reach the support desk.",
+      "ja": "最新のアンケートでは、多くのお客様がサポート窓口に連絡がつきにくいと答えました。"
+    },
+    {
+      "en": "Right now, the phone lines close at five, but about forty percent of calls come in after that.",
+      "ja": "現在、電話の受付は5時に終わりますが、電話の約40パーセントはそれ以降にかかってきます。"
+    },
+    {
+      "en": "So starting next month, the desk will stay open until eight on weekdays.",
+      "ja": "そこで来月から、窓口は平日8時まで開けておくことになります。"
+    },
+    {
+      "en": "To cover the extra hours, we'll need volunteers from every team to work an evening shift twice a month.",
+      "ja": "増えた時間を埋めるため、各チームから、月に2回夜間のシフトに入ってくれる希望者が必要です。"
+    },
+    {
+      "en": "I know that's a lot to ask.",
+      "ja": "無理なお願いだということはわかっています。"
+    },
+    {
+      "en": "That's why anyone who signs up will get an extra day off for every four evening shifts.",
+      "ja": "ですから、申し込んだ人は誰でも、夜間シフト4回ごとに休みを1日追加でもらえます。"
+    },
+    {
+      "en": "Training on the phone system takes about two hours, and we'll hold it next Tuesday afternoon.",
+      "ja": "電話システムの研修は約2時間で、来週火曜日の午後に行います。"
+    },
+    {
+      "en": "If you're interested, please put your name on the sign-up sheet by Friday.",
+      "ja": "興味のある方は、金曜日までに申込用紙に名前を書いてください。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "gist",
+      "prompt": "What is the speaker mainly discussing?",
+      "promptJa": "話し手は主に何について話していますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "The results of a product test",
+          "ja": "製品テストの結果"
+        },
+        {
+          "key": "B",
+          "text": "Hiring additional support staff",
+          "ja": "サポート担当者を追加で雇うこと"
+        },
+        {
+          "key": "C",
+          "text": "Longer hours for customer service",
+          "ja": "顧客サービスの時間を延ばすこと"
+        },
+        {
+          "key": "D",
+          "text": "A new phone system for the office",
+          "ja": "オフィスの新しい電話システム"
+        }
+      ],
+      "answer": "C",
+      "evidence": [
+        0,
+        3
+      ],
+      "explanation": "冒頭で I want to talk about a change to our customer support hours と主題を告げ、その後 the desk will stay open until eight と延長の中身を述べています。stay open until eight を Longer hours と言い換えた C が正解です。B は紛らわしいですが、新たに人を雇うのではなく、社内の希望者（volunteers）を募る話です。D の phone system は研修の話で一度出るだけです。",
+      "tip": "会議の一部は、冒頭の I want to talk about ... がそのまま主題です。後半に出る語（phone system）を使った選択肢は、話全体を指しているかで判断しましょう。"
+    },
+    {
+      "id": "q2",
+      "type": "intent",
+      "prompt": "What does the speaker mean when she says, \"I know that's a lot to ask\"?",
+      "promptJa": "話し手が \"I know that's a lot to ask\" と言う際、何を意図していますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "She understands the request is demanding.",
+          "ja": "負担の大きい依頼だと理解している。"
+        },
+        {
+          "key": "B",
+          "text": "She has asked too many questions today.",
+          "ja": "今日は質問をしすぎた。"
+        },
+        {
+          "key": "C",
+          "text": "She expects few people to attend training.",
+          "ja": "研修に来る人は少ないと思っている。"
+        },
+        {
+          "key": "D",
+          "text": "She wants the survey to be shorter.",
+          "ja": "アンケートを短くしたいと思っている。"
+        }
+      ],
+      "answer": "A",
+      "evidence": [
+        4,
+        5
+      ],
+      "explanation": "直前で、各チームから月2回夜間シフトに入る希望者が必要だと述べています。この依頼が聞き手にとって負担になることを認める発言なので A が正解です。直後の That's why ... an extra day off で埋め合わせを示していることからも確かめられます。B は ask を「質問する」の意味に取らせる誤答です。",
+      "tip": "意図の設問は、引用の直前の文が何を求めているかで決まります。ask のような多義語は、「質問する」ではなく「頼む」の意味で使われていないかを確かめましょう。"
+    },
+    {
+      "id": "q3",
+      "type": "next",
+      "prompt": "What are the listeners asked to do by Friday?",
+      "promptJa": "聞き手は金曜日までに何をするよう求められていますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Complete a customer survey",
+          "ja": "顧客アンケートに回答する"
+        },
+        {
+          "key": "B",
+          "text": "Attend a training session",
+          "ja": "研修に参加する"
+        },
+        {
+          "key": "C",
+          "text": "Request a day off",
+          "ja": "休みを申請する"
+        },
+        {
+          "key": "D",
+          "text": "Add their names to a list",
+          "ja": "名簿に名前を書き加える"
+        }
+      ],
+      "answer": "D",
+      "evidence": [
+        8
+      ],
+      "explanation": "最後に please put your name on the sign-up sheet by Friday と頼んでいます。sign-up sheet を a list と言い換えた D が正解です。B の研修は来週火曜（next Tuesday afternoon）に行われるもので、金曜までの依頼ではありません。C の day off はシフトに入った人がもらえる特典です。",
+      "tip": "設問に期限（by Friday）が入っているときは、トークの中で同じ期限が出る文を探しましょう。別の日付（Tuesday）と結び付いた行動は誤答です。"
+    }
+  ],
+  "glossary": {
+    "wrap up": {
+      "lemma": "wrap up",
+      "pos": "熟",
+      "ja": "（会議などを）締めくくる、終える",
+      "note": "",
+      "example": {
+        "en": "Let's wrap up the discussion and decide on a date.",
+        "ja": "話し合いをまとめて、日程を決めましょう。"
+      }
+    },
+    "reach": {
+      "lemma": "reach",
+      "pos": "動",
+      "ja": "（人に）連絡がつく",
+      "note": "「到着する」ではなく、電話などで連絡を取る意味",
+      "example": {
+        "en": "You can reach me on my mobile phone after six.",
+        "ja": "6時以降は携帯電話で私に連絡がつきます。"
+      }
+    },
+    "come in": {
+      "lemma": "come in",
+      "pos": "熟",
+      "ja": "（電話・注文などが）入ってくる",
+      "note": "",
+      "example": {
+        "en": "Most online orders come in on Monday mornings.",
+        "ja": "オンラインの注文の多くは月曜の朝に入ってくる。"
+      }
+    },
+    "stay open": {
+      "lemma": "stay open",
+      "pos": "熟",
+      "ja": "営業を続ける、開いている",
+      "note": "選択肢では longer hours に置き換わる",
+      "example": {
+        "en": "The café will stay open late during the festival.",
+        "ja": "そのカフェは祭りの期間中、遅くまで営業する。"
+      }
+    },
+    "cover": {
+      "lemma": "cover",
+      "pos": "動",
+      "ja": "（時間・仕事の穴を）埋める、受け持つ",
+      "note": "「覆う」ではなく、人手を回して対応する意味",
+      "example": {
+        "en": "Could you cover the front desk while I'm at lunch?",
+        "ja": "私が昼食に出ている間、受付を代わってもらえますか。"
+      }
+    },
+    "evening shift": {
+      "lemma": "evening shift",
+      "pos": "名",
+      "ja": "夜間の勤務（シフト）",
+      "note": "",
+      "example": {
+        "en": "Two new staff members will work the evening shift at the warehouse.",
+        "ja": "新しいスタッフ2人が倉庫の夜間シフトに入る。"
+      }
+    },
+    "a lot to ask": {
+      "lemma": "a lot to ask",
+      "pos": "熟",
+      "ja": "無理なお願い、大変な頼みごと",
+      "note": "依頼の前後に相手の負担を認める定型",
+      "example": {
+        "en": "I know it's a lot to ask, but could you stay an extra hour?",
+        "ja": "無理なお願いだとは思いますが、1時間残ってもらえますか。"
+      }
+    },
+    "signs up": {
+      "lemma": "sign up",
+      "pos": "熟",
+      "ja": "申し込む、登録する",
+      "note": "",
+      "example": {
+        "en": "Over fifty employees signed up for the language course.",
+        "ja": "50人を超える社員が語学講座に申し込んだ。"
+      }
+    },
+    "day off": {
+      "lemma": "day off",
+      "pos": "熟",
+      "ja": "休日、休み",
+      "note": "",
+      "example": {
+        "en": "I'm taking a day off next Monday to move apartments.",
+        "ja": "引っ越しのため、来週月曜日に休みを取ります。"
+      }
+    },
+    "put your name on": {
+      "lemma": "put one's name on",
+      "pos": "熟",
+      "ja": "（名簿などに）名前を書く、申し込む",
+      "note": "選択肢では add one's name to a list に置き換わる",
+      "example": {
+        "en": "Please put your name on the list if you want a parking space.",
+        "ja": "駐車スペースが必要な方は、名簿に名前を書いてください。"
+      }
+    }
+  },
+  "point": {
+    "flow": "主題（受付時間の変更） → 理由（アンケートと40%の数字） → 新しい体制 → 依頼と見返り → 研修と申込期限",
+    "items": [
+      {
+        "title": "会議の一部は「主題・理由・依頼」の3点で聞く",
+        "body": "会議の抜粋は、冒頭で何の変更かを告げ、中盤で数字を使って理由を示し、最後に聞き手への依頼と期限で終わる。この3点を順に待てば、1問目・中盤・3問目の設問の位置がほぼ予測できる。"
+      },
+      {
+        "title": "依頼の直後の一言は意図の設問になりやすい",
+        "body": "負担の大きい依頼をした後には、相手の気持ちを認める一言や見返りの説明が続く。短い文が急に挟まったら、直前の依頼と直後の That's why をセットで聞き、話し手の狙いを決める。"
+      },
+      {
+        "title": "日付ごとに行動を振り分ける",
+        "body": "終盤には研修の日と申込の期限のように、複数の日付と行動が並ぶ。日付と行動を1対1でメモしておくと、期限を含む設問で別の日付の行動を選ぶ誤りを防げる。"
+      }
+    ]
+  }
+}

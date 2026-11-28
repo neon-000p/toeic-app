@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "type": "part4",
+  "id": "2026-11-29-0409-2",
+  "date": "2026-11-29",
+  "time": "04:09",
+  "createdAt": "2026-11-29T04:09:00+09:00",
+  "sample": false,
+  "scene": "広告｜オフィス家具レンタルの新店記念と配送・設置の無料化",
+  "talkType": "ad",
+  "intro": "Questions 1 through 3 refer to the following advertisement.",
+  "speaker": {
+    "tag": "M",
+    "role": "男性",
+    "accent": "en-US"
+  },
+  "lines": [
+    {
+      "en": "Is your company moving into a new office, or just growing faster than expected?",
+      "ja": "御社は新しいオフィスへの移転をお考えですか、それとも予想以上の速さで成長していますか。"
+    },
+    {
+      "en": "Then let Tellmore Furniture Rental help you set up your workspace without a large upfront cost.",
+      "ja": "それなら、テルモア家具レンタルが、大きな初期費用をかけずに職場づくりをお手伝いします。"
+    },
+    {
+      "en": "We rent desks, chairs, and meeting tables by the month, starting at just thirty dollars per item.",
+      "ja": "机、椅子、会議用テーブルを月単位で、1点わずか30ドルからお貸しします。"
+    },
+    {
+      "en": "When your needs change, you can swap out or return any piece with one week's notice.",
+      "ja": "必要が変わったときは、1週間前にお知らせいただければ、どの家具も交換や返却ができます。"
+    },
+    {
+      "en": "To celebrate the opening of our second showroom on Bayside Avenue, we're offering a special deal this month.",
+      "ja": "ベイサイド通りの2号店ショールームの開店を記念して、今月は特別なサービスをご用意しています。"
+    },
+    {
+      "en": "Normally, delivery and setup cost one hundred dollars, but until December thirty-first, they're free of charge.",
+      "ja": "通常、配送と設置には100ドルかかりますが、12月31日までは無料です。"
+    },
+    {
+      "en": "Our team will even assemble everything and haul away the packaging.",
+      "ja": "さらに、当社のスタッフがすべて組み立て、梱包材も持ち帰ります。"
+    },
+    {
+      "en": "Many of our clients are small businesses that would rather not tie up their budget in furniture.",
+      "ja": "当社のお客様の多くは、家具に予算を縛られたくない小規模の企業です。"
+    },
+    {
+      "en": "To book a free consultation, visit our Web site and fill in the short request form.",
+      "ja": "無料相談のご予約は、ウェブサイトで簡単な申込フォームにご記入ください。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who",
+      "prompt": "Who is the advertisement most likely intended for?",
+      "promptJa": "この広告は誰に向けたものだと考えられますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Designers of office furniture",
+          "ja": "オフィス家具のデザイナー"
+        },
+        {
+          "key": "B",
+          "text": "Companies that are setting up offices",
+          "ja": "オフィスを整えようとしている会社"
+        },
+        {
+          "key": "C",
+          "text": "People moving into new homes",
+          "ja": "新しい家に引っ越す人"
+        },
+        {
+          "key": "D",
+          "text": "Agents who sell office buildings",
+          "ja": "オフィスビルを売る仲介業者"
+        }
+      ],
+      "answer": "B",
+      "evidence": [
+        0,
+        1
+      ],
+      "explanation": "冒頭で Is your company moving into a new office ...? と会社に呼びかけ、set up your workspace と続けているので、オフィスを整えようとしている会社向けです。C は moving into を使った誤答ですが、本文は家ではなく会社のオフィスの話です。A の家具は商品として出てくるだけで、聞き手ではありません。",
+      "tip": "広告の聞き手は、冒頭の Is your ...? / Are you ...? の呼びかけで決まります。呼びかけの主語（your company）まで聞き取りましょう。"
+    },
+    {
+      "id": "q2",
+      "type": "detail",
+      "prompt": "What is being offered for a limited time?",
+      "promptJa": "期間限定で何が提供されていますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "A second item at half price",
+          "ja": "2点目の半額"
+        },
+        {
+          "key": "B",
+          "text": "Lower monthly rental rates",
+          "ja": "月額レンタル料の値下げ"
+        },
+        {
+          "key": "C",
+          "text": "A free design consultation",
+          "ja": "無料のデザイン相談"
+        },
+        {
+          "key": "D",
+          "text": "Delivery and setup at no cost",
+          "ja": "無料の配送と設置"
+        }
+      ],
+      "answer": "D",
+      "evidence": [
+        4,
+        5
+      ],
+      "explanation": "this month の特別なサービスとして、通常100ドルの配送と設置が until December thirty-first, they're free of charge と述べられています。free of charge を at no cost と言い換えた D が正解です。C の free consultation も無料ですが、期間限定とは言われておらず、内容もデザイン相談ではありません。second は2号店（second showroom）の意味で、A の2点目とは関係ありません。",
+      "tip": "期間限定の設問は、until ... や this month が付いた文を探します。free が2回出る広告では、どちらに期限が付いているかで選び分けましょう。"
+    },
+    {
+      "id": "q3",
+      "type": "infer",
+      "prompt": "What does the speaker imply about many of the company's clients?",
+      "promptJa": "話し手は会社の顧客の多くについて何を示唆していますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "They prefer not to spend much at first.",
+          "ja": "最初に多くのお金を使いたくない。"
+        },
+        {
+          "key": "B",
+          "text": "They need furniture within one week.",
+          "ja": "1週間以内に家具が必要だ。"
+        },
+        {
+          "key": "C",
+          "text": "They have offices on Bayside Avenue.",
+          "ja": "ベイサイド通りにオフィスがある。"
+        },
+        {
+          "key": "D",
+          "text": "They usually assemble furniture themselves.",
+          "ja": "たいてい自分たちで家具を組み立てる。"
+        }
+      ],
+      "answer": "A",
+      "evidence": [
+        7
+      ],
+      "explanation": "Many of our clients are small businesses that would rather not tie up their budget in furniture と述べています。家具に予算を縛られたくない、つまり最初に大きな出費をしたくないと推測できるので A が正解です。B の one week は交換・返却の予告期間（one week's notice）の数字で、顧客の希望ではありません。D の組み立ては会社のスタッフが行います。",
+      "tip": "推測の設問は、would rather not のような好みを表す表現を、選択肢の prefer not to に置き換えて考えます。本文の数字（one week）だけを借りた選択肢は疑いましょう。"
+    }
+  ],
+  "glossary": {
+    "set up": {
+      "lemma": "set up",
+      "pos": "熟",
+      "ja": "（場所・設備を）整える、準備する",
+      "note": "",
+      "example": {
+        "en": "We need two days to set up the booth for the trade show.",
+        "ja": "展示会のブースを準備するのに2日必要だ。"
+      }
+    },
+    "upfront": {
+      "lemma": "upfront",
+      "pos": "形",
+      "ja": "前払いの、初期の",
+      "note": "upfront cost で「初期費用」。選択肢では at first などに置き換わる",
+      "example": {
+        "en": "The new software has no upfront fee, only a monthly charge.",
+        "ja": "その新しいソフトは初期費用がなく、月額料金だけだ。"
+      }
+    },
+    "by the month": {
+      "lemma": "by the month",
+      "pos": "熟",
+      "ja": "月単位で",
+      "note": "by the hour / by the day も同じ形",
+      "example": {
+        "en": "You can rent a parking space by the month near the station.",
+        "ja": "駅の近くでは駐車場を月単位で借りられる。"
+      }
+    },
+    "per item": {
+      "lemma": "per item",
+      "pos": "熟",
+      "ja": "1点につき",
+      "note": "per は「〜ごとに」",
+      "example": {
+        "en": "Shipping costs five dollars per item for international orders.",
+        "ja": "海外への注文は送料が1点につき5ドルかかる。"
+      }
+    },
+    "swap out": {
+      "lemma": "swap out",
+      "pos": "熟",
+      "ja": "（別のものと）交換する、取り替える",
+      "note": "",
+      "example": {
+        "en": "The technician swapped out the old printer for a faster model.",
+        "ja": "技術者が古いプリンターをもっと速い機種に取り替えた。"
+      }
+    },
+    "notice": {
+      "lemma": "notice",
+      "pos": "名",
+      "ja": "（事前の）通知、予告",
+      "note": "with ~ notice で「〜前に知らせれば」。short notice は「急な知らせ」",
+      "example": {
+        "en": "Employees must give two weeks' notice before taking a long vacation.",
+        "ja": "長期休暇を取る前には、2週間前に届け出なければならない。"
+      }
+    },
+    "free of charge": {
+      "lemma": "free of charge",
+      "pos": "熟",
+      "ja": "無料で",
+      "note": "選択肢では at no cost / free に置き換わる",
+      "example": {
+        "en": "Parking is free of charge for hotel guests.",
+        "ja": "ホテルの宿泊客は駐車料金が無料です。"
+      }
+    },
+    "haul away": {
+      "lemma": "haul away",
+      "pos": "熟",
+      "ja": "運び去る、引き取る",
+      "note": "",
+      "example": {
+        "en": "The movers will haul away the old desks on Saturday.",
+        "ja": "引っ越し業者が土曜日に古い机を引き取っていく。"
+      }
+    },
+    "tie up": {
+      "lemma": "tie up",
+      "pos": "熟",
+      "ja": "（資金を）寝かせる、拘束する",
+      "note": "tie up money in ~ で「〜にお金を固定してしまう」",
+      "example": {
+        "en": "The company does not want to tie up cash in unsold stock.",
+        "ja": "その会社は売れ残りの在庫に現金を寝かせたくない。"
+      }
+    },
+    "consultation": {
+      "lemma": "consultation",
+      "pos": "名",
+      "ja": "相談、専門家との打ち合わせ",
+      "note": "",
+      "example": {
+        "en": "The bank offers a free consultation for new business owners.",
+        "ja": "その銀行は新しく事業を始める人に無料相談を行っている。"
+      }
+    },
+    "fill in": {
+      "lemma": "fill in",
+      "pos": "熟",
+      "ja": "（用紙に）記入する",
+      "note": "fill out とほぼ同じ意味",
+      "example": {
+        "en": "Please fill in your contact details at the bottom of the page.",
+        "ja": "ページの下部に連絡先をご記入ください。"
+      }
+    }
+  },
+  "point": {
+    "flow": "聞き手への呼びかけ → サービスの中身と料金 → 柔軟さ → 期間限定の特典 → 顧客像 → 申し込み方法",
+    "items": [
+      {
+        "title": "広告は「誰に・何を・いつまで・どうやって」で聞く",
+        "body": "広告は冒頭の呼びかけで聞き手が決まり、中盤でサービスと料金、後半で期間限定の特典、最後に申し込み方法が来る。この順番を知っていれば、設問の根拠がどのあたりにあるかを先に予測できる。"
+      },
+      {
+        "title": "同じ語が2回出たら、付いている条件で区別する",
+        "body": "広告では free や数字が何度も出る。どの free に期限が付いているか、どの数字が料金でどれが期間かを、出てきた文ごとに分けて押さえると、本文の語を借りた誤答を消せる。"
+      },
+      {
+        "title": "顧客像の文は推測の設問の材料になる",
+        "body": "Many of our clients ... のような顧客の説明は、明示されない好みや事情を問う推測の設問になりやすい。would rather や prefer のような好みの表現が出たら、言い換えを想定して聞く。"
+      }
+    ]
+  }
+}
