@@ -1,0 +1,512 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-11-30-0545",
+  "date": "2026-11-30",
+  "time": "05:45",
+  "createdAt": "2026-11-30T05:45:00+09:00",
+  "genre": "雇用・人事",
+  "genreEn": "Employment & HR",
+  "sample": false,
+  "title": {
+    "en": "Amazon Workers Strike in Over 20 Countries During Holiday Sales",
+    "ja": "アマゾン従業員、20か国超で年末商戦スト"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "Amazon workers and their supporters in more than 20 countries held strikes and protests during the busy holiday sales period.",
+            "ja": "アマゾンの従業員と支援者が、年末商戦の繁忙期に20か国以上でストライキや抗議活動を行った。"
+          },
+          {
+            "en": "The actions began on Black Friday, November 27, and are scheduled to continue through November 30.",
+            "ja": "行動は11月27日のブラックフライデーに始まり、11月30日まで続く予定だ。"
+          },
+          {
+            "en": "In Germany, a major union called walkouts at 11 warehouses to push the company to sign binding wage agreements.",
+            "ja": "ドイツでは大手労働組合が11か所の倉庫でストを呼びかけ、拘束力のある賃金協定に署名するよう同社に迫った。"
+          },
+          {
+            "en": "The company said it did not expect any delivery delays.",
+            "ja": "同社は、配送の遅れは見込んでいないと述べた。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The protests come shortly after an important labor win in Canada.",
+            "ja": "今回の抗議は、カナダで労働側が重要な勝利を収めた直後に行われている。"
+          },
+          {
+            "en": "There, an independent arbitrator set a three-year contract for about 800 workers at one warehouse.",
+            "ja": "同国では、第三者の仲裁人が、ある倉庫で働く約800人を対象に3年間の労働協約を定めた。"
+          },
+          {
+            "en": "An arbitrator is a neutral person who settles a dispute when the two sides cannot agree.",
+            "ja": "仲裁人とは、双方が合意できないときに争いを解決する中立的な立場の人のことだ。"
+          },
+          {
+            "en": "It was the company's first union contract on the continent.",
+            "ja": "これは同社にとって、北米大陸で初めての労働協約となった。"
+          },
+          {
+            "en": "The company, which directly employs more than 1.5 million people worldwide, says it already offers competitive pay and safe workplaces.",
+            "ja": "同社は世界で150万人超を直接雇用しており、すでに他社に負けない賃金と安全な職場を提供していると主張している。"
+          },
+          {
+            "en": "Unions, however, want stronger rights to negotiate wages and workloads as a group.",
+            "ja": "しかし労働組合側は、賃金や仕事量を集団で交渉する、より強い権利を求めている。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "How many warehouses in Germany were targeted by the union's walkouts?",
+      "promptJa": "ドイツで組合のストの対象となった倉庫はいくつですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "8",
+          "ja": "8か所"
+        },
+        {
+          "key": "B",
+          "text": "11",
+          "ja": "11か所"
+        },
+        {
+          "key": "C",
+          "text": "20",
+          "ja": "20か所"
+        },
+        {
+          "key": "D",
+          "text": "800",
+          "ja": "800か所"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落3文目に a major union called walkouts at 11 warehouses とあり、ストの対象はドイツの11か所の倉庫です。(A) 8 は本文に出てこない数字です。(C) 20 は抗議が行われた国の数（more than 20 countries）で、倉庫の数ではありません。(D) 800 はカナダの労働協約の対象となった従業員数（about 800 workers）です。",
+      "evidence": {
+        "p": 0,
+        "s": 2
+      },
+      "tip": "本文に数字が複数出るときは、設問のキーワード（Germany, warehouses）と同じ文にある数字を選びます。国の数・人数など、別の数字を使った選択肢は Part 7 の定番のひっかけです。"
+    },
+    {
+      "id": "q2",
+      "type": "not",
+      "prompt": "What is NOT mentioned about the labor win in Canada?",
+      "promptJa": "カナダでの労働側の勝利について述べられていないものはどれですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "It was decided by a neutral person.",
+          "ja": "中立的な人が決めた"
+        },
+        {
+          "key": "B",
+          "text": "It covers about 800 workers.",
+          "ja": "約800人が対象"
+        },
+        {
+          "key": "C",
+          "text": "It lasts for three years.",
+          "ja": "期間は3年間"
+        },
+        {
+          "key": "D",
+          "text": "It applies to all of the company's warehouses in the country.",
+          "ja": "国内の全倉庫に適用される"
+        }
+      ],
+      "answer": "D",
+      "explanation": "正解は (D)。第2段落2文目には about 800 workers at one warehouse とあり、協約の対象は「ある1か所の倉庫」です。国内の全倉庫に適用されるとは書かれておらず、本文と食い違います。(A) は2文目の independent arbitrator と3文目の a neutral person who settles a dispute に、(B) と (C) は2文目の a three-year contract for about 800 workers に書かれています。",
+      "evidence": {
+        "p": 1,
+        "s": 1
+      },
+      "tip": "NOT問題は、選択肢を1つずつ本文と照合し、書かれているものを消していく消去法が確実です。one（1つの）と all（すべての）のような範囲を表す語の違いに注意しましょう。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "scheduled",
+      "pos": "形",
+      "ja": "予定された",
+      "gloss": "",
+      "example": {
+        "en": "The meeting is scheduled to start at 10 a.m.",
+        "ja": "会議は午前10時に始まる予定だ。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "walkout",
+      "pos": "名",
+      "ja": "ストライキ、職場放棄",
+      "gloss": "",
+      "example": {
+        "en": "The staff held a one-day walkout over pay.",
+        "ja": "従業員は賃金をめぐって1日のストを行った。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "binding",
+      "pos": "形",
+      "ja": "拘束力のある",
+      "gloss": "（＝守る義務が法的に生じること）",
+      "example": {
+        "en": "Both sides signed a binding agreement.",
+        "ja": "双方は拘束力のある合意書に署名した。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "delay",
+      "pos": "名",
+      "ja": "遅れ、遅延",
+      "gloss": "",
+      "example": {
+        "en": "We apologize for the delay in shipping your order.",
+        "ja": "ご注文品の発送が遅れたことをお詫びします。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "independent",
+      "pos": "形",
+      "ja": "独立した、第三者の",
+      "gloss": "",
+      "example": {
+        "en": "An independent firm will review the accounts.",
+        "ja": "第三者の会社が帳簿を点検する。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "arbitrator",
+      "pos": "名",
+      "ja": "仲裁人",
+      "gloss": "（＝争う双方の間に入り、中立の立場で解決策を決める人のこと）",
+      "example": {
+        "en": "The two companies asked an arbitrator to settle the dispute.",
+        "ja": "両社は争いの解決を仲裁人に依頼した。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "competitive",
+      "pos": "形",
+      "ja": "（他社に）負けない、競争力のある",
+      "gloss": "",
+      "example": {
+        "en": "We offer a competitive salary and full benefits.",
+        "ja": "当社は他社に負けない給与と充実した福利厚生を提供します。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "negotiate",
+      "pos": "動",
+      "ja": "交渉する",
+      "gloss": "",
+      "example": {
+        "en": "The buyer negotiated a lower price with the supplier.",
+        "ja": "購買担当者は仕入れ先と値下げを交渉した。"
+      }
+    }
+  ],
+  "glossary": {
+    "supporters": {
+      "lemma": "supporter",
+      "pos": "名",
+      "ja": "支援者",
+      "note": ""
+    },
+    "protests": {
+      "lemma": "protest",
+      "pos": "名",
+      "ja": "抗議活動",
+      "note": ""
+    },
+    "holiday": {
+      "lemma": "holiday",
+      "pos": "名",
+      "ja": "休暇、祝祭日",
+      "note": "holiday sales period で「年末商戦の時期」"
+    },
+    "period": {
+      "lemma": "period",
+      "pos": "名",
+      "ja": "期間",
+      "note": ""
+    },
+    "actions": {
+      "lemma": "action",
+      "pos": "名",
+      "ja": "（抗議などの）行動",
+      "note": ""
+    },
+    "scheduled": {
+      "lemma": "scheduled",
+      "pos": "形",
+      "ja": "予定された",
+      "note": "be scheduled to do で「〜する予定だ」"
+    },
+    "continue": {
+      "lemma": "continue",
+      "pos": "動",
+      "ja": "続く",
+      "note": ""
+    },
+    "union": {
+      "lemma": "union",
+      "pos": "名",
+      "ja": "労働組合",
+      "note": ""
+    },
+    "walkouts": {
+      "lemma": "walkout",
+      "pos": "名",
+      "ja": "ストライキ",
+      "note": ""
+    },
+    "warehouses": {
+      "lemma": "warehouse",
+      "pos": "名",
+      "ja": "倉庫",
+      "note": ""
+    },
+    "warehouse": {
+      "lemma": "warehouse",
+      "pos": "名",
+      "ja": "倉庫",
+      "note": ""
+    },
+    "push": {
+      "lemma": "push",
+      "pos": "動",
+      "ja": "迫る、強く求める",
+      "note": "push A to do で「Aに〜するよう迫る」"
+    },
+    "binding": {
+      "lemma": "binding",
+      "pos": "形",
+      "ja": "拘束力のある",
+      "note": ""
+    },
+    "agreements": {
+      "lemma": "agreement",
+      "pos": "名",
+      "ja": "協定、合意",
+      "note": ""
+    },
+    "delivery": {
+      "lemma": "delivery",
+      "pos": "名",
+      "ja": "配送",
+      "note": ""
+    },
+    "delays": {
+      "lemma": "delay",
+      "pos": "名",
+      "ja": "遅れ",
+      "note": ""
+    },
+    "shortly": {
+      "lemma": "shortly",
+      "pos": "副",
+      "ja": "まもなく、すぐに",
+      "note": "shortly after で「〜の直後に」"
+    },
+    "independent": {
+      "lemma": "independent",
+      "pos": "形",
+      "ja": "第三者の、独立した",
+      "note": ""
+    },
+    "arbitrator": {
+      "lemma": "arbitrator",
+      "pos": "名",
+      "ja": "仲裁人",
+      "note": ""
+    },
+    "contract": {
+      "lemma": "contract",
+      "pos": "名",
+      "ja": "契約、協約",
+      "note": ""
+    },
+    "neutral": {
+      "lemma": "neutral",
+      "pos": "形",
+      "ja": "中立の",
+      "note": ""
+    },
+    "settles": {
+      "lemma": "settle",
+      "pos": "動",
+      "ja": "解決する",
+      "note": ""
+    },
+    "dispute": {
+      "lemma": "dispute",
+      "pos": "名",
+      "ja": "争い、紛争",
+      "note": ""
+    },
+    "continent": {
+      "lemma": "continent",
+      "pos": "名",
+      "ja": "大陸",
+      "note": ""
+    },
+    "employs": {
+      "lemma": "employ",
+      "pos": "動",
+      "ja": "雇用する",
+      "note": ""
+    },
+    "competitive": {
+      "lemma": "competitive",
+      "pos": "形",
+      "ja": "他社に負けない",
+      "note": ""
+    },
+    "workplaces": {
+      "lemma": "workplace",
+      "pos": "名",
+      "ja": "職場",
+      "note": ""
+    },
+    "negotiate": {
+      "lemma": "negotiate",
+      "pos": "動",
+      "ja": "交渉する",
+      "note": ""
+    },
+    "workloads": {
+      "lemma": "workload",
+      "pos": "名",
+      "ja": "仕事量",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "push＋O＋to do（Oに〜するよう強く求める：動詞＋目的語＋to不定詞）",
+    "quote": "In Germany, a major union called walkouts at 11 warehouses to push the company to sign binding wage agreements.",
+    "quoteJa": "ドイツでは大手労働組合が11か所の倉庫でストを呼びかけ、拘束力のある賃金協定に署名するよう同社に迫った。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "push＋目的語（O）＋to do は「Oに〜するよう強く迫る・働きかける」という意味で、動詞＋O＋to不定詞の形です。引用文では to push the company to sign ... の部分がそれに当たり、the company（同社）が to sign（署名する）の意味上の主語になっています。前の to push は「〜するために」という目的を表す to不定詞なので、1つの文に役割の違う to が2つ並んでいる点に注意しましょう。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "push の代わりに urge（強く勧める）、pressure（圧力をかける）、ask（頼む）も同じ形をとります。例：The union pressured the company to sign the agreement. 同じ「動詞＋O＋to do」でも、encourage（促す）は穏やか、force（無理に〜させる）は強制の意味が強く、push はその中間です。なお、make や let は使役動詞なので to を付けず make A do の形になる点が違います。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では The manager encouraged staff (　) the new system. の空所に to use を選ぶ問題が定番です。ask / allow / require / encourage / remind などは O の後に to do をとる動詞として、まとめて覚えておきましょう。Part 7 では、誰が誰に何を求めているのか（依頼・要求の内容）を問う設問の根拠になりやすい形です。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "Customers pushed the supplier to cut its delivery time.（顧客は仕入れ先に納期を短くするよう求めた）／We will ask all employees to submit the form by Friday.（全従業員に金曜までに書類を提出するよう依頼します）。社内通知や交渉の報告で、要望の向きをはっきり示せます。"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "毎年恒例の抗議「Make Amazon Pay」として、今年は11月27日から30日まで20か国以上で実施された。ドイツでは11拠点でストが呼びかけられた。直前にはカナダの倉庫1か所で、約800人の3年協約が仲裁で決まった。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "労組が求めるのは、賃金や働き方を会社と正式に話し合う団体交渉(collective bargaining)の権利だ。交渉が進まなければストで圧力をかける。年末商戦は荷物が最も多い繁忙期(peak season)で、人手が欠けた影響が大きいため、この時期が選ばれる。カナダでは交渉が行き詰まり、州の労働委員会が仲裁人に協約の中身を決めさせた。"
+    },
+    {
+      "heading": "📌 3. 他社ではどうだったか",
+      "body": "米国の労組チームスターズは2024年12月19日、アマゾンの7拠点でストを始めた。しかし会社は交渉に応じず、ストは24日、約5日間で打ち切られた。協約も譲歩も得られなかった。スターバックスでは、2025年11月13日の販促日「レッドカップデー」に約65店舗の1000人以上がストに入り、組合として最長のストになった。2026年3月には組合が初任給時給17ドルと毎年4%の賃上げを提案し、会社も対面交渉の再開を申し出た。ただし協約はまだ結ばれていない。短期決戦で終わった例と、長期戦で交渉の場を取り戻した例とで、結果が分かれた。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "日本では人手不足(labor shortage)を背景に、物流各社が人材確保に費用をかけている。佐川急便は2026年10月2日、2027年1月から主力の宅配便運賃を平均約13.8%上げると発表し、理由に施設・車両に加えて人材確保のコスト上昇を挙げた。関東発関西着の170サイズは3360円から4200円と、25%の値上げになる。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "collective bargaining",
+      "pos": "熟",
+      "ja": "団体交渉",
+      "gloss": "（＝労働組合が従業員を代表して、会社と賃金や労働条件を話し合うこと）",
+      "example": {
+        "en": "The new contract was reached through collective bargaining.",
+        "ja": "新しい契約は団体交渉を通じてまとまった。"
+      }
+    },
+    {
+      "term": "peak season",
+      "pos": "熟",
+      "ja": "繁忙期",
+      "gloss": "（＝1年のうちで最も忙しく、注文や客が多い時期のこと）",
+      "example": {
+        "en": "We hire extra staff during the peak season.",
+        "ja": "当社は繁忙期に臨時スタッフを雇う。"
+      }
+    },
+    {
+      "term": "labor shortage",
+      "pos": "熟",
+      "ja": "人手不足",
+      "gloss": "（＝必要な数の働き手が集まらない状態のこと）",
+      "example": {
+        "en": "The restaurant shortened its hours because of a labor shortage.",
+        "ja": "そのレストランは人手不足のため営業時間を短くした。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Make Amazon Pay Day 2026: Amazon workers and supporters to strike and protest in over 20 countries as union wins first North American collective agreement",
+      "publisher": "UNI Global Union",
+      "url": "https://uniglobalunion.org/news/map26/",
+      "date": "2026-11"
+    },
+    {
+      "title": "Amazon workers strike, protest in over 20 countries on Black Friday",
+      "publisher": "Free Malaysia Today",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/27/amazon-workers-strike-protest-in-over-20-countries-on-black-friday",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Amazon workers at seven facilities go on strike as Teamsters press for labor contract",
+      "publisher": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/amazon-workers-at-seven-facilities-go-on-strike-as-teamsters-press-for-labor-contract",
+      "date": "2024-12-19"
+    },
+    {
+      "title": "Starbucks Union Proposes New Contract Terms, Looks to Reopen Negotiations",
+      "publisher": "Dow Jones (Morningstar)",
+      "url": "https://www.morningstar.com/news/dow-jones/202603135317/starbucks-union-proposes-new-contract-terms-looks-to-reopen-negotiations",
+      "date": "2026-03-13"
+    },
+    {
+      "title": "2027年1月1日(金)適用 宅配便等の届出運賃・料金の改定について",
+      "publisher": "共同通信PRワイヤー（佐川急便）",
+      "url": "https://kyodonewsprwire.jp/release/202610027172",
+      "date": "2026-10-02"
+    }
+  ]
+}
