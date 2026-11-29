@@ -1,0 +1,514 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-11-29-1645",
+  "date": "2026-11-29",
+  "time": "16:45",
+  "createdAt": "2026-11-29T16:45:00+09:00",
+  "genre": "エネルギー",
+  "genreEn": "Energy",
+  "sample": false,
+  "title": {
+    "en": "OPEC+ Meets to Set 2027 Oil Quotas Amid Deep Divisions",
+    "ja": "OPEC+、2027年の生産枠を協議　加盟国の溝深く"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "OPEC+, a group of major oil-producing countries, is holding a meeting on Sunday to set each member's output quota for 2027.",
+            "ja": "主要産油国でつくるOPECプラスは日曜日に会合を開き、2027年の加盟国ごとの生産枠を決める。"
+          },
+          {
+            "en": "Before the meeting, sources said members had agreed in principle to keep their output targets unchanged for the first quarter of 2027.",
+            "ja": "会合を前に、加盟国は2027年1〜3月期の生産目標を据え置くことで大筋合意したと関係筋が明らかにした。"
+          },
+          {
+            "en": "However, a full-year deal is expected to be much harder to reach.",
+            "ja": "しかし、通年の合意に達するのははるかに難しいと見られている。"
+          },
+          {
+            "en": "A review of each member's production capacity, which will guide the new quotas, is running weeks behind schedule.",
+            "ja": "新たな生産枠の基準となる各国の生産能力の評価は、予定より数週間遅れている。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The talks matter because several members want larger quotas.",
+            "ja": "今回の協議が重要なのは、複数の加盟国がより大きな生産枠を求めているからだ。"
+          },
+          {
+            "en": "Iraq says it can pump more oil than its current limit allows.",
+            "ja": "イラクは、現在の上限が認める以上の原油を生産できると主張している。"
+          },
+          {
+            "en": "The United Arab Emirates left the group in May after years of complaints about its own quota.",
+            "ja": "アラブ首長国連邦（UAE）は、自国の生産枠に長年不満を訴えた末、5月にグループを離脱した。"
+          },
+          {
+            "en": "Analysts say this exit may encourage other members with spare capacity to demand more or threaten to leave.",
+            "ja": "アナリストは、この離脱が、増産余力を持つほかの加盟国に、枠の拡大を求めたり離脱をちらつかせたりするよう促しかねないと指摘する。"
+          },
+          {
+            "en": "At the same time, the war involving Iran has disrupted oil shipments and delayed expansion projects.",
+            "ja": "同時に、イランをめぐる戦争が原油の輸送を混乱させ、増産計画を遅らせている。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "According to the article, what had members agreed to in principle before the meeting?",
+      "promptJa": "記事によると、加盟国は会合の前に何について大筋合意していましたか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Raising Iraq's quota for 2027",
+          "ja": "2027年のイラクの枠を引き上げること"
+        },
+        {
+          "key": "B",
+          "text": "Keeping output targets unchanged for the first quarter of 2027",
+          "ja": "2027年1〜3月期の生産目標を据え置くこと"
+        },
+        {
+          "key": "C",
+          "text": "Finishing the capacity review ahead of schedule",
+          "ja": "能力評価を予定より早く終えること"
+        },
+        {
+          "key": "D",
+          "text": "Inviting the United Arab Emirates to rejoin the group",
+          "ja": "UAEにグループ復帰を求めること"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落2文目に members had agreed in principle to keep their output targets unchanged for the first quarter of 2027 とあり、「2027年1〜3月期の生産目標を据え置く」ことで大筋合意したと書かれています。(A) イラクが枠の拡大を求めているのは第2段落ですが、引き上げに合意したとは書かれていません。(C) 能力評価は is running weeks behind schedule（数週間遅れている）とあり、本文と逆の内容です。(D) UAEは5月に離脱したと書かれているだけで、復帰の話は本文にありません。",
+      "evidence": {
+        "p": 0,
+        "s": 1
+      },
+      "tip": "設問の in principle や before the meeting のような語句を本文で探し、その文の目的語（to 以下）だけを選択肢と照合しましょう。本文に登場する別の話題（イラク・UAE）を使った選択肢は典型的なひっかけです。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why does the article say the talks matter?",
+      "promptJa": "記事は、この協議がなぜ重要だと述べていますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Because oil prices fell sharply on Sunday",
+          "ja": "日曜に原油価格が急落したから"
+        },
+        {
+          "key": "B",
+          "text": "Because the group plans to admit new members",
+          "ja": "新たな加盟国を受け入れる予定だから"
+        },
+        {
+          "key": "C",
+          "text": "Because several members want larger quotas",
+          "ja": "複数の加盟国がより大きな枠を求めているから"
+        },
+        {
+          "key": "D",
+          "text": "Because the war involving Iran has ended",
+          "ja": "イランをめぐる戦争が終わったから"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第2段落1文目に The talks matter because several members want larger quotas. とあり、because の後ろがそのまま理由です。(A) 原油価格の値動きは本文に出てきません（本文にない情報）。(B) 新規加盟の話は本文になく、むしろUAEの離脱が書かれています。(D) 本文では戦争が原油の輸送を「混乱させている」（has disrupted）とあり、終わったとは書かれていません（本文と逆の内容）。",
+      "evidence": {
+        "p": 1,
+        "s": 0
+      },
+      "tip": "Why を問う設問では、本文の because / since / due to / so that などの理由を示す語を探すのが近道です。設問の動詞（matter）が本文のどこに出てくるかを先に見つけましょう。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "quota",
+      "pos": "名",
+      "ja": "割り当て、ノルマ",
+      "gloss": "（＝ここでは各国が生産してよい原油の量の上限のこと）",
+      "example": {
+        "en": "Each salesperson has a monthly sales quota of 20 contracts.",
+        "ja": "各営業担当者には月20件の契約という販売ノルマがある。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "in principle",
+      "pos": "熟",
+      "ja": "原則として、大筋で",
+      "gloss": "",
+      "example": {
+        "en": "The two companies agreed in principle to share the office space.",
+        "ja": "両社はオフィスを共同で使うことで大筋合意した。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "output",
+      "pos": "名",
+      "ja": "生産量、産出量",
+      "gloss": "",
+      "example": {
+        "en": "The factory increased its output by 15% this quarter.",
+        "ja": "その工場は今四半期、生産量を15%増やした。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "unchanged",
+      "pos": "形",
+      "ja": "変わらない、据え置きの",
+      "gloss": "",
+      "example": {
+        "en": "The ticket prices will remain unchanged until March.",
+        "ja": "チケット価格は3月まで据え置かれる。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "behind schedule",
+      "pos": "熟",
+      "ja": "予定より遅れて",
+      "gloss": "",
+      "example": {
+        "en": "The office renovation is two weeks behind schedule.",
+        "ja": "オフィスの改装は予定より2週間遅れている。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "capacity",
+      "pos": "名",
+      "ja": "生産能力、収容能力",
+      "gloss": "",
+      "example": {
+        "en": "The new warehouse doubled our storage capacity.",
+        "ja": "新しい倉庫で当社の保管能力は2倍になった。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "spare",
+      "pos": "形",
+      "ja": "余分の、予備の",
+      "gloss": "（＝spare capacity は、すぐに使える余った生産能力のこと）",
+      "example": {
+        "en": "Please keep a spare key at the front desk.",
+        "ja": "予備の鍵を受付に置いておいてください。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "disrupted",
+      "pos": "動",
+      "ja": "混乱させた、途絶えさせた",
+      "gloss": "",
+      "example": {
+        "en": "The storm disrupted train services across the city.",
+        "ja": "嵐で市内全域の列車の運行が乱れた。"
+      }
+    }
+  ],
+  "glossary": {
+    "major": {
+      "lemma": "major",
+      "pos": "形",
+      "ja": "主要な",
+      "note": ""
+    },
+    "oil-producing": {
+      "lemma": "oil-producing",
+      "pos": "形",
+      "ja": "石油を生産する",
+      "note": "～-producing＝～を生産する"
+    },
+    "member's": {
+      "lemma": "member",
+      "pos": "名",
+      "ja": "加盟国の",
+      "note": ""
+    },
+    "output": {
+      "lemma": "output",
+      "pos": "名",
+      "ja": "生産量",
+      "note": ""
+    },
+    "quota": {
+      "lemma": "quota",
+      "pos": "名",
+      "ja": "割り当て、枠",
+      "note": ""
+    },
+    "quotas": {
+      "lemma": "quota",
+      "pos": "名",
+      "ja": "割り当て、枠",
+      "note": ""
+    },
+    "sources": {
+      "lemma": "source",
+      "pos": "名",
+      "ja": "関係筋、情報源",
+      "note": "sources said＝関係筋によると"
+    },
+    "agreed": {
+      "lemma": "agree",
+      "pos": "動",
+      "ja": "合意した",
+      "note": "agree to do＝〜することに合意する"
+    },
+    "principle": {
+      "lemma": "principle",
+      "pos": "名",
+      "ja": "原則",
+      "note": "in principle＝大筋で、原則として"
+    },
+    "targets": {
+      "lemma": "target",
+      "pos": "名",
+      "ja": "目標",
+      "note": ""
+    },
+    "unchanged": {
+      "lemma": "unchanged",
+      "pos": "形",
+      "ja": "据え置きの",
+      "note": ""
+    },
+    "quarter": {
+      "lemma": "quarter",
+      "pos": "名",
+      "ja": "四半期",
+      "note": "first quarter＝第1四半期（1〜3月期）"
+    },
+    "full-year": {
+      "lemma": "full-year",
+      "pos": "形",
+      "ja": "通年の",
+      "note": ""
+    },
+    "deal": {
+      "lemma": "deal",
+      "pos": "名",
+      "ja": "合意、取引",
+      "note": ""
+    },
+    "expected": {
+      "lemma": "expect",
+      "pos": "動",
+      "ja": "予想される",
+      "note": "be expected to do＝〜する見込みだ"
+    },
+    "reach": {
+      "lemma": "reach",
+      "pos": "動",
+      "ja": "達する",
+      "note": "reach a deal＝合意に達する"
+    },
+    "review": {
+      "lemma": "review",
+      "pos": "名",
+      "ja": "評価、見直し",
+      "note": ""
+    },
+    "capacity": {
+      "lemma": "capacity",
+      "pos": "名",
+      "ja": "生産能力",
+      "note": ""
+    },
+    "guide": {
+      "lemma": "guide",
+      "pos": "動",
+      "ja": "指針となる",
+      "note": ""
+    },
+    "schedule": {
+      "lemma": "schedule",
+      "pos": "名",
+      "ja": "予定",
+      "note": "behind schedule＝予定より遅れて"
+    },
+    "pump": {
+      "lemma": "pump",
+      "pos": "動",
+      "ja": "くみ上げる、生産する",
+      "note": ""
+    },
+    "allows": {
+      "lemma": "allow",
+      "pos": "動",
+      "ja": "認める、許す",
+      "note": ""
+    },
+    "complaints": {
+      "lemma": "complaint",
+      "pos": "名",
+      "ja": "不満、苦情",
+      "note": ""
+    },
+    "analysts": {
+      "lemma": "analyst",
+      "pos": "名",
+      "ja": "アナリスト",
+      "note": ""
+    },
+    "encourage": {
+      "lemma": "encourage",
+      "pos": "動",
+      "ja": "促す、後押しする",
+      "note": "encourage A to do＝Aに〜するよう促す"
+    },
+    "spare": {
+      "lemma": "spare",
+      "pos": "形",
+      "ja": "余分の",
+      "note": "spare capacity＝余剰生産能力"
+    },
+    "threaten": {
+      "lemma": "threaten",
+      "pos": "動",
+      "ja": "～すると脅す",
+      "note": "threaten to do＝〜するとほのめかす"
+    },
+    "disrupted": {
+      "lemma": "disrupt",
+      "pos": "動",
+      "ja": "混乱させた",
+      "note": ""
+    },
+    "shipments": {
+      "lemma": "shipment",
+      "pos": "名",
+      "ja": "輸送、出荷",
+      "note": ""
+    },
+    "expansion": {
+      "lemma": "expansion",
+      "pos": "名",
+      "ja": "拡大、増産",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "be expected to do（〜する見込みだ：受動態＋to不定詞）",
+    "quote": "However, a full-year deal is expected to be much harder to reach.",
+    "quoteJa": "しかし、通年の合意に達するのははるかに難しいと見られている。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "be expected to do は「〜すると予想されている」「〜する見込みだ」という意味で、expect A to do（Aが〜すると予想する）を受動態にした形です。引用文では、主語の a full-year deal（通年の合意）について「はるかに難しいだろう」と予想しているのが誰かを言わずに済ませています。ニュースでは、予想する人（アナリストや市場）が明らかなとき、またはぼかしたいときにこの形がよく使われます。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "能動態にすると Analysts expect a full-year deal to be much harder to reach. となります。It is expected that a full-year deal will be much harder to reach. と形式主語 it を使っても同じ意味です。似た形に be supposed to do（〜することになっている：予定・義務）、be likely to do（〜しそうだ）があり、expected は「根拠のある予測」、supposed は「決まりごと」のニュアンスが強い点が違います。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では is expected (　) の空所に to arrive などの to不定詞を入れる問題や、expect の形（expected / expecting / expectation）を選ぶ品詞・態の問題が定番です。主語が人ではなく物・出来事（the shipment, sales）なら受動態 is expected to が正解になることが多いので、主語を必ず確認しましょう。Part 7 では予定・見通しを述べる文の目印になります。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "The new branch is expected to open in April.（新支店は4月に開業する見込みです）／Sales are expected to rise by 5% next quarter.（来四半期の売上は5%伸びる見込みです）。社内通知や業績見通しで、断定を避けつつ予定を伝えるのに便利です。"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "OPECプラスは11月29日（日）、2027年の国別生産枠を決める会合を開く。事前に1〜3月期は現行目標の据え置きで大筋合意したと報じられた。一方、通年の枠の基準となる各国の生産能力の評価は、予定より数週間遅れている。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "OPECプラスは加盟国ごとに生産枠を割り当て、減産(production cut)で供給を絞って価格を支えてきた。枠の土台は各国の生産能力で、能力が伸びた国ほど「枠が小さすぎる」と不満を抱きやすい。今回は米国の独立系コンサルティング会社が能力を査定し、その結果を2027年以降の枠に反映する。イラクはより大きな枠を求めている。"
+    },
+    {
+      "heading": "📌 3. 過去に離脱した国の例",
+      "body": "アンゴラは2023年11月の会合で、2024年の生産枠を日量146万バレルから111万バレルへ引き下げられた。実際の生産量（113万バレル）さえ下回る枠で、同年12月に脱退を表明し16年の加盟を終えた。カタールは2018年12月に脱退を発表し、2019年1月に離脱した。液化天然ガスの生産を年7700万トンから1億1000万トンへ増やすことに集中するためで、原油供給への影響は小さいとされた。枠への不満で抜けたアンゴラに対し、カタールは事業の軸足を移すために抜けた点が異なる。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "INPEXはUAEのアブダビで原油を生産しているが、2026年4月のホルムズ海峡の事実上の封鎖で同地からの輸出が止まった。同社は2026年のアブダビ産原油の販売量が前年から5割減ると見込む。陸上油田の原油は、海峡の外にある輸出拠点(export terminal)フジャイラへパイプラインで送れるため、中東事業は続ける方針だ。社長は日本の製油所(refinery)への販売を優先すると述べている。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "production cut",
+      "pos": "名",
+      "ja": "減産",
+      "gloss": "（＝生産量を意図的に減らすこと）",
+      "example": {
+        "en": "The automaker announced a production cut because of weak demand.",
+        "ja": "その自動車メーカーは需要の低迷を理由に減産を発表した。"
+      }
+    },
+    {
+      "term": "export terminal",
+      "pos": "名",
+      "ja": "輸出拠点、輸出ターミナル",
+      "gloss": "（＝船に積み込んで海外へ送り出すための港の施設のこと）",
+      "example": {
+        "en": "The new export terminal can load two ships at the same time.",
+        "ja": "新しい輸出ターミナルは2隻の船に同時に積み込める。"
+      }
+    },
+    {
+      "term": "refinery",
+      "pos": "名",
+      "ja": "製油所",
+      "gloss": "（＝原油からガソリンや灯油などを作る工場のこと）",
+      "example": {
+        "en": "The refinery will close for maintenance next month.",
+        "ja": "その製油所は来月、点検のため操業を止める。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "OPEC+ faces tough talks on 2027 output quotas",
+      "publisher": "Kuwait Times",
+      "url": "https://kuwaittimes.com/article/54565/world/opec-faces-tough-talks-on-2027-output-quotas/",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "UAE leaves OPEC in blow to oil cartel during war on Iran",
+      "publisher": "Al Jazeera",
+      "url": "https://aljazeera.com/news/2026/4/28/uae-leaves-opec-and-opec",
+      "date": "2026-04-28"
+    },
+    {
+      "title": "Angola to leave OPEC over disagreement on oil production quotas",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2023/12/21/angola-to-leave-opec-over-disagreement-on-oil-production-quotas",
+      "date": "2023-12-21"
+    },
+    {
+      "title": "Qatar will pull out of OPEC as rift with Saudi Arabia deepens",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2018/12/03/672839704/qatar-will-pull-out-of-opec-as-rift-with-saudi-arabia-deepens",
+      "date": "2018-12-03"
+    },
+    {
+      "title": "Inpex backs 4 Abu Dhabi assets",
+      "publisher": "Oil & Gas Middle East",
+      "url": "https://www.oilandgasmiddleeast.com/news/inpex-abu-dhabi-hormuz",
+      "date": "2026-11"
+    }
+  ]
+}
