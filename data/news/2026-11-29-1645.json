@@ -510,5 +510,23 @@
       "url": "https://www.oilandgasmiddleeast.com/news/inpex-abu-dhabi-hormuz",
       "date": "2026-11"
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2026-11-29-1645/00.mp3",
+      "audio/2026-11-29-1645/01.mp3",
+      "audio/2026-11-29-1645/02.mp3",
+      "audio/2026-11-29-1645/03.mp3",
+      "audio/2026-11-29-1645/04.mp3",
+      "audio/2026-11-29-1645/05.mp3",
+      "audio/2026-11-29-1645/06.mp3",
+      "audio/2026-11-29-1645/07.mp3",
+      "audio/2026-11-29-1645/08.mp3"
+    ],
+    "voice": "Leda",
+    "bytes": 234060,
+    "model": "gemini-3.1-flash-tts-preview",
+    "madeAt": "2026-11-29T07:50:58.531Z",
+    "trimmed": true
+  }
 }
