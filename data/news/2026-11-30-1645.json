@@ -1,0 +1,514 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-11-30-1645",
+  "date": "2026-11-30",
+  "time": "16:45",
+  "createdAt": "2026-11-30T16:45:00+09:00",
+  "genre": "テクノロジー",
+  "genreEn": "Technology",
+  "sample": false,
+  "title": {
+    "en": "Amazon Tests Its AI Chips Outside Its Own Cloud",
+    "ja": "アマゾン、自社AI半導体を外部で試験"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "Amazon is testing its own AI chips, called Trainium, in data centers that it did not build, according to a Bloomberg report on November 29.",
+            "ja": "11月29日のブルームバーグの報道によると、アマゾンは「Trainium（トレイニアム）」と呼ばれる自社開発のAI半導体を、自社で建設していないデータセンターで試験している。"
+          },
+          {
+            "en": "Until now, the chips have been available only to customers who rent computing power through the company's cloud service.",
+            "ja": "これまで同社のチップは、同社のクラウドサービスを通じて計算能力を借りる顧客しか利用できなかった。"
+          },
+          {
+            "en": "The company plans to start selling the chips to outside customers in late 2027.",
+            "ja": "同社は2027年後半に、外部の顧客へのチップ販売を始める計画だ。"
+          },
+          {
+            "en": "At first, it will offer ready-to-use systems instead of individual processors.",
+            "ja": "当初は、個々のプロセッサーではなく、すぐに使えるシステム一式で提供する。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The move would put Amazon in direct competition with Nvidia, the leader in the AI chip market.",
+            "ja": "この動きにより、アマゾンはAI半導体市場の首位であるエヌビディアと直接競合することになる。"
+          },
+          {
+            "en": "Many companies want cheaper alternatives because their demand for computing power keeps rising.",
+            "ja": "計算能力の需要が増え続けているため、多くの企業がより安い代替品を求めている。"
+          },
+          {
+            "en": "Amazon says its chip business has already passed an annual revenue run rate of $25 billion.",
+            "ja": "アマゾンによると、同社の半導体事業は年換算の売上高がすでに250億ドルを超えている。"
+          },
+          {
+            "en": "However, switching from Nvidia is not easy because many developers rely on its software tools.",
+            "ja": "ただし、多くの開発者がエヌビディアのソフトウェアツールに頼っているため、同社製品からの乗り換えは容易ではない。"
+          },
+          {
+            "en": "Amazon would also need enough factory capacity to produce the chips in large numbers.",
+            "ja": "アマゾンはまた、チップを大量に生産するのに十分な工場の生産能力も確保する必要がある。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "When does Amazon plan to start selling its chips to outside customers?",
+      "promptJa": "アマゾンが外部の顧客にチップを売り始める予定はいつですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "On November 29",
+          "ja": "11月29日"
+        },
+        {
+          "key": "B",
+          "text": "In early 2026",
+          "ja": "2026年前半"
+        },
+        {
+          "key": "C",
+          "text": "In late 2027",
+          "ja": "2027年後半"
+        },
+        {
+          "key": "D",
+          "text": "After it builds new data centers",
+          "ja": "新しいデータセンターの建設後"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第1段落3文目に The company plans to start selling the chips to outside customers in late 2027. とあり、外部への販売開始は2027年後半です。(A) November 29 はブルームバーグが報じた日付で、販売開始日ではありません。(B) 2026年前半は本文に出てこない時期です。(D) 本文は「自社で建設していないデータセンターで試験している」と述べており、新しいデータセンターの建設を販売の条件にしてはいません。",
+      "evidence": {
+        "p": 0,
+        "s": 2
+      },
+      "tip": "When を問う設問では、本文の複数の日付（報道日・開始時期）を区別します。設問の動詞 start selling と同じ表現がある文の日付が正解の根拠になります。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "According to the article, why is it difficult for customers to switch from Nvidia?",
+      "promptJa": "記事によると、顧客がエヌビディアから乗り換えるのが難しいのはなぜですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Nvidia's chips are cheaper than Amazon's.",
+          "ja": "エヌビディア製の方が安いから"
+        },
+        {
+          "key": "B",
+          "text": "Many developers depend on Nvidia's software tools.",
+          "ja": "多くの開発者がそのソフトに頼るから"
+        },
+        {
+          "key": "C",
+          "text": "Amazon's chips cannot be used in data centers.",
+          "ja": "アマゾン製はデータセンターで使えないから"
+        },
+        {
+          "key": "D",
+          "text": "Demand for computing power is falling.",
+          "ja": "計算能力の需要が減っているから"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第2段落4文目に switching from Nvidia is not easy because many developers rely on its software tools とあり、本文の rely on を depend on に言い換えた (B) が正解です。(A) 本文では企業が「より安い代替品（cheaper alternatives）」を求めているとあり、エヌビディア製が安いとは書かれていません。(C) アマゾンのチップはデータセンターで試験されているので本文と逆です。(D) 本文は需要が keeps rising（増え続けている）と述べており、逆の内容です。",
+      "evidence": {
+        "p": 1,
+        "s": 3
+      },
+      "tip": "Why の設問は because の後ろが根拠になりやすいです。正解の選択肢は rely on → depend on のように言い換えられるのが Part 7 の定番なので、同義語に注目しましょう。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "available",
+      "pos": "形",
+      "ja": "利用できる、入手できる",
+      "gloss": "",
+      "example": {
+        "en": "The new service will be available to all customers next month.",
+        "ja": "新しいサービスは来月、全顧客が利用できるようになる。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "individual",
+      "pos": "形",
+      "ja": "個々の、個別の",
+      "gloss": "",
+      "example": {
+        "en": "Each individual employee will receive a new laptop.",
+        "ja": "従業員一人ひとりに新しいノートパソコンが支給される。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "competition",
+      "pos": "名",
+      "ja": "競争、競合",
+      "gloss": "",
+      "example": {
+        "en": "The two retailers are in strong competition for customers.",
+        "ja": "その2つの小売業者は顧客をめぐって激しく競争している。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "alternative",
+      "pos": "名",
+      "ja": "代わりのもの、代替案",
+      "gloss": "",
+      "example": {
+        "en": "We are looking for an alternative to our current supplier.",
+        "ja": "当社は現在の仕入れ先に代わる会社を探している。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "demand",
+      "pos": "名",
+      "ja": "需要",
+      "gloss": "",
+      "example": {
+        "en": "Demand for our products increased during the holiday season.",
+        "ja": "年末の時期に当社製品の需要が増えた。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "revenue",
+      "pos": "名",
+      "ja": "収益、売上高",
+      "gloss": "",
+      "example": {
+        "en": "The company's revenue grew by 10% last year.",
+        "ja": "その会社の売上高は昨年10%伸びた。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "rely on",
+      "pos": "熟",
+      "ja": "〜に頼る、〜に依存する",
+      "gloss": "",
+      "example": {
+        "en": "Many small shops rely on online orders.",
+        "ja": "多くの小規模店がネット注文に頼っている。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "capacity",
+      "pos": "名",
+      "ja": "生産能力、収容能力",
+      "gloss": "（＝工場などがつくったり受け入れたりできる最大の量のこと）",
+      "example": {
+        "en": "The new factory will double our production capacity.",
+        "ja": "新工場で当社の生産能力は2倍になる。"
+      }
+    }
+  ],
+  "glossary": {
+    "testing": {
+      "lemma": "test",
+      "pos": "動",
+      "ja": "試験する",
+      "note": ""
+    },
+    "chips": {
+      "lemma": "chip",
+      "pos": "名",
+      "ja": "半導体チップ",
+      "note": ""
+    },
+    "available": {
+      "lemma": "available",
+      "pos": "形",
+      "ja": "利用できる",
+      "note": ""
+    },
+    "rent": {
+      "lemma": "rent",
+      "pos": "動",
+      "ja": "借りる、賃借する",
+      "note": ""
+    },
+    "computing": {
+      "lemma": "computing",
+      "pos": "名",
+      "ja": "計算処理",
+      "note": "computing power で「計算能力」"
+    },
+    "cloud": {
+      "lemma": "cloud",
+      "pos": "名",
+      "ja": "クラウド",
+      "note": "ネット経由で使うコンピューターのサービス"
+    },
+    "outside": {
+      "lemma": "outside",
+      "pos": "形",
+      "ja": "外部の",
+      "note": ""
+    },
+    "plans": {
+      "lemma": "plan",
+      "pos": "動",
+      "ja": "計画する",
+      "note": "plan to do で「〜する計画だ」"
+    },
+    "ready-to-use": {
+      "lemma": "ready-to-use",
+      "pos": "形",
+      "ja": "すぐに使える",
+      "note": ""
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "副",
+      "ja": "その代わりに",
+      "note": "instead of A で「Aではなく」"
+    },
+    "individual": {
+      "lemma": "individual",
+      "pos": "形",
+      "ja": "個々の",
+      "note": ""
+    },
+    "processors": {
+      "lemma": "processor",
+      "pos": "名",
+      "ja": "プロセッサー",
+      "note": "コンピューターの計算を担う部品"
+    },
+    "move": {
+      "lemma": "move",
+      "pos": "名",
+      "ja": "動き、措置",
+      "note": ""
+    },
+    "direct": {
+      "lemma": "direct",
+      "pos": "形",
+      "ja": "直接の",
+      "note": ""
+    },
+    "competition": {
+      "lemma": "competition",
+      "pos": "名",
+      "ja": "競争",
+      "note": ""
+    },
+    "leader": {
+      "lemma": "leader",
+      "pos": "名",
+      "ja": "首位の企業",
+      "note": ""
+    },
+    "cheaper": {
+      "lemma": "cheap",
+      "pos": "形",
+      "ja": "より安い",
+      "note": "cheap の比較級"
+    },
+    "alternatives": {
+      "lemma": "alternative",
+      "pos": "名",
+      "ja": "代替品",
+      "note": ""
+    },
+    "demand": {
+      "lemma": "demand",
+      "pos": "名",
+      "ja": "需要",
+      "note": "demand for A で「Aの需要」"
+    },
+    "rising": {
+      "lemma": "rise",
+      "pos": "動",
+      "ja": "増える",
+      "note": "keep -ing で「〜し続ける」"
+    },
+    "passed": {
+      "lemma": "pass",
+      "pos": "動",
+      "ja": "超える",
+      "note": ""
+    },
+    "annual": {
+      "lemma": "annual",
+      "pos": "形",
+      "ja": "年間の",
+      "note": ""
+    },
+    "revenue": {
+      "lemma": "revenue",
+      "pos": "名",
+      "ja": "売上高",
+      "note": ""
+    },
+    "run": {
+      "lemma": "run rate",
+      "pos": "熟",
+      "ja": "年換算の数字",
+      "note": "run rate：直近の実績を1年分に換算した数字"
+    },
+    "switching": {
+      "lemma": "switch",
+      "pos": "動",
+      "ja": "切り替える",
+      "note": "switch from A で「Aから乗り換える」"
+    },
+    "developers": {
+      "lemma": "developer",
+      "pos": "名",
+      "ja": "開発者",
+      "note": ""
+    },
+    "rely": {
+      "lemma": "rely",
+      "pos": "動",
+      "ja": "頼る",
+      "note": "rely on A で「Aに頼る」"
+    },
+    "factory": {
+      "lemma": "factory",
+      "pos": "名",
+      "ja": "工場",
+      "note": ""
+    },
+    "capacity": {
+      "lemma": "capacity",
+      "pos": "名",
+      "ja": "生産能力",
+      "note": ""
+    },
+    "produce": {
+      "lemma": "produce",
+      "pos": "動",
+      "ja": "生産する",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "動名詞句の主語（switching from A is ...：〜すること は…だ）",
+    "quote": "However, switching from Nvidia is not easy because many developers rely on its software tools.",
+    "quoteJa": "ただし、多くの開発者がエヌビディアのソフトウェアツールに頼っているため、同社製品からの乗り換えは容易ではない。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "引用文の主語は switching from Nvidia（エヌビディアから乗り換えること）という動名詞句です。動詞の -ing 形が「〜すること」という名詞の働きをし、文の主語になっています。動名詞句は1つのまとまりとして単数扱いなので、動詞は are ではなく is になります。後ろの because 以下は、乗り換えが難しい理由を説明しています。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "同じ意味は形式主語 it を使って It is not easy to switch from Nvidia. とも書けます。To switch from Nvidia is not easy. のように to不定詞を主語にすることも文法上は可能ですが、硬い印象になるため、実際の英文では動名詞の主語か It is ... to do の形がよく使われます。主語が長い動名詞句でも、動詞は単数形になる点は変わりません。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では (　) the deadline is important. の空所に Meeting（動名詞）を選ぶ問題が出ます。Meet（原形）や Met（過去形）は主語になれません。また Reviewing the reports (is / are) ... のように、直前の reports につられて are を選ばせるひっかけも定番です。主語の中心は動名詞なので is が正解になります。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "Reducing shipping costs is our top priority this year.（配送コストの削減が今年の最優先事項です）／Updating the customer list takes about two hours.（顧客リストの更新には約2時間かかります）。社内の報告や提案書で、取り組む作業そのものを主語にして簡潔に書けます。"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "ブルームバーグが11月29日、アマゾンがTrainiumを外部のデータセンターで試験中と報じた。外販は2027年後半に始め、まずシステム一式で売る。半導体事業は年換算売上高250億ドルを超え、前年の2倍以上に伸びている。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "クラウド大手が自社開発チップ(custom chip)をつくるのは、高価なエヌビディア製GPUへの依存を減らし、計算コストを下げるためだ。ただ開発者の多くはエヌビディアのソフト基盤CUDAに慣れ、別のチップへ移るにはプログラムの書き換えが要る。この手間が乗り換えコスト(switching cost)で、外販の最大の壁になる。"
+    },
+    {
+      "heading": "📌 3. 他社ではどうだったか",
+      "body": "グーグルはAI半導体TPUをクラウドで貸すだけだったが、2026年2月にメタがTPUを借りる数十億ドル規模の契約を結んだと報じられた。2027年からメタが自社のデータセンター用に買う案も協議され、グーグルは直販でエヌビディアのデータセンター売上の最大1割を奪えるとみる。一方インテルはAI半導体Gaudi 3で2024年に5億ドルの売上目標を掲げたが、同年10月に未達を認め、ソフトの使いにくさを理由に挙げた。大口顧客を先に押さえたグーグルと、ソフトの弱さで顧客を集められなかったインテルで明暗が分かれた。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "プリファードネットワークス（PFN）は自社開発のAI半導体MN-Coreを手がける。2026年6月にはトヨタ自動車の研究部門と、ロボット向けにMN-Core Lシリーズを使う共同研究を始めると発表し、出荷は2027年の予定だ。商社などとの合弁会社(joint venture)では、MN-Coreの計算能力を貸すクラウド事業を2026年に始める計画だ。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "custom chip",
+      "pos": "熟",
+      "ja": "自社開発チップ",
+      "gloss": "（＝ある会社が自社の用途に合わせて独自に設計した半導体のこと）",
+      "example": {
+        "en": "The phone maker now uses a custom chip in all its new models.",
+        "ja": "その携帯電話メーカーは今、すべての新機種に自社開発チップを使っている。"
+      }
+    },
+    {
+      "term": "switching cost",
+      "pos": "熟",
+      "ja": "乗り換えコスト",
+      "gloss": "（＝今使っている製品やサービスを別のものに替えるときにかかる手間や費用のこと）",
+      "example": {
+        "en": "High switching costs keep many customers with their current bank.",
+        "ja": "乗り換えコストが高いため、多くの顧客は今の銀行を使い続けている。"
+      }
+    },
+    {
+      "term": "joint venture",
+      "pos": "熟",
+      "ja": "合弁会社、共同事業",
+      "gloss": "（＝複数の会社がお金を出し合ってつくる会社や事業のこと）",
+      "example": {
+        "en": "The two companies formed a joint venture to build a new plant.",
+        "ja": "その2社は新工場を建てるために合弁会社を設立した。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Amazon readies Trainium sales outside AWS as re:Invent opens",
+      "publisher": "MLQ.ai",
+      "url": "https://mlq.ai/news/amazon-readies-trainium-sales-outside-aws-as-reinvent-opens/",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Amazon Wants Trainium as Its Own Business, Bloomberg Says",
+      "publisher": "FourWeekMBA",
+      "url": "https://fourweekmba.com/ai-amazon-wants-trainium-as-its-own-business-bloomberg-says/",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "Google and Meta reportedly strike new multibillion-dollar AI chip deal",
+      "publisher": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/02/26/google-meta-reportedly-strike-new-multibillion-dollar-ai-chip-deal/",
+      "date": "2026-02-26"
+    },
+    {
+      "title": "Intel says it will miss its AI goals with Gaudi 3",
+      "publisher": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-says-it-will-miss-its-ai-goals-with-gaudi-3-unbaked-software-leaves-intels-usd500-million-ai-goal-unachievable-as-competitors-rake-in-billions",
+      "date": "2024-10-31"
+    },
+    {
+      "title": "Preferred Networks news release (MN-Core L Series joint research)",
+      "publisher": "Preferred Networks",
+      "url": "https://www.preferred.jp/en/news/pr20260601",
+      "date": "2026-06-01"
+    }
+  ]
+}
