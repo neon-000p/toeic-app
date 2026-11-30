@@ -1,0 +1,522 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-01-0546",
+  "date": "2026-12-01",
+  "time": "05:46",
+  "createdAt": "2026-12-01T05:46:00+09:00",
+  "genre": "医療",
+  "genreEn": "Healthcare",
+  "sample": false,
+  "title": {
+    "en": "Small Drug Maker Beats Merck's Top Seller in Lung Cancer Trial",
+    "ja": "サミットの肺がん薬、キイトルーダに勝つ"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "Summit Therapeutics said on November 30 that its lung cancer drug beat a market leader in a global trial.",
+            "ja": "米サミット・セラピューティクスは11月30日、同社の肺がん治療薬が国際的な臨床試験で市場の首位製品を上回ったと発表した。"
+          },
+          {
+            "en": "The rival treatment was Merck's Keytruda, the world's best-selling cancer drug.",
+            "ja": "比較対象となった競合薬は、世界で最も売れているがん治療薬であるメルクのキイトルーダだ。"
+          },
+          {
+            "en": "Patients on Summit's drug faced a 30% lower risk of their cancer growing or of death.",
+            "ja": "サミットの薬を使った患者は、がんが進行するか死亡するリスクが30%低かった。"
+          },
+          {
+            "en": "The drug also delayed the growth of the cancer by about four months.",
+            "ja": "この薬はまた、がんの進行をおよそ4か月遅らせた。"
+          },
+          {
+            "en": "Investors welcomed the news, and the company's shares jumped sharply.",
+            "ja": "投資家はこの発表を好感し、同社の株価は急騰した。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The results matter because Keytruda earned $31.7 billion in 2025.",
+            "ja": "この結果が重要なのは、キイトルーダが2025年に317億ドルを売り上げた大型薬だからだ。"
+          },
+          {
+            "en": "However, Merck will lose its exclusive rights to sell the drug in 2028.",
+            "ja": "しかしメルクは2028年に、この薬を独占的に販売する権利を失う。"
+          },
+          {
+            "en": "Summit now plans to discuss the data with U.S. regulators.",
+            "ja": "サミットは今後、このデータについて米国の規制当局と協議する予定だ。"
+          },
+          {
+            "en": "Approval is not guaranteed, since the company has not yet proved that patients live longer.",
+            "ja": "ただし、患者が長生きできることはまだ証明されていないため、承認が約束されたわけではない。"
+          },
+          {
+            "en": "Serious side effects were also more common in the Summit group.",
+            "ja": "重い副作用も、サミットの薬を使ったグループの方が多かった。"
+          },
+          {
+            "en": "On November 13, the regulator rejected the same drug for a different group of patients.",
+            "ja": "11月13日には、規制当局が別の患者層を対象とした同じ薬の申請を退けている。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "By how much did Summit's drug lower the risk in the trial?",
+      "promptJa": "試験で、サミットの薬はリスクをどれだけ下げましたか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "By 4%",
+          "ja": "4%"
+        },
+        {
+          "key": "B",
+          "text": "By 13%",
+          "ja": "13%"
+        },
+        {
+          "key": "C",
+          "text": "By 30%",
+          "ja": "30%"
+        },
+        {
+          "key": "D",
+          "text": "By 31.7%",
+          "ja": "31.7%"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は(C)。第1段落3文目に a 30% lower risk of their cancer growing or of death とあり、がんの進行または死亡のリスクが30%低かったと明記されている。(A)は「about four months（約4か月）」の数字を、(B)は「November 13」の日付を、(D)は売上高「$31.7 billion」の数字を使ったひっかけで、いずれもリスクの数字ではない。",
+      "evidence": {
+        "p": 0,
+        "s": 2
+      },
+      "tip": "Part 7 では本文に数字・日付・金額が混在する。設問の名詞（risk）を本文で探し、その近くの数字だけを拾えば、単位の違う数字のひっかけを避けられる。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "According to the article, why do the trial results matter?",
+      "promptJa": "記事によると、試験結果はなぜ重要なのですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Merck has agreed to buy Summit.",
+          "ja": "メルクがサミットの買収に合意した"
+        },
+        {
+          "key": "B",
+          "text": "Keytruda is a very large business for Merck.",
+          "ja": "キイトルーダはメルクの巨大事業だ"
+        },
+        {
+          "key": "C",
+          "text": "Regulators have already approved Summit's drug.",
+          "ja": "当局がすでにサミットの薬を承認した"
+        },
+        {
+          "key": "D",
+          "text": "Keytruda's sales fell sharply in 2025.",
+          "ja": "キイトルーダの売上が2025年に急減した"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は(B)。第2段落1文目に The results matter because Keytruda earned $31.7 billion in 2025. とあり、キイトルーダが巨額の売上を持つ大型薬であることが理由として示されている。(A)買収の話は本文にない。(C)は本文と逆で、承認は「not guaranteed（約束されていない）」と書かれている。(D)本文には2025年の売上額があるだけで、減少したとは書かれていない。",
+      "evidence": {
+        "p": 1,
+        "s": 0
+      },
+      "tip": "why を問う設問では、本文の because・since・so などの理由を示す語を探す。その直後が正解の根拠になることが多く、選択肢では別の言葉に言い換えられている。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "trial",
+      "pos": "名",
+      "ja": "試験、臨床試験",
+      "gloss": "（＝新しい薬の効き目や安全性を、人で確かめる試験のこと）",
+      "example": {
+        "en": "The company will start a trial of the new product in March.",
+        "ja": "その会社は3月に新製品の試験を始める。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "rival",
+      "pos": "形・名",
+      "ja": "競合する、競争相手",
+      "gloss": "",
+      "example": {
+        "en": "Our rival company lowered its prices last week.",
+        "ja": "競合会社が先週、価格を引き下げた。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "exclusive",
+      "pos": "形",
+      "ja": "独占的な、専属の",
+      "gloss": "",
+      "example": {
+        "en": "The firm has exclusive rights to sell the software in Japan.",
+        "ja": "その会社は日本でそのソフトを販売する独占権を持っている。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "regulator",
+      "pos": "名",
+      "ja": "規制当局",
+      "gloss": "",
+      "example": {
+        "en": "The regulator asked the bank to submit more documents.",
+        "ja": "規制当局はその銀行に追加の書類提出を求めた。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "approval",
+      "pos": "名",
+      "ja": "承認、許可",
+      "gloss": "",
+      "example": {
+        "en": "The plan needs approval from the board of directors.",
+        "ja": "その計画には取締役会の承認が必要だ。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "guaranteed",
+      "pos": "形",
+      "ja": "保証された、確実な",
+      "gloss": "",
+      "example": {
+        "en": "A pay raise is not guaranteed for every employee.",
+        "ja": "昇給はすべての従業員に保証されているわけではない。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "sharply",
+      "pos": "副",
+      "ja": "急激に、大幅に",
+      "gloss": "",
+      "example": {
+        "en": "Shipping costs rose sharply in the second quarter.",
+        "ja": "第2四半期に輸送費が急激に上がった。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "reject",
+      "pos": "動",
+      "ja": "却下する、断る",
+      "gloss": "",
+      "example": {
+        "en": "The manager rejected the proposal because of its high cost.",
+        "ja": "部長は費用が高いという理由でその提案を却下した。"
+      }
+    }
+  ],
+  "glossary": {
+    "cancer": {
+      "lemma": "cancer",
+      "pos": "名",
+      "ja": "がん",
+      "note": ""
+    },
+    "beat": {
+      "lemma": "beat",
+      "pos": "動",
+      "ja": "〜に勝る、打ち負かす",
+      "note": "過去形も beat"
+    },
+    "market leader": {
+      "lemma": "market leader",
+      "pos": "名",
+      "ja": "市場の首位企業・製品",
+      "note": ""
+    },
+    "global": {
+      "lemma": "global",
+      "pos": "形",
+      "ja": "世界的な、国際的な",
+      "note": ""
+    },
+    "trial": {
+      "lemma": "trial",
+      "pos": "名",
+      "ja": "臨床試験",
+      "note": "新薬の効果を人で確かめる試験"
+    },
+    "rival": {
+      "lemma": "rival",
+      "pos": "形",
+      "ja": "競合する",
+      "note": ""
+    },
+    "treatment": {
+      "lemma": "treatment",
+      "pos": "名",
+      "ja": "治療、治療法",
+      "note": ""
+    },
+    "best-selling": {
+      "lemma": "best-selling",
+      "pos": "形",
+      "ja": "最も売れている",
+      "note": ""
+    },
+    "patients": {
+      "lemma": "patient",
+      "pos": "名",
+      "ja": "患者",
+      "note": ""
+    },
+    "faced": {
+      "lemma": "face",
+      "pos": "動",
+      "ja": "〜に直面する",
+      "note": ""
+    },
+    "risk": {
+      "lemma": "risk",
+      "pos": "名",
+      "ja": "危険性、リスク",
+      "note": ""
+    },
+    "delayed": {
+      "lemma": "delay",
+      "pos": "動",
+      "ja": "遅らせる",
+      "note": ""
+    },
+    "growth": {
+      "lemma": "growth",
+      "pos": "名",
+      "ja": "成長、進行",
+      "note": ""
+    },
+    "investors": {
+      "lemma": "investor",
+      "pos": "名",
+      "ja": "投資家",
+      "note": ""
+    },
+    "welcomed": {
+      "lemma": "welcome",
+      "pos": "動",
+      "ja": "歓迎する、好感する",
+      "note": ""
+    },
+    "shares": {
+      "lemma": "share",
+      "pos": "名",
+      "ja": "株式",
+      "note": "複数形で「株」"
+    },
+    "jumped": {
+      "lemma": "jump",
+      "pos": "動",
+      "ja": "急上昇する",
+      "note": ""
+    },
+    "sharply": {
+      "lemma": "sharply",
+      "pos": "副",
+      "ja": "急激に",
+      "note": ""
+    },
+    "matter": {
+      "lemma": "matter",
+      "pos": "動",
+      "ja": "重要である",
+      "note": "It matters. の形で使う"
+    },
+    "earned": {
+      "lemma": "earn",
+      "pos": "動",
+      "ja": "稼ぐ、得る",
+      "note": ""
+    },
+    "exclusive": {
+      "lemma": "exclusive",
+      "pos": "形",
+      "ja": "独占的な",
+      "note": ""
+    },
+    "rights": {
+      "lemma": "right",
+      "pos": "名",
+      "ja": "権利",
+      "note": ""
+    },
+    "regulators": {
+      "lemma": "regulator",
+      "pos": "名",
+      "ja": "規制当局",
+      "note": ""
+    },
+    "regulator": {
+      "lemma": "regulator",
+      "pos": "名",
+      "ja": "規制当局",
+      "note": ""
+    },
+    "approval": {
+      "lemma": "approval",
+      "pos": "名",
+      "ja": "承認",
+      "note": ""
+    },
+    "guaranteed": {
+      "lemma": "guaranteed",
+      "pos": "形",
+      "ja": "保証された",
+      "note": ""
+    },
+    "since": {
+      "lemma": "since",
+      "pos": "接",
+      "ja": "〜なので",
+      "note": "理由を表す"
+    },
+    "proved": {
+      "lemma": "prove",
+      "pos": "動",
+      "ja": "証明する",
+      "note": ""
+    },
+    "side effects": {
+      "lemma": "side effect",
+      "pos": "名",
+      "ja": "副作用",
+      "note": ""
+    },
+    "rejected": {
+      "lemma": "reject",
+      "pos": "動",
+      "ja": "却下する",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "理由を表す接続詞 since（, since＋S＋V：〜なので）",
+    "quote": "Approval is not guaranteed, since the company has not yet proved that patients live longer.",
+    "quoteJa": "患者が長生きできることはまだ証明されていないため、承認が約束されたわけではない。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "since は「〜以来」の意味が有名だが、ここでは because と同じく理由を表す接続詞。主節（Approval is not guaranteed）の後ろにカンマを置き、since 以下で「なぜそう言えるのか」を補足している。since の後ろは has not yet proved（現在完了の否定）なので、「〜以来」ではなく理由と判断できる。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "because に置き換えても意味はほぼ同じ：Approval is not guaranteed because the company has not yet proved ... ただし because は相手が知らない新しい理由を強く示し、since は「ご存じのとおり」に近い、聞き手も納得しやすい理由を添える響きがある。文頭に出して Since the company has not yet proved ..., approval is not guaranteed. とも書ける。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では空所の後ろが「主語＋動詞」なら接続詞（since / because）、名詞だけなら前置詞（because of / due to）を選ぶ問題が定番。since は前置詞（since 2020）にも接続詞にもなるので、後ろの形と時制（現在完了なら「以来」の可能性）で意味を見分ける。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "Since the office will be closed on Friday, please submit your report by Thursday.（金曜は事務所が閉まるので、木曜までに報告書を提出してください）／We chose this supplier, since its delivery times are shorter.（納期が短いため、この仕入先を選んだ）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "11月30日、サミットは肺がん薬がキイトルーダとの直接比較で、がんの進行または死亡のリスクを30%下げたと発表した。ただ延命効果はまだ確認されず、重い副作用は30.6%対23.1%と多かった。11月13日には別の患者層向けの申請がFDAに退けられている。"
+    },
+    {
+      "heading": "📌 2. 特許切れと「次の柱」",
+      "body": "キイトルーダは2025年に317億ドルを売り上げ、メルクの医薬品売上の約55%を占める。だが2028年に独占販売期間が終わり、安い後続品の参入で売上が急減する特許の崖(patent cliff)に直面する。そのため製薬大手は、次の主力候補を他社から買い取って補う。サミットの薬も、もとは中国企業が開発したものだ。"
+    },
+    {
+      "heading": "📌 3. 他社はどう動いたか",
+      "body": "メルク自身は2024年11月、中国ラノバから同じ型の候補薬の世界的な権利を取得した。契約時の一時金(upfront payment)は5億8800万ドルで、2024年10〜12月期に1株あたり約0.18ドルの費用として計上した。ファイザーは2025年5月、中国3SBioの同じ型の候補薬に一時金12.5億ドルを払い、中国発の薬の権利取得として過去最大と報じられた。最大48億ドルの成果報酬も約束している。メルクは主力薬を守るため、ファイザーは新たな柱を作るために、同じ型の薬を中国から買った点が違う。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "武田薬品工業は2025年10月、中国イノベントと肺がんなどを狙う候補薬の導入契約(licensing deal)を結んだ。一時金は12億ドル（うち1億ドルは出資）、成果報酬を含め最大114億ドル。開発費は武田6割・イノベント4割で分担し、契約は2025年12月に完了した。日本の大手も、次の主力がん薬を中国から確保している。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "patent cliff",
+      "pos": "名",
+      "ja": "特許の崖",
+      "gloss": "（＝主力製品の特許が切れて、売上が急に落ち込むこと）",
+      "example": {
+        "en": "The company is buying new products to prepare for its patent cliff.",
+        "ja": "その会社は特許の崖に備えて新製品を買い集めている。"
+      }
+    },
+    {
+      "term": "upfront payment",
+      "pos": "名",
+      "ja": "契約一時金",
+      "gloss": "（＝契約を結んだ時点で最初に支払うお金のこと）",
+      "example": {
+        "en": "The partner received an upfront payment of $2 million.",
+        "ja": "提携先は200万ドルの契約一時金を受け取った。"
+      }
+    },
+    {
+      "term": "licensing deal",
+      "pos": "名",
+      "ja": "導入契約、ライセンス契約",
+      "gloss": "（＝他社の製品や技術を使う権利を買う契約のこと）",
+      "example": {
+        "en": "The two firms signed a licensing deal for the software.",
+        "ja": "両社はそのソフトのライセンス契約を結んだ。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Summit's ivonescimab beats Keytruda combo in global lung cancer trial with 30% progression or death benefit",
+      "publisher": "Fierce Pharma",
+      "url": "https://www.fiercepharma.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Summit Therapeutics stock soars after lung cancer drug beat Keytruda in global trial",
+      "publisher": "Quartz",
+      "url": "https://qz.com/summit-therapeutics-stock-lung-cancer-keytruda-113026",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Merck pays $588M for bispecific to defend Keytruda's kingdom from emerging threat",
+      "publisher": "Fierce Biotech",
+      "url": "https://www.fiercebiotech.com/biotech/merck-pays-588m-bispecific-defend-keytrudas-kingdom-emerging-threat",
+      "date": "2024-11-14"
+    },
+    {
+      "title": "Pfizer pays 3SBio $1.25B for PD-1xVEGF bispecific, joining red-hot race with BioNTech, Merck",
+      "publisher": "Fierce Biotech",
+      "url": "https://www.fiercebiotech.com/biotech/pfizer-pays-3sbio-125b-pd-1xvegf-bispecific-joining-biontech-merck-and-summit-red-hot-race",
+      "date": "2025-05-20"
+    },
+    {
+      "title": "Takeda pays Innovent $1.2B upfront, offers whopping $10B-plus in biobucks for cancer assets",
+      "publisher": "Fierce Biotech",
+      "url": "https://www.fiercebiotech.com/biotech/takeda-pays-innovent-12b-upfront-rights-2-cancer-candidates",
+      "date": "2025-10-22"
+    }
+  ]
+}
