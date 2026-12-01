@@ -1,0 +1,518 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-01-1646",
+  "date": "2026-12-01",
+  "time": "16:46",
+  "createdAt": "2026-12-01T16:46:00+09:00",
+  "genre": "金融",
+  "genreEn": "Finance",
+  "sample": false,
+  "title": {
+    "en": "Bank of Japan Chief Hints at December Rate Hike",
+    "ja": "日銀総裁、12月の利上げを示唆"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "Bank of Japan Governor Kazuo Ueda suggested on Monday that the central bank could raise interest rates again in December.",
+            "ja": "日本銀行の植田和男総裁は月曜日、中央銀行が12月に再び利上げする可能性を示唆した。"
+          },
+          {
+            "en": "Speaking in Nagoya, he said the bank would consider a hike at its next policy meeting on December 17 and 18.",
+            "ja": "名古屋での講演で総裁は、12月17〜18日の次回の金融政策決定会合で利上げを検討すると述べた。"
+          },
+          {
+            "en": "Such a move would lift the policy rate from 1.25% to 1.5%.",
+            "ja": "実施されれば、政策金利は1.25%から1.5%に引き上げられる。"
+          },
+          {
+            "en": "Most analysts now expect the increase, and the yen rose after his comments.",
+            "ja": "多くのアナリストが今や利上げを予想しており、総裁の発言を受けて円は上昇した。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "Ueda explained that underlying inflation has roughly reached the bank's 2% target.",
+            "ja": "植田総裁は、基調的な物価上昇率が日銀の目標である2%にほぼ達したと説明した。"
+          },
+          {
+            "en": "Because of this, the bank must now focus on preventing inflation from rising above that level.",
+            "ja": "このため日銀は今後、物価上昇率がその水準を上回らないようにすることに重点を置かなければならない。"
+          },
+          {
+            "en": "He also noted that borrowing conditions remain loose, even after recent swings in financial markets.",
+            "ja": "総裁はまた、最近の金融市場の変動を経ても、借り入れの環境はなお緩和的だと指摘した。"
+          },
+          {
+            "en": "The bank has already raised rates twice this year, in June and September.",
+            "ja": "日銀は今年すでに、6月と9月の2回利上げしている。"
+          },
+          {
+            "en": "Many economists expect the rate to reach 1.75% by the end of March.",
+            "ja": "多くのエコノミストは、政策金利が3月末までに1.75%に達すると予想している。"
+          },
+          {
+            "en": "For businesses, this means borrowing costs are likely to keep rising next year.",
+            "ja": "企業にとっては、来年も借り入れコストが上がり続ける可能性が高いことを意味する。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "What would the policy rate become if the bank raises rates in December?",
+      "promptJa": "日銀が12月に利上げした場合、政策金利は何%になりますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "1.0%",
+          "ja": "1.0%"
+        },
+        {
+          "key": "B",
+          "text": "1.25%",
+          "ja": "1.25%"
+        },
+        {
+          "key": "C",
+          "text": "1.5%",
+          "ja": "1.5%"
+        },
+        {
+          "key": "D",
+          "text": "1.75%",
+          "ja": "1.75%"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は(C)。第1段落3文目に Such a move would lift the policy rate from 1.25% to 1.5%. とあり、12月の利上げで政策金利は1.5%になる。(A)は本文に出てこない数字。(B)は現在の金利（from 1.25%）で、利上げ後の数字ではない。(D)は第2段落で「3月末までに達する」とエコノミストが予想する水準で、12月の利上げ後の数字ではない。",
+      "evidence": {
+        "p": 0,
+        "s": 2
+      },
+      "tip": "本文に複数の数字が出るときは、from A to B の「to の後ろ」が変化後の数字。設問の時点（in December）と本文の時点（by the end of March）がずれていないかも確認する。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "According to Ueda, why must the bank now focus on preventing inflation from rising too high?",
+      "promptJa": "植田総裁によると、日銀が今後、物価の上がりすぎを防ぐことに重点を置かなければならないのはなぜですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Because underlying inflation has roughly reached the 2% target.",
+          "ja": "基調的な物価が2%目標にほぼ達したから"
+        },
+        {
+          "key": "B",
+          "text": "Because the yen has fallen sharply against other currencies.",
+          "ja": "円が他通貨に対し急落したから"
+        },
+        {
+          "key": "C",
+          "text": "Because borrowing conditions have become too tight.",
+          "ja": "借り入れ環境が厳しくなりすぎたから"
+        },
+        {
+          "key": "D",
+          "text": "Because the bank has not raised rates this year.",
+          "ja": "日銀が今年まだ利上げしていないから"
+        }
+      ],
+      "answer": "A",
+      "explanation": "正解は(A)。第2段落1文目で underlying inflation has roughly reached the bank's 2% target と述べ、2文目が Because of this（このため）で始まって「物価が上がりすぎないようにすることに重点を置く」と続く。this が直前の「2%目標にほぼ到達した」を指すので、これが理由になる。(B)は本文では円は「上昇した（rose）」とあり逆。(C)は本文では借り入れ環境は remain loose（緩和的なまま）とあり逆。(D)は The bank has already raised rates twice this year とあり、今年すでに2回利上げしている。",
+      "evidence": {
+        "p": 1,
+        "s": 0
+      },
+      "tip": "理由を問う設問では、本文の Because of this / As a result / This is why などの「つなぎ言葉」を探し、this が指す直前の文を答えにする。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "suggest",
+      "pos": "動",
+      "ja": "示唆する、それとなく示す",
+      "gloss": "",
+      "example": {
+        "en": "The manager suggested that the meeting could move to Friday.",
+        "ja": "部長は、会議が金曜日に移るかもしれないと示唆した。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "consider",
+      "pos": "動",
+      "ja": "検討する、よく考える",
+      "gloss": "",
+      "example": {
+        "en": "We will consider your proposal at next week's meeting.",
+        "ja": "来週の会議で、あなたの提案を検討します。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "policy rate",
+      "pos": "名",
+      "ja": "政策金利",
+      "gloss": "（＝中央銀行が決める、世の中の金利の目安になる金利のこと）",
+      "example": {
+        "en": "A higher policy rate usually makes bank loans more expensive.",
+        "ja": "政策金利が上がると、たいてい銀行の融資は高くなる。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "lift",
+      "pos": "動",
+      "ja": "（価格・水準を）引き上げる",
+      "gloss": "",
+      "example": {
+        "en": "The company plans to lift salaries by 3% next year.",
+        "ja": "その会社は来年、給与を3%引き上げる予定だ。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "underlying",
+      "pos": "形",
+      "ja": "基調的な、根本にある",
+      "gloss": "（＝一時的な上下を除いた、本来の流れのこと）",
+      "example": {
+        "en": "Sales fell in July, but the underlying demand is still strong.",
+        "ja": "7月は売上が落ちたが、基調的な需要はまだ強い。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "target",
+      "pos": "名",
+      "ja": "目標",
+      "gloss": "",
+      "example": {
+        "en": "The sales team reached its annual target in November.",
+        "ja": "営業部は11月に年間目標を達成した。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "focus on",
+      "pos": "熟",
+      "ja": "〜に重点を置く、〜に集中する",
+      "gloss": "",
+      "example": {
+        "en": "This year, we will focus on keeping our current customers.",
+        "ja": "今年は既存顧客の維持に重点を置く。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "borrowing",
+      "pos": "名",
+      "ja": "借り入れ",
+      "gloss": "",
+      "example": {
+        "en": "The firm reduced its borrowing to lower interest payments.",
+        "ja": "その会社は利払いを減らすため、借り入れを減らした。"
+      }
+    }
+  ],
+  "glossary": {
+    "governor": {
+      "lemma": "governor",
+      "pos": "名",
+      "ja": "総裁",
+      "note": ""
+    },
+    "suggested": {
+      "lemma": "suggest",
+      "pos": "動",
+      "ja": "示唆した",
+      "note": ""
+    },
+    "central bank": {
+      "lemma": "central bank",
+      "pos": "名",
+      "ja": "中央銀行",
+      "note": ""
+    },
+    "raise interest rates": {
+      "lemma": "raise interest rates",
+      "pos": "熟",
+      "ja": "利上げする",
+      "note": ""
+    },
+    "consider": {
+      "lemma": "consider",
+      "pos": "動",
+      "ja": "検討する",
+      "note": ""
+    },
+    "hike": {
+      "lemma": "hike",
+      "pos": "名",
+      "ja": "引き上げ",
+      "note": "rate hike で「利上げ」"
+    },
+    "policy meeting": {
+      "lemma": "policy meeting",
+      "pos": "名",
+      "ja": "政策決定会合",
+      "note": ""
+    },
+    "lift": {
+      "lemma": "lift",
+      "pos": "動",
+      "ja": "引き上げる",
+      "note": ""
+    },
+    "policy rate": {
+      "lemma": "policy rate",
+      "pos": "名",
+      "ja": "政策金利",
+      "note": ""
+    },
+    "analysts": {
+      "lemma": "analyst",
+      "pos": "名",
+      "ja": "アナリスト",
+      "note": ""
+    },
+    "expect": {
+      "lemma": "expect",
+      "pos": "動",
+      "ja": "予想する",
+      "note": ""
+    },
+    "increase": {
+      "lemma": "increase",
+      "pos": "名",
+      "ja": "上昇、引き上げ",
+      "note": ""
+    },
+    "comments": {
+      "lemma": "comment",
+      "pos": "名",
+      "ja": "発言",
+      "note": ""
+    },
+    "explained": {
+      "lemma": "explain",
+      "pos": "動",
+      "ja": "説明した",
+      "note": ""
+    },
+    "underlying": {
+      "lemma": "underlying",
+      "pos": "形",
+      "ja": "基調的な",
+      "note": ""
+    },
+    "inflation": {
+      "lemma": "inflation",
+      "pos": "名",
+      "ja": "物価上昇",
+      "note": ""
+    },
+    "roughly": {
+      "lemma": "roughly",
+      "pos": "副",
+      "ja": "おおよそ",
+      "note": ""
+    },
+    "reached": {
+      "lemma": "reach",
+      "pos": "動",
+      "ja": "達した",
+      "note": ""
+    },
+    "target": {
+      "lemma": "target",
+      "pos": "名",
+      "ja": "目標",
+      "note": ""
+    },
+    "focus on": {
+      "lemma": "focus on",
+      "pos": "熟",
+      "ja": "〜に重点を置く",
+      "note": ""
+    },
+    "preventing": {
+      "lemma": "prevent",
+      "pos": "動",
+      "ja": "防ぐこと",
+      "note": "prevent A from -ing で「Aが〜するのを防ぐ」"
+    },
+    "noted": {
+      "lemma": "note",
+      "pos": "動",
+      "ja": "指摘した",
+      "note": ""
+    },
+    "borrowing": {
+      "lemma": "borrowing",
+      "pos": "名",
+      "ja": "借り入れ",
+      "note": ""
+    },
+    "conditions": {
+      "lemma": "condition",
+      "pos": "名",
+      "ja": "状況、環境",
+      "note": ""
+    },
+    "remain": {
+      "lemma": "remain",
+      "pos": "動",
+      "ja": "〜のままである",
+      "note": ""
+    },
+    "loose": {
+      "lemma": "loose",
+      "pos": "形",
+      "ja": "緩い、緩和的な",
+      "note": ""
+    },
+    "swings": {
+      "lemma": "swing",
+      "pos": "名",
+      "ja": "変動、揺れ",
+      "note": ""
+    },
+    "financial markets": {
+      "lemma": "financial market",
+      "pos": "名",
+      "ja": "金融市場",
+      "note": ""
+    },
+    "economists": {
+      "lemma": "economist",
+      "pos": "名",
+      "ja": "エコノミスト",
+      "note": ""
+    },
+    "borrowing costs": {
+      "lemma": "borrowing cost",
+      "pos": "名",
+      "ja": "借り入れコスト",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "prevent A from -ing（Aが〜するのを防ぐ：動詞＋目的語＋from＋動名詞）",
+    "quote": "Because of this, the bank must now focus on preventing inflation from rising above that level.",
+    "quoteJa": "このため日銀は今後、物価上昇率がその水準を上回らないようにすることに重点を置かなければならない。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "prevent A from -ing は「Aが〜するのを防ぐ」。ここでは A＝inflation（物価上昇率）、-ing＝rising above that level（その水準を上回ること）。さらに prevent 自体が前置詞 on の後ろにあるので動名詞 preventing になり、focus on preventing ...（〜を防ぐことに重点を置く）という形になっている。from の後ろも前置詞の後ろなので、動詞は必ず -ing 形にする。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "同じ形をとる動詞に stop / keep / prohibit / discourage がある：keep inflation from rising（物価が上がらないようにする）、prohibit employees from using ...（従業員が〜を使うのを禁じる）。to 不定詞で言い換えると so that inflation does not rise above that level（その水準を超えないように）となる。逆に「Aが〜できるようにする」は enable / allow A to do で、こちらは to 不定詞をとるので混同しないこと。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では prevent ... from (　) の空所に rising / rise / rose / to rise を並べる問題が定番で、正解は動名詞 rising。また prevent / allow / enable の語彙問題として、後ろが from -ing なら prevent・prohibit、to do なら allow・enable を選ぶ。Part 7 の社内通知でも to prevent delays from affecting customers のような文で出る。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "The new system will prevent orders from being lost.（新システムで注文の紛失を防ぐ）／Heavy snow prevented the truck from arriving on time.（大雪のためトラックが時間どおりに着けなかった）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "総裁は11月30日の講演で、12月17〜18日の会合も含めて利上げ(rate hike)を検討すると述べた。日銀は2026年6月に1.0%、9月に1.25%へと、すでに2回上げている。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "日銀は10月の会合で、一時的な値動きを除いた物価の基調が2%目標にほぼ届いたと判断した。こうなると、景気を支えるため金利を低く保つ段階は終わり、物価の上がりすぎを防ぐ金融引き締め(monetary tightening)が主な仕事になる。「金融環境は緩和的」という発言は、1.25%でも金利が物価上昇率より低く、まだ引き締めが弱いという意味だ。"
+    },
+    {
+      "heading": "📌 3. 海外の中央銀行の動き",
+      "body": "豪準備銀行(RBA)は2026年2月に政策金利を3.85%へ上げたのを皮切りに、3月・5月・9月と1年で4回の利上げを行い、4.60%と2011年以来の高さにした。中東情勢による原油高で、物価上昇が長引いたためだ。米連邦準備制度理事会(FRB)は2025年秋に3回続けて利下げした後、2026年9月に利上げへ転じて3.75〜4.00%とし、10月は据え置いた。10月は2人が追加利上げを求めて反対した。RBAは早い段階から連続で上げ、FRBは利下げから一転して1回ずつ様子を見ながら上げている点が違う。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "三菱UFJ銀行など3メガバンクは、日銀の6月の利上げを受けて8月3日から普通預金の預金金利(deposit rate)を0.3%から0.4%へ上げた。9月の利上げ後には11月2日から0.5%へ再び引き上げており、利上げから約1か月半で預金者への利息に反映させている。地方銀行の一部も同じ日に0.5%へ上げた。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "rate hike",
+      "pos": "名",
+      "ja": "利上げ",
+      "gloss": "（＝中央銀行が政策金利を引き上げること）",
+      "example": {
+        "en": "The rate hike will make home loans more expensive.",
+        "ja": "利上げで住宅ローンは高くなる。"
+      }
+    },
+    {
+      "term": "monetary tightening",
+      "pos": "名",
+      "ja": "金融引き締め",
+      "gloss": "（＝金利を上げるなどして、お金を借りにくくし物価上昇を抑えること）",
+      "example": {
+        "en": "Monetary tightening often slows down new investment.",
+        "ja": "金融引き締めは、しばしば新規投資を鈍らせる。"
+      }
+    },
+    {
+      "term": "deposit rate",
+      "pos": "名",
+      "ja": "預金金利",
+      "gloss": "（＝銀行が預金に対して支払う利息の割合）",
+      "example": {
+        "en": "The bank raised its deposit rate to attract more customers.",
+        "ja": "その銀行は顧客を増やすため、預金金利を引き上げた。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "BOJ chief signals strong chance of December rate hike",
+      "publisher": "Reuters (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/economy/policy/articles/boj-appropriate-rate-decision-including-012609942.html",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "日銀・植田総裁、12月利上げに含み「次回会合含め適切に判断」",
+      "publisher": "日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUB292JP0Z21C26A1000000/",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Reserve Bank of Australia raises official cash rate to 4.60% in fourth increase of 2026",
+      "publisher": "CommBank Newsroom",
+      "url": "https://www.commbank.com.au/articles/newsroom/2026/09/rba-official-cash-rate-decision-september-2026.html",
+      "date": "2026-09-29"
+    },
+    {
+      "title": "Fed leaves rates unchanged as it awaits",
+      "publisher": "News Tribune",
+      "url": "https://www.newstribune.com/news/2026/oct/29/fed-leaves-rates-unchanged-as-it-awaits/",
+      "date": "2026-10-29"
+    },
+    {
+      "title": "メガバンクは金利0.5%に 各行独自の引き上げも",
+      "publisher": "Impress Watch",
+      "url": "https://www.watch.impress.co.jp/docs/news/2142489.html",
+      "date": ""
+    }
+  ]
+}
