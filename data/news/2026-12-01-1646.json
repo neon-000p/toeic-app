@@ -514,5 +514,24 @@
       "url": "https://www.watch.impress.co.jp/docs/news/2142489.html",
       "date": ""
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2026-12-01-1646/00.mp3",
+      "audio/2026-12-01-1646/01.mp3",
+      "audio/2026-12-01-1646/02.mp3",
+      "audio/2026-12-01-1646/03.mp3",
+      "audio/2026-12-01-1646/04.mp3",
+      "audio/2026-12-01-1646/05.mp3",
+      "audio/2026-12-01-1646/06.mp3",
+      "audio/2026-12-01-1646/07.mp3",
+      "audio/2026-12-01-1646/08.mp3",
+      "audio/2026-12-01-1646/09.mp3"
+    ],
+    "voice": "Leda",
+    "bytes": 243992,
+    "model": "gemini-3.1-flash-tts-preview",
+    "madeAt": "2026-12-01T07:52:44.044Z",
+    "trimmed": true
+  }
 }
