@@ -1,0 +1,496 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-02-0546",
+  "date": "2026-12-02",
+  "time": "05:46",
+  "createdAt": "2026-12-02T05:46:00+09:00",
+  "genre": "企業決算",
+  "genreEn": "Corporate Earnings",
+  "sample": false,
+  "title": {
+    "en": "Ford to Stop Building Cars at Its Last German Plant",
+    "ja": "フォード、独ケルン工場の車両生産を終了へ"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "Ford announced on December 1 that it will stop making cars at its plant in Cologne, Germany, in June 2028.",
+            "ja": "フォードは12月1日、ドイツ・ケルンの工場での自動車生産を2028年6月に終了すると発表した。"
+          },
+          {
+            "en": "About 2,300 jobs will be affected, mainly in vehicle assembly and related office work.",
+            "ja": "主に車両の組み立てと関連する事務部門で、約2,300人の雇用が影響を受ける。"
+          },
+          {
+            "en": "The company expects to record charges of up to $2.2 billion, which are one-time costs for closing the operation.",
+            "ja": "同社は最大22億ドルの特別損失を計上する見通しで、これは生産を打ち切るための一時的な費用である。"
+          },
+          {
+            "en": "About $500 million of this amount will be booked in 2026.",
+            "ja": "このうち約5億ドルは2026年に計上される。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "Ford said its car business in Europe has lost money for years.",
+            "ja": "フォードによると、欧州の自動車事業は何年も赤字が続いている。"
+          },
+          {
+            "en": "A review found no way to build cars profitably at the site, where labor and energy costs are high.",
+            "ja": "見直しの結果、人件費とエネルギー費が高いこの拠点では、利益の出る形で車を造る方法が見つからなかった。"
+          },
+          {
+            "en": "The company had spent about $2 billion turning the factory into an electric vehicle center.",
+            "ja": "同社は約20億ドルを投じて、この工場を電気自動車の生産拠点に改装していた。"
+          },
+          {
+            "en": "Parts production will continue at the site after 2028, and Ford will set up a task force to find new uses for it.",
+            "ja": "2028年以降も同拠点での部品生産は続き、フォードは跡地の新たな活用策を探る専門チームを設ける。"
+          },
+          {
+            "en": "Union leaders called the decision a slap in the face to workers and promised to fight it.",
+            "ja": "労働組合の幹部はこの決定を「従業員への侮辱」だと非難し、反対して闘うと表明した。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "When will the company stop making cars at the plant?",
+      "promptJa": "同社はいつその工場での自動車生産をやめますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "In December 2026",
+          "ja": "2026年12月"
+        },
+        {
+          "key": "B",
+          "text": "In June 2028",
+          "ja": "2028年6月"
+        },
+        {
+          "key": "C",
+          "text": "In June 2026",
+          "ja": "2026年6月"
+        },
+        {
+          "key": "D",
+          "text": "In December 2028",
+          "ja": "2028年12月"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落の第1文に stop making cars ... in June 2028 とある。(A) の December は発表日（December 1）の月で、生産終了の時期ではない。(C) の 2026 は約5億ドルを計上する年（第1段落の最後の文）で、本文の別の数字を使った引っかけ。(D) は年は合っているが月が違う。",
+      "evidence": {
+        "p": 0,
+        "s": 0
+      },
+      "tip": "日付を問う設問では、本文に出てくる複数の日付（発表日・実施日・計上年）を区別する。設問の動詞（stop making cars）と同じ語がある文を探し、その文の日付だけを答える。"
+    },
+    {
+      "id": "q2",
+      "type": "not",
+      "prompt": "What is NOT mentioned as part of the company's plans for the site?",
+      "promptJa": "同社の拠点に関する計画として述べられていないものはどれですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Continuing to make parts there",
+          "ja": "部品生産を続ける"
+        },
+        {
+          "key": "B",
+          "text": "Forming a team to find new uses",
+          "ja": "新たな活用策を探るチームを作る"
+        },
+        {
+          "key": "C",
+          "text": "Selling the site to another carmaker",
+          "ja": "他の自動車メーカーに売却する"
+        },
+        {
+          "key": "D",
+          "text": "Ending vehicle production",
+          "ja": "車両の生産を終える"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。他社への売却は本文のどこにも書かれていない（本文にない情報）。(A) と (B) は第2段落の第4文（Parts production will continue ... set up a task force to find new uses）、(D) は第1段落の第1文（stop making cars）に書かれているので、いずれも本文で述べられている。",
+      "evidence": {
+        "p": 1,
+        "s": 3
+      },
+      "tip": "NOT問題は、選択肢を1つずつ本文と照合して「書かれているもの」を消していく。task force → a team のように、本文の語が選択肢で言い換えられている点に注意する。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "affect",
+      "pos": "動",
+      "ja": "影響を与える",
+      "gloss": "",
+      "example": {
+        "en": "The new rules will affect all employees in the sales department.",
+        "ja": "新しい規則は営業部の全社員に影響する。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "assembly",
+      "pos": "名",
+      "ja": "組み立て",
+      "gloss": "",
+      "example": {
+        "en": "The assembly line will be closed for repairs next week.",
+        "ja": "組み立てラインは来週、修理のため停止する。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "record",
+      "pos": "動",
+      "ja": "（費用・利益を）計上する、記録する",
+      "gloss": "",
+      "example": {
+        "en": "The company recorded a loss in the third quarter.",
+        "ja": "その会社は第3四半期に損失を計上した。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "charge",
+      "pos": "名",
+      "ja": "（会計上の）費用、損失",
+      "gloss": "（＝一度に計上する特別な費用のこと）",
+      "example": {
+        "en": "The firm took a large charge for closing two stores.",
+        "ja": "その会社は2店舗の閉鎖に伴い多額の損失を計上した。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "one-time",
+      "pos": "形",
+      "ja": "一度限りの",
+      "gloss": "",
+      "example": {
+        "en": "The office move is a one-time cost, so it will not affect next year's budget.",
+        "ja": "事務所移転は一度限りの費用なので、来年の予算には影響しない。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "profitably",
+      "pos": "副",
+      "ja": "利益が出る形で",
+      "gloss": "",
+      "example": {
+        "en": "The new manager helped the store operate profitably.",
+        "ja": "新しい店長のおかげで、その店は利益を出せるようになった。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "review",
+      "pos": "名",
+      "ja": "見直し、検討",
+      "gloss": "",
+      "example": {
+        "en": "A review of our suppliers will be completed by March.",
+        "ja": "取引先の見直しは3月までに完了する予定だ。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "task force",
+      "pos": "名",
+      "ja": "特別チーム、対策本部",
+      "gloss": "（＝特定の問題に取り組むために作る臨時のチームのこと）",
+      "example": {
+        "en": "The company formed a task force to reduce shipping delays.",
+        "ja": "会社は配送の遅れを減らすための特別チームを作った。"
+      }
+    }
+  ],
+  "glossary": {
+    "announced": {
+      "lemma": "announce",
+      "pos": "動",
+      "ja": "発表する",
+      "note": ""
+    },
+    "affected": {
+      "lemma": "affect",
+      "pos": "動",
+      "ja": "影響を受ける",
+      "note": "be affected で「影響を受ける」"
+    },
+    "mainly": {
+      "lemma": "mainly",
+      "pos": "副",
+      "ja": "主に",
+      "note": ""
+    },
+    "vehicle": {
+      "lemma": "vehicle",
+      "pos": "名",
+      "ja": "車両",
+      "note": ""
+    },
+    "assembly": {
+      "lemma": "assembly",
+      "pos": "名",
+      "ja": "組み立て",
+      "note": ""
+    },
+    "related": {
+      "lemma": "related",
+      "pos": "形",
+      "ja": "関連した",
+      "note": ""
+    },
+    "expects": {
+      "lemma": "expect",
+      "pos": "動",
+      "ja": "見込む",
+      "note": ""
+    },
+    "record": {
+      "lemma": "record",
+      "pos": "動",
+      "ja": "計上する",
+      "note": "名詞は「記録」、動詞は「記録する・計上する」"
+    },
+    "charges": {
+      "lemma": "charge",
+      "pos": "名",
+      "ja": "費用、損失",
+      "note": "会計では一度に計上する特別な費用"
+    },
+    "one-time": {
+      "lemma": "one-time",
+      "pos": "形",
+      "ja": "一度限りの",
+      "note": ""
+    },
+    "operation": {
+      "lemma": "operation",
+      "pos": "名",
+      "ja": "事業、操業",
+      "note": ""
+    },
+    "amount": {
+      "lemma": "amount",
+      "pos": "名",
+      "ja": "金額",
+      "note": ""
+    },
+    "booked": {
+      "lemma": "book",
+      "pos": "動",
+      "ja": "計上する",
+      "note": "「予約する」のほか、会計で「帳簿に載せる」の意味"
+    },
+    "review": {
+      "lemma": "review",
+      "pos": "名",
+      "ja": "見直し",
+      "note": ""
+    },
+    "profitably": {
+      "lemma": "profitably",
+      "pos": "副",
+      "ja": "利益が出る形で",
+      "note": ""
+    },
+    "site": {
+      "lemma": "site",
+      "pos": "名",
+      "ja": "拠点、用地",
+      "note": ""
+    },
+    "labor": {
+      "lemma": "labor",
+      "pos": "名",
+      "ja": "労働、人件費",
+      "note": "labor costs で「人件費」"
+    },
+    "spent": {
+      "lemma": "spend",
+      "pos": "動",
+      "ja": "費やす",
+      "note": "spend＋お金＋-ing で「〜するのにお金を使う」"
+    },
+    "turning": {
+      "lemma": "turn",
+      "pos": "動",
+      "ja": "変える",
+      "note": "turn A into B で「AをBに変える」"
+    },
+    "electric": {
+      "lemma": "electric",
+      "pos": "形",
+      "ja": "電気の",
+      "note": ""
+    },
+    "parts": {
+      "lemma": "part",
+      "pos": "名",
+      "ja": "部品",
+      "note": ""
+    },
+    "production": {
+      "lemma": "production",
+      "pos": "名",
+      "ja": "生産",
+      "note": ""
+    },
+    "continue": {
+      "lemma": "continue",
+      "pos": "動",
+      "ja": "続く",
+      "note": ""
+    },
+    "task force": {
+      "lemma": "task force",
+      "pos": "名",
+      "ja": "特別チーム",
+      "note": ""
+    },
+    "union": {
+      "lemma": "union",
+      "pos": "名",
+      "ja": "労働組合",
+      "note": ""
+    },
+    "slap": {
+      "lemma": "slap",
+      "pos": "名",
+      "ja": "平手打ち",
+      "note": "a slap in the face で「侮辱」"
+    },
+    "promised": {
+      "lemma": "promise",
+      "pos": "動",
+      "ja": "約束する",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "関係副詞 where（, where＋S＋V：場所を表す先行詞に補足説明を加える）",
+    "quote": "A review found no way to build cars profitably at the site, where labor and energy costs are high.",
+    "quoteJa": "見直しの結果、人件費とエネルギー費が高いこの拠点では、利益の出る形で車を造る方法が見つからなかった。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "where は「場所」を表す名詞（ここでは the site）を後ろから説明する関係副詞。where の後ろには主語と動詞がそろった完全な文（labor and energy costs are high）が来る。前にコンマがあるので非制限用法で、「その拠点は〜なのだが」と補足説明を加えている。where は at which（＝at the site）と同じ働きをする。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "where ＝ 前置詞＋which で、at the site, at which labor and energy costs are high と言い換えられる。2文に分けると ... at the site. Labor and energy costs are high there. となる。関係代名詞 which との違いは後ろの形：the plant, which employs 2,300 people（which が主語の役割をし、後ろに主語が欠ける）／the plant, where 2,300 people work（後ろは完全な文）。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では the office (　) the meeting will be held の空所に where / which / what / when を並べる問題が定番。後ろが完全な文（the meeting will be held）なら関係副詞 where、主語や目的語が欠けていれば which を選ぶ。先行詞が場所でも、後ろが不完全なら which になる点がひっかけ（the office which we visited）。Part 7 では会場案内や移転通知でよく見る。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "We will move to a new office in Osaka, where we can serve clients more quickly.（大阪の新事務所に移ります。そこでは顧客により迅速に対応できます）／Please come to Room 5, where the training will take place.（研修を行う5号室にお越しください）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "フォードは12月1日、ケルン工場での車両組み立てを2028年6月で終えると発表した。対象は約2,300人で、費用は最大22億ドル。うち約5億ドルを2026年に計上し、約16億ドルの現金支出の大半は2028年に出る。部品生産は続ける。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "工場は造る台数が少ないほど1台あたりの固定費が重い。同工場は約20億ドルでEV拠点に改装されたが、生産能力(production capacity)に見合う台数に届かなかったと報じられた。高い人件費とエネルギー費も重なった。従業員代表の労使協議会(works council)の議長は、ケルン事業全体の先行きにも疑問を示した。"
+    },
+    {
+      "heading": "📌 3. 他社の工場閉鎖",
+      "body": "アウディは2025年2月、ベルギーのブリュッセル工場を閉鎖した。電気SUV「Q8 e-tron」の需要減と高い物流費が理由で、買い手も見つからず約3,000人の雇用が失われた。フォルクスワーゲンは2025年12月、ドレスデン工場で車両生産を終えた。年約6,000台の小さな拠点で、国内工場の生産停止は88年の歴史で初めて。跡地は地元の大学と組む研究拠点に転換し、2028年までに国内生産能力を年約73万台減らす計画の一部とした。アウディは売却を探って閉鎖に至り、VWは最初から用途転換を選んだ点が違う。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "日産は2025年7月、追浜工場（神奈川県横須賀市）での車両生産を2027年度末で終え、日産自動車九州に集約すると発表した。再建計画で世界の生産能力を350万台から250万台へ、拠点を17から10へ減らす。稼働率(utilization rate)の低さが背景にある。研究所とテストコースは残し、その後の雇用は労働組合と協議する。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "production capacity",
+      "pos": "名",
+      "ja": "生産能力",
+      "gloss": "（＝工場が一定期間に造れる最大の量のこと）",
+      "example": {
+        "en": "The new line will double our production capacity.",
+        "ja": "新ラインで当社の生産能力は2倍になる。"
+      }
+    },
+    {
+      "term": "works council",
+      "pos": "名",
+      "ja": "労使協議会",
+      "gloss": "（＝従業員が選んだ代表が経営側と話し合う、ドイツなどの職場組織）",
+      "example": {
+        "en": "The plan must be discussed with the works council first.",
+        "ja": "その計画はまず労使協議会と話し合う必要がある。"
+      }
+    },
+    {
+      "term": "utilization rate",
+      "pos": "名",
+      "ja": "稼働率",
+      "gloss": "（＝設備が能力のうち実際にどれだけ使われているかの割合）",
+      "example": {
+        "en": "The warehouse has a utilization rate of 90 percent.",
+        "ja": "その倉庫の稼働率は90%だ。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ford to end car production in Germany in 2028, affecting 2,300 employees",
+      "publisher": "Business Standard",
+      "url": "https://business-standard.com/amp/world-news/ford-to-end-car-production-in-germany-in-2028-affecting-2-300-employees-126120101429_1.html",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Ford Will End Cologne EV Production in 2028 and Take a $2.2B Hit",
+      "publisher": "EVXL",
+      "url": "https://evxl.co/2026/12/01/ford-cologne-production-end/",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Audi factory in Brussels closes after over 75 years",
+      "publisher": "The Brussels Times",
+      "url": "https://brusselstimes.com/brussels-2/1463904/audi-factory-in-brussels-shuts-up-shop-after-more-than-75-years/",
+      "date": "2025-02-28"
+    },
+    {
+      "title": "Volkswagen shuts down factory in Germany for the first time in 88 years",
+      "publisher": "GMK Center",
+      "url": "https://gmk.center/en/news/volkswagen-shuts-down-factory-in-germany-for-the-first-time-in-88-years/",
+      "date": "2025-12-16"
+    },
+    {
+      "title": "日産「追浜工場」での車両生産を終了、27年末で 今後は日産九州に統合へ",
+      "publisher": "くるまのニュース",
+      "url": "https://kuruma-news.jp/post/927992",
+      "date": "2025-07-15"
+    }
+  ]
+}
