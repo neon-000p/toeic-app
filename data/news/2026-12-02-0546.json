@@ -492,5 +492,23 @@
       "url": "https://kuruma-news.jp/post/927992",
       "date": "2025-07-15"
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2026-12-02-0546/00.mp3",
+      "audio/2026-12-02-0546/01.mp3",
+      "audio/2026-12-02-0546/02.mp3",
+      "audio/2026-12-02-0546/03.mp3",
+      "audio/2026-12-02-0546/04.mp3",
+      "audio/2026-12-02-0546/05.mp3",
+      "audio/2026-12-02-0546/06.mp3",
+      "audio/2026-12-02-0546/07.mp3",
+      "audio/2026-12-02-0546/08.mp3"
+    ],
+    "voice": "Leda",
+    "bytes": 231180,
+    "model": "gemini-3.1-flash-tts-preview",
+    "madeAt": "2026-12-01T21:07:46.237Z",
+    "trimmed": true
+  }
 }
