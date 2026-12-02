@@ -504,5 +504,23 @@
       "url": "https://ecnomikata.com/ecnews/ecmall/52188/",
       "date": "2026-11"
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2026-12-02-1648/00.mp3",
+      "audio/2026-12-02-1648/01.mp3",
+      "audio/2026-12-02-1648/02.mp3",
+      "audio/2026-12-02-1648/03.mp3",
+      "audio/2026-12-02-1648/04.mp3",
+      "audio/2026-12-02-1648/05.mp3",
+      "audio/2026-12-02-1648/06.mp3",
+      "audio/2026-12-02-1648/07.mp3",
+      "audio/2026-12-02-1648/08.mp3"
+    ],
+    "voice": "Leda",
+    "bytes": 252876,
+    "model": "gemini-3.1-flash-tts-preview",
+    "madeAt": "2026-12-02T07:52:04.415Z",
+    "trimmed": true
+  }
 }
