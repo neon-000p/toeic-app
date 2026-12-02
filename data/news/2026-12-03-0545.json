@@ -1,0 +1,518 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-03-0545",
+  "date": "2026-12-03",
+  "time": "05:45",
+  "createdAt": "2026-12-03T05:45:00+09:00",
+  "genre": "地政学",
+  "genreEn": "Geopolitics",
+  "sample": false,
+  "title": {
+    "en": "Trump Says Turkey Will Give Up Russian Missiles to Buy F-35 Jets",
+    "ja": "トルコ、露製ミサイル放棄でF-35購入へ"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "President Donald Trump said on Tuesday that Turkey has agreed to give up its Russian-made missile defense system.",
+            "ja": "ドナルド・トランプ大統領は火曜日、トルコがロシア製のミサイル防衛システムを手放すことに同意したと述べた。"
+          },
+          {
+            "en": "In return, he said, the country will be allowed to buy American F-35 fighter jets.",
+            "ja": "その見返りとして、同国は米国製のF-35戦闘機を購入できるようになると大統領は語った。"
+          },
+          {
+            "en": "Turkey was removed from the F-35 program in 2019 after it purchased the Russian system.",
+            "ja": "トルコは、そのロシア製システムを購入したことを受けて、2019年にF-35の計画から外されていた。"
+          },
+          {
+            "en": "Its government has not yet publicly confirmed the agreement.",
+            "ja": "トルコ政府は、まだこの合意を公式には認めていない。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "Before its removal, Turkey had planned to buy about 100 of the jets.",
+            "ja": "計画から外される前、トルコはこの戦闘機を約100機購入する予定だった。"
+          },
+          {
+            "en": "Its companies had also produced parts for the jet, and they lost billions of dollars in future work.",
+            "ja": "同国の企業はこの戦闘機の部品も製造していたが、将来の数十億ドル規模の仕事を失った。"
+          },
+          {
+            "en": "However, the sale still faces several hurdles.",
+            "ja": "しかし、この売却にはまだいくつかの障害がある。"
+          },
+          {
+            "en": "Under American law, the government must first certify that Turkey no longer possesses the Russian system.",
+            "ja": "米国の法律では、政府がまず、トルコがもはやそのロシア製システムを保有していないと証明しなければならない。"
+          },
+          {
+            "en": "Turkey must also promise that it will not acquire the system again.",
+            "ja": "トルコはまた、そのシステムを二度と入手しないと約束しなければならない。"
+          },
+          {
+            "en": "In addition, some lawmakers have strongly opposed the deal, so its timing remains unclear.",
+            "ja": "さらに、一部の議員がこの取引に強く反対しており、実現の時期は不透明なままだ。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "In what year was Turkey removed from the F-35 program?",
+      "promptJa": "トルコがF-35の計画から外されたのは何年ですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "2009",
+          "ja": "2009年"
+        },
+        {
+          "key": "B",
+          "text": "2017",
+          "ja": "2017年"
+        },
+        {
+          "key": "C",
+          "text": "2019",
+          "ja": "2019年"
+        },
+        {
+          "key": "D",
+          "text": "2026",
+          "ja": "2026年"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第1段落の第3文に Turkey was removed from the F-35 program in 2019 とある。(A) 2009年と (B) 2017年は本文に出てこない。(D) 2026年は今回トランプ大統領が合意を発表した年（今年）で、計画から外された年ではない。",
+      "evidence": {
+        "p": 0,
+        "s": 2
+      },
+      "tip": "年を問う設問では、設問の動詞（was removed）と同じ語がある文を探し、その文の年だけを選ぶ。本文に年が1つしか出なくても、「今の出来事の年」を選ばせる引っかけに注意する。"
+    },
+    {
+      "id": "q2",
+      "type": "not",
+      "prompt": "What is NOT mentioned as a hurdle to the sale?",
+      "promptJa": "売却の障害として述べられていないものはどれですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Proof that Turkey no longer has the Russian system",
+          "ja": "露製システムを持たない証明"
+        },
+        {
+          "key": "B",
+          "text": "A promise not to get the system again",
+          "ja": "再び入手しないという約束"
+        },
+        {
+          "key": "C",
+          "text": "Opposition from some lawmakers",
+          "ja": "一部の議員の反対"
+        },
+        {
+          "key": "D",
+          "text": "The high price of the jets",
+          "ja": "戦闘機の高い価格"
+        }
+      ],
+      "answer": "D",
+      "explanation": "正解は (D)。第2段落の第3文 the sale still faces several hurdles の後に、障害が3つ挙げられている。(A) は第4文の certify that Turkey no longer possesses the Russian system（もはや保有していないと証明）の言い換え、(B) は第5文の promise that it will not acquire the system again の言い換え、(C) は第6文の some lawmakers have strongly opposed the deal にあたる。戦闘機の価格については本文に書かれていないので (D) が正解。",
+      "evidence": {
+        "p": 1,
+        "s": 2
+      },
+      "tip": "NOT問題は、選択肢を1つずつ本文と照らし合わせ、本文に書かれているものを消していく。hurdles のような「まとめの語」の後に具体例が並ぶ構成を見つけると、照合する範囲を素早く絞れる。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "give up",
+      "pos": "熟",
+      "ja": "手放す、やめる",
+      "gloss": "",
+      "example": {
+        "en": "We decided to give up the old office and move downtown.",
+        "ja": "当社は古い事務所を手放し、中心街に移ることにした。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "in return",
+      "pos": "熟",
+      "ja": "その見返りに、お返しに",
+      "gloss": "",
+      "example": {
+        "en": "The supplier lowered its prices, and in return we signed a three-year contract.",
+        "ja": "仕入れ先が値下げし、その見返りに当社は3年契約を結んだ。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "purchase",
+      "pos": "動・名",
+      "ja": "購入する、購入",
+      "gloss": "",
+      "example": {
+        "en": "The company purchased new laptops for all new employees.",
+        "ja": "その会社は新入社員全員に新しいノートパソコンを購入した。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "confirm",
+      "pos": "動",
+      "ja": "（正式に）確認する、認める",
+      "gloss": "",
+      "example": {
+        "en": "Please confirm your reservation by Friday.",
+        "ja": "金曜日までに予約を確定してください。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "hurdle",
+      "pos": "名",
+      "ja": "障害、乗り越えるべき問題",
+      "gloss": "",
+      "example": {
+        "en": "Funding is the biggest hurdle for the new project.",
+        "ja": "資金が新しいプロジェクトの最大の障害だ。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "certify",
+      "pos": "動",
+      "ja": "（公式に）証明する、認定する",
+      "gloss": "",
+      "example": {
+        "en": "The inspector certified that the building was safe.",
+        "ja": "検査官はその建物が安全であると証明した。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "possess",
+      "pos": "動",
+      "ja": "保有する、所有する",
+      "gloss": "",
+      "example": {
+        "en": "Applicants must possess a valid driver's license.",
+        "ja": "応募者は有効な運転免許証を持っていなければならない。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "acquire",
+      "pos": "動",
+      "ja": "入手する、取得する",
+      "gloss": "",
+      "example": {
+        "en": "The firm plans to acquire new equipment next year.",
+        "ja": "その会社は来年、新しい設備を導入する予定だ。"
+      }
+    }
+  ],
+  "glossary": {
+    "agreed": {
+      "lemma": "agree",
+      "pos": "動",
+      "ja": "同意した",
+      "note": "agree to do で「〜することに同意する」"
+    },
+    "give up": {
+      "lemma": "give up",
+      "pos": "熟",
+      "ja": "手放す",
+      "note": ""
+    },
+    "missile": {
+      "lemma": "missile",
+      "pos": "名",
+      "ja": "ミサイル",
+      "note": ""
+    },
+    "defense": {
+      "lemma": "defense",
+      "pos": "名",
+      "ja": "防衛",
+      "note": ""
+    },
+    "in return": {
+      "lemma": "in return",
+      "pos": "熟",
+      "ja": "その見返りに",
+      "note": ""
+    },
+    "allowed": {
+      "lemma": "allow",
+      "pos": "動",
+      "ja": "許された",
+      "note": "be allowed to do で「〜することを許される」"
+    },
+    "fighter jets": {
+      "lemma": "fighter jet",
+      "pos": "名",
+      "ja": "戦闘機",
+      "note": ""
+    },
+    "removed": {
+      "lemma": "remove",
+      "pos": "動",
+      "ja": "外された、除かれた",
+      "note": ""
+    },
+    "program": {
+      "lemma": "program",
+      "pos": "名",
+      "ja": "（開発）計画",
+      "note": ""
+    },
+    "purchased": {
+      "lemma": "purchase",
+      "pos": "動",
+      "ja": "購入した",
+      "note": ""
+    },
+    "publicly": {
+      "lemma": "publicly",
+      "pos": "副",
+      "ja": "公に、公式に",
+      "note": ""
+    },
+    "confirmed": {
+      "lemma": "confirm",
+      "pos": "動",
+      "ja": "認めた、確認した",
+      "note": ""
+    },
+    "agreement": {
+      "lemma": "agreement",
+      "pos": "名",
+      "ja": "合意",
+      "note": ""
+    },
+    "removal": {
+      "lemma": "removal",
+      "pos": "名",
+      "ja": "除外、撤去",
+      "note": ""
+    },
+    "planned": {
+      "lemma": "plan",
+      "pos": "動",
+      "ja": "予定した",
+      "note": "plan to do で「〜する予定だ」"
+    },
+    "produced": {
+      "lemma": "produce",
+      "pos": "動",
+      "ja": "製造した",
+      "note": ""
+    },
+    "parts": {
+      "lemma": "part",
+      "pos": "名",
+      "ja": "部品",
+      "note": ""
+    },
+    "billions of": {
+      "lemma": "billions of",
+      "pos": "熟",
+      "ja": "数十億の",
+      "note": ""
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "副",
+      "ja": "しかし",
+      "note": ""
+    },
+    "faces": {
+      "lemma": "face",
+      "pos": "動",
+      "ja": "直面する",
+      "note": ""
+    },
+    "hurdles": {
+      "lemma": "hurdle",
+      "pos": "名",
+      "ja": "障害",
+      "note": ""
+    },
+    "certify": {
+      "lemma": "certify",
+      "pos": "動",
+      "ja": "証明する",
+      "note": ""
+    },
+    "no longer": {
+      "lemma": "no longer",
+      "pos": "副",
+      "ja": "もはや〜ない",
+      "note": ""
+    },
+    "possesses": {
+      "lemma": "possess",
+      "pos": "動",
+      "ja": "保有する",
+      "note": ""
+    },
+    "acquire": {
+      "lemma": "acquire",
+      "pos": "動",
+      "ja": "入手する",
+      "note": ""
+    },
+    "in addition": {
+      "lemma": "in addition",
+      "pos": "熟",
+      "ja": "さらに、加えて",
+      "note": ""
+    },
+    "lawmakers": {
+      "lemma": "lawmaker",
+      "pos": "名",
+      "ja": "議員",
+      "note": ""
+    },
+    "opposed": {
+      "lemma": "oppose",
+      "pos": "動",
+      "ja": "反対した",
+      "note": ""
+    },
+    "timing": {
+      "lemma": "timing",
+      "pos": "名",
+      "ja": "時期",
+      "note": ""
+    },
+    "unclear": {
+      "lemma": "unclear",
+      "pos": "形",
+      "ja": "不透明な、はっきりしない",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "no longer（もはや〜ない：以前は〜だったが今はそうではない）",
+    "quote": "Under American law, the government must first certify that Turkey no longer possesses the Russian system.",
+    "quoteJa": "米国の法律では、政府がまず、トルコがもはやそのロシア製システムを保有していないと証明しなければならない。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "no longer は「もはや〜ない」という意味の副詞句で、「以前はそうだったが、今はそうではない」という変化を表す。一般動詞の前（no longer possesses）、be動詞・助動詞の後（is no longer / can no longer）に置く。この文では that 節の中で「トルコがもはやそのシステムを保有していない」ことを証明する、という意味になる。not を使わずに否定の意味になる点に注意。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "not ... any longer で書き換えられる：Turkey does not possess the Russian system any longer. 意味は同じだが、no longer の方が書き言葉で好まれる。数量の「もはや〜ない」には no more も使うが、時間の変化を表すときは no longer が基本。似た形の no sooner A than B（AするとすぐにB）とは意味がまったく違う。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では The product is (　) available in our stores. の空所に no longer / not yet / any more / still not を並べる問題が出る。肯定文の中に入れて否定を作れるのは no longer。Part 7 では、サービス終了や担当者の退職を伝える通知で is no longer available / no longer works here の形で頻出し、「何が変わったか」を問う設問の根拠になる。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "This model is no longer in production.（この機種は生産を終了しています）／Ms. Kato no longer handles this account, so please contact Mr. Ito instead.（加藤はこの取引先の担当ではなくなりましたので、伊藤までご連絡ください）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "トランプ大統領は12月1日、トルコがロシア製の防空システムS-400を手放すことに同意し、F-35を買えるようになると述べた。トルコは2019年にこのシステムを購入して開発計画から外されていた。トルコ政府は合意を公式に認めていない。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "米国の武器売却(arms sale)は、政府が相手国を審査し、議会の承認を経て進む。国防総省は、S-400の高性能レーダーが近くで運用されると、F-35の電波の特徴が読み取られる恐れがあると主張してきた。米国は2020年にトルコへ制裁(sanctions)を科し、法律でもS-400を持たないと認定されるまで引き渡しを禁じている。"
+    },
+    {
+      "heading": "📌 3. 他国のF-35商談",
+      "body": "サウジアラビアは、2025年11月にトランプ大統領が売却方針を表明し、2026年9月に国務省が48機・推定243億ドルの売却を承認した。ただし議会の承認が残り、同国と中国との関係を懸念する議員もいる。一方アラブ首長国連邦は、最大50機のF-35を含む約230億ドルの武器購入を進めていたが、米国が中国ファーウェイの通信網を問題視して条件を譲らず、2021年12月に交渉を停止した。同時期に仏ラファール80機の購入を決めた。サウジは米国の審査を通って承認まで進み、UAEは条件をのまずに別の国の戦闘機を選んだ点が対照的だ。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "三菱重工業は2026年4月、オーストラリアの次期フリゲート計画向けに、もがみ型護衛艦の能力向上型3隻の建造契約を結んだ。長崎造船所で建造し、1番艦は2029年12月に納める予定だ。計画は計11隻で、残る8隻は豪州国内で造る。日本の防衛装備輸出(defense exports)として大型の案件で、豪州仕様には米国・欧州製の兵装が載る予定だ。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "arms sale",
+      "pos": "名",
+      "ja": "武器売却",
+      "gloss": "（＝国が他の国に兵器を売ること）",
+      "example": {
+        "en": "The arms sale must be approved by the legislature.",
+        "ja": "その武器売却は議会の承認を得なければならない。"
+      }
+    },
+    {
+      "term": "sanctions",
+      "pos": "名",
+      "ja": "制裁",
+      "gloss": "（＝ある国や企業に、取引の禁止などの罰を与えること）",
+      "example": {
+        "en": "The new sanctions made it harder for the firm to import parts.",
+        "ja": "新たな制裁で、その会社は部品の輸入が難しくなった。"
+      }
+    },
+    {
+      "term": "defense exports",
+      "pos": "名",
+      "ja": "防衛装備の輸出",
+      "gloss": "（＝艦船や装備などの防衛用の製品を外国に売ること）",
+      "example": {
+        "en": "The government wants to increase defense exports to its partners.",
+        "ja": "政府は友好国への防衛装備の輸出を増やしたいと考えている。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Trump says Turkiye will give up Russian defence systems and get F-35s",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Trump says Turkey has agreed to remove Russian defense systems so it can buy F-35 jets",
+      "publisher": "The Washington Times (AP)",
+      "url": "https://www.washingtontimes.com/news/2026/dec/1/turkey-agreed-remove-russian-defense-systems-buy-f-35-jets-trump-says/",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "State Department approves sale of 48 F-35s to Saudi Arabia",
+      "publisher": "Stars and Stripes",
+      "url": "https://www.stripes.com/theaters/us/2026-09-18/state-department-approves-sale-of-48-f35s-to-saudi-arabia-22888413.html",
+      "date": "2026-09-18"
+    },
+    {
+      "title": "U.A.E. will suspend discussions on $23B weapons deal with U.S.",
+      "publisher": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/u-a-e-will-suspend-discussions-on-23b-weapons-deal-with-u-s",
+      "date": "2021-12-14"
+    },
+    {
+      "title": "もがみ型護衛艦の能力向上型3隻の建造契約を締結",
+      "publisher": "三菱重工業",
+      "url": "https://www.mhi.com/jp/news/260418.html",
+      "date": "2026-04-18"
+    }
+  ]
+}
