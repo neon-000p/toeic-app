@@ -1,0 +1,508 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-02-1648",
+  "date": "2026-12-02",
+  "time": "16:48",
+  "createdAt": "2026-12-02T16:48:00+09:00",
+  "genre": "小売・消費",
+  "genreEn": "Retail & Consumer",
+  "sample": false,
+  "title": {
+    "en": "Online Shoppers Spend a Record $15.6 Billion on Cyber Monday",
+    "ja": "米サイバーマンデー、ネット売上が過去最高"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "U.S. shoppers spent a record $15.6 billion online on Cyber Monday, according to data from Adobe.",
+            "ja": "アドビのデータによると、米国の買い物客はサイバーマンデーにネットで過去最高の156億ドルを使った。"
+          },
+          {
+            "en": "The total was 9.5 percent higher than last year and surpassed the company's earlier forecast of $15.1 billion.",
+            "ja": "この金額は前年より9.5%多く、同社が事前に出していた151億ドルの予測も上回った。"
+          },
+          {
+            "en": "It was the first time that online spending in a single day had passed $15 billion.",
+            "ja": "1日のネット支出が150億ドルを超えたのは初めてだった。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "Electronics were the largest category, as many consumers took advantage of sales to buy new gadgets.",
+            "ja": "最も大きな部門は電子機器で、多くの消費者がセールを利用して新しい機器を買った。"
+          },
+          {
+            "en": "Shoppers also relied more on artificial intelligence (AI) tools, such as shopping assistants that suggest products and compare prices.",
+            "ja": "買い物客は、商品を提案したり価格を比べたりするショッピング支援ツールなど、人工知能（AI）のツールにもこれまで以上に頼った。"
+          },
+          {
+            "en": "Visits to retail websites from these tools rose 91 percent from a year earlier.",
+            "ja": "こうしたツール経由の小売サイトへの訪問は、前年から91%増えた。"
+          },
+          {
+            "en": "However, high prices are still squeezing household budgets.",
+            "ja": "しかし、物価高は今も家計を圧迫している。"
+          },
+          {
+            "en": "As a result, more shoppers used \"buy now, pay later\" services, which let them split a payment into smaller parts.",
+            "ja": "その結果、支払いを小分けにできる「後払い（BNPL）」サービスを使う買い物客が増えた。"
+          },
+          {
+            "en": "The company expects online holiday sales for the full season to reach $275.1 billion.",
+            "ja": "同社は、年末商戦全体のネット売上が2751億ドルに達すると見込んでいる。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "How much did U.S. shoppers spend online on Cyber Monday?",
+      "promptJa": "米国の買い物客はサイバーマンデーにネットでいくら使いましたか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "$9.5 billion",
+          "ja": "95億ドル"
+        },
+        {
+          "key": "B",
+          "text": "$15.1 billion",
+          "ja": "151億ドル"
+        },
+        {
+          "key": "C",
+          "text": "$15.6 billion",
+          "ja": "156億ドル"
+        },
+        {
+          "key": "D",
+          "text": "$275.1 billion",
+          "ja": "2751億ドル"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第1段落の第1文に spent a record $15.6 billion online on Cyber Monday とある。(A) の 9.5 は前年比の伸び率（9.5 percent）で金額ではない。(B) の 151億ドルは事前の予測（earlier forecast）で、実績はそれを上回った。(D) の 2751億ドルは年末商戦全体の見通しで、1日の金額ではない。",
+      "evidence": {
+        "p": 0,
+        "s": 0
+      },
+      "tip": "数字を問う設問では、本文の数字が「実績・予測・伸び率・通期見通し」のどれかを区別する。設問の動詞（spend）と同じ語がある文の数字だけを選ぶ。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why did more shoppers use \"buy now, pay later\" services?",
+      "promptJa": "なぜ「後払い」サービスを使う買い物客が増えたのですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "To get larger discounts on electronics",
+          "ja": "電子機器で大きく値引きを受けるため"
+        },
+        {
+          "key": "B",
+          "text": "Because high prices are putting pressure on household budgets",
+          "ja": "物価高が家計を圧迫しているから"
+        },
+        {
+          "key": "C",
+          "text": "Because AI tools recommended these services",
+          "ja": "AIツールがそのサービスを勧めたから"
+        },
+        {
+          "key": "D",
+          "text": "Because retailers stopped accepting credit cards",
+          "ja": "小売店がクレジットカードを使えなくしたから"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第2段落の第4文 high prices are still squeezing household budgets を受けて、次の文が As a result（その結果）で後払いの利用増を述べている。本文の squeezing を putting pressure on と言い換えている。(A) 電子機器は最大の部門として出てくるが、後払いの理由ではない。(C) AIツールは商品提案と価格比較に使われたとあるだけで、後払いを勧めたとは書かれていない。(D) は本文にない情報。",
+      "evidence": {
+        "p": 1,
+        "s": 3
+      },
+      "tip": "Why を問う設問では、as a result / because / so などの因果を示す語を探し、その前後の文を根拠にする。正解は本文の語を言い換えた選択肢（squeeze → put pressure on）であることが多い。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "surpass",
+      "pos": "動",
+      "ja": "上回る、超える",
+      "gloss": "",
+      "example": {
+        "en": "Our sales surpassed the target for the third month in a row.",
+        "ja": "当社の売上は3か月連続で目標を上回った。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "forecast",
+      "pos": "名・動",
+      "ja": "予測（する）",
+      "gloss": "",
+      "example": {
+        "en": "The sales forecast for next quarter will be shared on Monday.",
+        "ja": "来期の売上予測は月曜に共有される。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "single",
+      "pos": "形",
+      "ja": "たった1つの、単一の",
+      "gloss": "",
+      "example": {
+        "en": "We shipped 500 orders in a single day.",
+        "ja": "当社は1日で500件の注文を出荷した。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "category",
+      "pos": "名",
+      "ja": "部門、区分",
+      "gloss": "",
+      "example": {
+        "en": "Office furniture is our fastest-growing product category.",
+        "ja": "オフィス家具は当社で最も伸びている商品部門だ。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "take advantage of",
+      "pos": "熟",
+      "ja": "〜を利用する、活用する",
+      "gloss": "",
+      "example": {
+        "en": "Employees can take advantage of the new training program.",
+        "ja": "社員は新しい研修制度を利用できる。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "compare",
+      "pos": "動",
+      "ja": "比較する",
+      "gloss": "",
+      "example": {
+        "en": "Please compare the two quotes before you place an order.",
+        "ja": "発注の前に2つの見積もりを比較してください。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "squeeze",
+      "pos": "動",
+      "ja": "圧迫する、締めつける",
+      "gloss": "",
+      "example": {
+        "en": "Higher shipping costs are squeezing our profit margins.",
+        "ja": "輸送費の上昇が当社の利益率を圧迫している。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "split",
+      "pos": "動",
+      "ja": "分割する、分ける",
+      "gloss": "",
+      "example": {
+        "en": "We will split the payment into three monthly installments.",
+        "ja": "支払いを毎月3回に分割します。"
+      }
+    }
+  ],
+  "glossary": {
+    "record": {
+      "lemma": "record",
+      "pos": "形",
+      "ja": "記録的な",
+      "note": ""
+    },
+    "online": {
+      "lemma": "online",
+      "pos": "副",
+      "ja": "ネットで",
+      "note": ""
+    },
+    "according to": {
+      "lemma": "according to",
+      "pos": "熟",
+      "ja": "〜によると",
+      "note": ""
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "名",
+      "ja": "データ",
+      "note": ""
+    },
+    "total": {
+      "lemma": "total",
+      "pos": "名",
+      "ja": "合計",
+      "note": ""
+    },
+    "surpassed": {
+      "lemma": "surpass",
+      "pos": "動",
+      "ja": "上回った",
+      "note": ""
+    },
+    "forecast": {
+      "lemma": "forecast",
+      "pos": "名",
+      "ja": "予測",
+      "note": ""
+    },
+    "earlier": {
+      "lemma": "early",
+      "pos": "形",
+      "ja": "以前の、事前の",
+      "note": ""
+    },
+    "single": {
+      "lemma": "single",
+      "pos": "形",
+      "ja": "たった1つの",
+      "note": ""
+    },
+    "passed": {
+      "lemma": "pass",
+      "pos": "動",
+      "ja": "超えた",
+      "note": "pass＋数字で「〜を超える」"
+    },
+    "electronics": {
+      "lemma": "electronics",
+      "pos": "名",
+      "ja": "電子機器",
+      "note": "常に複数形"
+    },
+    "category": {
+      "lemma": "category",
+      "pos": "名",
+      "ja": "部門、区分",
+      "note": ""
+    },
+    "consumers": {
+      "lemma": "consumer",
+      "pos": "名",
+      "ja": "消費者",
+      "note": ""
+    },
+    "took advantage of": {
+      "lemma": "take advantage of",
+      "pos": "熟",
+      "ja": "〜を利用した",
+      "note": ""
+    },
+    "gadgets": {
+      "lemma": "gadget",
+      "pos": "名",
+      "ja": "小型の機器",
+      "note": ""
+    },
+    "relied": {
+      "lemma": "rely",
+      "pos": "動",
+      "ja": "頼った",
+      "note": "rely on で「〜に頼る」"
+    },
+    "artificial intelligence": {
+      "lemma": "artificial intelligence",
+      "pos": "名",
+      "ja": "人工知能",
+      "note": "AI と略す"
+    },
+    "assistants": {
+      "lemma": "assistant",
+      "pos": "名",
+      "ja": "支援役、助手",
+      "note": ""
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "動",
+      "ja": "提案する",
+      "note": ""
+    },
+    "compare": {
+      "lemma": "compare",
+      "pos": "動",
+      "ja": "比較する",
+      "note": ""
+    },
+    "retail": {
+      "lemma": "retail",
+      "pos": "形",
+      "ja": "小売の",
+      "note": ""
+    },
+    "rose": {
+      "lemma": "rise",
+      "pos": "動",
+      "ja": "上がった",
+      "note": "rise-rose-risen"
+    },
+    "squeezing": {
+      "lemma": "squeeze",
+      "pos": "動",
+      "ja": "圧迫している",
+      "note": ""
+    },
+    "household": {
+      "lemma": "household",
+      "pos": "形",
+      "ja": "家庭の",
+      "note": ""
+    },
+    "budgets": {
+      "lemma": "budget",
+      "pos": "名",
+      "ja": "予算、家計",
+      "note": ""
+    },
+    "split": {
+      "lemma": "split",
+      "pos": "動",
+      "ja": "分割する",
+      "note": "過去形・過去分詞も split"
+    },
+    "payment": {
+      "lemma": "payment",
+      "pos": "名",
+      "ja": "支払い",
+      "note": ""
+    },
+    "expects": {
+      "lemma": "expect",
+      "pos": "動",
+      "ja": "見込む",
+      "note": ""
+    },
+    "reach": {
+      "lemma": "reach",
+      "pos": "動",
+      "ja": "達する",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "使役動詞 let＋O＋動詞の原形（Oに〜させる・〜するのを許す）",
+    "quote": "As a result, more shoppers used \"buy now, pay later\" services, which let them split a payment into smaller parts.",
+    "quoteJa": "その結果、支払いを小分けにできる「後払い」サービスを使う買い物客が増えた。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "let は「O に〜させてあげる・〜するのを許す」という使役動詞。後ろは let＋目的語（them）＋動詞の原形（split）の形になり、to は付けない。この文では which が services を受け、「そのサービスは買い物客に支払いを分けさせてくれる」＝「支払いを小分けにできる」という意味になる。let は過去形・過去分詞も let のままなので、ここは現在形（services が主語で複数）である。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "同じ意味は allow＋O＋to do で言える：services, which allow them to split a payment。let は口語的でやわらかく、allow はやや改まった言い方。使役動詞どうしの違いは、make＋O＋原形（強制的に〜させる）、have＋O＋原形（頼んで〜してもらう）、let＋O＋原形（望みどおり〜させてあげる）。get だけは get＋O＋to do と to が付く。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では The manager let the staff (　) early. の空所に leave / to leave / leaving / left を並べる問題が定番で、let・make・have の後ろは原形の leave を選ぶ。allow・enable・permit の後ろは to leave になる点がひっかけ。Part 7 では社内通知の Please let me know ...（お知らせください）の形でよく出る。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "The new system lets customers track their orders online.（新しいシステムで、顧客はネットで注文状況を確認できる）／Please let us know if you need to change the delivery date.（配送日の変更が必要な場合はお知らせください）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "アドビの集計では、11月30日のサイバーマンデーの米ネット売上は156億ドルで前年比9.5%増だった。事前予測の151億ドルを上回り、1日で150億ドルを初めて超えた。AI経由の小売サイトへの訪問は91%増えた。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "サイバーマンデーは感謝祭の翌週の月曜で、ブラックフライデーと並ぶ年末商戦の山場だ。値引きの多くが店頭より電子商取引(e-commerce)に向かうため、ネット売上の伸びが目立ちやすい。一方で物価高が続き、代金を数回に分けて払う後払いの利用が増えた。値引きで買う時期を前倒ししただけなら、12月の売上はその分弱くなる。"
+    },
+    {
+      "heading": "📌 3. 米小売大手の明暗",
+      "body": "ウォルマートは2025年11月〜26年1月期に、米国の既存店売上高(comparable sales)が4.6%増え、米国のネット販売は27%伸びた。店舗から出荷した注文の35%を3時間以内に届けるなど配送の速さを武器にし、所得の高い客も取り込んだ。一方ターゲットは同じ時期に既存店売上高が2.5%減った。店舗は3.9%減で、デジタルは1.9%増にとどまり、衣料や家庭用品が落ち込んだ。両社の差は、店舗を拠点にした速い配送でネットの客を集められたかどうかにあった。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "楽天グループは2026年4〜6月期、国内ECの流通総額(gross merchandise sales)が1兆5322億円と前年同期比5.3%増えた。11月に発表した7〜9月期は、ふるさと納税の制度変更による落ち込みを除けば国内ECが9%伸びたと説明した。2025年通期の国内EC流通総額も6兆3452億円と3.9%増えており、日本でもネット通販の伸びが続いている。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "e-commerce",
+      "pos": "名",
+      "ja": "電子商取引、ネット通販",
+      "gloss": "（＝インターネット上で商品を売り買いすること）",
+      "example": {
+        "en": "Our e-commerce sales doubled after we launched the app.",
+        "ja": "アプリを出してから、当社のネット通販の売上は2倍になった。"
+      }
+    },
+    {
+      "term": "comparable sales",
+      "pos": "名",
+      "ja": "既存店売上高",
+      "gloss": "（＝開店から1年以上たつ店だけで比べた売上。新店の影響を除くための指標）",
+      "example": {
+        "en": "Comparable sales rose 3 percent in the third quarter.",
+        "ja": "第3四半期の既存店売上高は3%増えた。"
+      }
+    },
+    {
+      "term": "gross merchandise sales",
+      "pos": "名",
+      "ja": "流通総額",
+      "gloss": "（＝通販サイトで取引された商品の金額の合計）",
+      "example": {
+        "en": "The platform's gross merchandise sales hit a new high in December.",
+        "ja": "そのサイトの流通総額は12月に過去最高となった。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cyber Monday hit a record $15.6 billion online sales, surpassing expectations",
+      "publisher": "KING 5",
+      "url": "https://www.king5.com/article/news/nation-world/cyber-monday-record-spending-report-2026/507-0bf19553-3049-4ef0-b518-9a1a981f2a0a",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Cyber Monday sales reach up to $15.6 billion in US despite inflation woes, buoyed by new gadgets",
+      "publisher": "FashionNetwork (Reuters)",
+      "url": "https://us.fashionnetwork.com/news/Cyber-monday-sales-reach-up-to-15-6-billion-in-us-despite-inflation-woes-buoyed-by-new-gadgets,1889526.html",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Walmart Releases Q4 FY26 Earnings",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2026/02/19/walmart-releases-q4-fy26-earnings",
+      "date": "2026-02-19"
+    },
+    {
+      "title": "Target Corporation Reports Fourth Quarter and Full-Year 2025 Earnings",
+      "publisher": "Target",
+      "url": "https://corporate.target.com/press/release/2026/03/target-corporation-reports-fourth-quarter-and-full-year-2025-earnings",
+      "date": "2026-03-03"
+    },
+    {
+      "title": "楽天26年Q3決算 トラベル事業が業績けん引、「ふるさと納税」除けば国内ECは9%成長",
+      "publisher": "ECのミカタ",
+      "url": "https://ecnomikata.com/ecnews/ecmall/52188/",
+      "date": "2026-11"
+    }
+  ]
+}
