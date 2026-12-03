@@ -1,0 +1,502 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-03-1646",
+  "date": "2026-12-03",
+  "time": "16:46",
+  "createdAt": "2026-12-03T16:46:00+09:00",
+  "genre": "物流",
+  "genreEn": "Logistics",
+  "sample": false,
+  "title": {
+    "en": "FedEx Orders 16 Boeing Cargo Jets to Replace Aging Planes",
+    "ja": "フェデックス、老朽機の後継に貨物機16機"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "FedEx said this week that it has ordered 16 large cargo planes from Boeing.",
+            "ja": "フェデックスは今週、ボーイングに大型貨物機16機を発注したと発表した。"
+          },
+          {
+            "en": "The order includes eight current 777 freighters scheduled for delivery through 2029.",
+            "ja": "発注には、2029年までに納入される予定の現行型777貨物機8機が含まれる。"
+          },
+          {
+            "en": "The other eight are a newer and larger model, and they will arrive between 2032 and 2034.",
+            "ja": "残りの8機はより新しく大型のモデルで、2032年から2034年にかけて納入される。"
+          },
+          {
+            "en": "FedEx is the first American company to order this new model.",
+            "ja": "フェデックスは、この新型機を発注した最初の米国企業である。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The new jets will replace the MD-11, an aging three-engine plane that FedEx plans to retire by 2032.",
+            "ja": "新しい機体は、フェデックスが2032年までに退役させる予定の老朽化した三発機、MD-11の後継となる。"
+          },
+          {
+            "en": "These older planes were grounded for several months after a deadly crash of an MD-11 operated by another carrier in 2025.",
+            "ja": "これらの旧型機は、2025年に別の航空会社が運航するMD-11が死亡事故を起こした後、数か月間飛行を停止させられていた。"
+          },
+          {
+            "en": "The company has since returned most of them to service, but it still plans to phase out these planes.",
+            "ja": "同社はその後、大半の機体を運航に戻したが、これらの機体を段階的に退役させる方針は変わっていない。"
+          },
+          {
+            "en": "The company did not disclose the price of the deal.",
+            "ja": "同社は今回の取引の価格を公表しなかった。"
+          },
+          {
+            "en": "The newer model is still waiting for approval from safety regulators.",
+            "ja": "新型機は、まだ安全規制当局の承認を待っている段階だ。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "When will the newer, larger model be delivered?",
+      "promptJa": "より新しく大型のモデルはいつ納入されますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Through 2029",
+          "ja": "2029年まで"
+        },
+        {
+          "key": "B",
+          "text": "By the end of 2025",
+          "ja": "2025年末まで"
+        },
+        {
+          "key": "C",
+          "text": "Between 2032 and 2034",
+          "ja": "2032年から2034年の間"
+        },
+        {
+          "key": "D",
+          "text": "Only after 2034",
+          "ja": "2034年より後のみ"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第1段落の第3文に The other eight are a newer and larger model, and they will arrive between 2032 and 2034 とある。(A) の2029年までは、現行型の777貨物機8機の納入時期（第2文）で、新型機ではない。(B) の2025年は別の航空会社の機体が事故を起こした年（第2段落第2文）。(D) の「2034年より後のみ」は本文と合わない（2034年までに届く）。",
+      "evidence": {
+        "p": 0,
+        "s": 2
+      },
+      "tip": "同じ種類の数字（年）が複数出る本文では、設問の条件（newer, larger model）と同じ語がある文を探し、その文の数字だけを選ぶ。the other eight のような「残りの〜」が何を指すかを押さえると、取り違えを防げる。"
+    },
+    {
+      "id": "q2",
+      "type": "not",
+      "prompt": "What is NOT mentioned about the MD-11?",
+      "promptJa": "MD-11について述べられていないものはどれですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "It has three engines.",
+          "ja": "エンジンが3基ある"
+        },
+        {
+          "key": "B",
+          "text": "FedEx plans to retire it by 2032.",
+          "ja": "2032年までに退役予定"
+        },
+        {
+          "key": "C",
+          "text": "It was grounded after a crash.",
+          "ja": "事故後に飛行停止になった"
+        },
+        {
+          "key": "D",
+          "text": "It uses more fuel than the new jets.",
+          "ja": "新型機より燃料を多く使う"
+        }
+      ],
+      "answer": "D",
+      "explanation": "正解は (D)。(A) と (B) は第2段落第1文の an aging three-engine plane that FedEx plans to retire by 2032 に、(C) は第2文の were grounded for several months after a deadly crash にそれぞれ書かれている。燃料の消費量については本文に一切書かれていないので (D) が正解。「新しい機体は燃費が良いはず」という常識で選ばないこと。",
+      "evidence": {
+        "p": 1,
+        "s": 0
+      },
+      "tip": "NOT問題は、選択肢を1つずつ本文と照らし合わせて、書かれているものを消していく。もっともらしいが本文に無い情報（常識で正しそうな内容）が正解になりやすい。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "freighters",
+      "pos": "名",
+      "ja": "貨物機、貨物船",
+      "gloss": "（＝人ではなく荷物を運ぶための飛行機や船のこと）",
+      "example": {
+        "en": "The airline added two freighters to handle more online orders.",
+        "ja": "その航空会社は増えるネット注文に対応するため、貨物機を2機追加した。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "delivery",
+      "pos": "名",
+      "ja": "納入、配達",
+      "gloss": "",
+      "example": {
+        "en": "Delivery of the new office chairs is scheduled for Monday.",
+        "ja": "新しいオフィスチェアの納入は月曜日の予定だ。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "replace",
+      "pos": "動",
+      "ja": "〜に取って代わる、〜を取り替える",
+      "gloss": "",
+      "example": {
+        "en": "We will replace the old printers with faster models next month.",
+        "ja": "来月、古いプリンターをより速い機種に取り替える。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "aging",
+      "pos": "形",
+      "ja": "老朽化した、古くなりつつある",
+      "gloss": "",
+      "example": {
+        "en": "The city plans to repair its aging bridges this year.",
+        "ja": "市は今年、老朽化した橋を補修する予定だ。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "retire",
+      "pos": "動",
+      "ja": "（機械・設備を）退役させる、引退する",
+      "gloss": "",
+      "example": {
+        "en": "The factory will retire two old machines after the new line opens.",
+        "ja": "新しい生産ラインが稼働した後、工場は古い機械2台を使用停止にする。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "carrier",
+      "pos": "名",
+      "ja": "運送会社、航空会社",
+      "gloss": "",
+      "example": {
+        "en": "We chose a new carrier to ship our products to Europe.",
+        "ja": "当社は製品を欧州へ送るため、新しい運送会社を選んだ。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "phase out",
+      "pos": "熟",
+      "ja": "段階的に廃止する",
+      "gloss": "",
+      "example": {
+        "en": "The bank will phase out paper statements by next year.",
+        "ja": "その銀行は来年までに紙の明細書を段階的に廃止する。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "disclose",
+      "pos": "動",
+      "ja": "公表する、開示する",
+      "gloss": "",
+      "example": {
+        "en": "The company did not disclose how many employees will move.",
+        "ja": "会社は何人の従業員が異動するかを公表しなかった。"
+      }
+    }
+  ],
+  "glossary": {
+    "ordered": {
+      "lemma": "order",
+      "pos": "動",
+      "ja": "発注した",
+      "note": "order A from B で「BにAを発注する」"
+    },
+    "cargo": {
+      "lemma": "cargo",
+      "pos": "名",
+      "ja": "貨物",
+      "note": ""
+    },
+    "includes": {
+      "lemma": "include",
+      "pos": "動",
+      "ja": "含む",
+      "note": ""
+    },
+    "freighters": {
+      "lemma": "freighter",
+      "pos": "名",
+      "ja": "貨物機",
+      "note": ""
+    },
+    "scheduled": {
+      "lemma": "schedule",
+      "pos": "動",
+      "ja": "予定された",
+      "note": "scheduled for 〜 で「〜の予定の」"
+    },
+    "delivery": {
+      "lemma": "delivery",
+      "pos": "名",
+      "ja": "納入、配達",
+      "note": ""
+    },
+    "through": {
+      "lemma": "through",
+      "pos": "前",
+      "ja": "〜まで（ずっと）",
+      "note": "through 2029 で「2029年まで」"
+    },
+    "model": {
+      "lemma": "model",
+      "pos": "名",
+      "ja": "機種、型",
+      "note": ""
+    },
+    "arrive": {
+      "lemma": "arrive",
+      "pos": "動",
+      "ja": "届く、到着する",
+      "note": ""
+    },
+    "replace": {
+      "lemma": "replace",
+      "pos": "動",
+      "ja": "取って代わる",
+      "note": ""
+    },
+    "aging": {
+      "lemma": "aging",
+      "pos": "形",
+      "ja": "老朽化した",
+      "note": ""
+    },
+    "three-engine": {
+      "lemma": "three-engine",
+      "pos": "形",
+      "ja": "エンジン3基の",
+      "note": ""
+    },
+    "retire": {
+      "lemma": "retire",
+      "pos": "動",
+      "ja": "退役させる",
+      "note": ""
+    },
+    "grounded": {
+      "lemma": "ground",
+      "pos": "動",
+      "ja": "飛行停止にされた",
+      "note": "be grounded で「（飛行機が）飛行を禁じられる」"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "形",
+      "ja": "いくつかの",
+      "note": ""
+    },
+    "deadly": {
+      "lemma": "deadly",
+      "pos": "形",
+      "ja": "死者の出た",
+      "note": ""
+    },
+    "crash": {
+      "lemma": "crash",
+      "pos": "名",
+      "ja": "墜落、衝突事故",
+      "note": ""
+    },
+    "operated": {
+      "lemma": "operate",
+      "pos": "動",
+      "ja": "運航された",
+      "note": ""
+    },
+    "carrier": {
+      "lemma": "carrier",
+      "pos": "名",
+      "ja": "航空会社、運送会社",
+      "note": ""
+    },
+    "since": {
+      "lemma": "since",
+      "pos": "副",
+      "ja": "その後",
+      "note": "has since＋過去分詞 で「その後〜した」"
+    },
+    "returned": {
+      "lemma": "return",
+      "pos": "動",
+      "ja": "戻した",
+      "note": "return A to service で「Aを運航に戻す」"
+    },
+    "service": {
+      "lemma": "service",
+      "pos": "名",
+      "ja": "運航、運用",
+      "note": ""
+    },
+    "phase out": {
+      "lemma": "phase out",
+      "pos": "熟",
+      "ja": "段階的に廃止する",
+      "note": ""
+    },
+    "disclose": {
+      "lemma": "disclose",
+      "pos": "動",
+      "ja": "公表する",
+      "note": ""
+    },
+    "deal": {
+      "lemma": "deal",
+      "pos": "名",
+      "ja": "取引",
+      "note": ""
+    },
+    "approval": {
+      "lemma": "approval",
+      "pos": "名",
+      "ja": "承認",
+      "note": ""
+    },
+    "safety": {
+      "lemma": "safety",
+      "pos": "名",
+      "ja": "安全",
+      "note": ""
+    },
+    "regulators": {
+      "lemma": "regulator",
+      "pos": "名",
+      "ja": "規制当局",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "過去分詞の後置修飾（名詞＋過去分詞＋語句：〜される／された…）",
+    "quote": "The order includes eight current 777 freighters scheduled for delivery through 2029.",
+    "quoteJa": "発注には、2029年までに納入される予定の現行型777貨物機8機が含まれる。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "freighters scheduled for delivery through 2029 は、名詞 freighters の後ろに過去分詞 scheduled（予定された）が語句を伴って置かれ、「2029年までに納入予定の貨物機」と名詞を後ろから説明している。過去分詞は「〜される／された」という受け身の意味を表す。分詞が1語だけなら名詞の前に置くが（a scheduled meeting）、後ろに語句が続くときは名詞の後ろに置く。本文第2段落の an MD-11 operated by another carrier（別の会社に運航されていたMD-11）も同じ形。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "関係代名詞＋be動詞を補うと分かりやすい：eight 777 freighters (which are) scheduled for delivery through 2029. 後置修飾はこの which are を省いた形と考えてよい。現在分詞（-ing）を使うと能動の意味になる：the company operating the planes（その飛行機を運航している会社）／the planes operated by the company（その会社に運航されている飛行機）。修飾される名詞が「する側」か「される側」かで -ing と過去分詞を使い分ける。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では The documents (　) by the manager must be returned by Friday. の空所に signed / signing / sign / to sign を並べ、「書類は署名される側」なので過去分詞 signed を選ばせる問題が定番。直後に by＋人 や目的語の有無を見ると判断しやすい（目的語が無く by があれば過去分詞）。Part 7 では items shipped after December 20 のような条件の指定で頻出する。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "All packages shipped after December 20 may arrive after the holidays.（12月20日以降に発送された荷物は、休暇明けの到着になる場合があります）／Please review the contract attached to this e-mail.（このメールに添付された契約書をご確認ください）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "フェデックスは12月1日、ボーイングに大型貨物機16機を発注した。内訳は現行型の777F 8機（2029年までに納入）と、新型777-8F 8機（2032〜34年に納入）。価格は非公表。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "貨物航空会社にとって機材更新(fleet renewal)は、燃費と整備費を下げる手段だ。ボーイングは、777-8Fの燃費は置き換える機体より約30%良いとしている。新しい機体は納入まで何年もかかるため、早めに発注して将来の輸送能力(capacity)を確保する必要がある。2025年11月の事故後にMD-11が約半年飛べなかったことで、その重要性がはっきりした。"
+    },
+    {
+      "heading": "📌 3. 他社のMD-11の扱い",
+      "body": "UPSは2025年11月、米ルイビルで自社のMD-11が墜落した後、2026年1月に同型機をすべて退役させると発表した。運航に戻さないことにしたため、1億ドルを超える評価損(write-off)を計上し、輸送は767や777の貨物機に移した。一方、米ウエスタン・グローバル航空は、米連邦航空局が修理の方法を承認した後、2026年5月下旬にMD-11の貨物機1機を運航に戻した。UPSは損失を受け入れて一気に手放し、ウエスタン・グローバルは修理して使い続ける道を選んだ点が対照的だ。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "ANAホールディングスは2025年8月に日本貨物航空（NCA）を完全子会社化し、747貨物機15機を持つ体制になった。2026年1月の中期経営戦略では、ANAの777F 2機をNCAのパイロットが操縦する形に移し、2026年度末までに貨物事業を再編する方針を示した。NCAは747の後継として777-8Fの導入を検討しており、グループではすでに777-8Fを2機発注している。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "fleet renewal",
+      "pos": "名",
+      "ja": "機材更新",
+      "gloss": "（＝古い飛行機やトラックなどを新しいものに入れ替えること）",
+      "example": {
+        "en": "The bus company spent more on fleet renewal this year.",
+        "ja": "そのバス会社は今年、車両の更新により多くの費用をかけた。"
+      }
+    },
+    {
+      "term": "capacity",
+      "pos": "名",
+      "ja": "輸送能力、生産能力",
+      "gloss": "（＝一度に運べる・作れる量のこと）",
+      "example": {
+        "en": "The new warehouse will double our storage capacity.",
+        "ja": "新しい倉庫で、当社の保管能力は2倍になる。"
+      }
+    },
+    {
+      "term": "write-off",
+      "pos": "名",
+      "ja": "評価損、償却",
+      "gloss": "（＝価値がなくなった資産を帳簿から消し、損失として計上すること）",
+      "example": {
+        "en": "The firm reported a large write-off on its old equipment.",
+        "ja": "その会社は古い設備について多額の評価損を計上した。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "FedEx Buys 16 Boeing Cargo Jets to Replace Aging MD-11 Fleet",
+      "publisher": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/fedex-to-buy-16-boeing-cargo-jets-to-replace-aging-md-11-fleet",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "FedEx Orders 16 New Boeing Freighters, First U.S. 777-8F Customer",
+      "publisher": "Aviation A2Z",
+      "url": "https://aviationa2z.com/index.php/2026/12/02/fedex-orders-16-new-boeing-freighters-first-u-s-777-8f-customer/",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "UPS announces it has retired fleet of MD-11s, the plane involved in deadly crash",
+      "publisher": "WDRB",
+      "url": "https://www.wdrbwave.com/2026/01/27/ups-announces-it-has-retired-fleet-md-11s-plane-involved-deadly-crash/",
+      "date": "2026-01-27"
+    },
+    {
+      "title": "Western Global Airlines returns MD-11F to service after FAA clearance",
+      "publisher": "AirData News",
+      "url": "https://www.airdatanews.com/western-global-airlines-returns-md-11-f-to-service-after-faa-clearance/",
+      "date": "2026-05"
+    },
+    {
+      "title": "ANA、777F貨物機をNCA運航に 777-8F念頭に新体制へ",
+      "publisher": "Aviation Wire",
+      "url": "https://www.aviationwire.jp/archives/337242",
+      "date": "2026-01"
+    }
+  ]
+}
