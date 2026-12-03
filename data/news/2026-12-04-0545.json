@@ -1,0 +1,490 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-04-0545",
+  "date": "2026-12-04",
+  "time": "05:45",
+  "createdAt": "2026-12-04T05:45:00+09:00",
+  "genre": "生成AI",
+  "genreEn": "Generative AI",
+  "sample": false,
+  "title": {
+    "en": "Gas Plant to Power New AI Data Center in Texas",
+    "ja": "テキサスのAI拠点、自前ガス発電で電力確保"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "Vistra, Diamondback Energy and Helix announced a partnership on December 2 to power a new AI data center campus in West Texas.",
+            "ja": "ヴィストラ、ダイヤモンドバック・エナジー、ヘリックスの3社は12月2日、西テキサスに新設されるAIデータセンター施設群に電力を供給するための提携を発表した。"
+          },
+          {
+            "en": "The plan includes a 486-megawatt power system that runs on natural gas.",
+            "ja": "計画には、天然ガスを燃料とする出力48.6万キロワットの発電設備が含まれる。"
+          },
+          {
+            "en": "Vistra will build and operate the system, while Diamondback will provide the land and the gas.",
+            "ja": "ヴィストラが設備の建設と運営を担い、ダイヤモンドバックは用地とガスを提供する。"
+          },
+          {
+            "en": "A leading AI developer, whose name was not disclosed, has signed a 15-year contract to buy the electricity.",
+            "ja": "社名が明らかにされていない大手AI開発企業が、この電力を購入する15年契約を結んだ。"
+          },
+          {
+            "en": "The first phase is expected to cost about $2.3 billion.",
+            "ja": "第1期の費用は約23億ドルになる見込みだ。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The deal shows how tech companies are trying to get power faster.",
+            "ja": "この契約は、テック企業がいかにして電力を早く確保しようとしているかを示している。"
+          },
+          {
+            "en": "In many regions, new data centers must wait years for a connection to the grid, which is the network that delivers electricity.",
+            "ja": "多くの地域では、新しいデータセンターは送電網（電気を届けるネットワーク）への接続を何年も待たなければならない。"
+          },
+          {
+            "en": "This project avoids that delay by producing its own power on site.",
+            "ja": "この計画は、敷地内で自ら発電することでその遅れを回避する。"
+          },
+          {
+            "en": "Operations are scheduled to begin in late 2027, and a grid connection planned for 2029 would add another 800 megawatts.",
+            "ja": "稼働は2027年末に始まる予定で、2029年に計画されている送電網への接続が実現すれば、さらに80万キロワットが加わる。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "How long is the contract signed by the AI developer?",
+      "promptJa": "AI開発企業が結んだ契約の期間はどれくらいですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "5 years",
+          "ja": "5年"
+        },
+        {
+          "key": "B",
+          "text": "10 years",
+          "ja": "10年"
+        },
+        {
+          "key": "C",
+          "text": "15 years",
+          "ja": "15年"
+        },
+        {
+          "key": "D",
+          "text": "20 years",
+          "ja": "20年"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第1段落4文目に has signed a 15-year contract to buy the electricity とあり、契約期間は15年と明記されている。(A) 5年と (B) 10年は本文に出てこない数字。(D) 20年も本文に無い（本文の別の数字としては486メガワット、23億ドル、800メガワット、2027年・2029年が出てくるが、いずれも期間ではない）。",
+      "evidence": {
+        "p": 0,
+        "s": 3
+      },
+      "tip": "Part 7 の数字問題は、設問のキーワード（contract）を本文で探し、その直前・直後の数字を確認する。本文には数字が多いので、何の数字か（期間・金額・出力・年）を区別して読むこと。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why does the project produce its own power on site?",
+      "promptJa": "この計画はなぜ敷地内で自ら発電するのですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "To lower the price of natural gas",
+          "ja": "天然ガスの価格を下げるため"
+        },
+        {
+          "key": "B",
+          "text": "To avoid a long wait for a grid connection",
+          "ja": "送電網への接続待ちを避けるため"
+        },
+        {
+          "key": "C",
+          "text": "To sell electricity to nearby homes",
+          "ja": "近隣の家庭に電気を売るため"
+        },
+        {
+          "key": "D",
+          "text": "To replace an old power plant",
+          "ja": "古い発電所を置き換えるため"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第2段落2文目で、新しいデータセンターは送電網への接続を何年も待たなければならないと述べ、3文目で This project avoids that delay by producing its own power on site（敷地内で自ら発電することでその遅れを回避する）と理由を示している。(A) ガス価格を下げるという記述は無い。(C) 近隣の家庭への販売は本文に無い情報で、電気の買い手はAI開発企業。(D) 古い発電所の置き換えにも触れていない。",
+      "evidence": {
+        "p": 1,
+        "s": 2
+      },
+      "tip": "Why 問題は、本文の by＋動名詞（〜することで）や that delay のような指示語に注目する。that が何を指すか（前の文の『何年も待つこと』）をたどると、理由が言い換えられた選択肢を見つけやすい。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "partnership",
+      "pos": "名",
+      "ja": "提携、協力関係",
+      "gloss": "",
+      "example": {
+        "en": "The two firms formed a partnership to open new stores in Asia.",
+        "ja": "その2社はアジアで新店舗を開くために提携した。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "operate",
+      "pos": "動",
+      "ja": "運営する、操作する",
+      "gloss": "",
+      "example": {
+        "en": "The company operates three warehouses in the region.",
+        "ja": "その会社は地域内で3つの倉庫を運営している。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "disclose",
+      "pos": "動",
+      "ja": "公表する、明らかにする",
+      "gloss": "",
+      "example": {
+        "en": "The price of the contract was not disclosed.",
+        "ja": "その契約の金額は公表されなかった。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "contract",
+      "pos": "名",
+      "ja": "契約、契約書",
+      "gloss": "",
+      "example": {
+        "en": "Please sign the contract and return it by Friday.",
+        "ja": "契約書に署名し、金曜までに返送してください。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "phase",
+      "pos": "名",
+      "ja": "段階、局面",
+      "gloss": "",
+      "example": {
+        "en": "The first phase of the project will finish in March.",
+        "ja": "プロジェクトの第1段階は3月に終わる。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "grid",
+      "pos": "名",
+      "ja": "送電網",
+      "gloss": "（＝発電所から家庭や会社へ電気を届ける電線のネットワークのこと）",
+      "example": {
+        "en": "The new factory will be connected to the grid next year.",
+        "ja": "新工場は来年、送電網に接続される。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "delay",
+      "pos": "名・動",
+      "ja": "遅れ、遅延／遅らせる",
+      "gloss": "",
+      "example": {
+        "en": "We apologize for the delay in shipping your order.",
+        "ja": "ご注文品の発送が遅れておりますことをお詫びします。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "be scheduled to",
+      "pos": "熟",
+      "ja": "〜する予定である",
+      "gloss": "",
+      "example": {
+        "en": "The meeting is scheduled to start at 10 a.m.",
+        "ja": "会議は午前10時に始まる予定だ。"
+      }
+    }
+  ],
+  "glossary": {
+    "announced": {
+      "lemma": "announce",
+      "pos": "動",
+      "ja": "発表した",
+      "note": ""
+    },
+    "partnership": {
+      "lemma": "partnership",
+      "pos": "名",
+      "ja": "提携",
+      "note": ""
+    },
+    "campus": {
+      "lemma": "campus",
+      "pos": "名",
+      "ja": "施設群、敷地",
+      "note": "大学以外に、企業の建物が集まった敷地にも使う"
+    },
+    "includes": {
+      "lemma": "include",
+      "pos": "動",
+      "ja": "含む",
+      "note": ""
+    },
+    "megawatt": {
+      "lemma": "megawatt",
+      "pos": "名",
+      "ja": "メガワット",
+      "note": "1メガワット＝1000キロワット"
+    },
+    "megawatts": {
+      "lemma": "megawatt",
+      "pos": "名",
+      "ja": "メガワット",
+      "note": ""
+    },
+    "operate": {
+      "lemma": "operate",
+      "pos": "動",
+      "ja": "運営する",
+      "note": ""
+    },
+    "while": {
+      "lemma": "while",
+      "pos": "接",
+      "ja": "〜する一方で",
+      "note": "ここでは対比"
+    },
+    "provide": {
+      "lemma": "provide",
+      "pos": "動",
+      "ja": "提供する",
+      "note": "provide A with B の形も多い"
+    },
+    "leading": {
+      "lemma": "leading",
+      "pos": "形",
+      "ja": "大手の、一流の",
+      "note": ""
+    },
+    "developer": {
+      "lemma": "developer",
+      "pos": "名",
+      "ja": "開発企業",
+      "note": ""
+    },
+    "disclosed": {
+      "lemma": "disclose",
+      "pos": "動",
+      "ja": "公表された",
+      "note": "was not disclosed＝公表されなかった"
+    },
+    "contract": {
+      "lemma": "contract",
+      "pos": "名",
+      "ja": "契約",
+      "note": ""
+    },
+    "phase": {
+      "lemma": "phase",
+      "pos": "名",
+      "ja": "段階",
+      "note": ""
+    },
+    "expected": {
+      "lemma": "expect",
+      "pos": "動",
+      "ja": "見込まれる",
+      "note": "be expected to do＝〜する見込みだ"
+    },
+    "regions": {
+      "lemma": "region",
+      "pos": "名",
+      "ja": "地域",
+      "note": ""
+    },
+    "connection": {
+      "lemma": "connection",
+      "pos": "名",
+      "ja": "接続",
+      "note": ""
+    },
+    "grid": {
+      "lemma": "grid",
+      "pos": "名",
+      "ja": "送電網",
+      "note": ""
+    },
+    "delivers": {
+      "lemma": "deliver",
+      "pos": "動",
+      "ja": "届ける",
+      "note": ""
+    },
+    "avoids": {
+      "lemma": "avoid",
+      "pos": "動",
+      "ja": "避ける",
+      "note": "avoid -ing（〜するのを避ける）"
+    },
+    "delay": {
+      "lemma": "delay",
+      "pos": "名",
+      "ja": "遅れ",
+      "note": ""
+    },
+    "producing": {
+      "lemma": "produce",
+      "pos": "動",
+      "ja": "生産する",
+      "note": "by -ing＝〜することで"
+    },
+    "on site": {
+      "lemma": "on site",
+      "pos": "熟",
+      "ja": "現地で、敷地内で",
+      "note": ""
+    },
+    "operations": {
+      "lemma": "operation",
+      "pos": "名",
+      "ja": "稼働、操業",
+      "note": ""
+    },
+    "scheduled": {
+      "lemma": "schedule",
+      "pos": "動",
+      "ja": "予定された",
+      "note": "be scheduled to do＝〜する予定だ"
+    },
+    "planned": {
+      "lemma": "plan",
+      "pos": "動",
+      "ja": "計画された",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "所有格の関係代名詞 whose（名詞, whose＋名詞＋V：その〜が…する）",
+    "quote": "A leading AI developer, whose name was not disclosed, has signed a 15-year contract to buy the electricity.",
+    "quoteJa": "社名が明らかにされていない大手AI開発企業が、この電力を購入する15年契約を結んだ。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "whose は「その〜が」という所有の意味をもつ関係代名詞で、必ず直後に名詞を伴う（whose name＝その会社の名前）。先行詞 A leading AI developer に、カンマで挟んだ whose name was not disclosed が「その名前は公表されていない」という補足説明を加えている。カンマ付きの非制限用法なので、文の骨組みは A leading AI developer has signed a 15-year contract（大手AI開発企業が15年契約を結んだ）である。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "2文に分けると A leading AI developer has signed a 15-year contract. Its name was not disclosed. となり、Its（その会社の）が whose に置き換わったと考えると分かりやすい。who との違い：who は直後に動詞が来る（a developer who builds AI tools）が、whose は直後に名詞が来る（a developer whose tools are popular）。人にも物にも使える点も覚えておく（a company whose sales rose＝売上が伸びた会社）。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では Applicants (　) résumés are incomplete will not be considered. の空所に whose / who / which / whom を並べる問題が定番。空所の直後が名詞（résumés）で、その後に動詞（are）が続けば whose を選ぶ。直後が動詞なら who / which、直後が主語＋動詞なら whom / which を疑う。Part 7 では、カンマで挟まれた whose 節を飛ばして文の骨組みを先に読むと速く理解できる。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "We will contact customers whose orders were delayed.（注文の発送が遅れたお客様にご連絡いたします）／Employees whose contracts end in March should contact the HR department.（3月で契約が終了する従業員は人事部に連絡してください）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "2026年12月2日、米電力大手ヴィストラなど3社が、西テキサスのAIデータセンター向けに出力48.6万kWのガス火力設備を建てると発表。第1期の投資は約23億ドル、稼働は2027年末の予定。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "AI向けデータセンターは大量の電気を使うが、送電網への接続は系統接続待ち(interconnection queue)で数年かかることが多い。そこで発電所を敷地内に置く併設(co-location)型で先に電気を確保する。買い手と15年の電力購入契約(power purchase agreement)を結び、建設費の回収も安定させる。"
+    },
+    {
+      "heading": "📌 3. 他社の電力確保策",
+      "body": "米アマゾンは、タレン・エナジーのサスケハナ原発の隣にデータセンターを置き、電気を直接受け取る計画だった。だが受電量を30万kWから48万kWに増やす申請を米連邦エネルギー規制委員会が公平性などを理由に却下し、両社は2025年6月、送電網経由で2042年まで最大192万kW（総額約180億ドル）を供給する契約に切り替えた。マイクロソフトは2024年9月、コンステレーションと20年契約を結び、停止中のスリーマイル島原発1号機を2028年に再稼働させて電気を買う。前者は直接受電が規制で止まり、後者は初めから送電網経由を選んだ。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "JERAは2026年9月、千葉市の千葉火力発電所の敷地に、米デル・テクノロジーズなどと総額2兆3000億円を投じるAIデータセンターを建てると発表した。発電所の電気を直接使い、送電網の整備を待たずに建設を進める狙いで、電力容量は約40万kW、2028年ごろの稼働を予定している。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "interconnection queue",
+      "pos": "熟",
+      "ja": "系統接続待ち",
+      "gloss": "（＝発電所や工場が送電網につなぐ順番を待っている申請の列のこと）",
+      "example": {
+        "en": "The solar project has been in the interconnection queue for three years.",
+        "ja": "その太陽光発電計画は3年間、系統接続待ちの状態にある。"
+      }
+    },
+    {
+      "term": "co-location",
+      "pos": "名",
+      "ja": "併設",
+      "gloss": "（＝2つの施設を同じ場所に並べて置くこと）",
+      "example": {
+        "en": "The co-location of the office and the warehouse saves time.",
+        "ja": "事務所と倉庫を併設すると時間の節約になる。"
+      }
+    },
+    {
+      "term": "power purchase agreement",
+      "pos": "熟",
+      "ja": "電力購入契約",
+      "gloss": "（＝決まった期間・価格で電気を買う長期契約のこと）",
+      "example": {
+        "en": "The hospital signed a power purchase agreement with a wind farm.",
+        "ja": "その病院は風力発電所と電力購入契約を結んだ。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vistra, Diamondback Energy, and Helix Digital Infrastructure Announce Partnership and Multi-Technology Power Agreement for a Data Center Campus in West Texas",
+      "publisher": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas-302954760.html",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Vistra, Diamondback Energy and Helix partner on $2.3 billion data center power project near Midland",
+      "publisher": "NewsWest 9 (First Alert 7)",
+      "url": "https://www.firstalert7.com/2026/12/02/vistra-diamondback-energy-helix-partner-23-billion-data-center-power-project-near-midland/",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Talen, Amazon Launch $18B Nuclear PPA: A Grid-Connected IPP Model for the Data Center Era",
+      "publisher": "POWER Magazine",
+      "url": "https://www.powermag.com/talen-amazon-launch-18b-nuclear-ppa-a-grid-connected-ipp-model-for-the-data-center-era/",
+      "date": "2025-06-11"
+    },
+    {
+      "title": "Constellation announces TMI-1 restart, power purchase agreement with Microsoft",
+      "publisher": "American Nuclear Society",
+      "url": "https://www.ans.org/news/article-6402/constellation-announces-tmi1-restart-power-purchase-agreement-with-microsoft",
+      "date": "2024-09-20"
+    },
+    {
+      "title": "JERAが首都圏で「発電所一体型」データセンター 米デルと2兆円投資",
+      "publisher": "日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC302J80Q6A930C2000000/",
+      "date": "2026-09-30"
+    }
+  ]
+}
