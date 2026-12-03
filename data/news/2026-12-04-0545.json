@@ -486,5 +486,23 @@
       "url": "https://www.nikkei.com/article/DGXZQOUC302J80Q6A930C2000000/",
       "date": "2026-09-30"
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2026-12-04-0545/00.mp3",
+      "audio/2026-12-04-0545/01.mp3",
+      "audio/2026-12-04-0545/02.mp3",
+      "audio/2026-12-04-0545/03.mp3",
+      "audio/2026-12-04-0545/04.mp3",
+      "audio/2026-12-04-0545/05.mp3",
+      "audio/2026-12-04-0545/06.mp3",
+      "audio/2026-12-04-0545/07.mp3",
+      "audio/2026-12-04-0545/08.mp3"
+    ],
+    "voice": "Leda",
+    "bytes": 242316,
+    "model": "gemini-3.1-flash-tts-preview",
+    "madeAt": "2026-12-03T21:02:17.267Z",
+    "trimmed": true
+  }
 }
