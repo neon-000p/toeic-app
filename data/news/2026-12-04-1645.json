@@ -1,0 +1,508 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-04-1645",
+  "date": "2026-12-04",
+  "time": "16:45",
+  "createdAt": "2026-12-04T16:45:00+09:00",
+  "genre": "宇宙",
+  "genreEn": "Space",
+  "sample": false,
+  "title": {
+    "en": "Amazon Books 120 Rocket Launches from Blue Origin",
+    "ja": "アマゾン、ブルーオリジンと打ち上げ120回契約"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "Amazon said this week that it has signed a contract with Blue Origin for 120 more rocket launches.",
+            "ja": "アマゾンは今週、ブルーオリジンとロケット打ち上げ120回分の追加契約を結んだと発表した。"
+          },
+          {
+            "en": "The launches will start in 2029 and will carry more than 5,000 of Amazon's next-generation internet satellites.",
+            "ja": "打ち上げは2029年に始まり、アマゾンの次世代インターネット衛星5,000基以上を運ぶ。"
+          },
+          {
+            "en": "Fifty flights will use the standard New Glenn rocket, and 70 will use a larger version of it.",
+            "ja": "50回は標準型のニューグレン・ロケットを使い、70回はその大型版を使う。"
+          },
+          {
+            "en": "Amazon did not disclose the value of the deal.",
+            "ja": "アマゾンは契約の金額を公表しなかった。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The satellites are part of Amazon's plan to sell fast internet service from space, a market now led by SpaceX.",
+            "ja": "これらの衛星は、宇宙から高速インターネットサービスを販売するアマゾンの計画の一部であり、この市場は現在スペースXが先行している。"
+          },
+          {
+            "en": "To reach customers quickly, the company needs to secure enough rockets for many years.",
+            "ja": "早く顧客にサービスを届けるには、同社は何年にもわたって十分な数のロケットを確保する必要がある。"
+          },
+          {
+            "en": "The deal also includes a new launch pad and more production capacity at Blue Origin.",
+            "ja": "今回の契約には、ブルーオリジンの新しい発射台の建設と生産能力の増強も含まれる。"
+          },
+          {
+            "en": "Although the rocket has not flown since an explosion in May, Amazon is making a long-term bet on it.",
+            "ja": "このロケットは5月の爆発事故以来飛んでいないが、アマゾンはそれに長期的に賭けている。"
+          },
+          {
+            "en": "Last month, another company's rocket failed with 40 of Amazon's satellites on board.",
+            "ja": "先月には、別の会社のロケットがアマゾンの衛星40基を載せたまま打ち上げに失敗した。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "How many of the new launches will use the larger version of the rocket?",
+      "promptJa": "新しい打ち上げのうち、何回がロケットの大型版を使いますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "50",
+          "ja": "50回"
+        },
+        {
+          "key": "B",
+          "text": "70",
+          "ja": "70回"
+        },
+        {
+          "key": "C",
+          "text": "120",
+          "ja": "120回"
+        },
+        {
+          "key": "D",
+          "text": "5,000",
+          "ja": "5,000回"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落第3文に Fifty flights will use the standard New Glenn rocket, and 70 will use a larger version of it とあり、大型版を使うのは70回。(A) の50回は標準型のロケットを使う回数。(C) の120回は契約全体の打ち上げ回数（第1文）。(D) の5,000は運ぶ衛星の数（第2文）で、打ち上げ回数ではない。",
+      "evidence": {
+        "p": 0,
+        "s": 2
+      },
+      "tip": "本文に数字が4つ以上出るときは、それぞれの数字が「何の数」かをメモしながら読む。設問の条件（larger version）と同じ語がある文の数字だけを選べば、ほかの数字に引っかからない。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why does Amazon need to secure many rockets?",
+      "promptJa": "アマゾンはなぜ多くのロケットを確保する必要があるのですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "To reach customers quickly",
+          "ja": "早く顧客に届けるため"
+        },
+        {
+          "key": "B",
+          "text": "Because its own rockets were destroyed",
+          "ja": "自社のロケットが壊れたため"
+        },
+        {
+          "key": "C",
+          "text": "To lower the price of its service",
+          "ja": "サービス料金を下げるため"
+        },
+        {
+          "key": "D",
+          "text": "Because SpaceX refused to work with it",
+          "ja": "スペースXに断られたため"
+        }
+      ],
+      "answer": "A",
+      "explanation": "正解は (A)。第2段落第2文に To reach customers quickly, the company needs to secure enough rockets for many years とあり、目的を表す to不定詞が理由そのものを示している。(B) について、爆発したのはブルーオリジンのロケットで、アマゾン自身のロケットではない（第4文）。(C) の料金を下げる話は本文に無い。(D) のスペースXは市場で先行する会社として出てくるだけで、取引を断ったとは書かれていない。",
+      "evidence": {
+        "p": 1,
+        "s": 1
+      },
+      "tip": "Why で始まる設問は、本文の because だけでなく、文頭の To＋動詞（〜するために）にも答えが書かれていることが多い。本文の語をそのまま使った選択肢（SpaceX など）でも、内容が本文と合うかを必ず確かめる。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "contract",
+      "pos": "名",
+      "ja": "契約",
+      "gloss": "",
+      "example": {
+        "en": "We signed a two-year contract with a new cleaning company.",
+        "ja": "当社は新しい清掃会社と2年契約を結んだ。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "satellites",
+      "pos": "名",
+      "ja": "人工衛星",
+      "gloss": "（＝地球の周りを回り、通信や観測に使う機械のこと）",
+      "example": {
+        "en": "Many TV stations send their programs through satellites.",
+        "ja": "多くのテレビ局は衛星を通じて番組を送っている。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "standard",
+      "pos": "形",
+      "ja": "標準の、通常の",
+      "gloss": "",
+      "example": {
+        "en": "The standard room includes free breakfast and Wi-Fi.",
+        "ja": "スタンダードルームには無料の朝食とWi-Fiが付いている。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "disclose",
+      "pos": "動",
+      "ja": "公表する、開示する",
+      "gloss": "",
+      "example": {
+        "en": "The hotel did not disclose the names of its guests.",
+        "ja": "そのホテルは宿泊客の名前を公表しなかった。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "secure",
+      "pos": "動",
+      "ja": "確保する、手に入れる",
+      "gloss": "",
+      "example": {
+        "en": "We need to secure a larger room for the training session.",
+        "ja": "研修会のために、もっと広い部屋を確保する必要がある。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "include",
+      "pos": "動",
+      "ja": "含む",
+      "gloss": "",
+      "example": {
+        "en": "The price includes delivery and installation.",
+        "ja": "価格には配送と設置が含まれている。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "capacity",
+      "pos": "名",
+      "ja": "能力、生産能力",
+      "gloss": "（＝一定の期間に作れる・扱える量のこと）",
+      "example": {
+        "en": "The new factory will increase our production capacity by 20%.",
+        "ja": "新工場によって当社の生産能力は20%増える。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "long-term",
+      "pos": "形",
+      "ja": "長期的な",
+      "gloss": "",
+      "example": {
+        "en": "The company signed a long-term lease for its new office.",
+        "ja": "その会社は新しいオフィスの長期賃貸契約を結んだ。"
+      }
+    }
+  ],
+  "glossary": {
+    "signed": {
+      "lemma": "sign",
+      "pos": "動",
+      "ja": "署名した、結んだ",
+      "note": "sign a contract で「契約を結ぶ」"
+    },
+    "contract": {
+      "lemma": "contract",
+      "pos": "名",
+      "ja": "契約",
+      "note": ""
+    },
+    "launches": {
+      "lemma": "launch",
+      "pos": "名",
+      "ja": "打ち上げ",
+      "note": "動詞 launch は「打ち上げる・開始する」"
+    },
+    "carry": {
+      "lemma": "carry",
+      "pos": "動",
+      "ja": "運ぶ、載せる",
+      "note": ""
+    },
+    "next-generation": {
+      "lemma": "next-generation",
+      "pos": "形",
+      "ja": "次世代の",
+      "note": ""
+    },
+    "satellites": {
+      "lemma": "satellite",
+      "pos": "名",
+      "ja": "人工衛星",
+      "note": ""
+    },
+    "flights": {
+      "lemma": "flight",
+      "pos": "名",
+      "ja": "飛行、便",
+      "note": ""
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "形",
+      "ja": "標準の",
+      "note": ""
+    },
+    "version": {
+      "lemma": "version",
+      "pos": "名",
+      "ja": "型、版",
+      "note": ""
+    },
+    "disclose": {
+      "lemma": "disclose",
+      "pos": "動",
+      "ja": "公表する",
+      "note": ""
+    },
+    "value": {
+      "lemma": "value",
+      "pos": "名",
+      "ja": "金額、価値",
+      "note": ""
+    },
+    "deal": {
+      "lemma": "deal",
+      "pos": "名",
+      "ja": "取引、契約",
+      "note": ""
+    },
+    "plan": {
+      "lemma": "plan",
+      "pos": "名",
+      "ja": "計画",
+      "note": ""
+    },
+    "service": {
+      "lemma": "service",
+      "pos": "名",
+      "ja": "サービス",
+      "note": ""
+    },
+    "led": {
+      "lemma": "lead",
+      "pos": "動",
+      "ja": "先導された",
+      "note": "a market led by A で「Aが先行する市場」"
+    },
+    "reach": {
+      "lemma": "reach",
+      "pos": "動",
+      "ja": "届く、到達する",
+      "note": "reach customers で「顧客に届ける」"
+    },
+    "customers": {
+      "lemma": "customer",
+      "pos": "名",
+      "ja": "顧客",
+      "note": ""
+    },
+    "secure": {
+      "lemma": "secure",
+      "pos": "動",
+      "ja": "確保する",
+      "note": ""
+    },
+    "includes": {
+      "lemma": "include",
+      "pos": "動",
+      "ja": "含む",
+      "note": ""
+    },
+    "launch pad": {
+      "lemma": "launch pad",
+      "pos": "名",
+      "ja": "発射台",
+      "note": ""
+    },
+    "production": {
+      "lemma": "production",
+      "pos": "名",
+      "ja": "生産",
+      "note": ""
+    },
+    "capacity": {
+      "lemma": "capacity",
+      "pos": "名",
+      "ja": "能力",
+      "note": "production capacity で「生産能力」"
+    },
+    "although": {
+      "lemma": "although",
+      "pos": "接",
+      "ja": "〜だけれども",
+      "note": ""
+    },
+    "flown": {
+      "lemma": "fly",
+      "pos": "動",
+      "ja": "飛んだ",
+      "note": "fly-flew-flown"
+    },
+    "explosion": {
+      "lemma": "explosion",
+      "pos": "名",
+      "ja": "爆発",
+      "note": ""
+    },
+    "long-term": {
+      "lemma": "long-term",
+      "pos": "形",
+      "ja": "長期的な",
+      "note": ""
+    },
+    "bet": {
+      "lemma": "bet",
+      "pos": "名",
+      "ja": "賭け",
+      "note": "make a bet on A で「Aに賭ける」"
+    },
+    "failed": {
+      "lemma": "fail",
+      "pos": "動",
+      "ja": "失敗した",
+      "note": ""
+    },
+    "on board": {
+      "lemma": "on board",
+      "pos": "熟",
+      "ja": "搭載して、乗って",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "譲歩の接続詞 although（Although＋S＋V, S＋V：〜だけれども…）",
+    "quote": "Although the rocket has not flown since an explosion in May, Amazon is making a long-term bet on it.",
+    "quoteJa": "このロケットは5月の爆発事故以来飛んでいないが、アマゾンはそれに長期的に賭けている。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "although は「〜だけれども」という譲歩を表す接続詞で、後ろに主語と動詞（S＋V）を続ける。Although the rocket has not flown since an explosion in May が「5月の爆発以来飛んでいないけれども」という前提を示し、カンマの後の Amazon is making a long-term bet on it が「それでも〜している」という主張になる。前半と後半が意外な関係（予想に反する内容）になるのがポイント。has not flown since ～ は現在完了の継続用法で「〜以来ずっと飛んでいない」。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "同じ意味は though でも表せる：Though the rocket has not flown since May, ... また but を使って2文をつなぐこともできる：The rocket has not flown since May, but Amazon is making a long-term bet on it. ただし although の後ろには S＋V が必要で、名詞だけを続けるときは前置詞 despite / in spite of を使う：Despite the explosion in May, Amazon is making a long-term bet on the rocket."
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では (　) the weather was bad, the event was held as planned. の空所に Although / Despite / Because / However を並べる問題が定番。後ろが S＋V なら接続詞 Although、名詞だけなら前置詞 Despite、意味が「〜なので」なら Because を選ぶ。However は副詞なので、2つの文をカンマだけでつなぐことはできない。Part 7 では although の後ろより、カンマの後ろの主節に筆者の言いたいことが書かれていることが多い。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "Although sales were lower than expected, we will continue the campaign until March.（売上は予想を下回ったが、キャンペーンは3月まで続ける）／Although the meeting room is small, it has all the equipment we need.（会議室は狭いが、必要な設備はすべてそろっている）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "アマゾンは12月3日、ブルーオリジンと大型ロケット「ニューグレン」の打ち上げ120回の追加契約を結んだと発表した。2029年から次世代衛星5,000基以上を運ぶ。内訳は標準型50回、大型の9×4型70回で、金額は非公表。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "衛星インターネットは、数千基の衛星を低い軌道に並べないとサービスがつながらない。ロケットの製造には年単位の時間がかかるため、数年先の打ち上げ枠を先に押さえる必要がある。アマゾンはULAの「バルカン」とも38回分を契約するなど、調達先を分散(diversify)してきた。ただ新しいロケットは打ち上げ実績(track record)が少なく、遅れや失敗の危険が残る。"
+    },
+    {
+      "heading": "📌 3. 外注と内製の違い",
+      "body": "ULAのバルカンは2026年11月15日、約9か月の運航停止から復帰する便で、打ち上げ約10分後に失敗した。この便はアマゾンが買った38回の1回目で、搭載していた衛星40基をすべて失った。一方スペースXは、自社の衛星を自社のロケットで運ぶ内製(in-house)の体制をとり、2025年にはファルコン9を165回打ち上げた。うち123回がスターリンク衛星の打ち上げで、3,000基以上を軌道に送った。他社のロケットに頼るアマゾンは他社の失敗の影響を直接受けるが、内製のスペースXは打ち上げのペースを自分で決められる点が違う。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "三菱重工業のH3ロケットは、2025年12月の8号機で打ち上げに失敗したが、その後は3機連続で成功した。これを受けてJAXAは2026年11月20日、H3の「22形態」の打ち上げを今後は三菱重工が担うことで同社と合意した。最初の便は2027年1月11日予定の11号機で、政府の情報収集衛星を載せる。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "diversify",
+      "pos": "動",
+      "ja": "分散する、多様化する",
+      "gloss": "（＝1か所に頼らず、取引先や商品を複数に分けること）",
+      "example": {
+        "en": "The restaurant diversified its suppliers after the vegetable shortage.",
+        "ja": "そのレストランは野菜不足の後、仕入れ先を分散した。"
+      }
+    },
+    {
+      "term": "track record",
+      "pos": "名",
+      "ja": "実績",
+      "gloss": "（＝これまでに積み上げてきた成果の記録のこと）",
+      "example": {
+        "en": "We chose the agency because of its strong track record.",
+        "ja": "実績が豊富なので、当社はその代理店を選んだ。"
+      }
+    },
+    {
+      "term": "in-house",
+      "pos": "形・副",
+      "ja": "社内の、内製の",
+      "gloss": "（＝外部に頼まず、自分の会社の中で行うこと）",
+      "example": {
+        "en": "Our in-house design team created the new logo.",
+        "ja": "社内のデザインチームが新しいロゴを作った。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Amazon and Blue Origin sign 120-launch contract to deploy more than 5,000 next-generation Leo satellites",
+      "publisher": "Amazon",
+      "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Amazon Leo signs 120-launch deal with Blue Origin to deploy thousands of its next-gen satellites",
+      "publisher": "GeekWire",
+      "url": "https://www.geekwire.com/2026/amazon-leo-signs-120-launch-deal-with-blue-origin-to-deploy-thousands-of-its-next-gen-satellites/",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Amazon loses 40 satellites after ULA rocket launch anomaly",
+      "publisher": "DatacenterDynamics",
+      "url": "https://www.datacenterdynamics.com/en/news/amazon-loses-40-satellites-after-ula-rocket-launch-anomaly/",
+      "date": "2026-11-16"
+    },
+    {
+      "title": "SpaceX shatters its rocket launch record yet again — 165 orbital flights in 2025",
+      "publisher": "Space.com",
+      "url": "https://www.space.com/space-exploration/private-spaceflight/spacex-shatters-its-rocket-launch-record-yet-again-167-orbital-flights-in-2025",
+      "date": ""
+    },
+    {
+      "title": "【解説】H3ロケット、22形態から三菱重工業へ移管 11号機は1月11日、カイロス4号機とLUPEXの担い手も読む",
+      "publisher": "innovatopia",
+      "url": "https://innovatopia.jp/spacetechnology/spacetechnology-news/121619/",
+      "date": "2026-11"
+    }
+  ]
+}
