@@ -76,7 +76,8 @@ details.src[open]>summary::before{content:"▾ ";}
 
 /* 設問の見開き（広い画面のみ） */
 .quiz-grid{display:grid;gap:14px}
-.quiz-src .para{font-size:18.5px}
+/* スマホ（600px未満）は既定のまま。それより広い画面だけ英文を少し大きくする */
+@media (min-width:600px){.quiz-src .para{font-size:18.5px}}
 @media (min-width:980px){
   body.split .wrap{max-width:1140px}
   .quiz-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:start}
@@ -186,7 +187,8 @@ details.src[open]>summary::before{content:"▾ ";}
 /* 区切り線は置かない。再生中の行が光るので、行の切れ目はそれで分かる */
 /* 対訳では読みを妨げないよう語の下線を出さない（タップは従来どおり効く） */
 .sline .body{flex:1;min-width:0}
-.sline .e{display:block;font-family:var(--serif);font-size:17.5px;line-height:1.6}
+.sline .e{display:block;font-family:var(--serif);font-size:16.5px;line-height:1.6}
+@media (min-width:600px){.sline .e{font-size:17.5px}}
 .sline .j{display:block;font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.6}
 .sline .pl{
   flex:none;align-self:flex-start;margin-top:2px;
