@@ -1,0 +1,506 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-05-0545",
+  "date": "2026-12-05",
+  "time": "05:45",
+  "createdAt": "2026-12-05T05:45:00+09:00",
+  "genre": "雇用・人事",
+  "genreEn": "Employment & HR",
+  "sample": false,
+  "title": {
+    "en": "U.S. Employers Cut 6,000 Jobs in November",
+    "ja": "米11月雇用6,000人減、予想に届かず"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "U.S. employers cut 6,000 jobs in November, the Labor Department said on Friday.",
+            "ja": "米労働省は金曜日、11月に米国の雇用主が6,000人分の雇用を減らしたと発表した。"
+          },
+          {
+            "en": "Economists had expected the economy to add jobs, so the result was a clear disappointment.",
+            "ja": "エコノミストは雇用の増加を見込んでいたため、この結果ははっきりとした期待外れとなった。"
+          },
+          {
+            "en": "The government also lowered its estimates for September and October by a combined 78,000 jobs.",
+            "ja": "政府はまた、9月と10月の推計値を合計で7万8,000人分引き下げた。"
+          },
+          {
+            "en": "However, the unemployment rate fell slightly to 4.0% from 4.1%.",
+            "ja": "ただし、失業率は4.1%から4.0%へとわずかに低下した。"
+          },
+          {
+            "en": "This was partly because fewer people were looking for work.",
+            "ja": "これは一因として、仕事を探す人が減ったためだ。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The weak numbers suggest that many companies are slowing down their hiring plans.",
+            "ja": "弱い数字は、多くの企業が採用計画のペースを落としていることを示している。"
+          },
+          {
+            "en": "Health care remained the strongest area, adding 17,000 jobs, but its growth was slower than the monthly average over the past year.",
+            "ja": "医療分野は引き続き最も好調で1万7,000人の雇用を増やしたが、その伸びは過去1年の月平均を下回った。"
+          },
+          {
+            "en": "Government payrolls fell by 12,000, including 7,000 at the federal level.",
+            "ja": "政府部門の雇用者数は1万2,000人減り、そのうち7,000人は連邦政府だった。"
+          },
+          {
+            "en": "Meanwhile, average hourly pay rose by only 0.2% to $38.10.",
+            "ja": "一方、平均時給は0.2%しか上がらず、38.10ドルとなった。"
+          },
+          {
+            "en": "For job seekers and employers alike, the data points to a cooler labor market heading into the new year.",
+            "ja": "求職者にとっても雇用主にとっても、このデータは年明けに向けて労働市場が冷え込みつつあることを示している。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "What happened to the unemployment rate in November?",
+      "promptJa": "11月の失業率はどうなりましたか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "It rose to 4.1%.",
+          "ja": "4.1%に上昇した"
+        },
+        {
+          "key": "B",
+          "text": "It stayed at 4.1%.",
+          "ja": "4.1%で横ばいだった"
+        },
+        {
+          "key": "C",
+          "text": "It fell to 4.0%.",
+          "ja": "4.0%に低下した"
+        },
+        {
+          "key": "D",
+          "text": "It fell to 3.0%.",
+          "ja": "3.0%に低下した"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は(C)。第1段落4文目に the unemployment rate fell slightly to 4.0% from 4.1% とあり、4.1%から4.0%へ下がったことがわかる。(A)は from 4.1% の数字を使い、方向を逆にした引っかけ。(B)は「変化なし」で本文と矛盾する。(D)の3.0%は本文に出てこない数字である。",
+      "evidence": {
+        "p": 0,
+        "s": 3
+      },
+      "tip": "fall to（〜まで下がる）と fall from（〜から下がる）の前置詞を区別する。数字問題では、本文に出てくる別の数字（ここでは4.1%）が誤答に使われやすい。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "According to the article, why did the unemployment rate go down?",
+      "promptJa": "記事によると、失業率が下がったのはなぜですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Many companies hired new workers.",
+          "ja": "多くの企業が新たに人を雇った"
+        },
+        {
+          "key": "B",
+          "text": "Fewer people were looking for work.",
+          "ja": "仕事を探す人が減った"
+        },
+        {
+          "key": "C",
+          "text": "Government payrolls increased.",
+          "ja": "政府部門の雇用が増えた"
+        },
+        {
+          "key": "D",
+          "text": "Wages rose sharply.",
+          "ja": "賃金が急上昇した"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は(B)。第1段落5文目に This was partly because fewer people were looking for work. とあり、失業率低下の理由が「職探しをする人の減少」だと述べている。(A)は本文の雇用減少・採用の鈍化と逆の内容。(C)は第2段落で政府部門の雇用は1万2,000人「減った」とあり誤り。(D)は時給の伸びが0.2%に「とどまった」とあり、急上昇ではない。",
+      "evidence": {
+        "p": 0,
+        "s": 4
+      },
+      "tip": "理由を問う設問では because / so / partly because などの因果を示す語を探す。This が直前の文（失業率の低下）を指していることを押さえると根拠文を特定しやすい。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "employer",
+      "pos": "名",
+      "ja": "雇用主、雇用者",
+      "gloss": "",
+      "example": {
+        "en": "The employer offers health insurance to all full-time staff.",
+        "ja": "その雇用主は全正社員に健康保険を提供している。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "disappointment",
+      "pos": "名",
+      "ja": "失望、期待外れ",
+      "gloss": "",
+      "example": {
+        "en": "The low sales figures were a disappointment to the team.",
+        "ja": "低い売上の数字はチームにとって期待外れだった。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "estimate",
+      "pos": "名・動",
+      "ja": "見積もり、推計（値）／見積もる",
+      "gloss": "",
+      "example": {
+        "en": "Please send us a cost estimate by Friday.",
+        "ja": "金曜日までに費用の見積もりを送ってください。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "combined",
+      "pos": "形",
+      "ja": "合計の、合わせた",
+      "gloss": "",
+      "example": {
+        "en": "The two stores had combined sales of $2 million last year.",
+        "ja": "その2店舗の昨年の売上は合計200万ドルだった。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "unemployment rate",
+      "pos": "名",
+      "ja": "失業率",
+      "gloss": "（＝働きたいのに仕事がない人の割合のこと）",
+      "example": {
+        "en": "The city's unemployment rate dropped after the new factory opened.",
+        "ja": "新工場が開業したあと、市の失業率は下がった。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "payroll",
+      "pos": "名",
+      "ja": "給与支払い名簿、従業員数",
+      "gloss": "（＝会社が給料を払っている人の一覧。複数形で「雇用者数」の意味にもなる）",
+      "example": {
+        "en": "The company added 50 people to its payroll this year.",
+        "ja": "その会社は今年、従業員を50人増やした。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "hourly",
+      "pos": "形",
+      "ja": "1時間あたりの、時間給の",
+      "gloss": "",
+      "example": {
+        "en": "Part-time staff are paid an hourly rate of $18.",
+        "ja": "パート従業員には時給18ドルが支払われる。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "job seeker",
+      "pos": "名",
+      "ja": "求職者",
+      "gloss": "",
+      "example": {
+        "en": "The career fair attracted more than 300 job seekers.",
+        "ja": "その就職説明会には300人を超える求職者が集まった。"
+      }
+    }
+  ],
+  "glossary": {
+    "employers": {
+      "lemma": "employer",
+      "pos": "名",
+      "ja": "雇用主",
+      "note": ""
+    },
+    "cut": {
+      "lemma": "cut",
+      "pos": "動",
+      "ja": "削減した",
+      "note": "過去形も cut（無変化）"
+    },
+    "economists": {
+      "lemma": "economist",
+      "pos": "名",
+      "ja": "経済学者、エコノミスト",
+      "note": ""
+    },
+    "expected": {
+      "lemma": "expect",
+      "pos": "動",
+      "ja": "予想した",
+      "note": "had expected で「（発表前に）予想していた」"
+    },
+    "disappointment": {
+      "lemma": "disappointment",
+      "pos": "名",
+      "ja": "期待外れ",
+      "note": "動詞 disappoint（失望させる）"
+    },
+    "lowered": {
+      "lemma": "lower",
+      "pos": "動",
+      "ja": "引き下げた",
+      "note": "形容詞 low の動詞形"
+    },
+    "estimates": {
+      "lemma": "estimate",
+      "pos": "名",
+      "ja": "推計値、見積もり",
+      "note": ""
+    },
+    "combined": {
+      "lemma": "combined",
+      "pos": "形",
+      "ja": "合計の",
+      "note": "by a combined＋数で「合計で〜だけ」"
+    },
+    "unemployment": {
+      "lemma": "unemployment",
+      "pos": "名",
+      "ja": "失業",
+      "note": "unemployment rate で「失業率」"
+    },
+    "slightly": {
+      "lemma": "slightly",
+      "pos": "副",
+      "ja": "わずかに",
+      "note": ""
+    },
+    "partly": {
+      "lemma": "partly",
+      "pos": "副",
+      "ja": "一部は、一因として",
+      "note": "partly because＋S＋V で「一つには〜だから」"
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "動",
+      "ja": "示唆する",
+      "note": "suggest that＋S＋V"
+    },
+    "hiring": {
+      "lemma": "hiring",
+      "pos": "名",
+      "ja": "採用",
+      "note": "動詞 hire（雇う）の名詞形"
+    },
+    "remained": {
+      "lemma": "remain",
+      "pos": "動",
+      "ja": "〜のままだった",
+      "note": "remain＋形容詞・名詞"
+    },
+    "growth": {
+      "lemma": "growth",
+      "pos": "名",
+      "ja": "伸び、成長",
+      "note": ""
+    },
+    "average": {
+      "lemma": "average",
+      "pos": "名・形",
+      "ja": "平均（の）",
+      "note": ""
+    },
+    "payrolls": {
+      "lemma": "payroll",
+      "pos": "名",
+      "ja": "雇用者数、給与名簿",
+      "note": ""
+    },
+    "including": {
+      "lemma": "include",
+      "pos": "前",
+      "ja": "〜を含めて",
+      "note": ""
+    },
+    "federal": {
+      "lemma": "federal",
+      "pos": "形",
+      "ja": "連邦の",
+      "note": "米国では「国の（中央政府の）」の意味"
+    },
+    "meanwhile": {
+      "lemma": "meanwhile",
+      "pos": "副",
+      "ja": "一方で",
+      "note": ""
+    },
+    "hourly": {
+      "lemma": "hourly",
+      "pos": "形",
+      "ja": "1時間あたりの",
+      "note": ""
+    },
+    "seekers": {
+      "lemma": "seeker",
+      "pos": "名",
+      "ja": "探す人",
+      "note": "job seeker で「求職者」"
+    },
+    "alike": {
+      "lemma": "alike",
+      "pos": "副",
+      "ja": "同様に",
+      "note": "A and B alike で「AもBも同様に」"
+    },
+    "points": {
+      "lemma": "point",
+      "pos": "動",
+      "ja": "指し示す",
+      "note": "point to＋名詞 で「〜を示す」"
+    },
+    "cooler": {
+      "lemma": "cool",
+      "pos": "形",
+      "ja": "より冷え込んだ",
+      "note": "景気・市場が「過熱していない」状態"
+    },
+    "labor": {
+      "lemma": "labor",
+      "pos": "名",
+      "ja": "労働",
+      "note": "labor market で「労働市場」"
+    },
+    "heading": {
+      "lemma": "head",
+      "pos": "動",
+      "ja": "向かう",
+      "note": "head into＋時期 で「〜に向かう」"
+    },
+    "rate": {
+      "lemma": "rate",
+      "pos": "名",
+      "ja": "率、割合",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "差を表す前置詞 by（lower / rise / fall＋by＋数量：〜だけ下げる・上がる）",
+    "quote": "The government also lowered its estimates for September and October by a combined 78,000 jobs.",
+    "quoteJa": "政府はまた、9月と10月の推計値を合計で7万8,000人分引き下げた。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "lower A by＋数量 は「Aを〜だけ引き下げる」。前置詞 by は「差・変化の幅」を表す。by a combined 78,000 jobs は「合計で7万8,000人分だけ」。到達点を表す to と組み合わせて、fall by 0.1 point to 4.0%（0.1ポイント下がって4.0%になる）のように使う。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "Sales rose by 5%. → 売上が5%（の幅で）増えた。／Sales rose to $5 million. → 売上が500万ドル（の水準）に達した。by は「どれだけ動いたか」、to は「どこまで動いたか」。本文の average hourly pay rose by only 0.2% to $38.10 は両方を1文で使った例。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では increase / decrease / reduce / exceed の後ろの空所に by・to・at・for から選ばせる問題が頻出。数量が「変化の幅」なら by、「変化後の数値」なら to。Part 7 では by と to の違いを読み違えると数字問題で誤答を選びやすい。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "We reduced shipping costs by 12% last quarter.（前四半期に配送費を12%削減しました）／The deadline has been extended by two weeks.（締め切りが2週間延長されました）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "米労働省が12月4日に発表した11月の雇用統計で、非農業部門の雇用者数は前月比6,000人減となり、増加を見込んでいた市場予想を下回った。9月・10月分も合計7.8万人下方修正された。一方で失業率は4.1%から4.0%に低下した。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "雇用統計は、企業に聞く事業所調査と、世帯に聞く家計調査(household survey)の2本立てで、雇用者数は前者、失業率は後者から出る。失業率は「仕事を探している人÷労働力人口(labor force)」で計算するため、職探しをやめる人が増えて分母と分子がともに縮むと、雇用が弱くても失業率は下がることがある。今回の低下にもこの要因が含まれている。"
+    },
+    {
+      "heading": "📌 3. 他社の人員調整",
+      "body": "アマゾンは2026年1月、本社部門を中心に約1万6,000人の削減を発表した。前年10月の約1万4,000人に続く2回目の大型削減で、米国の対象者には社内で次の職を探す90日間を与え、見つからなければ退職金を支払うとした。マイクロソフトは同年3月、クラウドと営業の部門で採用凍結(hiring freeze)に踏み切り、内定を出していない新規採用を止めた。一方、AIツールを開発する部門は採用を続けた。どちらもAI投資の費用を賄うための動きだが、アマゾンは今いる人を減らし、マイクロソフトは新たに雇う人を絞った点が違う。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "日本では米国と逆に人手不足が続き、企業は人を確保するために賃金を上げている。関西を地盤とするスーパーの平和堂は2026年5月、大卒の初任給を3万円引き上げて28万円にすると発表した。引き上げは4年連続となる。米国の企業が採用を絞る一方、日本の小売業は新卒の取り合いに備えて初任給を上げ続けている。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "household survey",
+      "pos": "名",
+      "ja": "家計調査",
+      "gloss": "（＝世帯を訪ねて、働いているか・仕事を探しているかを聞く調査のこと）",
+      "example": {
+        "en": "The household survey showed that more people found part-time work.",
+        "ja": "家計調査では、パートの仕事に就いた人が増えたことが示された。"
+      }
+    },
+    {
+      "term": "labor force",
+      "pos": "名",
+      "ja": "労働力人口",
+      "gloss": "（＝働いている人と、仕事を探している人を合わせた数のこと）",
+      "example": {
+        "en": "Many retirees have left the labor force in recent years.",
+        "ja": "近年、多くの退職者が労働力人口から外れた。"
+      }
+    },
+    {
+      "term": "hiring freeze",
+      "pos": "名",
+      "ja": "採用凍結",
+      "gloss": "（＝費用を抑えるため、一定期間新しく人を雇わないこと）",
+      "example": {
+        "en": "The department will lift its hiring freeze in April.",
+        "ja": "その部署は4月に採用凍結を解除する予定だ。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jobs report November 2026: Payrolls drop 6,000, unemployment 4%",
+      "publisher": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "November jobs report: US economy shed 6,000 jobs last month",
+      "publisher": "Fox Business",
+      "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Amazon cuts 16,000 jobs in the latest round of layoffs",
+      "publisher": "ABC7 (AP)",
+      "url": "https://abc7.com/post/amazon-cuts-16000-jobs-latest-round-layoffs/18491495/",
+      "date": "2026-01-28"
+    },
+    {
+      "title": "Microsoft freezes hiring in major cloud, sales groups, The Information reports",
+      "publisher": "The Spokesman-Review (Reuters)",
+      "url": "https://www.spokesman.com/stories/2026/mar/26/microsoft-freezes-hiring-in-major-cloud-sales-grou",
+      "date": "2026-03-26"
+    },
+    {
+      "title": "初任給引き上げのお知らせ",
+      "publisher": "平和堂",
+      "url": "https://www.heiwado.jp/assets/img/news/2026/pdf/0519_startingsalary.pdf",
+      "date": "2026-05-19"
+    }
+  ]
+}
