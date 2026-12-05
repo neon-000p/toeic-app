@@ -1,0 +1,512 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-06-0545",
+  "date": "2026-12-06",
+  "time": "05:45",
+  "createdAt": "2026-12-06T05:45:25+09:00",
+  "genre": "エネルギー",
+  "genreEn": "Energy",
+  "sample": false,
+  "title": {
+    "en": "Gas Prices Fall Before the Holidays, but Diesel Stays High",
+    "ja": "米ガソリン値下がり、軽油は高止まり"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "The average price of regular gasoline in the U.S. has fallen to about $3.48 a gallon, according to AAA.",
+            "ja": "米自動車協会（AAA）によると、米国のレギュラーガソリンの平均価格は1ガロン約3.48ドルまで下がった。"
+          },
+          {
+            "en": "A month ago, drivers were paying more than $4 a gallon.",
+            "ja": "1か月前、ドライバーは1ガロン4ドルを超える額を払っていた。"
+          },
+          {
+            "en": "Prices have dropped about 5 cents since late November, just as many families are planning holiday trips.",
+            "ja": "価格は11月下旬から約5セント下がっており、ちょうど多くの家族が年末年始の旅行を計画している時期と重なった。"
+          },
+          {
+            "en": "The main reason is cheaper crude oil, as Middle East exports have recovered to most of their prewar levels.",
+            "ja": "主な理由は原油価格の下落で、中東からの輸出が戦争前の水準の大半まで回復したためだ。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "However, the relief is not complete for businesses.",
+            "ja": "しかし、企業にとっての負担軽減はまだ十分ではない。"
+          },
+          {
+            "en": "While gasoline has become cheaper, diesel still costs more than $5 a gallon.",
+            "ja": "ガソリンが安くなった一方で、軽油は依然として1ガロン5ドルを超えている。"
+          },
+          {
+            "en": "Diesel fuels the trucks that carry goods to stores and warehouses, so high prices raise delivery costs.",
+            "ja": "軽油は店舗や倉庫へ商品を運ぶトラックの燃料であり、その高値は配送コストを押し上げる。"
+          },
+          {
+            "en": "As a result, many shippers are still paying high fuel surcharges on their deliveries.",
+            "ja": "その結果、多くの荷主は今も配送に高い燃料サーチャージを支払っている。"
+          },
+          {
+            "en": "Gasoline is also more expensive than a year ago, when the average was below $3.",
+            "ja": "ガソリンも1年前よりは高く、当時の平均は3ドルを下回っていた。"
+          },
+          {
+            "en": "In fact, November's average was the highest for that month on record.",
+            "ja": "実際、11月の平均価格は11月として過去最高だった。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "About how much did a gallon of regular gasoline cost one month ago?",
+      "promptJa": "1か月前、レギュラーガソリン1ガロンはおよそいくらでしたか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Less than $3",
+          "ja": "3ドル未満"
+        },
+        {
+          "key": "B",
+          "text": "About $3.48",
+          "ja": "約3.48ドル"
+        },
+        {
+          "key": "C",
+          "text": "More than $4",
+          "ja": "4ドル超"
+        },
+        {
+          "key": "D",
+          "text": "More than $5",
+          "ja": "5ドル超"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第1段落2文目に A month ago, drivers were paying more than $4 a gallon.（1か月前は1ガロン4ドル超）とある。(A) の3ドル未満は第2段落の「1年前」の平均で、時期が違う。(B) の約3.48ドルは現在の平均価格。(D) の5ドル超はガソリンではなく軽油（diesel）の現在の価格。",
+      "evidence": {
+        "p": 0,
+        "s": 1
+      },
+      "tip": "数字を問う問題では、本文に複数の数字が出るので「いつの・何の数字か」（a month ago / a year ago、gasoline / diesel）を設問の語句と照らし合わせて選ぶ。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "According to the article, why do high diesel prices matter to businesses?",
+      "promptJa": "記事によると、軽油の高値はなぜ企業にとって問題なのですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "They make holiday trips more expensive for families.",
+          "ja": "家族の休暇旅行が高くなる"
+        },
+        {
+          "key": "B",
+          "text": "They raise the cost of moving goods by truck.",
+          "ja": "トラック輸送の費用が上がる"
+        },
+        {
+          "key": "C",
+          "text": "They reduce oil exports from the Middle East.",
+          "ja": "中東の原油輸出が減る"
+        },
+        {
+          "key": "D",
+          "text": "They force stores to close their warehouses.",
+          "ja": "店が倉庫を閉める"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第2段落3文目に Diesel fuels the trucks that carry goods ..., so high prices raise delivery costs.（軽油は商品を運ぶトラックの燃料で、高値は配送コストを上げる）とあり、raise delivery costs を raise the cost of moving goods by truck と言い換えている。(A) 旅行の話はガソリン値下がりの文脈で、軽油高の影響ではない。(C) 中東の輸出は回復したと書かれており逆の内容。(D) 倉庫の閉鎖は本文にない情報。",
+      "evidence": {
+        "p": 1,
+        "s": 2
+      },
+      "tip": "理由を問う設問は、本文の so / because / as などの因果を示す語の前後に答えがある。正解は本文の表現を別の語（delivery costs → cost of moving goods）に言い換えていることが多い。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "average",
+      "pos": "名・形",
+      "ja": "平均（の）",
+      "gloss": "",
+      "example": {
+        "en": "Our average delivery time is three days.",
+        "ja": "当社の平均配送日数は3日です。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "recover",
+      "pos": "動",
+      "ja": "回復する、取り戻す",
+      "gloss": "",
+      "example": {
+        "en": "Sales recovered quickly after the new store opened.",
+        "ja": "新店舗の開店後、売上は素早く回復した。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "relief",
+      "pos": "名",
+      "ja": "（負担・苦痛の）軽減、安心",
+      "gloss": "",
+      "example": {
+        "en": "The new tax rule will bring some relief to small businesses.",
+        "ja": "新しい税制は中小企業の負担をいくらか軽くするだろう。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "warehouse",
+      "pos": "名",
+      "ja": "倉庫",
+      "gloss": "",
+      "example": {
+        "en": "The boxes will be stored in our warehouse until Monday.",
+        "ja": "箱は月曜日まで当社の倉庫に保管されます。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "delivery",
+      "pos": "名",
+      "ja": "配送、配達",
+      "gloss": "",
+      "example": {
+        "en": "Please allow five business days for delivery.",
+        "ja": "配送には5営業日ほどかかります。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "shipper",
+      "pos": "名",
+      "ja": "荷主、発送者",
+      "gloss": "（＝運送会社に荷物の配送を頼む側の会社のこと）",
+      "example": {
+        "en": "The shipper must attach the label to each package.",
+        "ja": "荷主は各荷物にラベルを貼らなければならない。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "surcharge",
+      "pos": "名",
+      "ja": "追加料金、割増料金",
+      "gloss": "（＝通常の料金に上乗せして取る料金のこと）",
+      "example": {
+        "en": "A surcharge of $10 applies to express orders.",
+        "ja": "速達の注文には10ドルの追加料金がかかります。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "on record",
+      "pos": "熟",
+      "ja": "記録上、記録されている中で",
+      "gloss": "",
+      "example": {
+        "en": "Last month was the busiest month on record for our call center.",
+        "ja": "先月は当社のコールセンターにとって記録上最も忙しい月だった。"
+      }
+    }
+  ],
+  "glossary": {
+    "average": {
+      "lemma": "average",
+      "pos": "名",
+      "ja": "平均",
+      "note": "「平均の」という形容詞でも使う"
+    },
+    "regular gasoline": {
+      "lemma": "regular gasoline",
+      "pos": "名",
+      "ja": "レギュラーガソリン",
+      "note": ""
+    },
+    "gallon": {
+      "lemma": "gallon",
+      "pos": "名",
+      "ja": "ガロン（約3.8L）",
+      "note": ""
+    },
+    "according to": {
+      "lemma": "according to",
+      "pos": "熟",
+      "ja": "〜によると",
+      "note": "情報の出どころを示す"
+    },
+    "drivers": {
+      "lemma": "driver",
+      "pos": "名",
+      "ja": "運転者",
+      "note": ""
+    },
+    "dropped": {
+      "lemma": "drop",
+      "pos": "動",
+      "ja": "下がった",
+      "note": ""
+    },
+    "cents": {
+      "lemma": "cent",
+      "pos": "名",
+      "ja": "セント（1/100ドル）",
+      "note": ""
+    },
+    "just as": {
+      "lemma": "just as",
+      "pos": "接",
+      "ja": "ちょうど〜するときに",
+      "note": ""
+    },
+    "planning": {
+      "lemma": "plan",
+      "pos": "動",
+      "ja": "計画する",
+      "note": ""
+    },
+    "crude oil": {
+      "lemma": "crude oil",
+      "pos": "名",
+      "ja": "原油",
+      "note": ""
+    },
+    "exports": {
+      "lemma": "export",
+      "pos": "名",
+      "ja": "輸出",
+      "note": ""
+    },
+    "recovered": {
+      "lemma": "recover",
+      "pos": "動",
+      "ja": "回復した",
+      "note": ""
+    },
+    "prewar": {
+      "lemma": "prewar",
+      "pos": "形",
+      "ja": "戦争前の",
+      "note": ""
+    },
+    "levels": {
+      "lemma": "level",
+      "pos": "名",
+      "ja": "水準",
+      "note": ""
+    },
+    "relief": {
+      "lemma": "relief",
+      "pos": "名",
+      "ja": "負担の軽減",
+      "note": ""
+    },
+    "complete": {
+      "lemma": "complete",
+      "pos": "形",
+      "ja": "完全な",
+      "note": ""
+    },
+    "diesel": {
+      "lemma": "diesel",
+      "pos": "名",
+      "ja": "軽油",
+      "note": "ディーゼル燃料。トラックなどに使う"
+    },
+    "fuels": {
+      "lemma": "fuel",
+      "pos": "動",
+      "ja": "燃料を供給する",
+      "note": "ここでは動詞。名詞では「燃料」"
+    },
+    "goods": {
+      "lemma": "goods",
+      "pos": "名",
+      "ja": "商品、品物",
+      "note": "常に複数形"
+    },
+    "warehouses": {
+      "lemma": "warehouse",
+      "pos": "名",
+      "ja": "倉庫",
+      "note": ""
+    },
+    "raise": {
+      "lemma": "raise",
+      "pos": "動",
+      "ja": "上げる",
+      "note": "目的語をとる。rise（上がる）と区別"
+    },
+    "delivery": {
+      "lemma": "delivery",
+      "pos": "名",
+      "ja": "配送",
+      "note": ""
+    },
+    "deliveries": {
+      "lemma": "delivery",
+      "pos": "名",
+      "ja": "配送（品）",
+      "note": ""
+    },
+    "as a result": {
+      "lemma": "as a result",
+      "pos": "熟",
+      "ja": "その結果",
+      "note": ""
+    },
+    "shippers": {
+      "lemma": "shipper",
+      "pos": "名",
+      "ja": "荷主",
+      "note": ""
+    },
+    "surcharges": {
+      "lemma": "surcharge",
+      "pos": "名",
+      "ja": "追加料金",
+      "note": ""
+    },
+    "expensive": {
+      "lemma": "expensive",
+      "pos": "形",
+      "ja": "高価な",
+      "note": ""
+    },
+    "in fact": {
+      "lemma": "in fact",
+      "pos": "熟",
+      "ja": "実際",
+      "note": ""
+    },
+    "on record": {
+      "lemma": "on record",
+      "pos": "熟",
+      "ja": "記録上",
+      "note": "the highest ... on record で「過去最高の」"
+    }
+  },
+  "grammar": {
+    "topic": "対比の接続詞 while（While＋S＋V, S＋V：〜である一方で…）",
+    "quote": "While gasoline has become cheaper, diesel still costs more than $5 a gallon.",
+    "quoteJa": "ガソリンが安くなった一方で、軽油は依然として1ガロン5ドルを超えている。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "while は接続詞で、後ろに主語＋動詞（gasoline has become cheaper）が続く。ここでは「〜する間」という時の意味ではなく、2つの事柄を並べて違いを示す「〜である一方で」という対比の意味。前半の「ガソリンは安くなった」と後半の「軽油は高いまま」を比べることで、still（依然として）の意味が強調されている。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "Gasoline has become cheaper, but diesel still costs more than $5 a gallon. と but でつないでもほぼ同じ意味。whereas も対比の接続詞で、While と置き換えられる。一方、前置詞の during（〜の間）は後ろに名詞だけをとるので、During gasoline has become ... とは言えない。although（〜だけれども）は譲歩で「予想に反して」の気持ちが強く、while は2つを並べて比べる感覚が強い。"
+      },
+      {
+        "heading": "TOEIC での出題",
+        "body": "Part 5 では、空所の後ろが主語＋動詞なら接続詞（while / whereas / although）、名詞だけなら前置詞（during / despite）を選ぶ問題が頻出。while は「時（〜する間）」と「対比（〜の一方で）」の両方の意味があるので、Part 7 では文脈でどちらかを判断する。対比の while の後には、数字や状況の違いが書かれていることが多く、NOT 問題や相違点を問う設問の根拠になりやすい。"
+      },
+      {
+        "heading": "ビジネス文書での応用",
+        "body": "While sales in Asia increased, sales in Europe remained flat.（アジアの売上が伸びた一方で、欧州の売上は横ばいだった。）／ While most staff will work from home on Friday, the front desk will remain open.（金曜は大半の社員が在宅勤務となる一方、受付は通常どおり開いています。）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "米国のレギュラーガソリン全国平均は12月5日に1ガロン約3.48ドルとなり、1か月前の4ドル台から大きく下がった。中東からの原油輸出が回復して原油価格が下がったのが主因だ。一方、軽油は5ドル台に高止まりしている。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "ガソリンや軽油の店頭価格は、原油代に精製所(refinery)での加工費、税金、流通費を足して決まる。冬は製造コストの安い冬用ガソリンに切り替わるため値下がりしやすい。一方、軽油はトラックの燃料や暖房に使われ冬に需要が増えるので下がりにくい。運送会社は燃料高を燃料サーチャージとして運賃に上乗せし、荷主に価格転嫁(pass on)する。"
+    },
+    {
+      "heading": "📌 3. 他社の燃料高対策",
+      "body": "米デルタ航空は自社で精製所を持つ珍しい航空会社だ。2026年7〜9月期の燃料費は1ガロン3.61ドルで、このうち精製所による節約効果が13セントあった。10〜12月期はこの効果が1ガロン約40セントに広がると見込んでいる。米UPSは軽油高に合わせて燃料サーチャージの料率表を引き上げ、2026年11月16日から国内陸送の料率を29.5%から30%にした。デルタは燃料費そのものを抑え、UPSは顧客への上乗せで吸収したという違いがある。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "ANAは2026年11〜12月発券分の国際線燃油サーチャージを欧州・北米行き片道6万2000円とし、政府の激変緩和措置で額を軽減したと案内している。国内のガソリンでは、政府の補助金(subsidy)が12月3日から縮小され、1リットル170円程度だった全国平均の目安は17日に175円へ引き上げられる予定だ。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "refinery",
+      "pos": "名",
+      "ja": "精製所",
+      "gloss": "（＝原油からガソリンや軽油などを作る工場のこと）",
+      "example": {
+        "en": "The refinery will close for repairs next month.",
+        "ja": "その精製所は来月、修理のため操業を止める。"
+      }
+    },
+    {
+      "term": "pass on",
+      "pos": "熟",
+      "ja": "（費用を）転嫁する",
+      "gloss": "（＝増えたコストを販売価格に上乗せして客に負担してもらうこと）",
+      "example": {
+        "en": "The bakery had to pass on higher flour costs to customers.",
+        "ja": "そのパン店は小麦粉の値上がり分を客に転嫁せざるを得なかった。"
+      }
+    },
+    {
+      "term": "subsidy",
+      "pos": "名",
+      "ja": "補助金",
+      "gloss": "",
+      "example": {
+        "en": "The city offers a subsidy for buying electric bikes.",
+        "ja": "市は電動自転車の購入に補助金を出している。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "National Average Drops 5 Cents Since Thanksgiving Day",
+      "publisher": "AAA",
+      "url": "https://newsroom.aaa.com/2026/12/national-average-drops-5-cents-since-thanksgiving-day/",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Why Gasoline Prices Are Falling So Fast",
+      "publisher": "Forbes",
+      "url": "https://www.forbes.com/sites/rrapier/2026/11/28/why-gasoline-prices-are-falling-so-fast/",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "Delta Air Lines Announces September Quarter 2026 Financial Results",
+      "publisher": "Delta Air Lines",
+      "url": "https://s2.q4cdn.com/181345880/files/doc_earnings/2026/q3/earnings-result/Delta-Air-Lines-Announces-Third-Quarter-2026.pdf",
+      "date": "2026-10-09"
+    },
+    {
+      "title": "UPS Increases Fuel Surcharges Effective November 16, 2026",
+      "publisher": "TransImpact",
+      "url": "https://transimpact.com/blog/ups-increases-fuel-surcharges-effective-november-16-2026",
+      "date": "2026-11-16"
+    },
+    {
+      "title": "ガソリン補助金、12月3日から縮小 いつまで続く？月内175円への日程と軽油・灯油の扱い",
+      "publisher": "mediadogs",
+      "url": "https://mediadogs.jp/2026/12/03/gasoline-subsidy-cut-december/",
+      "date": "2026-12-03"
+    }
+  ]
+}
