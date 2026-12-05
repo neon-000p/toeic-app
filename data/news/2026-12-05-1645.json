@@ -1,0 +1,504 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-05-1645",
+  "date": "2026-12-05",
+  "time": "16:45",
+  "createdAt": "2026-12-05T16:45:00+09:00",
+  "genre": "テクノロジー",
+  "genreEn": "Technology",
+  "sample": false,
+  "title": {
+    "en": "Nvidia CEO Admits Chips Are Being Smuggled",
+    "ja": "エヌビディアCEO、チップ密輸を認める"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "On Thursday, Nvidia chief executive Jensen Huang told American lawmakers that computers containing his company's chips are being smuggled into China.",
+            "ja": "12月3日（木）、エヌビディアのジェンスン・フアンCEOは米議員に対し、同社のチップを搭載したコンピューターが中国へ密輸されていると述べた。"
+          },
+          {
+            "en": "The company has long denied such claims, so his comment surprised many senators.",
+            "ja": "同社は長年そうした指摘を否定してきたため、この発言は多くの上院議員を驚かせた。"
+          },
+          {
+            "en": "American rules block sales of the most advanced AI chips to China for security reasons.",
+            "ja": "米国の規則は、安全保障上の理由から、最先端のAI半導体の中国への販売を禁じている。"
+          },
+          {
+            "en": "During a three-hour hearing, lawmakers from both parties asked how the chips had slipped through.",
+            "ja": "3時間に及んだ公聴会で、与野党の議員はチップがどのようにすり抜けたのかを問いただした。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "Huang said Nvidia follows export rules but cannot fully control its supply chain, the network of firms that build and resell its products.",
+            "ja": "フアン氏は、エヌビディアは輸出規則を守っているが、製品を組み立てて転売する企業の連なりであるサプライチェーンを完全には管理できないと述べた。"
+          },
+          {
+            "en": "Many questions focused on an Asian cloud company suspected of moving chips into China.",
+            "ja": "質問の多くは、チップを中国へ流した疑いのあるアジアのクラウド企業に集中した。"
+          },
+          {
+            "en": "To strengthen oversight, Huang said the company's chief security officer will now report directly to him.",
+            "ja": "監督を強化するため、同社の最高セキュリティー責任者が今後はフアン氏に直属すると同氏は述べた。"
+          },
+          {
+            "en": "Huang said the company will keep cooperating with government investigations.",
+            "ja": "フアン氏は、同社が今後も政府の調査に協力し続けると述べた。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "How long did the hearing last?",
+      "promptJa": "公聴会はどのくらいの時間続きましたか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "One hour",
+          "ja": "1時間"
+        },
+        {
+          "key": "B",
+          "text": "Two hours",
+          "ja": "2時間"
+        },
+        {
+          "key": "C",
+          "text": "Three hours",
+          "ja": "3時間"
+        },
+        {
+          "key": "D",
+          "text": "A full day",
+          "ja": "丸1日"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は(C)。第1段落4文目に During a three-hour hearing とあり、公聴会は3時間だった。three-hour のようにハイフンでつないだ「数字＋名詞」は形容詞として名詞を修飾し、hour は単数形のままになる。(A)(B)は本文に出てこない時間。(D)の「丸1日」も本文に根拠がない。",
+      "evidence": {
+        "p": 0,
+        "s": 3
+      },
+      "tip": "a three-hour hearing のような「数字-名詞」の形容詞は、Part 7 の数字問題の根拠になりやすい。設問の last（続く）を見たら、時間の長さを表す語を本文で探す。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "According to Huang, why can Nvidia not fully stop the smuggling?",
+      "promptJa": "フアン氏によると、エヌビディアが密輸を完全に止められないのはなぜですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "The export rules are not clear enough.",
+          "ja": "輸出規則があいまいだから"
+        },
+        {
+          "key": "B",
+          "text": "Its products pass through many other firms.",
+          "ja": "製品が多くの他社を経由するから"
+        },
+        {
+          "key": "C",
+          "text": "The Asian cloud company is its biggest customer.",
+          "ja": "アジアのクラウド企業が最大の顧客だから"
+        },
+        {
+          "key": "D",
+          "text": "Its chief security officer recently left.",
+          "ja": "最高セキュリティー責任者が最近辞めたから"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は(B)。第2段落1文目で、フアン氏は輸出規則は守っているが supply chain, the network of firms that build and resell its products（製品を組み立てて転売する企業の連なり）を完全には管理できないと述べている。(B)はこれを言い換えたもの。(A)は本文と逆で、同社は規則に従っていると述べており、規則の不明確さには触れていない。(C)のクラウド企業は質問の中心だったが、最大の顧客という記述はない。(D)の責任者は辞めたのではなく、今後フアン氏に直属すると書かれている。",
+      "evidence": {
+        "p": 1,
+        "s": 0
+      },
+      "tip": "理由を問う設問の正解は、本文の表現を言い換えた選択肢（network of firms → many other firms）になることが多い。本文の語をそのまま使った選択肢（C・D）は、内容を必ず照合する。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "lawmaker",
+      "pos": "名",
+      "ja": "議員、立法者",
+      "gloss": "",
+      "example": {
+        "en": "Several lawmakers visited the factory to learn about the new jobs.",
+        "ja": "数人の議員が新しい雇用について知るため工場を訪れた。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "smuggle",
+      "pos": "動",
+      "ja": "密輸する、こっそり持ち込む",
+      "gloss": "",
+      "example": {
+        "en": "Customs officers found that someone had tried to smuggle the goods into the country.",
+        "ja": "税関職員は、誰かがその商品を国内に密輸しようとしたことを突き止めた。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "deny",
+      "pos": "動",
+      "ja": "否定する",
+      "gloss": "",
+      "example": {
+        "en": "The spokesperson denied that the company planned to close the office.",
+        "ja": "広報担当者は、会社が事務所を閉鎖する計画を否定した。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "hearing",
+      "pos": "名",
+      "ja": "公聴会、聴聞会",
+      "gloss": "",
+      "example": {
+        "en": "The city will hold a public hearing on the new parking rules next month.",
+        "ja": "市は来月、新しい駐車規則について公聴会を開く。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "supply chain",
+      "pos": "熟",
+      "ja": "サプライチェーン、供給網",
+      "gloss": "（＝原料の調達から製造・販売までをつなぐ企業の連なりのこと）",
+      "example": {
+        "en": "The storm caused delays across our supply chain.",
+        "ja": "嵐で当社のサプライチェーン全体に遅れが出た。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "suspected",
+      "pos": "形",
+      "ja": "〜の疑いのある",
+      "gloss": "",
+      "example": {
+        "en": "The bank stopped several suspected fraud payments.",
+        "ja": "銀行は詐欺の疑いのある支払いを数件止めた。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "oversight",
+      "pos": "名",
+      "ja": "監督、管理",
+      "gloss": "",
+      "example": {
+        "en": "The new manager will have oversight of all regional offices.",
+        "ja": "新任のマネージャーが全地域の事務所の監督を担う。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "report directly to",
+      "pos": "熟",
+      "ja": "〜の直属である、〜に直接報告する",
+      "gloss": "",
+      "example": {
+        "en": "The new sales director will report directly to the president.",
+        "ja": "新しい営業部長は社長の直属となる。"
+      }
+    }
+  ],
+  "glossary": {
+    "chief executive": {
+      "lemma": "chief executive",
+      "pos": "名",
+      "ja": "最高経営責任者",
+      "note": "CEO と同じ意味"
+    },
+    "lawmakers": {
+      "lemma": "lawmaker",
+      "pos": "名",
+      "ja": "議員",
+      "note": ""
+    },
+    "containing": {
+      "lemma": "contain",
+      "pos": "動",
+      "ja": "〜を含む、搭載した",
+      "note": "名詞の後ろから「〜を含んだ」と修飾"
+    },
+    "smuggled": {
+      "lemma": "smuggle",
+      "pos": "動",
+      "ja": "密輸する",
+      "note": ""
+    },
+    "denied": {
+      "lemma": "deny",
+      "pos": "動",
+      "ja": "否定した",
+      "note": ""
+    },
+    "claims": {
+      "lemma": "claim",
+      "pos": "名",
+      "ja": "主張、指摘",
+      "note": ""
+    },
+    "comment": {
+      "lemma": "comment",
+      "pos": "名",
+      "ja": "発言、コメント",
+      "note": ""
+    },
+    "surprised": {
+      "lemma": "surprise",
+      "pos": "動",
+      "ja": "驚かせた",
+      "note": ""
+    },
+    "senators": {
+      "lemma": "senator",
+      "pos": "名",
+      "ja": "上院議員",
+      "note": ""
+    },
+    "block": {
+      "lemma": "block",
+      "pos": "動",
+      "ja": "阻止する、禁じる",
+      "note": ""
+    },
+    "advanced": {
+      "lemma": "advanced",
+      "pos": "形",
+      "ja": "最先端の",
+      "note": ""
+    },
+    "security": {
+      "lemma": "security",
+      "pos": "名",
+      "ja": "安全保障",
+      "note": ""
+    },
+    "hearing": {
+      "lemma": "hearing",
+      "pos": "名",
+      "ja": "公聴会",
+      "note": ""
+    },
+    "parties": {
+      "lemma": "party",
+      "pos": "名",
+      "ja": "政党",
+      "note": "複数形は -y を -ies に"
+    },
+    "slipped through": {
+      "lemma": "slip through",
+      "pos": "熟",
+      "ja": "すり抜ける",
+      "note": ""
+    },
+    "export": {
+      "lemma": "export",
+      "pos": "名",
+      "ja": "輸出",
+      "note": ""
+    },
+    "fully": {
+      "lemma": "fully",
+      "pos": "副",
+      "ja": "完全に",
+      "note": ""
+    },
+    "supply chain": {
+      "lemma": "supply chain",
+      "pos": "熟",
+      "ja": "供給網",
+      "note": ""
+    },
+    "network": {
+      "lemma": "network",
+      "pos": "名",
+      "ja": "つながり、網",
+      "note": ""
+    },
+    "firms": {
+      "lemma": "firm",
+      "pos": "名",
+      "ja": "企業、会社",
+      "note": ""
+    },
+    "resell": {
+      "lemma": "resell",
+      "pos": "動",
+      "ja": "転売する",
+      "note": ""
+    },
+    "focused on": {
+      "lemma": "focus on",
+      "pos": "熟",
+      "ja": "〜に集中する",
+      "note": ""
+    },
+    "suspected": {
+      "lemma": "suspected",
+      "pos": "形",
+      "ja": "〜の疑いのある",
+      "note": ""
+    },
+    "strengthen": {
+      "lemma": "strengthen",
+      "pos": "動",
+      "ja": "強化する",
+      "note": ""
+    },
+    "oversight": {
+      "lemma": "oversight",
+      "pos": "名",
+      "ja": "監督",
+      "note": ""
+    },
+    "officer": {
+      "lemma": "officer",
+      "pos": "名",
+      "ja": "責任者、役員",
+      "note": ""
+    },
+    "report directly to": {
+      "lemma": "report directly to",
+      "pos": "熟",
+      "ja": "〜の直属である",
+      "note": ""
+    },
+    "cooperating": {
+      "lemma": "cooperate",
+      "pos": "動",
+      "ja": "協力する",
+      "note": ""
+    },
+    "investigations": {
+      "lemma": "investigation",
+      "pos": "名",
+      "ja": "調査",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "現在完了の継続 have long＋過去分詞（長い間ずっと〜してきた）",
+    "quote": "The company has long denied such claims, so his comment surprised many senators.",
+    "quoteJa": "同社は長年そうした指摘を否定してきたため、この発言は多くの上院議員を驚かせた。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "has long denied は「現在完了（継続）＋副詞 long」の形で、「長い間ずっと否定してきた（そして今まで続いている）」を表す。long は have と過去分詞の間に置く。過去から今までの状態を1語で示せるため、「ずっと否定してきたのに、今回は認めた」という対比が、後ろの so his comment surprised ... で生きてくる。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "The company has denied such claims for a long time. と for a long time を文末に置いても同じ意味。一方、過去形 The company denied such claims. は「（ある時点で）否定した」だけで、今まで続いているかは分からない。since 2020（2020年から）や for years（何年も）も現在完了と組み合わせる代表的な語句。"
+      },
+      {
+        "heading": "TOEIC での出題",
+        "body": "Part 5 では、for years / since＋過去の時点 / long があると現在完了（has＋過去分詞）を選ばせる問題が頻出。逆に yesterday や last year など過去の一点を示す語があると現在完了は使えない。Part 7 では「長年〜してきた」は会社紹介や人物紹介の文で多く、has long been known for（長く〜で知られてきた）の形でよく出る。"
+      },
+      {
+        "heading": "ビジネス文書での応用",
+        "body": "Our firm has long supported small businesses in the region.（当社は長年、地域の中小企業を支援してきました。）／ The two companies have long worked together on product design.（両社は長い間、製品設計で協力してきた。）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "エヌビディアのフアンCEOは12月3日、米上院銀行委員会の約3時間の公聴会で、同社チップ搭載の機器が中国へ密輸されていると初めて認めた。これまでは流出を否定してきた。対策として、最高セキュリティー責任者を自身の直属に改めると表明した。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "米国は輸出規制(export controls)で、先端AI半導体の中国向け販売を制限している。ただしチップはサーバーメーカーに売られ、組み込まれた機器が第三国の業者を経て転売される。売り手は最終需要者(end user)が誰かを確かめる義務を負い、取引先の素性を調べる適正評価(due diligence)が不十分だと、流出の責任を問われやすい。"
+    },
+    {
+      "heading": "📌 3. 他社の流出事件",
+      "body": "スーパー・マイクロ・コンピューターでは2026年3月、共同創業者ら3人が起訴された。約25億ドル分のサーバーを東南アジアの企業に販売し、うち少なくとも5億1,000万ドル分が中国に渡ったとされる。会社自体は起訴されず、創業者は取締役を退いた。一方、半導体設計ソフトのケイデンス・デザイン・システムズは2025年7月、禁輸対象の中国の国防系大学へ製品を販売したとして有罪を認め、約1億4,000万ドルを支払った。3年間の保護観察で、輸出管理体制の強化と報告も義務づけられた。前者は社員個人の不正として扱われ、後者は会社そのものが罰せられた点が異なる。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "日本も2023年から先端半導体の製造装置23品目を輸出規制の対象にした。東京エレクトロンでは、売上高に占める中国の比率が前年同期の約4割から3割台に下がった。同社は中国の落ち込みを、AI向け装置の需要で補う方針を示している。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "export controls",
+      "pos": "名",
+      "ja": "輸出規制",
+      "gloss": "（＝安全保障などの理由で、特定の品目や相手への輸出を国が制限すること）",
+      "example": {
+        "en": "The new export controls require a license for some machine parts.",
+        "ja": "新しい輸出規制では、一部の機械部品に許可が必要になる。"
+      }
+    },
+    {
+      "term": "end user",
+      "pos": "名",
+      "ja": "最終需要者、最終使用者",
+      "gloss": "（＝製品を最終的に使う人や会社のこと）",
+      "example": {
+        "en": "Please write the name of the end user on the order form.",
+        "ja": "注文書に最終使用者の名前を記入してください。"
+      }
+    },
+    {
+      "term": "due diligence",
+      "pos": "名",
+      "ja": "適正評価、相手方の調査",
+      "gloss": "（＝取引の前に、相手の会社に問題がないかを調べること）",
+      "example": {
+        "en": "We completed our due diligence before signing the contract with the supplier.",
+        "ja": "当社は仕入れ先と契約する前に調査を済ませた。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nvidia CEO Jensen Huang Senate testimony recap",
+      "publisher": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Senators grill Nvidia CEO Jensen Huang over alleged AI chip diversion to China",
+      "publisher": "NBC News",
+      "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-nvidia-jensen-huang-congress-ai-china-live-updates-rcna612436",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Recap: Jensen Huang appears before Senate Banking Committee",
+      "publisher": "Fortune",
+      "url": "https://fortune.com/2026/12/03/jensen-huang-nvidia-senate-banking-committee-hearing-megaspeed-china/",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Super Micro Co-Founder Charged With Smuggling, Departs Board",
+      "publisher": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-03-19/three-charged-by-us-with-plot-to-illegally-send-ai-tech-to-china",
+      "date": "2026-03-19"
+    },
+    {
+      "title": "Cadence Design Systems agrees to plead guilty and pay over $140 million for unlawfully exporting",
+      "publisher": "U.S. Department of Justice",
+      "url": "https://www.justice.gov/opa/pr/cadence-design-systems-agrees-plead-guilty-and-pay-over-140-million-unlawfully-exporting",
+      "date": "2025-07-28"
+    }
+  ]
+}
