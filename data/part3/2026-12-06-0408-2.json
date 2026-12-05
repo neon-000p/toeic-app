@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "type": "part3",
+  "id": "2026-12-06-0408-2",
+  "date": "2026-12-06",
+  "time": "04:08",
+  "scene": "請求・経理｜旧住所に届いた請求書の未払いと延滞料の扱い",
+  "speakers": [
+    {
+      "tag": "W",
+      "role": "女性",
+      "accent": "en-AU"
+    },
+    {
+      "tag": "M",
+      "role": "男性",
+      "accent": "en-CA"
+    }
+  ],
+  "lines": [
+    {
+      "tag": "W",
+      "en": "Mr. Ortega, I just got a reminder from Belford Packaging saying we haven't paid their October invoice.",
+      "ja": "オルテガさん、ベルフォード包装から、10月分の請求書がまだ支払われていないという督促状が届きました。"
+    },
+    {
+      "tag": "M",
+      "en": "Really? I thought we'd taken care of that weeks ago. How much is it for?",
+      "ja": "本当ですか。何週間も前に片づけたと思っていました。金額はいくらですか。"
+    },
+    {
+      "tag": "W",
+      "en": "Thirty-two hundred dollars. It was due on November fifteenth, so they've added a late fee of eighty dollars.",
+      "ja": "3,200ドルです。支払期限が11月15日だったので、80ドルの延滞料が上乗せされています。"
+    },
+    {
+      "tag": "M",
+      "en": "Did the invoice ever reach us? They've mailed bills to our previous address before.",
+      "ja": "そもそも請求書はうちに届いていたのでしょうか。以前にも前の住所に請求書を送ってきたことがありますよ。"
+    },
+    {
+      "tag": "W",
+      "en": "I looked into it. It isn't in our system, so it probably went to our old office on Grant Street.",
+      "ja": "調べてみました。システムに登録されていないので、おそらくグラント通りの旧事務所に届いたのだと思います。"
+    },
+    {
+      "tag": "M",
+      "en": "I see. Their account manager, Ms. Kwan, is pretty reasonable, though.",
+      "ja": "なるほど。でも、先方の担当者のクワンさんはかなり話の分かる人ですよ。"
+    },
+    {
+      "tag": "W",
+      "en": "So should I pay just the original amount for now?",
+      "ja": "では、ひとまず元の金額だけを支払えばよいですか。"
+    },
+    {
+      "tag": "M",
+      "en": "Yes. Pay the thirty-two hundred today, and call her to ask if they'll waive the late fee.",
+      "ja": "はい。今日3,200ドルを支払って、彼女に電話して延滞料を免除してもらえるか聞いてください。"
+    },
+    {
+      "tag": "W",
+      "en": "Got it. Should I also ask them to update our billing address?",
+      "ja": "わかりました。請求先の住所を更新するよう頼んだほうがいいですか。"
+    },
+    {
+      "tag": "M",
+      "en": "Definitely. And please follow up in writing so we have a record of the change.",
+      "ja": "ぜひそうしてください。それから、変更の記録が残るように、書面でも念押ししておいてください。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "What problem does the woman report?",
+      "promptJa": "女性はどんな問題を報告していますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "An order was shipped to the wrong office.",
+          "ja": "注文品が違う事務所に発送された。"
+        },
+        {
+          "key": "B",
+          "text": "A price on an invoice is incorrect.",
+          "ja": "請求書の金額が間違っている。"
+        },
+        {
+          "key": "C",
+          "text": "A bill has not been paid on time.",
+          "ja": "請求書が期限内に支払われていない。"
+        },
+        {
+          "key": "D",
+          "text": "A supplier has raised its packaging prices.",
+          "ja": "仕入れ先が包装の値段を上げた。"
+        }
+      ],
+      "answer": "C",
+      "evidence": [
+        0
+      ],
+      "explanation": "女性が最初に got a reminder ... saying we haven't paid their October invoice と報告している。invoice が bill に、haven't paid が has not been paid on time に言い換えられた C が正解。A の old office は請求書が届いた先の話で、注文品の誤配送ではない。",
+      "tip": "報告と指示の型では、1行目の報告がそのまま問題の設問になる。reminder（督促状）が聞こえたら「未払い」と結び付ける。"
+    },
+    {
+      "id": "q2",
+      "type": "infer",
+      "prompt": "What is suggested about the speakers' company?",
+      "promptJa": "話し手たちの会社について何が示唆されていますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "It has worked with Belford for a short time.",
+          "ja": "ベルフォード社と取引を始めて間もない。"
+        },
+        {
+          "key": "B",
+          "text": "It plans to find a new packaging supplier.",
+          "ja": "新しい包装の仕入れ先を探すつもりだ。"
+        },
+        {
+          "key": "C",
+          "text": "It usually pays its invoices by mail.",
+          "ja": "ふだんは郵送で請求書の支払いをしている。"
+        },
+        {
+          "key": "D",
+          "text": "It has changed its location in the past.",
+          "ja": "以前に所在地を移している。"
+        }
+      ],
+      "answer": "D",
+      "evidence": [
+        3,
+        4
+      ],
+      "explanation": "男性が our previous address と言い、女性も our old office on Grant Street と言っている。今は別の場所にいる、つまり移転したことが分かるので D が正解。A は before（以前にも）から、取引がある程度続いていると読めるので合わない。",
+      "tip": "移転したとは誰も言わない。previous / old のような「以前の」を表す語が2人から出たら、そこから事実を組み立てる。"
+    },
+    {
+      "id": "q3",
+      "type": "intent",
+      "prompt": "What does the man mean when he says, \"Ms. Kwan is pretty reasonable, though\"?",
+      "promptJa": "男性が \"Ms. Kwan is pretty reasonable, though\" と言う際、何を意図していますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "He thinks the extra charge may be removed.",
+          "ja": "追加料金が取り消されるかもしれないと思っている。"
+        },
+        {
+          "key": "B",
+          "text": "He wants Ms. Kwan to visit the old office.",
+          "ja": "クワンさんに旧事務所へ行ってほしい。"
+        },
+        {
+          "key": "C",
+          "text": "He believes the invoice amount is fair.",
+          "ja": "請求金額は妥当だと考えている。"
+        },
+        {
+          "key": "D",
+          "text": "He will ask Ms. Kwan to process the payment.",
+          "ja": "クワンさんに支払いの処理を頼むつもりだ。"
+        }
+      ],
+      "answer": "A",
+      "evidence": [
+        5,
+        7
+      ],
+      "explanation": "延滞料（a late fee of eighty dollars）の話の後で、請求書が旧住所に届いた可能性が分かり、男性が担当者は reasonable だと言う。直後に ask if they'll waive the late fee と指示しているので、延滞料を免除してもらえる見込みがあるという意図で A が正解。C は reasonable の「（値段が）手頃な」という意味から作った引っかけ。",
+      "tip": "意図の設問は、引用の後ろの指示まで聞くと決まる。reasonable のような多義語は、選択肢で別の意味に使われていないか確かめる。"
+    }
+  ],
+  "glossary": {
+    "reminder": {
+      "lemma": "reminder",
+      "pos": "名",
+      "ja": "督促状、催促の通知",
+      "note": "支払い・期限について「念のための連絡」",
+      "example": {
+        "en": "We sent a reminder to customers whose payments are overdue.",
+        "ja": "支払いが遅れているお客様に督促状を送った。"
+      }
+    },
+    "taken care of": {
+      "lemma": "take care of",
+      "pos": "熟",
+      "ja": "処理する、片づける",
+      "note": "handle / deal with の言い換え",
+      "example": {
+        "en": "Don't worry about the hotel booking; I've already taken care of it.",
+        "ja": "ホテルの予約は心配いりません。もう手配済みです。"
+      }
+    },
+    "late fee": {
+      "lemma": "late fee",
+      "pos": "熟",
+      "ja": "延滞料",
+      "note": "選択肢では extra charge / penalty に置き換わりやすい",
+      "example": {
+        "en": "A late fee of ten dollars will be added to unpaid balances.",
+        "ja": "未払いの残高には10ドルの延滞料が加算されます。"
+      }
+    },
+    "previous": {
+      "lemma": "previous",
+      "pos": "形",
+      "ja": "以前の、前の",
+      "note": "old / former の言い換え",
+      "example": {
+        "en": "Please bring the receipt from your previous visit.",
+        "ja": "前回ご来店時のレシートをお持ちください。"
+      }
+    },
+    "looked into": {
+      "lemma": "look into",
+      "pos": "熟",
+      "ja": "調べる、調査する",
+      "note": "investigate / check の言い換え",
+      "example": {
+        "en": "Our technical team is looking into the cause of the error.",
+        "ja": "技術チームがエラーの原因を調べています。"
+      }
+    },
+    "account manager": {
+      "lemma": "account manager",
+      "pos": "熟",
+      "ja": "（取引先の）担当者、営業担当",
+      "note": "顧客ごとの窓口になる人",
+      "example": {
+        "en": "Your account manager will contact you about the new contract.",
+        "ja": "新しい契約については担当者からご連絡します。"
+      }
+    },
+    "reasonable": {
+      "lemma": "reasonable",
+      "pos": "形",
+      "ja": "話の分かる、道理をわきまえた",
+      "note": "値段について使うと「手頃な」の意味になる",
+      "example": {
+        "en": "The landlord was reasonable and agreed to fix the heater quickly.",
+        "ja": "家主は話の分かる人で、暖房をすぐ直すことに同意してくれた。"
+      }
+    },
+    "waive": {
+      "lemma": "waive",
+      "pos": "動",
+      "ja": "（料金・規則を）免除する",
+      "note": "選択肢では free / remove / cancel に置き換わる",
+      "example": {
+        "en": "The hotel agreed to waive the cancellation charge.",
+        "ja": "ホテルはキャンセル料を免除することに同意した。"
+      }
+    },
+    "billing address": {
+      "lemma": "billing address",
+      "pos": "熟",
+      "ja": "請求先の住所",
+      "note": "配送先は shipping address",
+      "example": {
+        "en": "Please make sure your billing address matches your card details.",
+        "ja": "請求先の住所がカードの登録情報と一致しているかご確認ください。"
+      }
+    },
+    "follow up": {
+      "lemma": "follow up",
+      "pos": "熟",
+      "ja": "念押しの連絡をする、追って確認する",
+      "note": "follow up on + 事柄 の形も多い",
+      "example": {
+        "en": "I'll follow up with the supplier if the parts don't arrive by Monday.",
+        "ja": "月曜までに部品が届かなければ、仕入れ先に追って確認します。"
+      }
+    },
+    "in writing": {
+      "lemma": "in writing",
+      "pos": "熟",
+      "ja": "書面で",
+      "note": "口頭（verbally）と対になる",
+      "example": {
+        "en": "Please confirm the new delivery date in writing.",
+        "ja": "新しい納品日を書面でご確認ください。"
+      }
+    }
+  },
+  "point": {
+    "flow": "報告（督促状） → 確認の質問（金額・原因） → 判断（元の金額だけ払う） → 指示（免除の交渉） → 追加の指示（住所変更と書面）",
+    "items": [
+      {
+        "title": "報告と指示の型は、問い→答えの往復を追う",
+        "body": "部下の報告に上司が質問を重ね、原因が分かったところで判断が下る。質問の答えに当たる行（金額・期限・原因）に設問の根拠が集まるので、上司の疑問文の直後に集中する。"
+      },
+      {
+        "title": "金額が2つ出たら、どちらを払う・免除するかを分ける",
+        "body": "元の請求額と追加の料金のように、性質の違う数字が並ぶことが多い。指示の場面で「どちらの数字を払うか」「どちらを取り消すか」が言い換えて問われるので、数字ごとに役割を付けて聞く。"
+      },
+      {
+        "title": "誰も言わない事実は、同じ意味の語が重なる所にある",
+        "body": "infer の設問の根拠は、別々の話者が似た語（previous / old など）を言う箇所に置かれやすい。1人の発言だけで判断せず、もう1人が同じことを別の言い方で補っていないかを確かめる。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "type": "part3",
+  "id": "2026-12-06-0408-1",
+  "date": "2026-12-06",
+  "time": "04:08",
+  "scene": "広報・販促｜業界誌の広告枠の比較と掲載誌の決定",
+  "speakers": [
+    {
+      "tag": "M",
+      "role": "男性",
+      "accent": "en-US"
+    },
+    {
+      "tag": "W",
+      "role": "女性",
+      "accent": "en-GB"
+    }
+  ],
+  "lines": [
+    {
+      "tag": "M",
+      "en": "Rachel, marketing wants us to put together an ad for the spring catalog. Have you looked at the two magazine offers?",
+      "ja": "レイチェル、マーケティング部が春のカタログの広告をまとめてほしいそうです。2つの雑誌からの提案は見ましたか。"
+    },
+    {
+      "tag": "W",
+      "en": "I have. Harbor Business Monthly charges two thousand dollars for a full page in its April issue.",
+      "ja": "見ました。ハーバー・ビジネス・マンスリーは、4月号の全面広告で2,000ドルです。"
+    },
+    {
+      "tag": "M",
+      "en": "And the other one, Trade Lines Weekly?",
+      "ja": "もう1つのトレード・ラインズ・ウィークリーは？"
+    },
+    {
+      "tag": "W",
+      "en": "They'd run a half page in three issues for twenty-four hundred, but the artwork is due this Friday.",
+      "ja": "3号にわたって半ページ広告を2,400ドルで載せてくれますが、広告原稿の締め切りが今週の金曜日です。"
+    },
+    {
+      "tag": "M",
+      "en": "That's tight. Our designer is tied up with the product photos until next Wednesday.",
+      "ja": "それは厳しいですね。デザイナーは来週の水曜日まで商品写真の仕事で手がふさがっています。"
+    },
+    {
+      "tag": "W",
+      "en": "Then the monthly magazine makes more sense. Its artwork isn't due until March twentieth.",
+      "ja": "それなら月刊誌のほうが理にかなっていますね。そちらは原稿の締め切りが3月20日です。"
+    },
+    {
+      "tag": "M",
+      "en": "Agreed. It also reaches more retail buyers, and they're the readers we want.",
+      "ja": "賛成です。それに小売のバイヤーにより多く届きますし、まさに私たちが狙っている読者です。"
+    },
+    {
+      "tag": "W",
+      "en": "OK. I'll call their sales office and lock in the April page before someone else takes it.",
+      "ja": "わかりました。先方の営業部に電話して、ほかの誰かに取られる前に4月号のページを押さえます。"
+    },
+    {
+      "tag": "M",
+      "en": "Great. Could you also ask whether they offer a discount for booking two issues at once?",
+      "ja": "いいですね。2号分をまとめて申し込んだ場合の割引があるかどうかも聞いてもらえますか。"
+    },
+    {
+      "tag": "W",
+      "en": "Sure, I'll find out and get back to you this afternoon.",
+      "ja": "はい、確認して今日の午後にご連絡します。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "gist",
+      "prompt": "What are the speakers mainly discussing?",
+      "promptJa": "話し手たちは主に何について話していますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Hiring a new graphic designer",
+          "ja": "新しいグラフィックデザイナーを雇うこと"
+        },
+        {
+          "key": "B",
+          "text": "Choosing where to place an advertisement",
+          "ja": "広告をどこに出すかを選ぶこと"
+        },
+        {
+          "key": "C",
+          "text": "Taking photos for a product catalog",
+          "ja": "商品カタログ用の写真を撮ること"
+        },
+        {
+          "key": "D",
+          "text": "Starting a new business magazine",
+          "ja": "新しいビジネス誌を創刊すること"
+        }
+      ],
+      "answer": "B",
+      "evidence": [
+        0,
+        1
+      ],
+      "explanation": "冒頭で男性が put together an ad と言い、two magazine offers を見たかと尋ね、女性が各誌の料金を説明している。広告をどちらの雑誌に載せるかの話なので B が正解。C の product photos はデザイナーが手がけている別の仕事として出てくるだけで、話題の中心ではない。",
+      "tip": "1問目の gist は冒頭2行で決まる。ad と two magazine offers の2語がそろった時点で「広告の掲載先選び」とまとめられる。"
+    },
+    {
+      "id": "q2",
+      "type": "detail",
+      "prompt": "Why do the speakers decide against Trade Lines Weekly?",
+      "promptJa": "話し手たちはなぜトレード・ラインズ・ウィークリーを選ばないのですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "It costs more than the budget allows.",
+          "ja": "予算を超える費用がかかるから。"
+        },
+        {
+          "key": "B",
+          "text": "It does not reach retail buyers.",
+          "ja": "小売のバイヤーに届かないから。"
+        },
+        {
+          "key": "C",
+          "text": "It only offers space in April.",
+          "ja": "4月号の枠しかないから。"
+        },
+        {
+          "key": "D",
+          "text": "The artwork would not be ready in time.",
+          "ja": "広告原稿が間に合わないから。"
+        }
+      ],
+      "answer": "D",
+      "evidence": [
+        3,
+        4
+      ],
+      "explanation": "女性が the artwork is due this Friday と締め切りを伝え、男性が designer is tied up ... until next Wednesday と答えている。金曜の締め切りに対してデザイナーが水曜まで空かないので、原稿が間に合わない。B は月刊誌のほうが retail buyers に多く届くという話から作った引っかけで、週刊誌が届かないとは言っていない。",
+      "tip": "「なぜ選ばないか」は1行では決まらない。締め切り（Friday）と担当者の空き（next Wednesday）を突き合わせて理由を組み立てる。"
+    },
+    {
+      "id": "q3",
+      "type": "next",
+      "prompt": "What will the woman probably do next?",
+      "promptJa": "女性は次に何をすると考えられますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Contact a magazine's sales department",
+          "ja": "雑誌の営業部に連絡する"
+        },
+        {
+          "key": "B",
+          "text": "Send the product photos to a designer",
+          "ja": "商品写真をデザイナーに送る"
+        },
+        {
+          "key": "C",
+          "text": "Change the date of the catalog launch",
+          "ja": "カタログの発売日を変更する"
+        },
+        {
+          "key": "D",
+          "text": "Compare prices with another printer",
+          "ja": "別の印刷会社と価格を比べる"
+        }
+      ],
+      "answer": "A",
+      "evidence": [
+        7
+      ],
+      "explanation": "女性が I'll call their sales office and lock in the April page と言っている。call が contact に、sales office が sales department に言い換えられた A が正解。B の photos はデザイナーの仕事の話で、女性が送るとは言っていない。",
+      "tip": "next の設問は終盤の I'll ... を待つ。動詞（call）が選択肢では contact のような広い語に置き換わる。"
+    }
+  ],
+  "glossary": {
+    "put together": {
+      "lemma": "put together",
+      "pos": "熟",
+      "ja": "まとめる、作成する",
+      "note": "prepare / create の言い換え",
+      "example": {
+        "en": "Could you put together a short summary of the survey results?",
+        "ja": "アンケート結果の短い要約をまとめてもらえますか。"
+      }
+    },
+    "run": {
+      "lemma": "run",
+      "pos": "動",
+      "ja": "（広告・記事を）掲載する",
+      "note": "「走る」ではなく、新聞・雑誌に載せる意味",
+      "example": {
+        "en": "The local paper will run our job advertisement next Monday.",
+        "ja": "地元紙が来週の月曜日に当社の求人広告を掲載する。"
+      }
+    },
+    "issues": {
+      "lemma": "issue",
+      "pos": "名",
+      "ja": "（雑誌の）号",
+      "note": "「問題」ではなく、定期刊行物の一冊の意味",
+      "example": {
+        "en": "The article appeared in the March issue of the newsletter.",
+        "ja": "その記事は会報の3月号に載った。"
+      }
+    },
+    "due": {
+      "lemma": "due",
+      "pos": "形",
+      "ja": "提出期限が来て、締め切りの",
+      "note": "be due + 日付 で「〜が締め切り」",
+      "example": {
+        "en": "The final report is due at the end of the month.",
+        "ja": "最終報告書は月末が提出期限だ。"
+      }
+    },
+    "tied up": {
+      "lemma": "be tied up",
+      "pos": "熟",
+      "ja": "手がふさがっている、忙しい",
+      "note": "busy / unavailable の言い換え",
+      "example": {
+        "en": "I'm tied up in meetings all morning, so let's talk after lunch.",
+        "ja": "午前中はずっと会議でふさがっているので、昼食後に話しましょう。"
+      }
+    },
+    "makes more sense": {
+      "lemma": "make sense",
+      "pos": "熟",
+      "ja": "理にかなう、得策だ",
+      "note": "more を挟んで「〜のほうが得策だ」",
+      "example": {
+        "en": "It makes more sense to ship the items together.",
+        "ja": "品物はまとめて発送したほうが合理的だ。"
+      }
+    },
+    "retail": {
+      "lemma": "retail",
+      "pos": "形",
+      "ja": "小売の",
+      "note": "対になる語は wholesale（卸売の）",
+      "example": {
+        "en": "Our retail stores will stay open until nine during the sale.",
+        "ja": "セール期間中、当社の小売店は9時まで営業する。"
+      }
+    },
+    "lock in": {
+      "lemma": "lock in",
+      "pos": "熟",
+      "ja": "（枠・価格を）確保する、押さえる",
+      "note": "reserve / secure の言い換え",
+      "example": {
+        "en": "Sign the contract today to lock in this year's price.",
+        "ja": "今年の価格で確定させるには、本日契約にご署名ください。"
+      }
+    },
+    "booking": {
+      "lemma": "book",
+      "pos": "動",
+      "ja": "予約する、申し込む",
+      "note": "選択肢では reserve に置き換わりやすい",
+      "example": {
+        "en": "We recommend booking the conference room at least a week ahead.",
+        "ja": "会議室は少なくとも1週間前に予約することをお勧めします。"
+      }
+    },
+    "at once": {
+      "lemma": "at once",
+      "pos": "熟",
+      "ja": "同時に、一度に",
+      "note": "「すぐに」の意味もあるが、ここは「まとめて」",
+      "example": {
+        "en": "You can upload up to ten files at once.",
+        "ja": "一度に最大10個のファイルをアップロードできます。"
+      }
+    },
+    "get back to": {
+      "lemma": "get back to",
+      "pos": "熟",
+      "ja": "（人に）折り返し連絡する",
+      "note": "contact again / reply の言い換え",
+      "example": {
+        "en": "Let me check the schedule and get back to you tomorrow.",
+        "ja": "予定を確認して、明日改めてご連絡します。"
+      }
+    }
+  },
+  "point": {
+    "flow": "依頼 → 2案の提示（料金・条件） → 制約（締め切りと担当者） → 決定と理由 → 次の行動と追加の依頼",
+    "items": [
+      {
+        "title": "2案が出たら、料金・期限・対象の3点で比べる",
+        "body": "比較と決定の型では、2つの案の料金や回数のほかに、締め切りや届く相手のような条件が必ず出る。どちらを選んだかだけでなく、どの条件で外したかが設問になるので、案ごとに3点を並べて聞く。"
+      },
+      {
+        "title": "「無理だ」の理由は、2人の発言をつないで作られる",
+        "body": "片方が期限を言い、もう片方が人手や都合を言うことで、案が落ちる理由が初めて決まる。That's tight. のような反応の直後の一文まで聞くと、理由の設問が解ける。"
+      },
+      {
+        "title": "締めの I'll と Could you は別の設問になる",
+        "body": "最後に一方が自分の行動を宣言し、もう一方が追加の依頼をすることが多い。「誰が何をするか」を分けて覚えておくと、next の設問で主語を取り違えない。"
+      }
+    ]
+  }
+}
