@@ -500,5 +500,22 @@
       "url": "https://www.justice.gov/opa/pr/cadence-design-systems-agrees-plead-guilty-and-pay-over-140-million-unlawfully-exporting",
       "date": "2025-07-28"
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2026-12-05-1645/00.mp3",
+      "audio/2026-12-05-1645/01.mp3",
+      "audio/2026-12-05-1645/02.mp3",
+      "audio/2026-12-05-1645/03.mp3",
+      "audio/2026-12-05-1645/04.mp3",
+      "audio/2026-12-05-1645/05.mp3",
+      "audio/2026-12-05-1645/06.mp3",
+      "audio/2026-12-05-1645/07.mp3"
+    ],
+    "voice": "Leda",
+    "bytes": 216064,
+    "model": "gemini-3.1-flash-tts-preview",
+    "madeAt": "2026-12-05T07:49:38.382Z",
+    "trimmed": true
+  }
 }
