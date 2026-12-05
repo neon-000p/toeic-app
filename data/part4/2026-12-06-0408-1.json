@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 1,
+  "type": "part4",
+  "id": "2026-12-06-0408-1",
+  "date": "2026-12-06",
+  "time": "04:08",
+  "createdAt": "2026-12-06T04:08:00+09:00",
+  "sample": false,
+  "scene": "館内放送｜図書館の暖房工事による閲覧室の早期閉室と代わりの自習室",
+  "talkType": "announcement",
+  "intro": "Questions 1 through 3 refer to the following announcement.",
+  "speaker": {
+    "tag": "M",
+    "role": "男性",
+    "accent": "en-AU"
+  },
+  "lines": [
+    {
+      "en": "Good afternoon, and thank you for visiting the Westbrook Public Library.",
+      "ja": "こんにちは。ウェストブルック公立図書館にお越しいただき、ありがとうございます。"
+    },
+    {
+      "en": "Please note that the third-floor reading room will close at three o'clock today, two hours earlier than usual.",
+      "ja": "本日、3階の閲覧室は、通常より2時間早い3時に閉室いたしますのでご注意ください。"
+    },
+    {
+      "en": "Workers need to replace part of the heating system, and the job can't be put off any longer.",
+      "ja": "作業員が暖房設備の一部を交換する必要があり、この作業はこれ以上先送りできません。"
+    },
+    {
+      "en": "If you were planning to study there, the group rooms on the second floor have been opened up for quiet use until six.",
+      "ja": "閲覧室で勉強するご予定だった方のために、2階のグループ室を6時まで静かにご利用いただけるよう開放しています。"
+    },
+    {
+      "en": "Laptops can be plugged in at any desk, but we're running short on extension cords.",
+      "ja": "ノートパソコンはどの机でも電源につなげますが、延長コードが不足しております。"
+    },
+    {
+      "en": "Books from the third floor can still be borrowed.",
+      "ja": "3階の本は引き続き借りることができます。"
+    },
+    {
+      "en": "Just fill in a request card at the front desk, and a staff member will bring the items down to you within fifteen minutes.",
+      "ja": "正面カウンターで請求カードにご記入いただければ、15分以内に職員が資料をお持ちします。"
+    },
+    {
+      "en": "Before you leave the reading room, please make sure to take all of your belongings with you.",
+      "ja": "閲覧室を出る前に、必ず持ち物をすべてお持ちください。"
+    },
+    {
+      "en": "The room will reopen at nine tomorrow morning.",
+      "ja": "閲覧室は明朝9時に再開いたします。"
+    },
+    {
+      "en": "We apologize for any inconvenience.",
+      "ja": "ご不便をおかけし、申し訳ございません。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who",
+      "prompt": "Who most likely are the listeners?",
+      "promptJa": "聞き手は誰だと考えられますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Workers repairing the heating system",
+          "ja": "暖房設備を修理している作業員"
+        },
+        {
+          "key": "B",
+          "text": "Staff members at a library",
+          "ja": "図書館の職員"
+        },
+        {
+          "key": "C",
+          "text": "People using a public library",
+          "ja": "公立図書館の利用者"
+        },
+        {
+          "key": "D",
+          "text": "Students attending a group class",
+          "ja": "グループ授業に出席している学生"
+        }
+      ],
+      "answer": "C",
+      "evidence": [
+        0
+      ],
+      "explanation": "冒頭で thank you for visiting the Westbrook Public Library と呼びかけているので、聞き手は図書館の来館者。visiting が using に言い換えられた C が正解。B の staff member は資料を運ぶ側として出てくる人で、放送を聞いている側ではない。",
+      "tip": "アナウンスの聞き手は、最初の呼びかけ（thank you for visiting / Attention, passengers など）で決まる。中盤に出てくる職員や作業員の語に引っ張られない。"
+    },
+    {
+      "id": "q2",
+      "type": "detail",
+      "prompt": "Why will the reading room close early today?",
+      "promptJa": "閲覧室は今日なぜ早く閉まるのですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "A group event will be held there.",
+          "ja": "そこでグループの催しが開かれるから。"
+        },
+        {
+          "key": "B",
+          "text": "Some equipment must be replaced.",
+          "ja": "設備の一部を取り替えなければならないから。"
+        },
+        {
+          "key": "C",
+          "text": "Books are being moved to another floor.",
+          "ja": "本を別の階へ移しているから。"
+        },
+        {
+          "key": "D",
+          "text": "There are not enough staff members.",
+          "ja": "職員の数が足りないから。"
+        }
+      ],
+      "answer": "B",
+      "evidence": [
+        1,
+        2
+      ],
+      "explanation": "閉室を告げた直後に Workers need to replace part of the heating system と理由を述べている。heating system が equipment に言い換えられた B が正解。D は running short on（不足している）から作った引っかけで、不足しているのは延長コードであって職員ではない。",
+      "tip": "告知の直後の文が理由になる。「足りない」という語が出ても、何が足りないのかまで確かめてから選ぶ。"
+    },
+    {
+      "id": "q3",
+      "type": "next",
+      "prompt": "What are listeners asked to do to borrow books from the third floor?",
+      "promptJa": "3階の本を借りるには、聞き手は何をするよう求められていますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Return to the library tomorrow morning",
+          "ja": "明日の朝、図書館に戻る"
+        },
+        {
+          "key": "B",
+          "text": "Go up to the reading room before three",
+          "ja": "3時前に閲覧室へ上がる"
+        },
+        {
+          "key": "C",
+          "text": "Call the library fifteen minutes ahead",
+          "ja": "15分前に図書館へ電話する"
+        },
+        {
+          "key": "D",
+          "text": "Complete a form at the main counter",
+          "ja": "正面カウンターで用紙に記入する"
+        }
+      ],
+      "answer": "D",
+      "evidence": [
+        5,
+        6
+      ],
+      "explanation": "Books ... can still be borrowed の後で、fill in a request card at the front desk と手順を示している。fill in が complete、request card が form、front desk が main counter に言い換えられた D が正解。C の fifteen minutes は職員が本を届けるまでの時間で、事前に電話する話ではない。",
+      "tip": "手順の設問は、命令文（Just fill in ...）の動詞と場所の両方を言い換えで探す。数字は「誰の何の時間か」を付けて覚える。"
+    }
+  ],
+  "glossary": {
+    "earlier than usual": {
+      "lemma": "earlier than usual",
+      "pos": "熟",
+      "ja": "通常より早く",
+      "note": "比較の基準 usual（いつも）が省略された定型",
+      "example": {
+        "en": "The office will close earlier than usual on Friday.",
+        "ja": "金曜日はオフィスが通常より早く閉まります。"
+      }
+    },
+    "put off": {
+      "lemma": "put off",
+      "pos": "熟",
+      "ja": "延期する、先送りする",
+      "note": "postpone / delay の言い換え",
+      "example": {
+        "en": "We had to put off the product launch until next spring.",
+        "ja": "製品の発売を来春まで延期しなければならなかった。"
+      }
+    },
+    "opened up": {
+      "lemma": "open up",
+      "pos": "熟",
+      "ja": "（場所を）開放する、使えるようにする",
+      "note": "空いていなかった場所を使えるようにする意味",
+      "example": {
+        "en": "The hotel opened up its garden for the wedding reception.",
+        "ja": "ホテルは結婚披露宴のために庭園を開放した。"
+      }
+    },
+    "plugged in": {
+      "lemma": "plug in",
+      "pos": "熟",
+      "ja": "電源につなぐ",
+      "note": "反対は unplug",
+      "example": {
+        "en": "Make sure the printer is plugged in before you call support.",
+        "ja": "サポートに電話する前に、プリンターが電源につながっているか確認してください。"
+      }
+    },
+    "running short on": {
+      "lemma": "run short on",
+      "pos": "熟",
+      "ja": "〜が不足してきている",
+      "note": "not enough / low on の言い換え",
+      "example": {
+        "en": "We are running short on paper cups, so please order more.",
+        "ja": "紙コップが足りなくなってきているので、追加で注文してください。"
+      }
+    },
+    "extension cords": {
+      "lemma": "extension cord",
+      "pos": "名",
+      "ja": "延長コード",
+      "note": "",
+      "example": {
+        "en": "Please do not connect two extension cords together.",
+        "ja": "延長コードを2本つなげて使わないでください。"
+      }
+    },
+    "fill in": {
+      "lemma": "fill in",
+      "pos": "熟",
+      "ja": "（用紙に）記入する",
+      "note": "complete a form の言い換え",
+      "example": {
+        "en": "Please fill in this form and hand it to the receptionist.",
+        "ja": "この用紙にご記入のうえ、受付係にお渡しください。"
+      }
+    },
+    "front desk": {
+      "lemma": "front desk",
+      "pos": "熟",
+      "ja": "受付、正面カウンター",
+      "note": "reception / main counter の言い換え",
+      "example": {
+        "en": "Guests can pick up their room keys at the front desk.",
+        "ja": "宿泊客は受付で部屋の鍵を受け取れます。"
+      }
+    },
+    "make sure": {
+      "lemma": "make sure",
+      "pos": "熟",
+      "ja": "必ず〜する、確かめる",
+      "note": "make sure to do / make sure (that) 節 の2形",
+      "example": {
+        "en": "Please make sure to turn off the lights when you leave.",
+        "ja": "退出時は必ず電気を消してください。"
+      }
+    },
+    "belongings": {
+      "lemma": "belongings",
+      "pos": "名",
+      "ja": "持ち物、所持品",
+      "note": "常に複数形で使う",
+      "example": {
+        "en": "Passengers should keep their belongings with them at all times.",
+        "ja": "乗客は常に持ち物を身に付けておいてください。"
+      }
+    },
+    "inconvenience": {
+      "lemma": "inconvenience",
+      "pos": "名",
+      "ja": "不便、迷惑",
+      "note": "アナウンスの締めの定型 apologize for any inconvenience",
+      "example": {
+        "en": "We apologize for the inconvenience caused by the delay.",
+        "ja": "遅延によりご迷惑をおかけしたことをお詫びします。"
+      }
+    }
+  },
+  "point": {
+    "flow": "呼びかけ → 告知（早期閉室と時刻） → 理由 → 代わりの手段 → 手順 → 注意 → 再開の予告",
+    "items": [
+      {
+        "title": "アナウンスは「誰に・何が・なぜ・どうすれば」で聞く",
+        "body": "館内放送は、呼びかけで聞き手が決まり、告知の直後に理由、その後に代わりの手段と手順が続く。4つの枠を用意して聞くと、who・detail・next の3問がそれぞれの枠から出ていることが分かる。"
+      },
+      {
+        "title": "時刻と数字は、何の数字かを付けて覚える",
+        "body": "閉室の時刻、短縮された時間、代わりの場所の利用時間、待ち時間、再開時刻のように、アナウンスには数字が多い。誤答はこれらを入れ替えて作られるので、数字が出るたびに「何の数字か」を一言添えて記憶する。"
+      },
+      {
+        "title": "代わりの手段の後の命令文が依頼の設問になる",
+        "body": "can still ... のような「まだできること」の直後に、Just fill in ... や Please ... の命令文が続く。聞き手への依頼は動詞と場所が言い換えられて選択肢に並ぶので、命令文は丸ごと押さえる。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "type": "part4",
+  "id": "2026-12-06-0408-2",
+  "date": "2026-12-06",
+  "time": "04:08",
+  "createdAt": "2026-12-06T04:08:00+09:00",
+  "sample": false,
+  "scene": "スピーチ｜社内表彰での年間最優秀チームの発表と問い合わせ急増への対応",
+  "talkType": "speech",
+  "intro": "Questions 1 through 3 refer to the following speech.",
+  "speaker": {
+    "tag": "W",
+    "role": "女性",
+    "accent": "en-GB"
+  },
+  "lines": [
+    {
+      "en": "Good evening, everyone, and thank you for joining us at this year's Kestrel Logistics awards dinner.",
+      "ja": "皆さん、こんばんは。今年のケストレル物流の表彰ディナーにご参加いただき、ありがとうございます。"
+    },
+    {
+      "en": "I'm pleased to present our final award, Team of the Year, to the customer support group in our Riverside office.",
+      "ja": "最後の賞である年間最優秀チーム賞を、リバーサイド事務所の顧客サポートグループに贈ることができ、うれしく思います。"
+    },
+    {
+      "en": "Last spring, this team took on a huge challenge when we switched to a new order-tracking system.",
+      "ja": "昨年の春、新しい注文追跡システムに切り替えた際、このチームは大きな難題を引き受けました。"
+    },
+    {
+      "en": "Calls doubled almost overnight, from about four hundred a day to more than eight hundred.",
+      "ja": "電話はほぼ一夜にして倍増し、1日約400件から800件以上になりました。"
+    },
+    {
+      "en": "Rather than fall behind, the team stayed on late, wrote simple guides for customers, and trained other departments to answer basic questions.",
+      "ja": "対応が遅れないよう、チームは遅くまで残って顧客向けの簡単な手引きを作り、他部署が基本的な質問に答えられるよう研修を行いました。"
+    },
+    {
+      "en": "By the end of the summer, complaints had dropped by forty percent.",
+      "ja": "夏の終わりには、苦情は40パーセント減っていました。"
+    },
+    {
+      "en": "Honestly, I didn't think that was possible.",
+      "ja": "正直なところ、そんなことができるとは思っていませんでした。"
+    },
+    {
+      "en": "Their guides are now being used in all six of our regional offices.",
+      "ja": "彼らの手引きは現在、6つの地域事務所すべてで使われています。"
+    },
+    {
+      "en": "Team leader Hannah Brooks is here tonight to accept the award on the team's behalf.",
+      "ja": "今夜はチームリーダーのハンナ・ブルックスさんが、チームを代表して賞を受け取りに来てくれています。"
+    },
+    {
+      "en": "Please join me in giving them a big round of applause.",
+      "ja": "皆さん、どうぞ盛大な拍手をお願いします。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "gist",
+      "prompt": "What is the purpose of the speech?",
+      "promptJa": "このスピーチの目的は何ですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "To honor a team's accomplishments",
+          "ja": "チームの功績をたたえること"
+        },
+        {
+          "key": "B",
+          "text": "To introduce a new tracking system",
+          "ja": "新しい追跡システムを紹介すること"
+        },
+        {
+          "key": "C",
+          "text": "To welcome a new team leader",
+          "ja": "新しいチームリーダーを歓迎すること"
+        },
+        {
+          "key": "D",
+          "text": "To announce the opening of an office",
+          "ja": "事務所の開設を発表すること"
+        }
+      ],
+      "answer": "A",
+      "evidence": [
+        1
+      ],
+      "explanation": "冒頭近くで present our final award, Team of the Year, to the customer support group と述べ、その後チームの取り組みと成果を紹介している。賞を贈ってたたえる場なので A が正解。B の new order-tracking system はチームが苦労した背景として出てくるだけで、紹介が目的ではない。",
+      "tip": "スピーチの目的は、謝辞の次の一文（I'm pleased to ...）で決まる。present an award が honor / recognize に言い換えられる。"
+    },
+    {
+      "id": "q2",
+      "type": "intent",
+      "prompt": "What does the speaker mean when she says, \"Honestly, I didn't think that was possible\"?",
+      "promptJa": "話し手が \"Honestly, I didn't think that was possible\" と言う際、何を意図していますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "She doubted the new system would work.",
+          "ja": "新しいシステムがうまくいくか疑っていた。"
+        },
+        {
+          "key": "B",
+          "text": "She thinks the figures may be wrong.",
+          "ja": "数字が間違っているかもしれないと思っている。"
+        },
+        {
+          "key": "C",
+          "text": "She is impressed by the team's results.",
+          "ja": "チームの成果に感心している。"
+        },
+        {
+          "key": "D",
+          "text": "She was surprised that calls had doubled.",
+          "ja": "電話が倍増したことに驚いた。"
+        }
+      ],
+      "answer": "C",
+      "evidence": [
+        5,
+        6
+      ],
+      "explanation": "直前の文で complaints had dropped by forty percent と成果を述べ、それを受けて「そんなことが可能だとは思わなかった」と言っている。予想を超える結果への感心を表しているので C が正解。D の doubled は電話の数の話で、引用の that が指すのは直前の苦情の減少である。",
+      "tip": "引用の中の that や it が何を指すかは、直前の1文で決まる。さらに前の数字（doubled）を指していると取ると誤答に誘われる。"
+    },
+    {
+      "id": "q3",
+      "type": "infer",
+      "prompt": "What is suggested about the guides the team wrote?",
+      "promptJa": "チームが作った手引きについて何が示唆されていますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "They were written by another department.",
+          "ja": "別の部署が書いたものである。"
+        },
+        {
+          "key": "B",
+          "text": "They have been adopted across the company.",
+          "ja": "会社全体で採用されている。"
+        },
+        {
+          "key": "C",
+          "text": "They will be revised next spring.",
+          "ja": "来年の春に改訂される予定だ。"
+        },
+        {
+          "key": "D",
+          "text": "They were designed for new employees.",
+          "ja": "新入社員向けに作られた。"
+        }
+      ],
+      "answer": "B",
+      "evidence": [
+        7
+      ],
+      "explanation": "Their guides are now being used in all six of our regional offices と述べている。地域事務所のすべてで使われているので、社内全体に広まっていると言える。being used が adopted、all six ... offices が across the company に言い換えられた B が正解。A の other departments はチームが研修をした相手で、手引きの書き手ではない。",
+      "tip": "infer の設問は、all や every のような範囲を表す語を「全社で」「どこでも」と言い換えて選ぶ。誰が書き、誰が教わったかの主語を取り違えない。"
+    }
+  ],
+  "glossary": {
+    "present": {
+      "lemma": "present",
+      "pos": "動",
+      "ja": "（賞などを）贈る、授与する",
+      "note": "「出席している」「発表する」とは別の用法。present A to B の形",
+      "example": {
+        "en": "The mayor will present the prizes at the end of the ceremony.",
+        "ja": "式の最後に市長が賞を授与する。"
+      }
+    },
+    "took on": {
+      "lemma": "take on",
+      "pos": "熟",
+      "ja": "（仕事・難題を）引き受ける",
+      "note": "accept / handle の言い換え",
+      "example": {
+        "en": "She took on extra responsibilities while her manager was away.",
+        "ja": "彼女は上司の不在中、追加の仕事を引き受けた。"
+      }
+    },
+    "almost overnight": {
+      "lemma": "almost overnight",
+      "pos": "熟",
+      "ja": "ほぼ一夜にして、急に",
+      "note": "suddenly / very quickly の言い換え",
+      "example": {
+        "en": "Demand for the new app grew almost overnight.",
+        "ja": "新しいアプリの需要は、ほぼ一夜にして高まった。"
+      }
+    },
+    "fall behind": {
+      "lemma": "fall behind",
+      "pos": "熟",
+      "ja": "遅れを取る、（仕事が）滞る",
+      "note": "behind schedule と同じ方向の語",
+      "example": {
+        "en": "If we lose another worker, production will fall behind.",
+        "ja": "もう1人人手が減れば、生産が遅れてしまう。"
+      }
+    },
+    "stayed on": {
+      "lemma": "stay on",
+      "pos": "熟",
+      "ja": "（予定より）残る、居残る",
+      "note": "work late / remain の言い換え",
+      "example": {
+        "en": "A few staff members stayed on to finish the inventory count.",
+        "ja": "棚卸しを終えるため、数人の職員が残った。"
+      }
+    },
+    "dropped by": {
+      "lemma": "drop by",
+      "pos": "熟",
+      "ja": "〜だけ減る",
+      "note": "by が差の大きさを示す。「立ち寄る」の drop by とは別",
+      "example": {
+        "en": "Sales of the old model dropped by ten percent last quarter.",
+        "ja": "旧型の売上は前四半期に10パーセント減った。"
+      }
+    },
+    "regional": {
+      "lemma": "regional",
+      "pos": "形",
+      "ja": "地域の、地方の",
+      "note": "regional office で「地域事務所、支社」",
+      "example": {
+        "en": "The regional manager visits each branch once a month.",
+        "ja": "地域統括マネージャーは月に一度各支店を訪れる。"
+      }
+    },
+    "on the team's behalf": {
+      "lemma": "on behalf of",
+      "pos": "熟",
+      "ja": "〜を代表して、〜の代わりに",
+      "note": "on A's behalf と on behalf of A は同じ意味",
+      "example": {
+        "en": "I am writing on behalf of the event committee.",
+        "ja": "イベント委員会を代表してご連絡しています。"
+      }
+    },
+    "round of applause": {
+      "lemma": "a round of applause",
+      "pos": "熟",
+      "ja": "ひとしきりの拍手",
+      "note": "スピーチの締めの定型 Please join me in giving ...",
+      "example": {
+        "en": "Let's give our guest speaker a warm round of applause.",
+        "ja": "ゲストスピーカーに温かい拍手をお送りしましょう。"
+      }
+    }
+  },
+  "point": {
+    "flow": "謝辞 → 誰の何の場か（賞の発表） → 背景（新システム） → 苦労（数字） → 取り組み → 成果（数字） → 感想 → 波及 → 受賞者の紹介と拍手",
+    "items": [
+      {
+        "title": "表彰スピーチは「何の賞・誰に・何をしたか」で聞く",
+        "body": "表彰の場面では、冒頭で賞の名前と受賞者が告げられ、その後に功績の中身が続く。目的の設問は前半、功績の細部や波及の設問は後半から出るので、賞と受賞者を早めに確定させてから中身に集中する。"
+      },
+      {
+        "title": "前と後の数字の組で、成果の大きさをつかむ",
+        "body": "400件から800件、苦情が40パーセント減のように、困難と成果がそれぞれ数字で示される。どちらの数字が困難でどちらが成果かを分けておくと、意図や推測の設問で「話し手が何に驚いているか」を取り違えない。"
+      },
+      {
+        "title": "短い感想の一言は、直前の事実への反応として聞く",
+        "body": "Honestly ... のような短い文は、それ単体では意味が決まらず、直前の文の事実を受けて意図が決まる。短い感想が聞こえたら、直前の文を頭の中でもう一度言い直してから選択肢を見る。"
+      }
+    ]
+  }
+}
