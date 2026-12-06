@@ -1,0 +1,512 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-06-1645",
+  "date": "2026-12-06",
+  "time": "16:45",
+  "createdAt": "2026-12-06T16:45:22+09:00",
+  "genre": "企業決算",
+  "genreEn": "Corporate Earnings",
+  "sample": false,
+  "title": {
+    "en": "Salesforce Shares Fall on Weak Sales Forecast",
+    "ja": "セールスフォース、弱い売上見通しで株価急落"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "Salesforce, a major U.S. maker of business software, reported record sales for its third quarter on December 2.",
+            "ja": "米業務ソフト大手のセールスフォースは12月2日、第3四半期として過去最高の売上高を発表した。"
+          },
+          {
+            "en": "Revenue rose 13% from a year earlier to $11.63 billion.",
+            "ja": "売上高は前年同期比13%増の116億3,000万ドルだった。"
+          },
+          {
+            "en": "However, the company expected fourth-quarter revenue of $12.14 billion to $12.29 billion, below what analysts had forecast.",
+            "ja": "しかし同社は第4四半期の売上高を121億4,000万〜122億9,000万ドルと見込み、アナリストの予想を下回った。"
+          },
+          {
+            "en": "Its shares fell sharply after the announcement.",
+            "ja": "発表後、同社の株価は急落した。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The weak outlook worries investors because the company mainly charges customers for each employee who uses its software.",
+            "ja": "この弱い見通しが投資家を不安にさせているのは、同社が主に、ソフトを使う社員1人ごとに顧客へ料金を請求しているからだ。"
+          },
+          {
+            "en": "AI agents, which are programs that can do tasks on their own, may reduce the number of workers that clients need.",
+            "ja": "AIエージェント、つまり自分で作業をこなせるプログラムは、顧客企業が必要とする従業員の数を減らすかもしれない。"
+          },
+          {
+            "en": "If that happens, clients could buy fewer user licenses.",
+            "ja": "そうなれば、顧客が購入する利用者ライセンスの数は減る可能性がある。"
+          },
+          {
+            "en": "To prepare, the company is adding fees that are based on how much customers actually use its AI tools.",
+            "ja": "これに備え、同社は顧客がAIツールを実際にどれだけ使ったかに応じた料金を加えつつある。"
+          },
+          {
+            "en": "Bookings for its AI products jumped 180% in the quarter.",
+            "ja": "同四半期のAI製品の受注額は180%急増した。"
+          },
+          {
+            "en": "Still, investors want to see whether this new income can grow fast enough to replace slower subscription sales.",
+            "ja": "それでも投資家は、この新しい収入が、伸びの鈍った定額契約の売上を補えるほど速く成長できるかを見極めたいと考えている。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "How much revenue did Salesforce report for its third quarter?",
+      "promptJa": "セールスフォースは第3四半期の売上高をいくらと発表しましたか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "$12.14 billion",
+          "ja": "121億4,000万ドル"
+        },
+        {
+          "key": "B",
+          "text": "$12.29 billion",
+          "ja": "122億9,000万ドル"
+        },
+        {
+          "key": "C",
+          "text": "$11.63 billion",
+          "ja": "116億3,000万ドル"
+        },
+        {
+          "key": "D",
+          "text": "$13 billion",
+          "ja": "130億ドル"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第1段落2文目に「Revenue rose 13% from a year earlier to $11.63 billion.」とあり、第3四半期の売上高は116億3,000万ドルです。(A) と (B) は第4四半期の『見通し』の下限と上限で、実績ではありません。(D) は本文の「13%」という増加率を金額にすり替えた引っかけです。",
+      "evidence": {
+        "p": 0,
+        "s": 1
+      },
+      "tip": "数字を問う設問では、本文の数字が『実績』か『見通し（expected / forecast）』かを必ず区別しましょう。同じ段落に複数の金額が並ぶ文書は Part 7 の定番です。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why are investors worried about the company's outlook?",
+      "promptJa": "投資家はなぜ同社の見通しを心配しているのですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Its third-quarter sales were the lowest in years.",
+          "ja": "第3四半期の売上が数年ぶりの低さだった"
+        },
+        {
+          "key": "B",
+          "text": "AI agents may lead clients to buy fewer user licenses.",
+          "ja": "AIで顧客のライセンス購入が減るかも"
+        },
+        {
+          "key": "C",
+          "text": "The company plans to stop charging for each user.",
+          "ja": "利用者ごとの課金をやめる予定だ"
+        },
+        {
+          "key": "D",
+          "text": "Bookings for its AI products fell in the quarter.",
+          "ja": "AI製品の受注が四半期で減った"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第2段落で、同社は利用者1人ごとに課金しており（1文目）、AIエージェントが顧客の必要人員を減らし（2文目）、その結果「clients could buy fewer user licenses」（3文目）と説明されています。(A) は本文の「record sales（過去最高）」と逆です。(C) 本文は課金をやめるとは言っておらず、利用量に応じた料金を『加える』としています。(D) は「jumped 180%（急増）」と逆です。",
+      "evidence": {
+        "p": 1,
+        "s": 2
+      },
+      "tip": "Why 問題は because や If that happens のような因果を示す語の前後に答えがあります。理由が複数の文にまたがる場合は、つながりを追って最後の結論の文を根拠にしましょう。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "revenue",
+      "pos": "名",
+      "ja": "収益、売上高",
+      "gloss": "",
+      "example": {
+        "en": "The hotel's revenue increased during the summer season.",
+        "ja": "そのホテルの売上高は夏のシーズンに増加した。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "forecast",
+      "pos": "動・名",
+      "ja": "予測する；予測",
+      "gloss": "",
+      "example": {
+        "en": "The manager forecast higher sales for next month.",
+        "ja": "マネジャーは来月の売上増を予測した。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "outlook",
+      "pos": "名",
+      "ja": "見通し、展望",
+      "gloss": "",
+      "example": {
+        "en": "The company has a positive outlook for the coming year.",
+        "ja": "その会社は来年について前向きな見通しを持っている。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "charge",
+      "pos": "動",
+      "ja": "（料金を）請求する",
+      "gloss": "",
+      "example": {
+        "en": "The store charges a small fee for home delivery.",
+        "ja": "その店は宅配に少額の手数料を請求する。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "reduce",
+      "pos": "動",
+      "ja": "減らす、削減する",
+      "gloss": "",
+      "example": {
+        "en": "We need to reduce printing costs in the office.",
+        "ja": "私たちはオフィスの印刷費を減らす必要がある。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "license",
+      "pos": "名",
+      "ja": "使用許可、ライセンス",
+      "gloss": "",
+      "example": {
+        "en": "Each new employee needs a software license.",
+        "ja": "新入社員はそれぞれソフトウェアの使用ライセンスが必要だ。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "booking",
+      "pos": "名",
+      "ja": "受注（額）、予約",
+      "gloss": "（＝顧客と結んだ契約で、今後売上になる金額のこと）",
+      "example": {
+        "en": "New bookings rose after the sales team hired more staff.",
+        "ja": "営業チームが人員を増やした後、新規受注が増えた。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "subscription",
+      "pos": "名",
+      "ja": "定額契約、購読",
+      "gloss": "",
+      "example": {
+        "en": "Please renew your subscription before the end of the month.",
+        "ja": "月末までに定額契約を更新してください。"
+      }
+    }
+  ],
+  "glossary": {
+    "reported": {
+      "lemma": "report",
+      "pos": "動",
+      "ja": "発表する",
+      "note": ""
+    },
+    "record": {
+      "lemma": "record",
+      "pos": "形",
+      "ja": "過去最高の",
+      "note": "名詞の前で形容詞的に使う"
+    },
+    "quarter": {
+      "lemma": "quarter",
+      "pos": "名",
+      "ja": "四半期",
+      "note": "1年を4つに分けた3か月"
+    },
+    "revenue": {
+      "lemma": "revenue",
+      "pos": "名",
+      "ja": "売上高、収益",
+      "note": ""
+    },
+    "expected": {
+      "lemma": "expect",
+      "pos": "動",
+      "ja": "見込む",
+      "note": ""
+    },
+    "analysts": {
+      "lemma": "analyst",
+      "pos": "名",
+      "ja": "アナリスト",
+      "note": ""
+    },
+    "forecast": {
+      "lemma": "forecast",
+      "pos": "動",
+      "ja": "予測する",
+      "note": "過去分詞も forecast"
+    },
+    "shares": {
+      "lemma": "share",
+      "pos": "名",
+      "ja": "株式、株価",
+      "note": ""
+    },
+    "sharply": {
+      "lemma": "sharply",
+      "pos": "副",
+      "ja": "急激に",
+      "note": ""
+    },
+    "announcement": {
+      "lemma": "announcement",
+      "pos": "名",
+      "ja": "発表",
+      "note": ""
+    },
+    "outlook": {
+      "lemma": "outlook",
+      "pos": "名",
+      "ja": "見通し",
+      "note": ""
+    },
+    "worries": {
+      "lemma": "worry",
+      "pos": "動",
+      "ja": "心配させる",
+      "note": "worry＋人：人を不安にさせる"
+    },
+    "investors": {
+      "lemma": "investor",
+      "pos": "名",
+      "ja": "投資家",
+      "note": ""
+    },
+    "mainly": {
+      "lemma": "mainly",
+      "pos": "副",
+      "ja": "主に",
+      "note": ""
+    },
+    "charges": {
+      "lemma": "charge",
+      "pos": "動",
+      "ja": "請求する",
+      "note": "charge A for B：BのことでAに請求する"
+    },
+    "employee": {
+      "lemma": "employee",
+      "pos": "名",
+      "ja": "従業員",
+      "note": ""
+    },
+    "agents": {
+      "lemma": "agent",
+      "pos": "名",
+      "ja": "代理（AI）",
+      "note": "AI agent：自分で作業するAI"
+    },
+    "reduce": {
+      "lemma": "reduce",
+      "pos": "動",
+      "ja": "減らす",
+      "note": ""
+    },
+    "clients": {
+      "lemma": "client",
+      "pos": "名",
+      "ja": "顧客",
+      "note": ""
+    },
+    "licenses": {
+      "lemma": "license",
+      "pos": "名",
+      "ja": "使用許可",
+      "note": ""
+    },
+    "prepare": {
+      "lemma": "prepare",
+      "pos": "動",
+      "ja": "備える",
+      "note": ""
+    },
+    "fees": {
+      "lemma": "fee",
+      "pos": "名",
+      "ja": "料金、手数料",
+      "note": ""
+    },
+    "based": {
+      "lemma": "base",
+      "pos": "動",
+      "ja": "基づかせる",
+      "note": "be based on：〜に基づく"
+    },
+    "actually": {
+      "lemma": "actually",
+      "pos": "副",
+      "ja": "実際に",
+      "note": ""
+    },
+    "bookings": {
+      "lemma": "booking",
+      "pos": "名",
+      "ja": "受注（額）",
+      "note": ""
+    },
+    "jumped": {
+      "lemma": "jump",
+      "pos": "動",
+      "ja": "急増する",
+      "note": ""
+    },
+    "income": {
+      "lemma": "income",
+      "pos": "名",
+      "ja": "収入",
+      "note": ""
+    },
+    "replace": {
+      "lemma": "replace",
+      "pos": "動",
+      "ja": "取って代わる",
+      "note": ""
+    },
+    "subscription": {
+      "lemma": "subscription",
+      "pos": "名",
+      "ja": "定額契約",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "先行詞を含む関係代名詞 what（below what S had forecast：Sが予想していた水準）",
+    "quote": "However, the company expected fourth-quarter revenue of $12.14 billion to $12.29 billion, below what analysts had forecast.",
+    "quoteJa": "しかし同社は第4四半期の売上高を121億4,000万〜122億9,000万ドルと見込み、アナリストの予想を下回った。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "what は「〜するもの・こと」という意味の関係代名詞で、先行詞（the thing）を自分の中に含みます。what analysts had forecast は「アナリストが予想していたもの（＝予想値）」という名詞のかたまりになり、前置詞 below の目的語になっています。had forecast は過去完了で、会社の発表（過去）より前に予想が出ていたことを示します。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "below what analysts had forecast ＝ below the level that analysts had forecast。what は the thing(s) which をまとめた形です。× below the level what analysts had forecast のように、先行詞と what を並べるのは誤りです。先行詞があれば which / that、無ければ what と覚えましょう。"
+      },
+      {
+        "heading": "TOEIC での出題",
+        "body": "Part 5 では空所の前に先行詞が無く、後ろが目的語の欠けた文（analysts had forecast）のときに what を選ばせる問題が定番です。選択肢に which・that・what が並んだら、まず空所の前に名詞があるかを確認します。Part 7 では higher than what was expected（予想より高い）などの比較表現でよく登場します。"
+      },
+      {
+        "heading": "ビジネス文書での応用",
+        "body": "Sales this month were higher than what we had planned.（今月の売上は計画していた水準を上回った。）／ Please tell us what you need for the event.（イベントに必要なものをお知らせください。）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "12月2日発表の8〜10月期は売上高116億3,000万ドル（前年比13%増）で過去最高。だが11〜1月期の売上見通しは121億4,000万〜122億9,000万ドルと、市場予想の約123億4,000万ドルを下回り、株価は急落した。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "同社の主な収入源は、ソフトを使う社員の人数で料金を取る1ユーザー単位の課金(per-seat pricing)だ。AIエージェントが業務を代行すれば、顧客は人員もライセンス数も減らせる。そこで同社はAIの使用量に応じた従量課金(usage-based pricing)を上乗せし、AI製品の受注は180%増えた。ただ、席数の鈍化を補えるかは未知数だ。"
+    },
+    {
+      "heading": "📌 3. 他社の新しい課金",
+      "body": "人事ソフトのWorkdayは2026年11月の決算で、定額契約に「使った分だけ減るクレジット」を組み合わせる方式を広げたと説明。導入は525社を超え、AI製品の年間経常収益は7億5,000万ドルと前年の2倍超になった。一方、顧客対応ソフトのIntercomは2023年から、AIが問い合わせを1件解決するごとに0.99ドルを取る成果報酬型の料金(outcome-based pricing)を採用し、このAIの年間経常収益は1億ドル近くに達したと報じられた。前者は席課金を残して上乗せし、後者は成果そのものに値段を付けた点が違う。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "freeeは2026年9月15日、税理士事務所向けAIエージェントの正式提供を始めた。料金は職員の人数ではなく、顧問先1社あたり月額1,000円（税抜）。同日始めた自社用AIエージェントの作成サービスは、月額5,000円に同額分の利用枠を含め、超過分を従量で請求する。定額と従量を組み合わせ、収入を見通しやすくする設計だ。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "per-seat pricing",
+      "pos": "熟",
+      "ja": "1ユーザー単位の課金",
+      "gloss": "（＝ソフトを使う人数に応じて料金を決める方式のこと）",
+      "example": {
+        "en": "Our software uses per-seat pricing, so a larger team pays more.",
+        "ja": "当社のソフトは1ユーザー単位の課金なので、人数の多いチームほど多く払う。"
+      }
+    },
+    {
+      "term": "usage-based pricing",
+      "pos": "熟",
+      "ja": "従量課金",
+      "gloss": "（＝使った量に応じて料金が決まる方式のこと）",
+      "example": {
+        "en": "The cloud service switched to usage-based pricing last spring.",
+        "ja": "そのクラウドサービスは昨春、従量課金に切り替えた。"
+      }
+    },
+    {
+      "term": "outcome-based pricing",
+      "pos": "熟",
+      "ja": "成果報酬型の料金",
+      "gloss": "（＝得られた成果の数に応じて料金を払う方式のこと）",
+      "example": {
+        "en": "The agency offers outcome-based pricing for each new customer it finds.",
+        "ja": "その代理店は、獲得した新規顧客1件ごとの成果報酬型の料金を提示している。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Salesforce Delivers Record Third Quarter Fiscal 2027 Results",
+      "publisher": "Business Wire (Morningstar)",
+      "url": "https://www.morningstar.com/news/business-wire/20261202602810/salesforce-delivers-record-third-quarter-fiscal-2027-results",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Why Salesforce Stock Fell Today",
+      "publisher": "The Motley Fool",
+      "url": "https://fool.com/investing/2026/12/03/why-salesforce-stock-fell-today",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Workday Q3 FY2027 Earnings Sees AI Revenue Soar as Agentic Platform Gains Traction",
+      "publisher": "Enterprise Times",
+      "url": "https://www.enterprisetimes.co.uk/2026/11/25/workday-q3-fy2027-earnings-sees-ai-revenue-soar-12-8-as-agentic-platform-gains-traction/",
+      "date": "2026-11-25"
+    },
+    {
+      "title": "Intercom's Fin AI agent is nearing $100M ARR",
+      "publisher": "Enterprise DNA",
+      "url": "https://enterprisedna.co/resources/ai-pulse/ai-pulse-2026-08-02-intercom-s-fin-ai-agent-is-nearing-100m-arr-roughly-half-of",
+      "date": "2026-08-02"
+    },
+    {
+      "title": "freee、「freee顧問先管理 | AIエージェント」と「freee Agent Hub」の正式提供を開始",
+      "publisher": "Digital PR Platform",
+      "url": "https://digitalpr.jp/r/143609",
+      "date": "2026-09-15"
+    }
+  ]
+}
