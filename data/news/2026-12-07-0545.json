@@ -1,0 +1,502 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-07-0545",
+  "date": "2026-12-07",
+  "time": "05:45",
+  "createdAt": "2026-12-07T05:45:27+09:00",
+  "genre": "小売・消費",
+  "genreEn": "Retail & Consumer",
+  "sample": false,
+  "title": {
+    "en": "U.S. Shoppers Feel a Little More Hopeful",
+    "ja": "米消費者心理、2か月連続で改善"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "American consumers felt more hopeful in early December, according to a monthly survey by the University of Michigan.",
+            "ja": "米ミシガン大学の月次調査によると、12月上旬の米国の消費者は先行きにやや明るい気持ちを持つようになった。"
+          },
+          {
+            "en": "Its main index climbed to 55.7 from 51.5 in November.",
+            "ja": "調査の主要指数は、11月の51.5から55.7に上昇した。"
+          },
+          {
+            "en": "This was the second monthly rise in a row, and the result was better than economists had expected.",
+            "ja": "上昇は2か月連続で、結果はエコノミストの予想を上回った。"
+          },
+          {
+            "en": "Most of the gain came from people's outlook, as households expect business conditions and jobs to improve.",
+            "ja": "上昇の大部分は先行きの見通しによるもので、家計は景気と雇用が改善すると見込んでいる。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "However, the overall mood remains weak compared with early 2026, before the conflict with Iran began.",
+            "ja": "しかし全体の気分は、イランとの紛争が始まる前の2026年初めと比べると、依然として弱いままだ。"
+          },
+          {
+            "en": "Many people are still unhappy about the high cost of living, and their view of their own finances edged down.",
+            "ja": "多くの人は高い生活費に今も不満を抱えており、自分の家計についての評価はわずかに下がった。"
+          },
+          {
+            "en": "On a positive note, households now expect prices to rise 3.5% over the next year, a little lower than before.",
+            "ja": "明るい面では、家計が予想する今後1年間の物価上昇率は3.5%と、前回よりやや低くなった。"
+          },
+          {
+            "en": "For retailers, the survey is good news during the busy holiday shopping season.",
+            "ja": "小売業者にとって、この調査は忙しい年末商戦の時期における朗報だ。"
+          },
+          {
+            "en": "Still, shoppers are expected to keep looking for discounts and good value.",
+            "ja": "それでも、買い物客は値引きやお得な商品を探し続けると見込まれている。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "What was the survey's main index in November?",
+      "promptJa": "11月の調査の主要指数はいくつでしたか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "3.5",
+          "ja": "3.5"
+        },
+        {
+          "key": "B",
+          "text": "51.5",
+          "ja": "51.5"
+        },
+        {
+          "key": "C",
+          "text": "55.7",
+          "ja": "55.7"
+        },
+        {
+          "key": "D",
+          "text": "57.5",
+          "ja": "57.5"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落2文目に Its main index climbed to 55.7 from 51.5 in November.（主要指数は11月の51.5から55.7に上昇した）とあり、11月の値は51.5。(C) の55.7は上昇後の12月の値で、climbed to（〜まで上がった）の後ろの数字。(A) の3.5は第2段落の「今後1年間の予想物価上昇率（%）」で、指数ではない。(D) の57.5は本文にない数字。",
+      "evidence": {
+        "p": 0,
+        "s": 1
+      },
+      "tip": "climb / rise to A from B は「BからAへ上がる」。to の後ろが変化後、from の後ろが変化前の数字なので、設問の時期（in November）と前置詞を照らし合わせて選ぶ。"
+    },
+    {
+      "id": "q2",
+      "type": "not",
+      "prompt": "What is NOT stated about U.S. households in the article?",
+      "promptJa": "記事の中で米国の家計について述べられていないことはどれですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "They expect business conditions to get better.",
+          "ja": "景気が良くなると見込んでいる"
+        },
+        {
+          "key": "B",
+          "text": "They are unhappy about the high cost of living.",
+          "ja": "高い生活費に不満がある"
+        },
+        {
+          "key": "C",
+          "text": "They expect prices to rise 3.5% over the next year.",
+          "ja": "今後1年で物価が3.5%上がると予想"
+        },
+        {
+          "key": "D",
+          "text": "They plan to spend more on gifts than last year.",
+          "ja": "贈り物に昨年より多く使う予定"
+        }
+      ],
+      "answer": "D",
+      "explanation": "正解は (D)。贈り物への支出を昨年より増やすという記述は本文のどこにもない。(A) は第1段落4文目 households expect business conditions and jobs to improve の言い換え（improve → get better）。(B) は第2段落2文目 still unhappy about the high cost of living と一致。(C) は第2段落3文目 households now expect prices to rise 3.5% over the next year と一致。本文は年末商戦に触れているが、買い物客は値引きを探し続けると書かれているだけで、支出を増やすとは述べていない。",
+      "evidence": {
+        "p": 1,
+        "s": 1
+      },
+      "tip": "NOT 問題は選択肢を1つずつ本文と照合し、記述が見つかったものを消していく。本文の話題（holiday shopping）に関係がありそうでも、書かれていない内容（spend more than last year）を選ぶ。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "survey",
+      "pos": "名",
+      "ja": "調査、アンケート",
+      "gloss": "",
+      "example": {
+        "en": "Please complete the customer survey by Friday.",
+        "ja": "金曜日までに顧客アンケートにご回答ください。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "climb",
+      "pos": "動",
+      "ja": "（数値が）上昇する",
+      "gloss": "",
+      "example": {
+        "en": "Online orders climbed by 15% last month.",
+        "ja": "先月、オンライン注文は15%増加した。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "in a row",
+      "pos": "熟",
+      "ja": "連続して",
+      "gloss": "",
+      "example": {
+        "en": "Our team has won the sales award three years in a row.",
+        "ja": "当チームは3年連続で営業賞を受賞している。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "outlook",
+      "pos": "名",
+      "ja": "見通し、展望",
+      "gloss": "",
+      "example": {
+        "en": "The company has a positive outlook for next year.",
+        "ja": "その会社は来年について明るい見通しを持っている。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "remain",
+      "pos": "動",
+      "ja": "〜のままである",
+      "gloss": "",
+      "example": {
+        "en": "The office will remain closed until Monday.",
+        "ja": "事務所は月曜日まで閉まったままです。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "cost of living",
+      "pos": "熟",
+      "ja": "生活費",
+      "gloss": "",
+      "example": {
+        "en": "The company raised salaries because of the higher cost of living.",
+        "ja": "生活費の上昇を受けて、会社は給与を引き上げた。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "retailer",
+      "pos": "名",
+      "ja": "小売業者、小売店",
+      "gloss": "",
+      "example": {
+        "en": "The retailer will open five new stores next spring.",
+        "ja": "その小売業者は来春、新たに5店舗を開く。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "discount",
+      "pos": "名・動",
+      "ja": "値引き（する）、割引",
+      "gloss": "",
+      "example": {
+        "en": "Members receive a 10% discount on all items.",
+        "ja": "会員は全商品が10%割引になります。"
+      }
+    }
+  ],
+  "glossary": {
+    "consumers": {
+      "lemma": "consumer",
+      "pos": "名",
+      "ja": "消費者",
+      "note": ""
+    },
+    "hopeful": {
+      "lemma": "hopeful",
+      "pos": "形",
+      "ja": "希望を持った",
+      "note": ""
+    },
+    "according to": {
+      "lemma": "according to",
+      "pos": "熟",
+      "ja": "〜によると",
+      "note": "情報の出どころを示す"
+    },
+    "monthly": {
+      "lemma": "monthly",
+      "pos": "形",
+      "ja": "毎月の",
+      "note": ""
+    },
+    "survey": {
+      "lemma": "survey",
+      "pos": "名",
+      "ja": "調査",
+      "note": ""
+    },
+    "index": {
+      "lemma": "index",
+      "pos": "名",
+      "ja": "指数",
+      "note": "複数形は indexes / indices"
+    },
+    "climbed": {
+      "lemma": "climb",
+      "pos": "動",
+      "ja": "上昇した",
+      "note": "climb to A from B：BからAに上がる"
+    },
+    "in a row": {
+      "lemma": "in a row",
+      "pos": "熟",
+      "ja": "連続して",
+      "note": ""
+    },
+    "economists": {
+      "lemma": "economist",
+      "pos": "名",
+      "ja": "経済専門家",
+      "note": ""
+    },
+    "expected": {
+      "lemma": "expect",
+      "pos": "動",
+      "ja": "予想した",
+      "note": "be expected to do：〜すると見込まれる"
+    },
+    "gain": {
+      "lemma": "gain",
+      "pos": "名",
+      "ja": "増加、上昇",
+      "note": ""
+    },
+    "outlook": {
+      "lemma": "outlook",
+      "pos": "名",
+      "ja": "見通し",
+      "note": ""
+    },
+    "households": {
+      "lemma": "household",
+      "pos": "名",
+      "ja": "家計、世帯",
+      "note": ""
+    },
+    "conditions": {
+      "lemma": "condition",
+      "pos": "名",
+      "ja": "状況",
+      "note": "business conditions：景気"
+    },
+    "improve": {
+      "lemma": "improve",
+      "pos": "動",
+      "ja": "改善する",
+      "note": ""
+    },
+    "overall": {
+      "lemma": "overall",
+      "pos": "形",
+      "ja": "全体の",
+      "note": ""
+    },
+    "mood": {
+      "lemma": "mood",
+      "pos": "名",
+      "ja": "気分、雰囲気",
+      "note": ""
+    },
+    "remains": {
+      "lemma": "remain",
+      "pos": "動",
+      "ja": "〜のままである",
+      "note": "後ろに形容詞をとる"
+    },
+    "compared with": {
+      "lemma": "compared with",
+      "pos": "熟",
+      "ja": "〜と比べて",
+      "note": ""
+    },
+    "conflict": {
+      "lemma": "conflict",
+      "pos": "名",
+      "ja": "紛争、対立",
+      "note": ""
+    },
+    "cost of living": {
+      "lemma": "cost of living",
+      "pos": "熟",
+      "ja": "生活費",
+      "note": ""
+    },
+    "finances": {
+      "lemma": "finance",
+      "pos": "名",
+      "ja": "財政状態、家計",
+      "note": "複数形で「懐具合」"
+    },
+    "edged down": {
+      "lemma": "edge down",
+      "pos": "熟",
+      "ja": "わずかに下がった",
+      "note": "反対は edge up"
+    },
+    "on a positive note": {
+      "lemma": "on a positive note",
+      "pos": "熟",
+      "ja": "明るい面では",
+      "note": ""
+    },
+    "retailers": {
+      "lemma": "retailer",
+      "pos": "名",
+      "ja": "小売業者",
+      "note": ""
+    },
+    "shoppers": {
+      "lemma": "shopper",
+      "pos": "名",
+      "ja": "買い物客",
+      "note": ""
+    },
+    "discounts": {
+      "lemma": "discount",
+      "pos": "名",
+      "ja": "値引き",
+      "note": ""
+    },
+    "value": {
+      "lemma": "value",
+      "pos": "名",
+      "ja": "お得さ、価値",
+      "note": "good value：割安なもの"
+    }
+  },
+  "grammar": {
+    "topic": "be expected to＋動詞の原形（〜すると見込まれる・予想される）",
+    "quote": "Still, shoppers are expected to keep looking for discounts and good value.",
+    "quoteJa": "それでも、買い物客は値引きやお得な商品を探し続けると見込まれている。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "are expected to keep は、expect A to do（Aが〜すると予想する）を受動態にした形。能動態なら Analysts expect shoppers to keep looking ...（専門家は買い物客が探し続けると予想している）となり、目的語の shoppers が主語に出て be expected to do になる。誰が予想しているか（by analysts など）は言わないことが多く、「〜する見込みだ」という予定・予測を客観的に伝える表現として使われる。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "同じ記事の households expect business conditions and jobs to improve は能動態の expect O to do で、「家計が（景気が良くなると）予想している」。比べると、能動態は予想する人が主語、受動態は予想される側が主語になる。It is expected that shoppers will keep looking ... と書き換えることもできる。似た形の be supposed to do（〜することになっている）、be likely to do（〜しそうだ）もあわせて覚えておく。"
+      },
+      {
+        "heading": "TOEIC での出題",
+        "body": "Part 5 では be expected の後ろに to＋原形が来るか（to arrive / to be completed）を問う問題が頻出で、be expected arriving や be expected arrive は誤り。また expect の形を問う問題では、目的語があれば能動態（expect sales to rise）、無ければ受動態（Sales are expected to rise）を選ぶ。Part 7 では be expected to が予定・予測を示すので、「何が起こると見込まれているか」を問う設問の根拠になりやすい。"
+      },
+      {
+        "heading": "ビジネス文書での応用",
+        "body": "The new system is expected to reduce processing time by 20%.（新システムにより処理時間が20%短縮される見込みです。）／ All employees are expected to attend the safety training.（全社員が安全研修に出席することになっています。）※後者のように「〜することが求められている」という意味でも使われる。"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "米ミシガン大学が12月4日に発表した12月の消費者信頼感指数（速報値）は55.7で、11月の51.5から2か月連続で上がり、市場予想も上回った。1年先の予想物価上昇率は3.5%に下がった。ただし、イラン紛争前の2026年1〜2月の水準には戻っていない。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "この指数は毎月、家計に景気や暮らし向きを尋ねて作り、「今の状況」と「先行きの見通し」に分かれる。今回は見通しが上昇を引っ張り、今の家計の評価はむしろ下がった。消費者の気分は、年末商戦の売上や小売各社の既存店売上高(comparable sales)を占う手がかりになる。物価高が長引くと、客は値ごろ感(value for money)のある店や商品を選ぶ傾向を強める。"
+    },
+    {
+      "heading": "📌 3. 米小売大手の明暗",
+      "body": "米ウォルマートは2026年11月、8〜10月期の既存店売上高が2.9%増え、米国のネット通販売上が23%伸びたと発表した。低価格を求める幅広い所得層の客を取り込み、通期の売上見通しを今年3度目となる上方修正とした。一方、米ターゲットは2025年11月に発表した8〜10月期の既存店売上高が2.7%減り、店舗だけでは3.8%減と落ち込んだ。安さで客を集めた企業と、客足を失った企業で結果が分かれた。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "イオンは2026年8月27日、プライベートブランド(private brand)「トップバリュ」の145品目を9月2日から期間限定で値下げすると発表した。帝国データバンクによると、9月の飲食料品の値上げは4,923品目と今年最多だった。イオンは値上げの波とは逆に値ごろ感を打ち出し、節約志向の客をつなぎ止めようとしている。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "comparable sales",
+      "pos": "熟",
+      "ja": "既存店売上高",
+      "gloss": "（＝開店から1年以上たった店だけで比べた売上のこと）",
+      "example": {
+        "en": "The chain's comparable sales rose 4% in the spring.",
+        "ja": "そのチェーンの既存店売上高は春に4%増えた。"
+      }
+    },
+    {
+      "term": "value for money",
+      "pos": "熟",
+      "ja": "値ごろ感、費用に見合う価値",
+      "gloss": "",
+      "example": {
+        "en": "Customers say the hotel offers great value for money.",
+        "ja": "客はそのホテルは料金の割にとてもお得だと言う。"
+      }
+    },
+    {
+      "term": "private brand",
+      "pos": "熟",
+      "ja": "プライベートブランド",
+      "gloss": "（＝小売店が自社で企画して自社の名前で売る商品のこと）",
+      "example": {
+        "en": "The supermarket sells coffee under its own private brand.",
+        "ja": "そのスーパーは自社のプライベートブランドでコーヒーを売っている。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "U.S. consumer sentiment rises for second straight month in December",
+      "publisher": "Xinhua",
+      "url": "https://english.news.cn/20261205/326e86209988478eb5da3dd254734d88/c.html",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Consumer Sentiment Stays Positive for Second Straight Month",
+      "publisher": "RISMedia",
+      "url": "https://rismedia.com/2026/12/04/consumer-sentiment-stays-positive-second-straight-month",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Walmart raises full-year outlook for third time as e-commerce sales surge 23%",
+      "publisher": "American Bazaar",
+      "url": "https://americanbazaaronline.com/2026/11/19/walmart-raises-full-year-outlook-for-third-time-as-e-commerce-sales-surge-23-492701/",
+      "date": "2026-11-19"
+    },
+    {
+      "title": "Target Corporation Reports Third Quarter Earnings",
+      "publisher": "Target",
+      "url": "https://corporate.target.com/press/release/2025/11/target-corporation-reports-third-quarter-earnings",
+      "date": "2025-11-19"
+    },
+    {
+      "title": "イオンが「トップバリュ」145品目値下げ 期間限定で値頃感アピール",
+      "publisher": "日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC278WC0X20C26A8000000/",
+      "date": "2026-08-27"
+    }
+  ]
+}
