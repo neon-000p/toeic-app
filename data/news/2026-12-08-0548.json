@@ -1,0 +1,514 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-08-0548",
+  "date": "2026-12-08",
+  "time": "05:48",
+  "createdAt": "2026-12-08T05:48:00+09:00",
+  "genre": "物流",
+  "genreEn": "Logistics",
+  "sample": false,
+  "title": {
+    "en": "South African Ports Restart After Cyberattack",
+    "ja": "南ア港湾、サイバー攻撃から復旧へ"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "South Africa's state-owned port operator, Transnet, said on Monday that it had begun restoring five container terminals after a cyberattack.",
+            "ja": "南アフリカの国営港湾運営会社トランスネットは月曜日、サイバー攻撃を受けた5つのコンテナターミナルの復旧を始めたと発表した。"
+          },
+          {
+            "en": "The company detected harmful software on Friday and isolated the system that tracks containers at the terminals.",
+            "ja": "同社は金曜日に有害なソフトウェアを検知し、ターミナルでコンテナの動きを管理するシステムを切り離した。"
+          },
+          {
+            "en": "On Sunday, it declared force majeure, a legal notice that it cannot meet its contracts because of events beyond its control.",
+            "ja": "日曜日には不可抗力を宣言した。これは、自社の力の及ばない事態のために契約上の義務を果たせないことを知らせる法的な通知である。"
+          },
+          {
+            "en": "Terminals in Durban and Cape Town were among those affected.",
+            "ja": "被害を受けたターミナルには、ダーバンとケープタウンのものも含まれていた。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The company planned to bring the terminals back online in phases, two at a time.",
+            "ja": "同社は、ターミナルを2か所ずつ段階的に再稼働させる計画を示した。"
+          },
+          {
+            "en": "Its chief executive expected all five terminals to be fully operational by the end of the day.",
+            "ja": "同社の最高経営責任者は、その日のうちに5つのターミナルすべてが完全に稼働すると見込んでいた。"
+          },
+          {
+            "en": "However, the shutdown delayed the loading and unloading of ships, and customers may face a cargo backlog.",
+            "ja": "しかし、停止によって船の積み降ろしが遅れ、顧客は貨物の滞留に直面するおそれがある。"
+          },
+          {
+            "en": "One large terminal in Durban was not affected because it runs on a separate system.",
+            "ja": "ダーバンにある大規模なターミナルの1つは、別のシステムで運営されているため影響を受けなかった。"
+          },
+          {
+            "en": "Transnet said no data appeared to have been compromised, but it was too early to estimate financial losses.",
+            "ja": "トランスネットは、データが流出した形跡はないとしたが、金銭的な損失を見積もるには時期尚早だと述べた。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "How many container terminals did Transnet begin restoring?",
+      "promptJa": "トランスネットはいくつのコンテナターミナルの復旧を始めましたか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Two",
+          "ja": "2か所"
+        },
+        {
+          "key": "B",
+          "text": "Four",
+          "ja": "4か所"
+        },
+        {
+          "key": "C",
+          "text": "Five",
+          "ja": "5か所"
+        },
+        {
+          "key": "D",
+          "text": "Fifteen",
+          "ja": "15か所"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第1段落1文目に it had begun restoring five container terminals after a cyberattack（サイバー攻撃を受けた5つのコンテナターミナルの復旧を始めた）とある。(A) の2は第2段落1文目の two at a time（一度に2か所ずつ）という復旧の進め方の数字で、ターミナルの総数ではない。(B) の4と (D) の15は本文にない数字。",
+      "evidence": {
+        "p": 0,
+        "s": 0
+      },
+      "tip": "Part 7 では、本文に複数の数字が出てくるとき、別の意味の数字（ここでは「一度に何か所ずつ」）が誤答に使われる。設問の名詞（container terminals）と同じ語を本文で探し、その直前の数字を確認する。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why was one large terminal in Durban not affected?",
+      "promptJa": "ダーバンにある大規模なターミナルの1つが影響を受けなかったのはなぜですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "It had been closed for repairs.",
+          "ja": "修理のため閉鎖されていた"
+        },
+        {
+          "key": "B",
+          "text": "It uses a different system.",
+          "ja": "別のシステムを使っている"
+        },
+        {
+          "key": "C",
+          "text": "It handles only small ships.",
+          "ja": "小型船だけを扱っている"
+        },
+        {
+          "key": "D",
+          "text": "It restored its data quickly.",
+          "ja": "データをすぐ復元した"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第2段落4文目に was not affected because it runs on a separate system（別のシステムで運営されているため影響を受けなかった）とある。本文の separate を選択肢では different に言い換えている。(A) の修理のための閉鎖、(C) の小型船、(D) のデータ復元は、いずれも本文に書かれていない。",
+      "evidence": {
+        "p": 1,
+        "s": 3
+      },
+      "tip": "理由を問う設問では、本文の because / because of の直後が根拠になりやすい。正解の選択肢は本文の語を言い換えている（separate → different）ことが多いので、同じ単語が並ぶ選択肢に飛びつかない。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "detect",
+      "pos": "動",
+      "ja": "検知する、見つける",
+      "gloss": "",
+      "example": {
+        "en": "The system detected an error in the invoice.",
+        "ja": "システムが請求書の誤りを検知した。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "isolate",
+      "pos": "動",
+      "ja": "切り離す、隔離する",
+      "gloss": "",
+      "example": {
+        "en": "The technician isolated the damaged computer from the network.",
+        "ja": "技術者は故障したコンピューターをネットワークから切り離した。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "declare",
+      "pos": "動",
+      "ja": "宣言する、公表する",
+      "gloss": "",
+      "example": {
+        "en": "The company declared a holiday for all staff on Friday.",
+        "ja": "会社は金曜日を全社員の休日にすると発表した。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "in phases",
+      "pos": "熟",
+      "ja": "段階的に",
+      "gloss": "",
+      "example": {
+        "en": "The new office will open in phases over the next year.",
+        "ja": "新しいオフィスは来年にかけて段階的に開設される。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "operational",
+      "pos": "形",
+      "ja": "稼働している、使用できる",
+      "gloss": "",
+      "example": {
+        "en": "The new printer will be operational by Monday.",
+        "ja": "新しいプリンターは月曜日までに使えるようになる。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "backlog",
+      "pos": "名",
+      "ja": "（処理待ちの）滞留、未処理分",
+      "gloss": "（＝処理しきれずにたまっている仕事や荷物のこと）",
+      "example": {
+        "en": "Our team is working overtime to clear the backlog of orders.",
+        "ja": "私たちのチームは、たまった注文を片づけるために残業している。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "compromise",
+      "pos": "動",
+      "ja": "（情報などを）危険にさらす、侵害する",
+      "gloss": "（＝不正アクセスなどで情報が外に漏れたり、使えなくなったりすること）",
+      "example": {
+        "en": "Customer data may be compromised if passwords are weak.",
+        "ja": "パスワードが弱いと、顧客データが流出するおそれがある。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "estimate",
+      "pos": "動",
+      "ja": "見積もる、推定する",
+      "gloss": "",
+      "example": {
+        "en": "The contractor estimated the repair cost at $5,000.",
+        "ja": "業者は修理費を5,000ドルと見積もった。"
+      }
+    }
+  ],
+  "glossary": {
+    "state-owned": {
+      "lemma": "state-owned",
+      "pos": "形",
+      "ja": "国営の",
+      "note": ""
+    },
+    "operator": {
+      "lemma": "operator",
+      "pos": "名",
+      "ja": "運営会社",
+      "note": ""
+    },
+    "begun": {
+      "lemma": "begin",
+      "pos": "動",
+      "ja": "始めた",
+      "note": "begin-began-begun"
+    },
+    "restoring": {
+      "lemma": "restore",
+      "pos": "動",
+      "ja": "復旧させる",
+      "note": ""
+    },
+    "container": {
+      "lemma": "container",
+      "pos": "名",
+      "ja": "コンテナ",
+      "note": ""
+    },
+    "terminals": {
+      "lemma": "terminal",
+      "pos": "名",
+      "ja": "ターミナル、発着施設",
+      "note": "港で船の積み降ろしをする場所"
+    },
+    "cyberattack": {
+      "lemma": "cyberattack",
+      "pos": "名",
+      "ja": "サイバー攻撃",
+      "note": ""
+    },
+    "detected": {
+      "lemma": "detect",
+      "pos": "動",
+      "ja": "検知した",
+      "note": ""
+    },
+    "harmful": {
+      "lemma": "harmful",
+      "pos": "形",
+      "ja": "有害な",
+      "note": ""
+    },
+    "isolated": {
+      "lemma": "isolate",
+      "pos": "動",
+      "ja": "切り離した",
+      "note": ""
+    },
+    "tracks": {
+      "lemma": "track",
+      "pos": "動",
+      "ja": "追跡・管理する",
+      "note": ""
+    },
+    "declared": {
+      "lemma": "declare",
+      "pos": "動",
+      "ja": "宣言した",
+      "note": ""
+    },
+    "force majeure": {
+      "lemma": "force majeure",
+      "pos": "名",
+      "ja": "不可抗力",
+      "note": "契約書で使う法律用語"
+    },
+    "notice": {
+      "lemma": "notice",
+      "pos": "名",
+      "ja": "通知",
+      "note": ""
+    },
+    "contracts": {
+      "lemma": "contract",
+      "pos": "名",
+      "ja": "契約",
+      "note": ""
+    },
+    "beyond": {
+      "lemma": "beyond",
+      "pos": "前",
+      "ja": "〜を超えて",
+      "note": "beyond one's control：手に負えない"
+    },
+    "affected": {
+      "lemma": "affect",
+      "pos": "動",
+      "ja": "影響を受けた",
+      "note": ""
+    },
+    "in phases": {
+      "lemma": "in phases",
+      "pos": "熟",
+      "ja": "段階的に",
+      "note": ""
+    },
+    "chief executive": {
+      "lemma": "chief executive",
+      "pos": "名",
+      "ja": "最高経営責任者",
+      "note": ""
+    },
+    "operational": {
+      "lemma": "operational",
+      "pos": "形",
+      "ja": "稼働している",
+      "note": ""
+    },
+    "shutdown": {
+      "lemma": "shutdown",
+      "pos": "名",
+      "ja": "停止、閉鎖",
+      "note": ""
+    },
+    "delayed": {
+      "lemma": "delay",
+      "pos": "動",
+      "ja": "遅らせた",
+      "note": ""
+    },
+    "unloading": {
+      "lemma": "unload",
+      "pos": "動",
+      "ja": "荷降ろし",
+      "note": ""
+    },
+    "backlog": {
+      "lemma": "backlog",
+      "pos": "名",
+      "ja": "滞留、未処理分",
+      "note": ""
+    },
+    "cargo": {
+      "lemma": "cargo",
+      "pos": "名",
+      "ja": "貨物",
+      "note": ""
+    },
+    "separate": {
+      "lemma": "separate",
+      "pos": "形",
+      "ja": "別の、独立した",
+      "note": ""
+    },
+    "compromised": {
+      "lemma": "compromise",
+      "pos": "動",
+      "ja": "侵害された",
+      "note": "be compromised：（データが）流出する"
+    },
+    "estimate": {
+      "lemma": "estimate",
+      "pos": "動",
+      "ja": "見積もる",
+      "note": ""
+    },
+    "financial": {
+      "lemma": "financial",
+      "pos": "形",
+      "ja": "金銭的な、財務の",
+      "note": ""
+    },
+    "losses": {
+      "lemma": "loss",
+      "pos": "名",
+      "ja": "損失",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "理由を表す接続詞 because と前置詞 because of の使い分け（because＋S＋V／because of＋名詞）",
+    "quote": "One large terminal in Durban was not affected because it runs on a separate system.",
+    "quoteJa": "ダーバンにある大規模なターミナルの1つは、別のシステムで運営されているため影響を受けなかった。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "because は接続詞で、後ろに「主語＋動詞」のそろった節を続ける。引用文では because の後に it（主語）runs（動詞）が来ている。一方、本文の第1段落3文目 because of events beyond its control（自社の力の及ばない事態のために）の because of は2語で1つの前置詞として働き、後ろには名詞（句）だけが来る。どちらも「〜のために・〜が理由で」と訳せるが、後ろに来る形が違う。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "because 節は because of＋名詞で言い換えられる。One terminal was not affected because of its separate system.（別のシステムのおかげで影響を受けなかった）。逆に because of events ... は because events happened that it could not control と節に戻せる。同じ意味の前置詞には due to / owing to、接続詞には since / as がある。例：The meeting was canceled due to the storm.（嵐のため会議は中止された）。"
+      },
+      {
+        "heading": "TOEIC での出題",
+        "body": "Part 5 の定番は、空所の後ろが節か名詞かを見て because と because of（または due to）を選ばせる問題。The flight was delayed ------- heavy snow. なら名詞 heavy snow が続くので because of / due to が正解で、because は不可。空所の後ろに動詞が見えたら接続詞、無ければ前置詞と判断する。Part 7 では because の後ろが理由を問う設問の根拠になる。"
+      },
+      {
+        "heading": "ビジネス文書での応用",
+        "body": "The shipment was delayed because of a system problem at the port.（港のシステム障害のため、出荷が遅れました。）／ We are extending the deadline because several clients requested more time.（複数のお客様からご要望があったため、締め切りを延長します。）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "南アフリカ国営トランスネットの港湾ターミナル部門は12月4日（金）にマルウェアを検知し、コンテナを管理するシステムを切り離した。6日に不可抗力を宣言し、5つのコンテナターミナルで荷役が止まった。7日から2か所ずつ順に復旧を始めた。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "コンテナターミナルは、ターミナル運営システム(terminal operating system)で、どのコンテナをどこに置き、どの船に積むかを管理している。これが止まると、置き場所の確認や積み込みの指示を手作業で行うしかなく、処理量が大きく落ちる。今回、別のシステムで動くダーバンの民間運営ターミナルは被害を免れた。"
+    },
+    {
+      "heading": "📌 3. 他社・過去の港湾サイバー攻撃",
+      "body": "豪州ではDPワールドが2023年11月10日に社内ネットワークへの不正アクセスを検知し、自らネットワークを遮断した。シドニー、メルボルンなど4港のターミナルが止まり、13日に再開したが、約3万個のコンテナが滞留し、解消は20日までかかった。一方、トランスネット自身も2021年7月22日に攻撃を受け、ダーバンなどで紙と手作業による運営に切り替えた。このとき不可抗力の宣言は8月2日まで続いた。DPワールドは全面停止して短期で再開し、2021年のトランスネットは手作業で動かしながら約10日かけて正常化した点が違う。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "アスクルは2025年10月19日ごろランサムウェア(ransomware)の攻撃を受け、受注と出荷を止めた。物流を委託していた良品計画（無印良品）やロフトもネット販売を停止し、1社の障害が取引先に広がるサプライチェーン(supply chain)の弱さが表れた。法人向け販売を一部再開できたのは約45日後で、約70万件の情報流出も公表した。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "terminal operating system",
+      "pos": "名",
+      "ja": "ターミナル運営システム",
+      "gloss": "（＝港でコンテナの置き場所や積み込みの順番を管理するコンピューターシステムのこと）",
+      "example": {
+        "en": "The port upgraded its terminal operating system last year.",
+        "ja": "その港は昨年、ターミナル運営システムを更新した。"
+      }
+    },
+    {
+      "term": "ransomware",
+      "pos": "名",
+      "ja": "ランサムウェア、身代金要求型ウイルス",
+      "gloss": "（＝データを使えなくして、元に戻す代わりにお金を要求する不正なソフトのこと）",
+      "example": {
+        "en": "The IT team trained all staff to spot ransomware emails.",
+        "ja": "IT部門は全社員に、ランサムウェアのメールを見分ける研修を行った。"
+      }
+    },
+    {
+      "term": "supply chain",
+      "pos": "名",
+      "ja": "サプライチェーン、供給網",
+      "gloss": "（＝原材料の調達から製造・配送・販売までのつながりのこと）",
+      "example": {
+        "en": "The company reviewed its supply chain to reduce delays.",
+        "ja": "その会社は遅れを減らすためにサプライチェーンを見直した。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Transnet Restarting Durban Port Operations After Cyberattack",
+      "publisher": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/transnet-restarting-durban-port-operations-after-cyberattack",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Transnet restores operating system after cyberattack hits container terminals",
+      "publisher": "Business Day",
+      "url": "https://www.businessday.co.za/economy/2026-12-07-transnet-restores-operating-system-after-cyberattack-hits-container-terminals/",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "DP World Faces 30,000 Container Pileup After Australia Cyber Hit",
+      "publisher": "Bloomberg Law",
+      "url": "https://news.bloomberglaw.com/privacy-and-data-security/dp-world-faces-30-000-container-pileup-after-australia-cyber-hit",
+      "date": "2023-11-13"
+    },
+    {
+      "title": "Transnet lifts force majeure on ports after operations normalise following cyberattack",
+      "publisher": "Daily Maverick",
+      "url": "https://www.dailymaverick.co.za/article/2021-08-01-transnet-lifts-force-majeure-on-ports-after-operations-normalise-following-cyberattack/",
+      "date": "2021-08-01"
+    },
+    {
+      "title": "Here's your worst nightmare: E-tailer can only resume partial sales 45 days after ransomware attack",
+      "publisher": "The Register",
+      "url": "https://www.theregister.com/2025/12/03/askul_partial_ransomware_recovery/",
+      "date": "2025-12-03"
+    }
+  ]
+}
