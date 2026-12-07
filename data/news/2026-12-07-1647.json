@@ -528,5 +528,25 @@
       "url": "https://lngprime.com/africa/mitsui-inks-894-million-mozambique-lng-loan-with-jbic-other-lenders/13945",
       "date": "2020-02-04"
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2026-12-07-1647/00.mp3",
+      "audio/2026-12-07-1647/01.mp3",
+      "audio/2026-12-07-1647/02.mp3",
+      "audio/2026-12-07-1647/03.mp3",
+      "audio/2026-12-07-1647/04.mp3",
+      "audio/2026-12-07-1647/05.mp3",
+      "audio/2026-12-07-1647/06.mp3",
+      "audio/2026-12-07-1647/07.mp3",
+      "audio/2026-12-07-1647/08.mp3",
+      "audio/2026-12-07-1647/09.mp3",
+      "audio/2026-12-07-1647/10.mp3"
+    ],
+    "voice": "Leda",
+    "bytes": 237412,
+    "model": "gemini-3.1-flash-tts-preview",
+    "madeAt": "2026-12-07T07:51:03.196Z",
+    "trimmed": true
+  }
 }
