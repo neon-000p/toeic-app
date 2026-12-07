@@ -1,0 +1,532 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-07-1647",
+  "date": "2026-12-07",
+  "time": "16:47",
+  "createdAt": "2026-12-07T16:47:00+09:00",
+  "genre": "地政学",
+  "genreEn": "Geopolitics",
+  "sample": false,
+  "title": {
+    "en": "Barrick Halts Pakistan Mine After Deadly Attack",
+    "ja": "バリック、襲撃受けパキスタン鉱山の操業停止"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "Canadian miner Barrick has suspended all operations at its Reko Diq copper and gold project in Pakistan.",
+            "ja": "カナダの鉱山会社バリックは、パキスタンのレコディク銅・金鉱山プロジェクトで全操業を停止した。"
+          },
+          {
+            "en": "The decision came after militants attacked a camp at the site and killed eight hostages.",
+            "ja": "この決定は、武装勢力が現地の宿営地を襲撃し、人質8人を殺害したことを受けたものだ。"
+          },
+          {
+            "en": "The victims included four company employees and four contractors, and some of them were foreign workers.",
+            "ja": "犠牲者には同社の従業員4人と請負業者4人が含まれ、その一部は外国人労働者だった。"
+          },
+          {
+            "en": "Security forces ended the siege, and many workers were evacuated from the area.",
+            "ja": "治安部隊が立てこもりを終わらせ、多くの作業員が周辺から避難した。"
+          },
+          {
+            "en": "The company has not said when work will resume.",
+            "ja": "同社は作業再開の時期を明らかにしていない。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "Barrick owns half of the project, and Pakistani government bodies hold the rest.",
+            "ja": "バリックはこのプロジェクトの半分を保有し、残りはパキスタンの政府機関が持っている。"
+          },
+          {
+            "en": "The company had already slowed construction earlier this year because of security concerns.",
+            "ja": "同社は治安への懸念から、今年すでに建設のペースを落としていた。"
+          },
+          {
+            "en": "It had also extended its review of the project until mid-2027.",
+            "ja": "また、プロジェクトの見直し期間も2027年半ばまで延長していた。"
+          },
+          {
+            "en": "At that time, it warned that the security problems could significantly raise costs and delay the schedule.",
+            "ja": "その際同社は、治安問題によって費用が大幅に増え、計画が遅れるおそれがあると警告していた。"
+          },
+          {
+            "en": "Copper is an important metal for power lines and electric vehicles.",
+            "ja": "銅は送電線や電気自動車に欠かせない重要な金属だ。"
+          },
+          {
+            "en": "The latest suspension adds further uncertainty to the project's future.",
+            "ja": "今回の操業停止は、このプロジェクトの先行きにさらなる不透明感を加えている。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "How many hostages were killed in the attack?",
+      "promptJa": "襲撃で何人の人質が殺害されましたか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Four",
+          "ja": "4人"
+        },
+        {
+          "key": "B",
+          "text": "Seven",
+          "ja": "7人"
+        },
+        {
+          "key": "C",
+          "text": "Eight",
+          "ja": "8人"
+        },
+        {
+          "key": "D",
+          "text": "Twelve",
+          "ja": "12人"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第1段落2文目に militants attacked a camp at the site and killed eight hostages（武装勢力が現地の宿営地を襲撃し、人質8人を殺害した）とある。(A) の4人は第1段落3文目の「従業員4人」「請負業者4人」それぞれの人数で、合計ではない（4＋4＝8）。(B) の7人と (D) の12人は本文にない数字。",
+      "evidence": {
+        "p": 0,
+        "s": 1
+      },
+      "tip": "Part 7 では内訳の数字（four employees and four contractors）が誤答の選択肢に使われやすい。設問が全体の数を問うのか、内訳の一部を問うのかを確認してから選ぶ。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why had the company slowed construction earlier this year?",
+      "promptJa": "同社が今年すでに建設のペースを落としていたのはなぜですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Because copper prices fell sharply",
+          "ja": "銅価格が急落したから"
+        },
+        {
+          "key": "B",
+          "text": "Because of worries about safety and security",
+          "ja": "安全・治安への懸念から"
+        },
+        {
+          "key": "C",
+          "text": "Because the government asked it to stop",
+          "ja": "政府に中止を求められたから"
+        },
+        {
+          "key": "D",
+          "text": "Because it could not hire enough workers",
+          "ja": "人手を十分雇えなかったから"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第2段落2文目に The company had already slowed construction earlier this year because of security concerns.（同社は治安への懸念から、今年すでに建設のペースを落としていた）とあり、security concerns を worries about safety and security と言い換えた (B) が正しい。(A) 銅価格の下落は本文に書かれていない（銅は重要な金属だと述べているだけ）。(C) 政府は残りの持ち分を持つと書かれているが、中止を求めたという記述はない。(D) 人手不足の話は本文にない。",
+      "evidence": {
+        "p": 1,
+        "s": 1
+      },
+      "tip": "Why の設問は本文の because / because of / due to の後ろが根拠になることが多い。正解の選択肢は本文の語（concerns）を別の語（worries）に言い換えていることが多いので、同じ単語を探すより意味の一致で判断する。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "suspend",
+      "pos": "動",
+      "ja": "（一時的に）停止する、中断する",
+      "gloss": "",
+      "example": {
+        "en": "The airline suspended flights to the city because of the storm.",
+        "ja": "その航空会社は嵐のため、その都市への便を一時停止した。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "contractor",
+      "pos": "名",
+      "ja": "請負業者、契約業者",
+      "gloss": "",
+      "example": {
+        "en": "We hired a contractor to renovate the office.",
+        "ja": "オフィスの改装のために請負業者を雇った。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "evacuate",
+      "pos": "動",
+      "ja": "避難させる、（建物などから）退避する",
+      "gloss": "",
+      "example": {
+        "en": "All staff were evacuated during the fire drill.",
+        "ja": "避難訓練の間、全社員が建物から退避した。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "resume",
+      "pos": "動",
+      "ja": "再開する",
+      "gloss": "",
+      "example": {
+        "en": "The meeting will resume after a short break.",
+        "ja": "会議は短い休憩の後に再開します。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "extend",
+      "pos": "動",
+      "ja": "延長する、広げる",
+      "gloss": "",
+      "example": {
+        "en": "The store has extended its opening hours for the holidays.",
+        "ja": "その店は休暇シーズンに向けて営業時間を延長した。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "review",
+      "pos": "名・動",
+      "ja": "見直し、検討；見直す",
+      "gloss": "",
+      "example": {
+        "en": "The budget is currently under review.",
+        "ja": "予算は現在見直し中です。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "significantly",
+      "pos": "副",
+      "ja": "大幅に、著しく",
+      "gloss": "",
+      "example": {
+        "en": "Sales increased significantly after the campaign.",
+        "ja": "キャンペーン後、売上が大幅に伸びた。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "uncertainty",
+      "pos": "名",
+      "ja": "不確実性、先行きの不透明さ",
+      "gloss": "",
+      "example": {
+        "en": "Economic uncertainty has made customers careful about spending.",
+        "ja": "景気の先行きの不透明さから、顧客は支出に慎重になっている。"
+      }
+    }
+  ],
+  "glossary": {
+    "miner": {
+      "lemma": "miner",
+      "pos": "名",
+      "ja": "鉱山会社、鉱業者",
+      "note": ""
+    },
+    "suspended": {
+      "lemma": "suspend",
+      "pos": "動",
+      "ja": "停止した",
+      "note": ""
+    },
+    "operations": {
+      "lemma": "operation",
+      "pos": "名",
+      "ja": "操業、事業",
+      "note": "複数形で「事業活動・操業」"
+    },
+    "copper": {
+      "lemma": "copper",
+      "pos": "名",
+      "ja": "銅",
+      "note": ""
+    },
+    "militants": {
+      "lemma": "militant",
+      "pos": "名",
+      "ja": "武装勢力",
+      "note": ""
+    },
+    "hostages": {
+      "lemma": "hostage",
+      "pos": "名",
+      "ja": "人質",
+      "note": ""
+    },
+    "victims": {
+      "lemma": "victim",
+      "pos": "名",
+      "ja": "犠牲者、被害者",
+      "note": ""
+    },
+    "included": {
+      "lemma": "include",
+      "pos": "動",
+      "ja": "含んだ",
+      "note": ""
+    },
+    "employees": {
+      "lemma": "employee",
+      "pos": "名",
+      "ja": "従業員",
+      "note": ""
+    },
+    "contractors": {
+      "lemma": "contractor",
+      "pos": "名",
+      "ja": "請負業者",
+      "note": ""
+    },
+    "foreign": {
+      "lemma": "foreign",
+      "pos": "形",
+      "ja": "外国の",
+      "note": ""
+    },
+    "siege": {
+      "lemma": "siege",
+      "pos": "名",
+      "ja": "立てこもり、包囲",
+      "note": ""
+    },
+    "evacuated": {
+      "lemma": "evacuate",
+      "pos": "動",
+      "ja": "避難させた",
+      "note": "be evacuated で「避難する」"
+    },
+    "resume": {
+      "lemma": "resume",
+      "pos": "動",
+      "ja": "再開する",
+      "note": ""
+    },
+    "owns": {
+      "lemma": "own",
+      "pos": "動",
+      "ja": "所有している",
+      "note": ""
+    },
+    "bodies": {
+      "lemma": "body",
+      "pos": "名",
+      "ja": "組織、機関",
+      "note": "government body で「政府機関」"
+    },
+    "rest": {
+      "lemma": "rest",
+      "pos": "名",
+      "ja": "残り",
+      "note": "the rest で「残りの部分」"
+    },
+    "slowed": {
+      "lemma": "slow",
+      "pos": "動",
+      "ja": "ペースを落とした",
+      "note": ""
+    },
+    "construction": {
+      "lemma": "construction",
+      "pos": "名",
+      "ja": "建設",
+      "note": ""
+    },
+    "concerns": {
+      "lemma": "concern",
+      "pos": "名",
+      "ja": "懸念、心配",
+      "note": ""
+    },
+    "extended": {
+      "lemma": "extend",
+      "pos": "動",
+      "ja": "延長した",
+      "note": ""
+    },
+    "review": {
+      "lemma": "review",
+      "pos": "名",
+      "ja": "見直し、検討",
+      "note": ""
+    },
+    "warned": {
+      "lemma": "warn",
+      "pos": "動",
+      "ja": "警告した",
+      "note": ""
+    },
+    "significantly": {
+      "lemma": "significantly",
+      "pos": "副",
+      "ja": "大幅に",
+      "note": ""
+    },
+    "raise": {
+      "lemma": "raise",
+      "pos": "動",
+      "ja": "引き上げる",
+      "note": ""
+    },
+    "delay": {
+      "lemma": "delay",
+      "pos": "動",
+      "ja": "遅らせる",
+      "note": ""
+    },
+    "schedule": {
+      "lemma": "schedule",
+      "pos": "名",
+      "ja": "予定、日程",
+      "note": ""
+    },
+    "vehicles": {
+      "lemma": "vehicle",
+      "pos": "名",
+      "ja": "車両、乗り物",
+      "note": ""
+    },
+    "suspension": {
+      "lemma": "suspension",
+      "pos": "名",
+      "ja": "停止、中断",
+      "note": ""
+    },
+    "uncertainty": {
+      "lemma": "uncertainty",
+      "pos": "名",
+      "ja": "不確実性",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "過去完了 had already＋過去分詞（ある過去の時点より前にすでに〜していた）",
+    "quote": "The company had already slowed construction earlier this year because of security concerns.",
+    "quoteJa": "同社は治安への懸念から、今年すでに建設のペースを落としていた。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "had already slowed は過去完了（had＋過去分詞）。今回の操業停止という「過去の基準点」よりもさらに前に、建設のペースを落とす判断が済んでいたことを表す。already（すでに）を had と過去分詞の間に置くと、「その時点ではもう〜していた」という完了の意味がはっきりする。次の文の It had also extended ... も同じ過去完了で、基準点より前の出来事を並べている。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "単純過去で The company slowed construction earlier this year. と書いても意味は通じるが、出来事の前後関係は earlier this year に頼ることになる。過去完了を使うと、本文の has suspended（現在完了：今も停止中）や attacked（過去）との時間の差が文法でも示される。比較：When the attack happened, the company had already slowed construction.（襲撃が起きたとき、同社はすでに建設を減速していた）／ When the attack happened, the company slowed construction.（襲撃が起きたとき（それを受けて）減速した）。後者は「襲撃の後」の動きに読める。"
+      },
+      {
+        "heading": "TOEIC での出題",
+        "body": "Part 5 では by the time S＋過去形, S＋had＋過去分詞（〜したときにはすでに…していた）の形が頻出で、主節の動詞を had left / had arrived から選ばせる。before / after がある文では単純過去でも正解になる場合があるため、基準点が過去にあるかを確かめる。Part 7 では過去完了の文が「以前からの経緯」を示すので、「なぜ〜したか」「以前に何があったか」を問う設問の根拠になりやすい。"
+      },
+      {
+        "heading": "ビジネス文書での応用",
+        "body": "By the time the client called, we had already shipped the order.（お客様からお電話をいただいた時点で、ご注文の品はすでに発送しておりました。）／ The manager had already approved the budget before the meeting started.（会議が始まる前に、部長はすでに予算を承認していた。）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "12月4日、パキスタン南西部バロチスタン州にあるレコディク鉱山の宿営地を武装勢力が襲撃し、人質を取った。6日までに従業員4人と請負業者4人の計8人が死亡し、バリックは全操業を停止した。再開の時期は示していない。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "海外の資源開発は、政情や治安など投資先の国そのものに由来するカントリーリスク(country risk)を抱える。鉱山は建設に数年と巨額の資金がかかるため、治安の悪化で工期が延びるほど設備投資額(capital costs)が膨らむ。バリックは2026年3月の時点で、治安を理由に開発のペースを落とし、費用と工期が大きく増えるおそれがあると示していた。"
+    },
+    {
+      "heading": "📌 3. 他社の治安リスク対応",
+      "body": "仏トタルエナジーズは2021年4月、モザンビーク北部で武装勢力の攻撃が続いたため、200億ドル規模のLNG事業に不可抗力(force majeure)を宣言して工事を止めた。2025年11月に宣言を解除し、2026年1月に全面再開したが、初出荷は2029年の見通しとなった。一方、2024年3月にパキスタン北部で中国人技術者5人が自爆攻撃で死亡した際は、中国葛洲壩集団と中国電力建設が2つのダム工事を一時停止し、政府に新たな警備計画を求めた。前者は約5年の中断を経て再開し、後者は短期の停止で警備強化を迫った点が違う。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "三井物産はモザンビークLNGの権益(stake)を20%持ち、約5年の工事中断の間も事業から撤退せず、トタルエナジーズとともに再開を働きかけた。2026年1月の全面再開後は、2029年の生産開始を目指している。資金面では、2020年に国際協力銀行が三井物産向けの約8億9400万ドルの協調融資のうち5億3600万ドルを担った。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "country risk",
+      "pos": "名",
+      "ja": "カントリーリスク",
+      "gloss": "（＝投資先の国の政治・治安・経済の事情から生じる損失の危険のこと）",
+      "example": {
+        "en": "Our team checks the country risk before opening a new branch overseas.",
+        "ja": "当社のチームは、海外に新しい支店を開く前にカントリーリスクを確認する。"
+      }
+    },
+    {
+      "term": "capital costs",
+      "pos": "名",
+      "ja": "設備投資額、資本コスト",
+      "gloss": "（＝工場や設備をつくるのにかかる費用のこと）",
+      "example": {
+        "en": "The new factory's capital costs were higher than planned.",
+        "ja": "新工場の設備投資額は計画より高かった。"
+      }
+    },
+    {
+      "term": "force majeure",
+      "pos": "名",
+      "ja": "不可抗力",
+      "gloss": "（＝戦争や災害など、当事者の力では防げない事態のこと。契約の義務を免れる理由になる）",
+      "example": {
+        "en": "The contract includes a force majeure clause for natural disasters.",
+        "ja": "その契約には自然災害に備えた不可抗力条項が含まれている。"
+      }
+    },
+    {
+      "term": "stake",
+      "pos": "名",
+      "ja": "出資比率、権益",
+      "gloss": "（＝事業や会社に出資して持っている持ち分のこと）",
+      "example": {
+        "en": "The bank holds a 10% stake in the startup.",
+        "ja": "その銀行はその新興企業の株式を10%保有している。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages",
+      "publisher": "The Washington Post (AP)",
+      "url": "https://www.washingtonpost.com/world/2026/12/06/pakistan-canadian-mining-suspended-operations-hostages-balochistan/ac2f489a-f148-11f1-9a60-dca748881cec_story.html",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "Barrick Mining slows development at Reko Diq in Pakistan amid security concerns",
+      "publisher": "CTV News",
+      "url": "https://www.ctvnews.ca/business/article/barrick-mining-slows-development-at-reko-diq-in-pakistan-amid-security-concerns/",
+      "date": "2026-03-26"
+    },
+    {
+      "title": "Mozambique LNG restarts onshore, offshore activities after force majeure lift",
+      "publisher": "World Oil",
+      "url": "https://worldoil.com/news/2026/1/29/mozambique-lng-restarts-onshore-offshore-activities-after-force-majeure-lift",
+      "date": "2026-01-29"
+    },
+    {
+      "title": "Pakistan official says China halts work on two projects after deadly attack",
+      "publisher": "Arab News",
+      "url": "https://www.arabnews.com/node/2484796/pakistan",
+      "date": "2024-03-29"
+    },
+    {
+      "title": "Mitsui inks $894 million Mozambique LNG loan with JBIC, other lenders",
+      "publisher": "LNG Prime",
+      "url": "https://lngprime.com/africa/mitsui-inks-894-million-mozambique-lng-loan-with-jbic-other-lenders/13945",
+      "date": "2020-02-04"
+    }
+  ]
+}
