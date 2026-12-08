@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-09-0545",
+  "date": "2026-12-09",
+  "time": "05:45",
+  "createdAt": "2026-12-09T05:45:00+09:00",
+  "genre": "医療",
+  "genreEn": "Healthcare",
+  "sample": false,
+  "title": {
+    "en": "Lilly's New Weight-Loss Drug Beats Its Own Older Treatment",
+    "ja": "リリー新薬、自社の肥満症薬を上回る"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "Eli Lilly announced on Monday that its new weight-loss drug, retatrutide, performed better than the company's existing obesity drug.",
+            "ja": "イーライリリーは月曜日、開発中の減量薬「レタトルチド」が、同社の既存の肥満症薬を上回る成績を収めたと発表した。"
+          },
+          {
+            "en": "The study compared the two drugs directly over 80 weeks.",
+            "ja": "この試験では、2つの薬を80週間にわたって直接比較した。"
+          },
+          {
+            "en": "Patients on the new drug lost 25.7% of their body weight on average.",
+            "ja": "新薬を使った患者は、体重が平均25.7%減った。"
+          },
+          {
+            "en": "Patients on the older drug lost 20.3%.",
+            "ja": "既存薬を使った患者の減少率は20.3%だった。"
+          },
+          {
+            "en": "The company plans to apply for approval from the FDA, the U.S. drug regulator, by early 2027.",
+            "ja": "同社は、米国の医薬品規制当局であるFDA（食品医薬品局）に、2027年初めまでに承認を申請する計画だ。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The result matters because demand for weight-loss drugs is growing fast.",
+            "ja": "この結果が重要なのは、減量薬の需要が急速に伸びているからだ。"
+          },
+          {
+            "en": "Many companies now compete for this large and profitable market.",
+            "ja": "今では多くの企業が、この大きくて利益の出る市場をめぐって競い合っている。"
+          },
+          {
+            "en": "By replacing its own product with a stronger one, the company hopes to stay ahead of rivals.",
+            "ja": "自社の製品をより効果の高い薬に置き換えることで、同社は競合他社の先を行き続けたい考えだ。"
+          },
+          {
+            "en": "However, the new drug has some drawbacks.",
+            "ja": "ただし、新薬にはいくつかの弱点もある。"
+          },
+          {
+            "en": "More patients stopped taking it because of side effects, at 7.9% compared with 3.9%.",
+            "ja": "副作用を理由に服用をやめた患者が多く、その割合は既存薬の3.9%に対して7.9%だった。"
+          },
+          {
+            "en": "The results have also not yet been reviewed by outside experts.",
+            "ja": "また、この結果はまだ外部の専門家による検証を受けていない。"
+          },
+          {
+            "en": "Regulators will examine safety closely before they make a decision.",
+            "ja": "規制当局は、判断を下す前に安全性を慎重に審査することになる。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "On average, how much body weight did patients on the new drug lose?",
+      "promptJa": "新薬を使った患者は、平均で体重がどれだけ減りましたか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "3.9%",
+          "ja": "3.9%"
+        },
+        {
+          "key": "B",
+          "text": "7.9%",
+          "ja": "7.9%"
+        },
+        {
+          "key": "C",
+          "text": "20.3%",
+          "ja": "20.3%"
+        },
+        {
+          "key": "D",
+          "text": "25.7%",
+          "ja": "25.7%"
+        }
+      ],
+      "answer": "D",
+      "explanation": "正解は (D)。第1段落3文目に Patients on the new drug lost 25.7% of their body weight on average（新薬の患者は体重が平均25.7%減った）とある。(C) 20.3% は次の文にある既存薬（the older drug）の数字で、新薬ではない。(A) 3.9% と (B) 7.9% は第2段落5文目の「副作用で服用をやめた患者の割合」で、体重の減少率ではない。",
+      "evidence": {
+        "p": 0,
+        "s": 2
+      },
+      "tip": "本文に数字が4つ以上出る記事では、設問の主語（patients on the new drug）と、数字の直前・直後にある主語を必ず照合する。Part 7 の数字問題では「本文の別の数字」が誤答に使われるのが定番。"
+    },
+    {
+      "id": "q2",
+      "type": "not",
+      "prompt": "What is NOT mentioned as a concern about the new drug?",
+      "promptJa": "新薬についての懸念として述べられていないものはどれですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "More patients stopped using it because of side effects.",
+          "ja": "副作用でやめた患者が多い"
+        },
+        {
+          "key": "B",
+          "text": "Outside experts have not checked the results yet.",
+          "ja": "外部の専門家が未検証"
+        },
+        {
+          "key": "C",
+          "text": "It will cost more than the older drug.",
+          "ja": "既存薬より値段が高くなる"
+        },
+        {
+          "key": "D",
+          "text": "Regulators will look carefully at its safety.",
+          "ja": "当局が安全性を慎重に審査する"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第2段落4文目の However, the new drug has some drawbacks（ただし新薬には弱点もある）の後に、懸念が3つ並ぶ。(A) は5文目の More patients stopped taking it because of side effects、(B) は6文目の have also not yet been reviewed by outside experts、(D) は7文目の Regulators will examine safety closely の言い換えで、いずれも本文にある。価格（cost）については本文のどこにも書かれていないので、(C) が「述べられていないもの」になる。",
+      "evidence": {
+        "p": 1,
+        "s": 3
+      },
+      "tip": "NOT問題は、選択肢を1つずつ本文と照らし合わせて消していく。However や also のような「話の向きを示す語」の後ろに、照合すべき情報がまとまっていることが多い。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "apply for",
+      "pos": "熟",
+      "ja": "〜を申請する、〜に応募する",
+      "gloss": "",
+      "example": {
+        "en": "Please apply for the position by Friday.",
+        "ja": "金曜日までにその職に応募してください。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "approval",
+      "pos": "名",
+      "ja": "承認、許可",
+      "gloss": "",
+      "example": {
+        "en": "The project needs approval from the board.",
+        "ja": "その計画には取締役会の承認が必要だ。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "regulator",
+      "pos": "名",
+      "ja": "規制当局、監督機関",
+      "gloss": "",
+      "example": {
+        "en": "The regulator fined the bank for late reports.",
+        "ja": "規制当局は報告の遅れを理由にその銀行に罰金を科した。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "demand",
+      "pos": "名",
+      "ja": "需要",
+      "gloss": "",
+      "example": {
+        "en": "Demand for electric cars rose sharply this year.",
+        "ja": "今年は電気自動車の需要が急増した。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "profitable",
+      "pos": "形",
+      "ja": "利益の出る、もうかる",
+      "gloss": "",
+      "example": {
+        "en": "The new store became profitable in its first year.",
+        "ja": "新しい店舗は初年度から黒字になった。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "rivals",
+      "pos": "名",
+      "ja": "競合相手、ライバル",
+      "gloss": "",
+      "example": {
+        "en": "The company cut prices to compete with its rivals.",
+        "ja": "その会社は競合他社に対抗するために値下げした。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "drawbacks",
+      "pos": "名",
+      "ja": "欠点、不利な点",
+      "gloss": "",
+      "example": {
+        "en": "One drawback of the plan is its high cost.",
+        "ja": "その計画の欠点の1つは費用が高いことだ。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "side effects",
+      "pos": "名",
+      "ja": "副作用",
+      "gloss": "（＝薬が、目的の効き目とは別に体に起こす望ましくない作用のこと）",
+      "example": {
+        "en": "The doctor explained the possible side effects of the medicine.",
+        "ja": "医師はその薬で起こりうる副作用を説明した。"
+      }
+    }
+  ],
+  "glossary": {
+    "announced": {
+      "lemma": "announce",
+      "pos": "動",
+      "ja": "発表した",
+      "note": ""
+    },
+    "weight-loss": {
+      "lemma": "weight-loss",
+      "pos": "形",
+      "ja": "減量の",
+      "note": ""
+    },
+    "performed": {
+      "lemma": "perform",
+      "pos": "動",
+      "ja": "成績を上げた",
+      "note": "perform better than A：Aより良い結果を出す"
+    },
+    "existing": {
+      "lemma": "existing",
+      "pos": "形",
+      "ja": "既存の",
+      "note": ""
+    },
+    "obesity": {
+      "lemma": "obesity",
+      "pos": "名",
+      "ja": "肥満（症）",
+      "note": ""
+    },
+    "compared": {
+      "lemma": "compare",
+      "pos": "動",
+      "ja": "比較した",
+      "note": "compared with A：Aと比べて"
+    },
+    "directly": {
+      "lemma": "directly",
+      "pos": "副",
+      "ja": "直接",
+      "note": ""
+    },
+    "patients": {
+      "lemma": "patient",
+      "pos": "名",
+      "ja": "患者",
+      "note": ""
+    },
+    "on average": {
+      "lemma": "on average",
+      "pos": "熟",
+      "ja": "平均して",
+      "note": ""
+    },
+    "plans": {
+      "lemma": "plan",
+      "pos": "動",
+      "ja": "計画する",
+      "note": "plan to do：〜する予定だ"
+    },
+    "apply for": {
+      "lemma": "apply for",
+      "pos": "熟",
+      "ja": "〜を申請する",
+      "note": ""
+    },
+    "approval": {
+      "lemma": "approval",
+      "pos": "名",
+      "ja": "承認",
+      "note": ""
+    },
+    "regulator": {
+      "lemma": "regulator",
+      "pos": "名",
+      "ja": "規制当局",
+      "note": ""
+    },
+    "demand": {
+      "lemma": "demand",
+      "pos": "名",
+      "ja": "需要",
+      "note": "demand for A：Aへの需要"
+    },
+    "compete": {
+      "lemma": "compete",
+      "pos": "動",
+      "ja": "競争する",
+      "note": "compete for A：Aを奪い合う"
+    },
+    "profitable": {
+      "lemma": "profitable",
+      "pos": "形",
+      "ja": "利益の出る",
+      "note": ""
+    },
+    "replacing": {
+      "lemma": "replace",
+      "pos": "動",
+      "ja": "置き換えること",
+      "note": "replace A with B：AをBに置き換える"
+    },
+    "stay ahead of": {
+      "lemma": "stay ahead of",
+      "pos": "熟",
+      "ja": "〜の先を行き続ける",
+      "note": ""
+    },
+    "rivals": {
+      "lemma": "rival",
+      "pos": "名",
+      "ja": "競合相手",
+      "note": ""
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "副",
+      "ja": "しかしながら",
+      "note": ""
+    },
+    "drawbacks": {
+      "lemma": "drawback",
+      "pos": "名",
+      "ja": "欠点",
+      "note": ""
+    },
+    "side effects": {
+      "lemma": "side effect",
+      "pos": "名",
+      "ja": "副作用",
+      "note": ""
+    },
+    "reviewed": {
+      "lemma": "review",
+      "pos": "動",
+      "ja": "検証された",
+      "note": ""
+    },
+    "experts": {
+      "lemma": "expert",
+      "pos": "名",
+      "ja": "専門家",
+      "note": ""
+    },
+    "regulators": {
+      "lemma": "regulator",
+      "pos": "名",
+      "ja": "規制当局",
+      "note": ""
+    },
+    "examine": {
+      "lemma": "examine",
+      "pos": "動",
+      "ja": "審査する",
+      "note": ""
+    },
+    "safety": {
+      "lemma": "safety",
+      "pos": "名",
+      "ja": "安全性",
+      "note": ""
+    },
+    "closely": {
+      "lemma": "closely",
+      "pos": "副",
+      "ja": "綿密に",
+      "note": ""
+    },
+    "decision": {
+      "lemma": "decision",
+      "pos": "名",
+      "ja": "決定、判断",
+      "note": "make a decision：決定を下す"
+    }
+  },
+  "grammar": {
+    "topic": "同格のカンマ（名詞, 名詞の言い換え,：〜である…）",
+    "quote": "The company plans to apply for approval from the FDA, the U.S. drug regulator, by early 2027.",
+    "quoteJa": "同社は、米国の医薬品規制当局であるFDAに、2027年初めまでに承認を申請する計画だ。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "the FDA, the U.S. drug regulator, の部分は「同格」と呼ばれる形。名詞（the FDA）の直後にカンマで別の名詞句（the U.S. drug regulator）を置き、「FDA、つまり米国の医薬品規制当局」と直前の名詞を説明・言い換えている。挿入した名詞句の後ろにもカンマを打ち、文の本筋（apply for approval from ... by early 2027）に戻る。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "関係代名詞を使えば the FDA, which is the U.S. drug regulator, と同じ意味になる。同格は which is を省いた短い形と考えるとよい。人にもよく使う：Ms. Tanaka, our sales manager, will lead the meeting.（営業部長の田中さんが会議を進行する）。カンマを付けずに名詞を並べる my colleague Ken（同僚のケン）も同格の一種。"
+      },
+      {
+        "heading": "TOEIC での出題",
+        "body": "Part 7 では、初めて出てくる会社名・人名の直後に同格で「何者か」が説明されることが多く、設問の「〜は誰か／どんな組織か」の答えの根拠になる。Part 5 では同格の後ろに動詞を入れる問題で、主語を挿入部分の名詞（regulator）と取り違えないよう、カンマで挟まれた部分を飛ばして主語と動詞の一致を確かめる。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "Please send the file to Mr. Lee, our new project leader, by Thursday.（新しいプロジェクトリーダーのリー氏に、木曜日までにファイルを送ってください）／Our company, a leading supplier of office furniture, will open a new branch in Osaka.（オフィス家具の大手である当社は、大阪に新支店を開設します）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "米イーライリリーは12月7日、開発中の肥満症薬が80週間の直接比較試験で自社の既存薬を上回ったと発表した。体重の平均減少率は25.7%対20.3%。2027年1〜3月期までに米食品医薬品局（FDA）へ承認を申請する。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "今回の数字は会社が発表した速報値で、外部の専門家による査読(peer review)はまだ受けていない。副作用で服用をやめた人は7.9%と既存薬の約2倍で、FDAは効果と安全性の両面から審査する。自社の売れ筋を自ら新薬に置き換えにいくのは、競合に市場シェア(market share)を奪われる前に、次の主力品へ患者を移しておくためだ。"
+    },
+    {
+      "heading": "📌 3. 他社の肥満症薬戦略",
+      "body": "ノボノルディスクは2025年9月、リリーとの競争激化と米国での販売の伸び悩みを受け、全従業員の約11.5%にあたる約9,000人の削減を発表した。年80億デンマーククローネ（約12.6億ドル）の費用を浮かせ、糖尿病・肥満症の薬に振り向ける計画だった。一方ファイザーは、自社開発の飲む肥満症薬を2025年4月に肝臓への安全性の懸念から断念し、同年、米新興企業を企業価値約70億ドルで買収して市場に再参入した。ノボは人員を絞って立て直しを図り、ファイザーは自前の開発をあきらめて買収で時間を買ったという違いがある。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "中外製薬は、自社で見つけた飲む肥満症薬を2018年にリリーへ導出した。この薬は2026年4月に米国で承認され、中外は世界の売上高に応じたロイヤルティ(royalty)を受け取る。料率は売上の一桁台半ばから10%台前半で、2026年4〜6月期から計上が始まった。リリーの肥満症薬が売れるほど、中外の収入も増える関係にある。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "peer review",
+      "pos": "名",
+      "ja": "査読",
+      "gloss": "（＝論文や研究結果を、発表前に同じ分野の専門家が確認すること）",
+      "example": {
+        "en": "The report will go through peer review before it is published.",
+        "ja": "その報告書は公開前に査読を受ける。"
+      }
+    },
+    {
+      "term": "market share",
+      "pos": "名",
+      "ja": "市場シェア",
+      "gloss": "（＝ある市場の売上全体のうち、1社が占める割合のこと）",
+      "example": {
+        "en": "The company gained market share in Asia last year.",
+        "ja": "その会社は昨年、アジアで市場シェアを伸ばした。"
+      }
+    },
+    {
+      "term": "royalty",
+      "pos": "名",
+      "ja": "ロイヤルティ、使用料",
+      "gloss": "（＝特許や技術を使わせる見返りに、売上に応じて受け取るお金のこと）",
+      "example": {
+        "en": "The author receives a royalty on every book sold.",
+        "ja": "その著者は本が1冊売れるごとに使用料を受け取る。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lilly's retatrutide is the first therapy to deliver superior weight loss vs. Zepbound (tirzepatide) in head-to-head Phase 3 trial",
+      "publisher": "Eli Lilly and Company",
+      "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Retatrutide Beats Tirzepatide on Weight Loss in Head-to-Head Trial",
+      "publisher": "AJMC",
+      "url": "https://www.ajmc.com/view/retatrutide-beats-tirzepatide-on-weight-loss-in-head-to-head-trial",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Novo Nordisk slashes 9,000 jobs to slim down in fierce weight loss drug battle",
+      "publisher": "BNN Bloomberg (Reuters)",
+      "url": "https://www.bnnbloomberg.ca/business/2025/09/10/novo-nordisk-slashes-9000-jobs-to-slim-down-in-fierce-weight-loss-drug-battle/",
+      "date": "2025-09-10"
+    },
+    {
+      "title": "Pfizer Completes Acquisition of Metsera",
+      "publisher": "Pfizer",
+      "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-completes-acquisition-metsera",
+      "date": "2025-11-13"
+    },
+    {
+      "title": "Eli Lilly and Company Form 10-Q (quarter ended September 30, 2026)",
+      "publisher": "U.S. SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000108/lly-20260930.htm",
+      "date": "2026-10-29"
+    }
+  ]
+}
