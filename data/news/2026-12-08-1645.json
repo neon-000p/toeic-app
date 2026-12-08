@@ -514,5 +514,24 @@
       "url": "https://www.upi.com/Top_News/World-News/2026/06/17/japan-bank-of-japan-policy-rate-hike/2291781736824/",
       "date": "2026-06-17"
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2026-12-08-1645/00.mp3",
+      "audio/2026-12-08-1645/01.mp3",
+      "audio/2026-12-08-1645/02.mp3",
+      "audio/2026-12-08-1645/03.mp3",
+      "audio/2026-12-08-1645/04.mp3",
+      "audio/2026-12-08-1645/05.mp3",
+      "audio/2026-12-08-1645/06.mp3",
+      "audio/2026-12-08-1645/07.mp3",
+      "audio/2026-12-08-1645/08.mp3",
+      "audio/2026-12-08-1645/09.mp3"
+    ],
+    "voice": "Leda",
+    "bytes": 244952,
+    "model": "gemini-3.1-flash-tts-preview",
+    "madeAt": "2026-12-08T07:50:34.869Z",
+    "trimmed": true
+  }
 }
