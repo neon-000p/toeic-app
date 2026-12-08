@@ -1,0 +1,518 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-08-1645",
+  "date": "2026-12-08",
+  "time": "16:45",
+  "createdAt": "2026-12-08T16:45:00+09:00",
+  "genre": "金融",
+  "genreEn": "Finance",
+  "sample": false,
+  "title": {
+    "en": "Australia's Central Bank Pauses After Five Rate Hikes",
+    "ja": "豪中銀、5回の利上げ後に金利据え置き"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "The Reserve Bank of Australia kept its main interest rate unchanged at 4.85% on Tuesday.",
+            "ja": "オーストラリア準備銀行（中央銀行）は火曜日、主要な政策金利を4.85%に据え置いた。"
+          },
+          {
+            "en": "It was the bank's final decision of the year, and all board members agreed.",
+            "ja": "今回は同行にとって年内最後の決定で、理事会メンバーの全員が賛成した。"
+          },
+          {
+            "en": "The pause followed five rate increases in 2026, which had pushed borrowing costs sharply higher.",
+            "ja": "今回の据え置きは、2026年に入って5回続いた利上げの後のことで、その利上げによって借入コストは大幅に上昇していた。"
+          },
+          {
+            "en": "Most economists had predicted the decision, so it did not surprise financial markets.",
+            "ja": "大半のエコノミストがこの決定を予想していたため、金融市場に驚きはなかった。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "However, Governor Michele Bullock warned that the bank's job is not done.",
+            "ja": "しかし、ミシェル・ブロック総裁は、中央銀行の仕事はまだ終わっていないと警告した。"
+          },
+          {
+            "en": "She said inflation remains too high and policy will need to stay tight for some time.",
+            "ja": "同総裁は、インフレ率は依然として高すぎ、金融政策はしばらく引き締めた状態を続ける必要があると述べた。"
+          },
+          {
+            "en": "The bank expects inflation to stay above 3% for most of 2027, above its target range of 2% to 3%.",
+            "ja": "同行は、インフレ率が2027年の大半で3%を上回り、目標とする2〜3%の範囲を超えたままになると見込んでいる。"
+          },
+          {
+            "en": "At the same time, unemployment has risen more than expected, and the housing market has slowed.",
+            "ja": "一方で、失業率は予想以上に上昇し、住宅市場も減速している。"
+          },
+          {
+            "en": "Bullock also warned that 2027 will be a difficult year for many households.",
+            "ja": "ブロック総裁はまた、2027年は多くの家計にとって厳しい年になるとも警告した。"
+          },
+          {
+            "en": "Economists are divided on the next move, and some see another increase in February.",
+            "ja": "次の一手についてエコノミストの見方は分かれており、2月に再び利上げがあると見る向きもある。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "What is the bank's main interest rate after Tuesday's decision?",
+      "promptJa": "火曜日の決定の後、同行の主要な金利は何%ですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "2%",
+          "ja": "2%"
+        },
+        {
+          "key": "B",
+          "text": "3%",
+          "ja": "3%"
+        },
+        {
+          "key": "C",
+          "text": "4.85%",
+          "ja": "4.85%"
+        },
+        {
+          "key": "D",
+          "text": "5%",
+          "ja": "5%"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第1段落1文目に kept its main interest rate unchanged at 4.85%（主要な金利を4.85%に据え置いた）とある。unchanged は「変わらない」なので、決定の後も金利は4.85%のまま。(A) 2% と (B) 3% は第2段落3文目に出てくる物価目標の範囲（target range of 2% to 3%）の数字で、金利ではない。(D) 5% は本文に出てこない。",
+      "evidence": {
+        "p": 0,
+        "s": 0
+      },
+      "tip": "数字を問う設問では、本文に出てくる別の数字（ここでは目標範囲の2%・3%）がわざと選択肢に混ぜてある。数字だけを探さず、その数字が何を表すか（金利か、物価か）を前後の語で確かめる。"
+    },
+    {
+      "id": "q2",
+      "type": "not",
+      "prompt": "What is NOT mentioned as a current condition in Australia?",
+      "promptJa": "オーストラリアの現在の状況として述べられていないものはどれですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Inflation is still too high.",
+          "ja": "インフレ率がまだ高すぎる"
+        },
+        {
+          "key": "B",
+          "text": "Unemployment has gone up.",
+          "ja": "失業率が上がった"
+        },
+        {
+          "key": "C",
+          "text": "The housing market has slowed down.",
+          "ja": "住宅市場が減速した"
+        },
+        {
+          "key": "D",
+          "text": "Exports to other countries have fallen.",
+          "ja": "他国への輸出が減った"
+        }
+      ],
+      "answer": "D",
+      "explanation": "正解は (D)。輸出（exports）については本文のどこにも書かれていない。(A) は第2段落2文目 inflation remains too high（インフレ率は依然として高すぎる）、(B) は第2段落4文目 unemployment has risen（失業率が上昇した）、(C) は同じ文の the housing market has slowed（住宅市場が減速した）と一致する。(B) では risen が gone up に、(A) では remains が still に言い換えられている。",
+      "evidence": {
+        "p": 1,
+        "s": 3
+      },
+      "tip": "NOT問題は、選択肢を1つずつ本文と照らし合わせ、書かれているものを消していく。本文の語は言い換えられて出る（risen → gone up など）ので、意味が一致すれば「書かれている」と判断する。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "unchanged",
+      "pos": "形",
+      "ja": "変わらない、据え置きの",
+      "gloss": "",
+      "example": {
+        "en": "Ticket prices will remain unchanged next year.",
+        "ja": "チケットの価格は来年も据え置かれる。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "board",
+      "pos": "名",
+      "ja": "理事会、取締役会",
+      "gloss": "",
+      "example": {
+        "en": "The board approved the new budget on Monday.",
+        "ja": "取締役会は月曜日に新しい予算を承認した。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "borrowing costs",
+      "pos": "熟",
+      "ja": "借入コスト",
+      "gloss": "（＝お金を借りるときに払う利息などの費用のこと）",
+      "example": {
+        "en": "Higher borrowing costs made the company delay its new factory.",
+        "ja": "借入コストが上がったため、その会社は新工場の建設を延期した。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "predict",
+      "pos": "動",
+      "ja": "予測する、予想する",
+      "gloss": "",
+      "example": {
+        "en": "Analysts predict strong sales this quarter.",
+        "ja": "アナリストは今四半期の売上が好調になると予測している。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "inflation",
+      "pos": "名",
+      "ja": "インフレ、物価上昇",
+      "gloss": "（＝物やサービスの値段が全体的に上がり続けること）",
+      "example": {
+        "en": "Because of inflation, the store raised its prices again.",
+        "ja": "インフレのため、その店は再び値上げした。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "target range",
+      "pos": "熟",
+      "ja": "目標範囲",
+      "gloss": "（＝中央銀行などが目指す数値の幅のこと）",
+      "example": {
+        "en": "Our monthly sales were within the target range.",
+        "ja": "当社の月間売上は目標範囲内に収まった。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "unemployment",
+      "pos": "名",
+      "ja": "失業、失業率",
+      "gloss": "",
+      "example": {
+        "en": "The city's unemployment fell after the new factory opened.",
+        "ja": "新工場の開業後、その市の失業率は下がった。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "divided",
+      "pos": "形",
+      "ja": "（意見が）分かれた",
+      "gloss": "",
+      "example": {
+        "en": "The managers were divided on the new office plan.",
+        "ja": "新しいオフィス計画について、管理職たちの意見は分かれた。"
+      }
+    }
+  ],
+  "glossary": {
+    "kept": {
+      "lemma": "keep",
+      "pos": "動",
+      "ja": "保った",
+      "note": "keep A unchanged：Aを変えずにおく"
+    },
+    "interest rate": {
+      "lemma": "interest rate",
+      "pos": "名",
+      "ja": "金利、利率",
+      "note": ""
+    },
+    "unchanged": {
+      "lemma": "unchanged",
+      "pos": "形",
+      "ja": "変わらない、据え置きの",
+      "note": ""
+    },
+    "final": {
+      "lemma": "final",
+      "pos": "形",
+      "ja": "最後の",
+      "note": ""
+    },
+    "decision": {
+      "lemma": "decision",
+      "pos": "名",
+      "ja": "決定",
+      "note": ""
+    },
+    "board": {
+      "lemma": "board",
+      "pos": "名",
+      "ja": "理事会、取締役会",
+      "note": ""
+    },
+    "agreed": {
+      "lemma": "agree",
+      "pos": "動",
+      "ja": "賛成した",
+      "note": ""
+    },
+    "pause": {
+      "lemma": "pause",
+      "pos": "名",
+      "ja": "一時停止、休止",
+      "note": ""
+    },
+    "followed": {
+      "lemma": "follow",
+      "pos": "動",
+      "ja": "〜の後に続いた",
+      "note": ""
+    },
+    "increases": {
+      "lemma": "increase",
+      "pos": "名",
+      "ja": "増加、引き上げ",
+      "note": ""
+    },
+    "pushed": {
+      "lemma": "push",
+      "pos": "動",
+      "ja": "押し上げた",
+      "note": "push A higher：Aを押し上げる"
+    },
+    "borrowing costs": {
+      "lemma": "borrowing costs",
+      "pos": "熟",
+      "ja": "借入コスト",
+      "note": ""
+    },
+    "sharply": {
+      "lemma": "sharply",
+      "pos": "副",
+      "ja": "急激に、大幅に",
+      "note": ""
+    },
+    "predicted": {
+      "lemma": "predict",
+      "pos": "動",
+      "ja": "予測した",
+      "note": ""
+    },
+    "surprise": {
+      "lemma": "surprise",
+      "pos": "動",
+      "ja": "驚かせる",
+      "note": ""
+    },
+    "financial": {
+      "lemma": "financial",
+      "pos": "形",
+      "ja": "金融の、財務の",
+      "note": ""
+    },
+    "governor": {
+      "lemma": "governor",
+      "pos": "名",
+      "ja": "（中央銀行の）総裁",
+      "note": ""
+    },
+    "warned": {
+      "lemma": "warn",
+      "pos": "動",
+      "ja": "警告した",
+      "note": "warn that＋S＋V"
+    },
+    "inflation": {
+      "lemma": "inflation",
+      "pos": "名",
+      "ja": "インフレ、物価上昇",
+      "note": ""
+    },
+    "remains": {
+      "lemma": "remain",
+      "pos": "動",
+      "ja": "〜のままである",
+      "note": "remain＋形容詞"
+    },
+    "policy": {
+      "lemma": "policy",
+      "pos": "名",
+      "ja": "政策、方針",
+      "note": ""
+    },
+    "tight": {
+      "lemma": "tight",
+      "pos": "形",
+      "ja": "引き締めた、厳しい",
+      "note": ""
+    },
+    "expects": {
+      "lemma": "expect",
+      "pos": "動",
+      "ja": "見込む、予想する",
+      "note": "expect A to do：Aが〜すると見込む"
+    },
+    "target range": {
+      "lemma": "target range",
+      "pos": "熟",
+      "ja": "目標範囲",
+      "note": ""
+    },
+    "unemployment": {
+      "lemma": "unemployment",
+      "pos": "名",
+      "ja": "失業、失業率",
+      "note": ""
+    },
+    "risen": {
+      "lemma": "rise",
+      "pos": "動",
+      "ja": "上昇した",
+      "note": "rise-rose-risen"
+    },
+    "housing": {
+      "lemma": "housing",
+      "pos": "名",
+      "ja": "住宅",
+      "note": ""
+    },
+    "slowed": {
+      "lemma": "slow",
+      "pos": "動",
+      "ja": "減速した",
+      "note": ""
+    },
+    "households": {
+      "lemma": "household",
+      "pos": "名",
+      "ja": "家計、世帯",
+      "note": ""
+    },
+    "divided": {
+      "lemma": "divided",
+      "pos": "形",
+      "ja": "（意見が）分かれた",
+      "note": "be divided on A：Aについて意見が分かれる"
+    }
+  },
+  "grammar": {
+    "topic": "比較の省略表現 more than expected（予想以上に：than の後ろの主語＋be動詞を省いた形）",
+    "quote": "At the same time, unemployment has risen more than expected, and the housing market has slowed.",
+    "quoteJa": "一方で、失業率は予想以上に上昇し、住宅市場も減速している。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "more than expected は「予想されていた以上に」という意味の決まった形。本来は more than it was expected（それが予想されていたよりも多く）で、than の後ろの「主語＋be動詞」（it was）が省かれ、過去分詞 expected だけが残っている。引用文では has risen（上昇した）を修飾し、「上がり方が予想を上回った」ことを表す。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "同じ形は他の過去分詞でも作れる：more than planned（計画以上に）、less than expected（予想を下回って）、as expected（予想どおり）、earlier than scheduled（予定より早く）。形容詞の前に置く形もある：higher-than-expected costs（予想より高いコスト）。比較の相手を明示すれば unemployment has risen more than economists expected（エコノミストの予想以上に）となる。"
+      },
+      {
+        "heading": "TOEIC での出題",
+        "body": "Part 5 では than の後ろに入る語形が問われ、than ------- の空所には過去分詞 expected / anticipated / planned を選ぶ。現在分詞 expecting や名詞 expectation は不可。また as expected（予想どおり）と more than expected（予想以上）の意味の違いも出やすい。Part 7 では「予想より良かった・悪かった」を問う設問の根拠になる。"
+      },
+      {
+        "heading": "ビジネス文書での応用",
+        "body": "The renovation took longer than expected, so the office will reopen on May 10.（改装が予想より長引いたため、事務所の再開は5月10日になります。）／ Sales in the first quarter were higher than planned.（第1四半期の売上は計画を上回りました。）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "オーストラリア準備銀行(RBA)は12月8日、政策金利を4.85%に据え置いた。2026年は1月の3.60%から、2月・3月・5月・9月・11月と5回の利上げ(rate hike)を重ねた。11月は理事の意見が割れたが、今回は全員一致だった。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "中央銀行は物価の上昇が続くと政策金利を上げ、企業や家計の借り入れを抑える。利上げで住宅ローン(mortgage)の金利も上がり、毎月の返済額が増える。RBAは物価上昇率2〜3%を目標とするが、2027年の大半は3%を超える見通しだ。一方で失業率は想定以上に上がっており、上げすぎれば景気を冷やす。今回は物価と雇用の両方をにらんだ判断である。"
+    },
+    {
+      "heading": "📌 3. 他の中央銀行の判断",
+      "body": "カナダ銀行は2026年10月28日、政策金利を0.25%上げて2.5%とした。利上げは3年余りぶりで、エネルギー価格の上昇により物価上昇率が年末に3.5%に達すると予測した。マクレム総裁は、物価上昇がエネルギーに偏っているとして据え置きも検討したと明かした。同じ10月28日、ニュージーランド準備銀行は、市場が利上げを予想する中で政策金利を2.75%に据え置いた。投票は4対3の僅差で、その後同行幹部は追加の引き締めを示唆した。物価上昇が一時的かどうかの見極めで、同じ日に両行の判断が分かれた。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "日本銀行が2026年6月に政策金利を1.0%へ引き上げると、三菱UFJ銀行、三井住友銀行、みずほ銀行の3メガバンクは、普通預金の預金金利(deposit rate)を年0.3%から0.4%へ上げ、8月3日から適用した。預金者の利息が増える一方で、住宅ローンを借りる家計は返済負担が増え、豪州と同じく利上げの恩恵と負担が分かれている。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "rate hike",
+      "pos": "名",
+      "ja": "利上げ",
+      "gloss": "（＝中央銀行が政策金利を引き上げること）",
+      "example": {
+        "en": "The rate hike made car loans more expensive.",
+        "ja": "利上げで自動車ローンが割高になった。"
+      }
+    },
+    {
+      "term": "mortgage",
+      "pos": "名",
+      "ja": "住宅ローン",
+      "gloss": "（＝家を買うために銀行から借りるお金のこと）",
+      "example": {
+        "en": "She paid off her mortgage ten years early.",
+        "ja": "彼女は住宅ローンを10年早く完済した。"
+      }
+    },
+    {
+      "term": "deposit rate",
+      "pos": "名",
+      "ja": "預金金利",
+      "gloss": "（＝銀行に預けたお金に付く利息の割合のこと）",
+      "example": {
+        "en": "The bank raised its deposit rate to attract new customers.",
+        "ja": "その銀行は新規顧客を集めるため預金金利を上げた。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "RBA leaves cash rate unchanged at 4.85%, as widely expected",
+      "publisher": "investingLive",
+      "url": "https://investinglive.com/central-banks/rba-leaves-cash-rate-unchanged-at-4-85-as-widely-expected/",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "RBA interest rate decision: cash rate held at 4.85%",
+      "publisher": "Forbes Australia",
+      "url": "https://www.forbes.com.au/news/investing/rba-interest-rate-decision-live-tracker/",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2½%",
+      "publisher": "Bank of Canada",
+      "url": "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/",
+      "date": "2026-10-28"
+    },
+    {
+      "title": "OCR held at 2.75 percent",
+      "publisher": "Reserve Bank of New Zealand",
+      "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/10/ocr-held-at-2-75-percent",
+      "date": "2026-10-28"
+    },
+    {
+      "title": "Japan's 1% rate lifts savers, squeezes borrowers",
+      "publisher": "UPI",
+      "url": "https://www.upi.com/Top_News/World-News/2026/06/17/japan-bank-of-japan-policy-rate-hike/2291781736824/",
+      "date": "2026-06-17"
+    }
+  ]
+}
