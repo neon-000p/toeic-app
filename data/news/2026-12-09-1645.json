@@ -1,0 +1,506 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-09-1645",
+  "date": "2026-12-09",
+  "time": "16:45",
+  "createdAt": "2026-12-09T16:45:00+09:00",
+  "genre": "生成AI",
+  "genreEn": "Generative AI",
+  "sample": false,
+  "title": {
+    "en": "Anthropic Bans Its AI From Breaking Encryption",
+    "ja": "アンソロピック、AIでの暗号破り禁止"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "Anthropic, a U.S. AI company, announced on Tuesday that it has changed its usage policy.",
+            "ja": "米国のAI企業アンソロピックは火曜日、利用ポリシーを変更したと発表した。"
+          },
+          {
+            "en": "The new rules ban customers from using its Claude models to develop new ways of breaking widely used encryption.",
+            "ja": "新しい規則では、同社のAIモデル「Claude」を使って、広く使われている暗号を破る新たな手法を開発することを顧客に禁じる。"
+          },
+          {
+            "en": "Encryption keeps bank accounts, emails and online payments safe.",
+            "ja": "暗号は、銀行口座やメール、オンライン決済を安全に保つ技術だ。"
+          },
+          {
+            "en": "The ban will also apply to verified security experts, who normally receive wider access.",
+            "ja": "この禁止は、通常はより広い利用が認められている、審査済みのセキュリティ専門家にも適用される。"
+          },
+          {
+            "en": "The company said the change would affect fewer than 0.006% of conversations with its most advanced model.",
+            "ja": "同社によると、この変更の影響を受けるのは、最上位モデルとの対話の0.006%未満にとどまる。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The decision follows reports that AI models from Anthropic and OpenAI had found weaknesses in common encryption.",
+            "ja": "今回の決定は、アンソロピックとオープンAIのAIモデルが一般的な暗号の弱点を見つけたという報道を受けたものだ。"
+          },
+          {
+            "en": "Last week, a U.S. security agency warned that such discoveries pose a significant threat.",
+            "ja": "先週には米国の安全保障機関が、こうした発見は重大な脅威になると警告した。"
+          },
+          {
+            "en": "Major tech companies then urged organizations to upgrade to stronger encryption quickly.",
+            "ja": "これを受けて大手IT企業は、各組織に対し、より強力な暗号へ早急に切り替えるよう求めた。"
+          },
+          {
+            "en": "Anthropic admitted that the rule could block some legitimate work, such as certain math research.",
+            "ja": "アンソロピックは、この規則が一部の数学研究など、正当な作業まで妨げる可能性があることを認めた。"
+          },
+          {
+            "en": "However, customers can still add encryption to their apps and fix encryption bugs.",
+            "ja": "ただし顧客は、引き続き自社のアプリに暗号を組み込んだり、暗号の不具合を直したりすることはできる。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "According to the article, how many conversations with the company's most advanced model will the change affect?",
+      "promptJa": "記事によると、この変更は最上位モデルとの対話のどれくらいに影響しますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Fewer than 0.006%",
+          "ja": "0.006%未満"
+        },
+        {
+          "key": "B",
+          "text": "About 0.06%",
+          "ja": "約0.06%"
+        },
+        {
+          "key": "C",
+          "text": "About 6%",
+          "ja": "約6%"
+        },
+        {
+          "key": "D",
+          "text": "More than 60%",
+          "ja": "60%超"
+        }
+      ],
+      "answer": "A",
+      "explanation": "正解は (A)。第1段落5文目に the change would affect fewer than 0.006% of conversations with its most advanced model（変更の影響は最上位モデルとの対話の0.006%未満）とある。(B) 0.06%・(C) 6%・(D) 60%超 はいずれも本文に無い数字で、桁をずらして作った引っかけ。fewer than（〜未満）という比較の言葉まで含めて本文と一致しているのは (A) だけである。",
+      "evidence": {
+        "p": 0,
+        "s": 4
+      },
+      "tip": "数字を問う設問は、選択肢の数字を本文から探し、その前後の fewer than / about / more than といった比較語まで一致しているかを確かめる。桁だけ違う選択肢は典型的な引っかけ。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why did Anthropic change its policy?",
+      "promptJa": "アンソロピックはなぜポリシーを変更したのですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Because a government agency ordered it to stop selling its models",
+          "ja": "政府機関に販売停止を命じられたから"
+        },
+        {
+          "key": "B",
+          "text": "Because AI models had found weaknesses in common encryption",
+          "ja": "AIが一般的な暗号の弱点を見つけたから"
+        },
+        {
+          "key": "C",
+          "text": "Because customers complained about its new prices",
+          "ja": "顧客が新料金に不満を述べたから"
+        },
+        {
+          "key": "D",
+          "text": "Because banks stopped using its models",
+          "ja": "銀行が同社モデルの利用をやめたから"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第2段落1文目に The decision follows reports that AI models from Anthropic and OpenAI had found weaknesses in common encryption（決定は、AIモデルが一般的な暗号の弱点を見つけたという報道を受けたもの）とある。(A) 本文の安全保障機関は「脅威だと警告した」だけで、販売停止を命じてはいない（本文と異なる内容）。(C) 料金への不満、(D) 銀行の利用停止はどちらも本文に無い情報。銀行は暗号が守る対象の例として出てくるだけである。",
+      "evidence": {
+        "p": 1,
+        "s": 0
+      },
+      "tip": "理由を問う設問では because だけでなく follows（〜を受けたものだ）、due to、as a result of などの言い換えを手がかりに根拠文を探す。本文の語（agency・bank）を使っていても、内容がずれている選択肢に注意。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "encryption",
+      "pos": "名",
+      "ja": "暗号化、暗号",
+      "gloss": "（＝第三者に読まれないよう、データを特別な規則で変換して守る技術のこと）",
+      "example": {
+        "en": "All customer data is protected by encryption.",
+        "ja": "顧客データはすべて暗号化で保護されている。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "policy",
+      "pos": "名",
+      "ja": "方針、規定",
+      "gloss": "",
+      "example": {
+        "en": "Please read the company's travel policy before you book a flight.",
+        "ja": "航空券を予約する前に、会社の出張規定を読んでください。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "apply to",
+      "pos": "熟",
+      "ja": "〜に適用される、〜に当てはまる",
+      "gloss": "",
+      "example": {
+        "en": "The new dress code will apply to all staff from April.",
+        "ja": "新しい服装規定は4月から全従業員に適用される。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "verified",
+      "pos": "形",
+      "ja": "確認済みの、審査を通った",
+      "gloss": "",
+      "example": {
+        "en": "Only verified users can post reviews on the site.",
+        "ja": "そのサイトでは、確認済みの利用者だけがレビューを投稿できる。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "affect",
+      "pos": "動",
+      "ja": "〜に影響する",
+      "gloss": "",
+      "example": {
+        "en": "The road work may affect deliveries this week.",
+        "ja": "道路工事が今週の配送に影響するかもしれない。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "urge",
+      "pos": "動",
+      "ja": "〜を強く促す、要請する",
+      "gloss": "",
+      "example": {
+        "en": "The manager urged employees to submit their reports on time.",
+        "ja": "部長は従業員に報告書を期限内に提出するよう強く求めた。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "admit",
+      "pos": "動",
+      "ja": "〜を認める",
+      "gloss": "",
+      "example": {
+        "en": "The supplier admitted that the shipment was late.",
+        "ja": "納入業者は出荷が遅れたことを認めた。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "legitimate",
+      "pos": "形",
+      "ja": "正当な、合法的な",
+      "gloss": "",
+      "example": {
+        "en": "The bank will only process legitimate requests.",
+        "ja": "銀行は正当な依頼しか処理しない。"
+      }
+    }
+  ],
+  "glossary": {
+    "announced": {
+      "lemma": "announce",
+      "pos": "動",
+      "ja": "発表した",
+      "note": ""
+    },
+    "usage": {
+      "lemma": "usage",
+      "pos": "名",
+      "ja": "利用、使用",
+      "note": ""
+    },
+    "policy": {
+      "lemma": "policy",
+      "pos": "名",
+      "ja": "方針、規定",
+      "note": ""
+    },
+    "ban": {
+      "lemma": "ban",
+      "pos": "動",
+      "ja": "〜を禁止する",
+      "note": "ban A from ~ing：Aが〜するのを禁じる"
+    },
+    "customers": {
+      "lemma": "customer",
+      "pos": "名",
+      "ja": "顧客",
+      "note": ""
+    },
+    "develop": {
+      "lemma": "develop",
+      "pos": "動",
+      "ja": "〜を開発する",
+      "note": ""
+    },
+    "breaking": {
+      "lemma": "break",
+      "pos": "動",
+      "ja": "〜を破る",
+      "note": ""
+    },
+    "widely": {
+      "lemma": "widely",
+      "pos": "副",
+      "ja": "広く",
+      "note": ""
+    },
+    "encryption": {
+      "lemma": "encryption",
+      "pos": "名",
+      "ja": "暗号（化）",
+      "note": ""
+    },
+    "payments": {
+      "lemma": "payment",
+      "pos": "名",
+      "ja": "支払い、決済",
+      "note": ""
+    },
+    "apply to": {
+      "lemma": "apply to",
+      "pos": "熟",
+      "ja": "〜に適用される",
+      "note": ""
+    },
+    "verified": {
+      "lemma": "verified",
+      "pos": "形",
+      "ja": "確認済みの",
+      "note": ""
+    },
+    "normally": {
+      "lemma": "normally",
+      "pos": "副",
+      "ja": "通常は",
+      "note": ""
+    },
+    "access": {
+      "lemma": "access",
+      "pos": "名",
+      "ja": "利用（の権利）",
+      "note": ""
+    },
+    "affect": {
+      "lemma": "affect",
+      "pos": "動",
+      "ja": "〜に影響する",
+      "note": ""
+    },
+    "advanced": {
+      "lemma": "advanced",
+      "pos": "形",
+      "ja": "高度な、最先端の",
+      "note": ""
+    },
+    "decision": {
+      "lemma": "decision",
+      "pos": "名",
+      "ja": "決定",
+      "note": ""
+    },
+    "follows": {
+      "lemma": "follow",
+      "pos": "動",
+      "ja": "〜に続く、〜を受ける",
+      "note": "The decision follows A：決定はAを受けたものだ"
+    },
+    "weaknesses": {
+      "lemma": "weakness",
+      "pos": "名",
+      "ja": "弱点",
+      "note": ""
+    },
+    "agency": {
+      "lemma": "agency",
+      "pos": "名",
+      "ja": "（政府の）機関",
+      "note": ""
+    },
+    "warned": {
+      "lemma": "warn",
+      "pos": "動",
+      "ja": "警告した",
+      "note": ""
+    },
+    "pose": {
+      "lemma": "pose",
+      "pos": "動",
+      "ja": "（脅威など）をもたらす",
+      "note": "pose a threat：脅威となる"
+    },
+    "significant": {
+      "lemma": "significant",
+      "pos": "形",
+      "ja": "重大な",
+      "note": ""
+    },
+    "threat": {
+      "lemma": "threat",
+      "pos": "名",
+      "ja": "脅威",
+      "note": ""
+    },
+    "urged": {
+      "lemma": "urge",
+      "pos": "動",
+      "ja": "強く促した",
+      "note": "urge A to do：Aに〜するよう強く求める"
+    },
+    "upgrade": {
+      "lemma": "upgrade",
+      "pos": "動",
+      "ja": "切り替える、改良する",
+      "note": ""
+    },
+    "admitted": {
+      "lemma": "admit",
+      "pos": "動",
+      "ja": "認めた",
+      "note": ""
+    },
+    "legitimate": {
+      "lemma": "legitimate",
+      "pos": "形",
+      "ja": "正当な",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "ban / prevent＋A＋from＋〜ing（Aが〜するのを禁じる・妨げる）",
+    "quote": "The new rules ban customers from using its Claude models to develop new ways of breaking widely used encryption.",
+    "quoteJa": "新しい規則では、同社のAIモデル「Claude」を使って、広く使われている暗号を破る新たな手法を開発することを顧客に禁じる。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "ban A from 〜ing は「Aが〜するのを禁止する」。from は「〜から引き離す」イメージで、A（customers）を行為（using ...）から遠ざける。from は前置詞なので、後ろの動詞は必ず動名詞（〜ing）になる。同じ型をとる動詞に prevent / stop / keep / prohibit（Aが〜するのを妨げる・禁じる）がある。なお文末の of breaking も前置詞 of の後ろなので動名詞になっている。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "受動態にすると Customers are banned from using the models.（顧客はそのモデルの使用を禁じられている）。名詞の ban を使えば There is a ban on using the models. とも言える。逆に「許可する」は allow A to do で、to 不定詞になる点が対照的：The rules allow customers to use the models."
+      },
+      {
+        "heading": "TOEIC での出題",
+        "body": "Part 5 では prevent A from ___ の空所に doing / to do / do を並べる問題が定番で、正解は必ず 〜ing。prohibit も同じ型（prohibit A from 〜ing）だが、forbid は forbid A to do も取れる。Part 7 では社内規定の文書で Employees are prohibited from 〜ing（従業員は〜することを禁止されている）の形がよく出る。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "The policy prevents staff from sharing customer data outside the company.（その規定により、社員は顧客データを社外に共有できない）／Heavy snow kept the trucks from arriving on time.（大雪のため、トラックは時間どおりに到着できなかった）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "米アンソロピックは12月8日、利用ポリシーを改定し、広く使われる暗号を破る新しい手法の開発にClaudeを使うことを禁じた。対象は最上位のOpus 5.5など3モデルで、審査済みの専門家も例外ではない。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "銀行やメールの通信は、今のコンピューターでは解くのに膨大な時間がかかる数学の問題で守られている。AIがその近道を見つければ、暗号は一気に弱くなる。そこで量子計算機でも解けないとされる耐量子暗号(post-quantum cryptography)への移行(migration)が急がれ、12月2日には米国家安全保障局(NSA)の警告を受けて、アマゾンやアップルなど大手8社が早期移行を求める共同声明を出した。"
+    },
+    {
+      "heading": "📌 3. 他社の対応",
+      "body": "中国のMiniMaxは最新モデル「M4」で、高度な暗号解析の機能を資格のある研究者や機関に限り、モデルの一般公開も安全確認が終わるまで延期した。使わせ方を絞る点でアンソロピックと同じだ。一方、米クラウドフレアは12月3日、全製品と社内システムを耐量子暗号に切り替える期限(deadline)を2029年から2027年末へ2年前倒しし、重要な取引先にも利用を求める。前者は「AIの使い道を制限する」、後者は「破られにくい暗号へ早く替える」守り方である。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "NTTテクノクロスは2026年11月、米国の標準3方式に加え、NTTの研究所などが開発した日本発の署名方式「QR-UOV」を載せた企業向け暗号ライブラリを発売した。NECも2月から、社内のどこで暗号を使っているかの棚卸しから移行計画づくりまでを支援している。金融では金融庁の実証に一部の金融機関が参加し、2026年度中に手引書が業界全体へ配られる。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "post-quantum cryptography",
+      "pos": "名",
+      "ja": "耐量子暗号",
+      "gloss": "（＝将来の量子コンピューターでも破られにくいように作られた新しい暗号方式のこと）",
+      "example": {
+        "en": "The bank plans to adopt post-quantum cryptography by 2030.",
+        "ja": "その銀行は2030年までに耐量子暗号を導入する計画だ。"
+      }
+    },
+    {
+      "term": "migration",
+      "pos": "名",
+      "ja": "移行",
+      "gloss": "（＝古いシステムやデータを新しいものへ移すこと）",
+      "example": {
+        "en": "The data migration will finish over the weekend.",
+        "ja": "データの移行は週末のうちに完了する予定だ。"
+      }
+    },
+    {
+      "term": "deadline",
+      "pos": "名",
+      "ja": "期限、締め切り",
+      "gloss": "",
+      "example": {
+        "en": "The deadline for the proposal is next Monday.",
+        "ja": "企画書の締め切りは来週の月曜日だ。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Anthropic Bans Claude AI From Cryptography-Breaking Efforts in New Safeguards",
+      "publisher": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Anthropic, Microsoft and others urge post-quantum encryption push",
+      "publisher": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Cloudflare moves its full post-quantum switch forward two years to 2027",
+      "publisher": "The Next Web",
+      "url": "https://thenextweb.com/news/cloudflare-post-quantum-2027-project-quantum-leap",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "NTTテクノクロス、複数の耐量子暗号方式に対応した「TX耐量子暗号ライブラリ」を提供開始",
+      "publisher": "NTTテクノクロス",
+      "url": "https://www.ntt-tx.co.jp/whatsnew/2026/261112.html",
+      "date": "2026-11-12"
+    }
+  ]
+}
