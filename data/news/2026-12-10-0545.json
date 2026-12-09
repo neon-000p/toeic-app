@@ -504,5 +504,23 @@
       "url": "https://english.adnkronos.com/2026/02/04/panasonic-cuts-profit-estimates-on-restructuring-costs/",
       "date": "2026-02-04"
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2026-12-10-0545/00.mp3",
+      "audio/2026-12-10-0545/01.mp3",
+      "audio/2026-12-10-0545/02.mp3",
+      "audio/2026-12-10-0545/03.mp3",
+      "audio/2026-12-10-0545/04.mp3",
+      "audio/2026-12-10-0545/05.mp3",
+      "audio/2026-12-10-0545/06.mp3",
+      "audio/2026-12-10-0545/07.mp3",
+      "audio/2026-12-10-0545/08.mp3"
+    ],
+    "voice": "Leda",
+    "bytes": 212652,
+    "model": "gemini-3.1-flash-tts-preview",
+    "madeAt": "2026-12-09T20:49:34.784Z",
+    "trimmed": true
+  }
 }
