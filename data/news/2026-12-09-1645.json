@@ -502,5 +502,24 @@
       "url": "https://www.ntt-tx.co.jp/whatsnew/2026/261112.html",
       "date": "2026-11-12"
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2026-12-09-1645/00.mp3",
+      "audio/2026-12-09-1645/01.mp3",
+      "audio/2026-12-09-1645/02.mp3",
+      "audio/2026-12-09-1645/03.mp3",
+      "audio/2026-12-09-1645/04.mp3",
+      "audio/2026-12-09-1645/05.mp3",
+      "audio/2026-12-09-1645/06.mp3",
+      "audio/2026-12-09-1645/07.mp3",
+      "audio/2026-12-09-1645/08.mp3",
+      "audio/2026-12-09-1645/09.mp3"
+    ],
+    "voice": "Leda",
+    "bytes": 256760,
+    "model": "gemini-3.1-flash-tts-preview",
+    "madeAt": "2026-12-09T07:50:23.290Z",
+    "trimmed": true
+  }
 }
