@@ -1,0 +1,508 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-10-0545",
+  "date": "2026-12-10",
+  "time": "05:45",
+  "createdAt": "2026-12-10T05:45:00+09:00",
+  "genre": "雇用・人事",
+  "genreEn": "Employment & HR",
+  "sample": false,
+  "title": {
+    "en": "Boeing Prepares Layoff Notices for 2,500 Workers",
+    "ja": "ボーイング、2,500人に解雇予告へ"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "Boeing is preparing to send layoff notices to about 2,500 workers in its commercial airplane division.",
+            "ja": "ボーイングは、民間機部門の従業員約2,500人に解雇予告を送る準備を進めている。"
+          },
+          {
+            "en": "The cuts are part of a plan announced in November to reduce the division's workforce by 5%.",
+            "ja": "今回の削減は、同部門の人員を5%減らすという11月に発表された計画の一環だ。"
+          },
+          {
+            "en": "The company will reduce staff through both layoffs and attrition, which means not replacing workers who leave.",
+            "ja": "同社は解雇と自然減の両方で人員を減らす。自然減とは、辞めた従業員の後任を補充しないことだ。"
+          },
+          {
+            "en": "Boeing will not offer voluntary buyouts, and it has not ruled out further cuts.",
+            "ja": "ボーイングは希望退職を募らず、さらなる削減の可能性も否定していない。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The job cuts come as the company is trying to build more 737 MAX jets.",
+            "ja": "今回の人員削減は、同社が737 MAXの増産を目指している最中に行われる。"
+          },
+          {
+            "en": "It aims to raise output to 47 jets a month in early 2027.",
+            "ja": "同社は2027年初めに生産を月47機まで引き上げることを目指している。"
+          },
+          {
+            "en": "However, its factories are still facing bottlenecks, or slowdowns, in wing and body work.",
+            "ja": "しかし工場では、主翼や胴体の作業で依然としてボトルネック、つまり作業の滞りが生じている。"
+          },
+          {
+            "en": "Some analysts worry that losing experienced workers could delay this plan.",
+            "ja": "一部のアナリストは、経験豊富な従業員を失えばこの計画が遅れかねないと懸念している。"
+          },
+          {
+            "en": "An engineers' union said that any of the company's airplane sites could be affected.",
+            "ja": "技術者の労働組合は、同社のどの航空機拠点も影響を受ける可能性があると述べた。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "About how many workers will receive layoff notices?",
+      "promptJa": "およそ何人の従業員が解雇予告を受け取りますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "250",
+          "ja": "250人"
+        },
+        {
+          "key": "B",
+          "text": "2,500",
+          "ja": "2,500人"
+        },
+        {
+          "key": "C",
+          "text": "5,000",
+          "ja": "5,000人"
+        },
+        {
+          "key": "D",
+          "text": "50,000",
+          "ja": "5万人"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落1文目に send layoff notices to about 2,500 workers（約2,500人に解雇予告を送る）とある。(A) 250 と (C) 5,000 は本文に無い数字で、桁や倍数をずらした引っかけ。(D) 5万人は本文に出てこないが、部門全体の人数（約5万人）を連想させる数字で、削減対象の人数ではない。本文の5%という割合と組み合わせても、対象は約2,500人である。",
+      "evidence": {
+        "p": 0,
+        "s": 0
+      },
+      "tip": "数字を問う設問は、設問のキーワード（layoff notices）を本文で探し、その直後の数字を確認する。割合（5%）など別の数字と取り違えないよう、何についての数字かまで確かめる。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why are some analysts worried about the job cuts?",
+      "promptJa": "一部のアナリストはなぜ人員削減を心配しているのですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "The union may go on strike next month.",
+          "ja": "組合が来月ストを行うかもしれない"
+        },
+        {
+          "key": "B",
+          "text": "Losing experienced workers could delay production plans.",
+          "ja": "熟練者を失うと増産計画が遅れうる"
+        },
+        {
+          "key": "C",
+          "text": "The company will pay large buyouts to workers.",
+          "ja": "会社が多額の退職金を払う"
+        },
+        {
+          "key": "D",
+          "text": "Several factories will be closed in early 2027.",
+          "ja": "2027年初めに複数工場を閉鎖する"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第2段落4文目に Some analysts worry that losing experienced workers could delay this plan（経験豊富な従業員を失えばこの計画が遅れかねない）とあり、this plan は前の文の「月47機への増産」を指す。(A) ストライキの話は本文に無い。(C) は第1段落4文目の will not offer voluntary buyouts（希望退職を募らない）と逆の内容。(D) 工場閉鎖は本文に無く、early 2027 は増産目標の時期である。",
+      "evidence": {
+        "p": 1,
+        "s": 3
+      },
+      "tip": "Why を問う設問では、本文の worry / concern / because などの語を手がかりに理由の文を探す。this plan のような指示語が何を指すかを前の文で確認すると、言い換えられた正解（production plans）を見抜きやすい。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "layoff",
+      "pos": "名",
+      "ja": "解雇、一時解雇",
+      "gloss": "",
+      "example": {
+        "en": "The company sent layoff notices to 200 employees last week.",
+        "ja": "その会社は先週、従業員200人に解雇予告を送った。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "division",
+      "pos": "名",
+      "ja": "部門、事業部",
+      "gloss": "",
+      "example": {
+        "en": "She was promoted to head of the sales division.",
+        "ja": "彼女は営業部門の責任者に昇進した。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "workforce",
+      "pos": "名",
+      "ja": "全従業員、労働力",
+      "gloss": "",
+      "example": {
+        "en": "The firm plans to expand its workforce by 10% next year.",
+        "ja": "その会社は来年、従業員を10%増やす予定だ。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "attrition",
+      "pos": "名",
+      "ja": "自然減",
+      "gloss": "（＝退職者の後任を補充せずに人員を減らすこと）",
+      "example": {
+        "en": "The team shrank through attrition rather than layoffs.",
+        "ja": "そのチームは解雇ではなく自然減によって縮小した。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "voluntary",
+      "pos": "形",
+      "ja": "自発的な、任意の",
+      "gloss": "",
+      "example": {
+        "en": "Attendance at the training session is voluntary.",
+        "ja": "その研修会への出席は任意です。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "output",
+      "pos": "名",
+      "ja": "生産量、産出高",
+      "gloss": "",
+      "example": {
+        "en": "The factory increased its output to meet strong demand.",
+        "ja": "その工場は旺盛な需要に応えるため生産量を増やした。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "bottleneck",
+      "pos": "名",
+      "ja": "ボトルネック、障害",
+      "gloss": "（＝流れを滞らせて全体を遅らせる箇所のこと）",
+      "example": {
+        "en": "A shortage of parts became a bottleneck in the delivery schedule.",
+        "ja": "部品不足が納品スケジュールのボトルネックになった。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "experienced",
+      "pos": "形",
+      "ja": "経験豊富な、熟練した",
+      "gloss": "",
+      "example": {
+        "en": "We are looking for an experienced accountant to join our team.",
+        "ja": "当社はチームに加わる経験豊富な会計担当者を募集しています。"
+      }
+    }
+  ],
+  "glossary": {
+    "preparing": {
+      "lemma": "prepare",
+      "pos": "動",
+      "ja": "準備する",
+      "note": "be preparing to do：〜する準備をしている"
+    },
+    "layoff": {
+      "lemma": "layoff",
+      "pos": "名",
+      "ja": "解雇、一時解雇",
+      "note": ""
+    },
+    "layoffs": {
+      "lemma": "layoff",
+      "pos": "名",
+      "ja": "解雇、一時解雇",
+      "note": ""
+    },
+    "notices": {
+      "lemma": "notice",
+      "pos": "名",
+      "ja": "通知、予告",
+      "note": "layoff notice：解雇予告"
+    },
+    "commercial": {
+      "lemma": "commercial",
+      "pos": "形",
+      "ja": "商業の、民間の",
+      "note": ""
+    },
+    "division": {
+      "lemma": "division",
+      "pos": "名",
+      "ja": "部門、事業部",
+      "note": ""
+    },
+    "announced": {
+      "lemma": "announce",
+      "pos": "動",
+      "ja": "発表する",
+      "note": ""
+    },
+    "reduce": {
+      "lemma": "reduce",
+      "pos": "動",
+      "ja": "減らす",
+      "note": ""
+    },
+    "workforce": {
+      "lemma": "workforce",
+      "pos": "名",
+      "ja": "全従業員、労働力",
+      "note": ""
+    },
+    "attrition": {
+      "lemma": "attrition",
+      "pos": "名",
+      "ja": "自然減",
+      "note": ""
+    },
+    "replacing": {
+      "lemma": "replace",
+      "pos": "動",
+      "ja": "後任を補充する、取り替える",
+      "note": ""
+    },
+    "voluntary": {
+      "lemma": "voluntary",
+      "pos": "形",
+      "ja": "自発的な、任意の",
+      "note": ""
+    },
+    "buyouts": {
+      "lemma": "buyout",
+      "pos": "名",
+      "ja": "希望退職（の割増金）",
+      "note": "voluntary buyout：希望退職制度"
+    },
+    "ruled": {
+      "lemma": "rule",
+      "pos": "動",
+      "ja": "（rule out で）除外する",
+      "note": "has not ruled out：可能性を否定していない"
+    },
+    "further": {
+      "lemma": "further",
+      "pos": "形",
+      "ja": "さらなる、追加の",
+      "note": ""
+    },
+    "aims": {
+      "lemma": "aim",
+      "pos": "動",
+      "ja": "目指す",
+      "note": "aim to do：〜することを目指す"
+    },
+    "raise": {
+      "lemma": "raise",
+      "pos": "動",
+      "ja": "引き上げる",
+      "note": ""
+    },
+    "output": {
+      "lemma": "output",
+      "pos": "名",
+      "ja": "生産量",
+      "note": ""
+    },
+    "facing": {
+      "lemma": "face",
+      "pos": "動",
+      "ja": "直面する",
+      "note": ""
+    },
+    "bottlenecks": {
+      "lemma": "bottleneck",
+      "pos": "名",
+      "ja": "ボトルネック、障害",
+      "note": ""
+    },
+    "slowdowns": {
+      "lemma": "slowdown",
+      "pos": "名",
+      "ja": "減速、滞り",
+      "note": ""
+    },
+    "analysts": {
+      "lemma": "analyst",
+      "pos": "名",
+      "ja": "アナリスト、分析担当者",
+      "note": ""
+    },
+    "worry": {
+      "lemma": "worry",
+      "pos": "動",
+      "ja": "心配する",
+      "note": ""
+    },
+    "experienced": {
+      "lemma": "experienced",
+      "pos": "形",
+      "ja": "経験豊富な",
+      "note": ""
+    },
+    "delay": {
+      "lemma": "delay",
+      "pos": "動",
+      "ja": "遅らせる",
+      "note": ""
+    },
+    "union": {
+      "lemma": "union",
+      "pos": "名",
+      "ja": "労働組合",
+      "note": ""
+    },
+    "sites": {
+      "lemma": "site",
+      "pos": "名",
+      "ja": "拠点、現場",
+      "note": ""
+    },
+    "affected": {
+      "lemma": "affect",
+      "pos": "動",
+      "ja": "影響を与える",
+      "note": "be affected：影響を受ける"
+    },
+    "staff": {
+      "lemma": "staff",
+      "pos": "名",
+      "ja": "職員、スタッフ",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "過去分詞の後置修飾（名詞＋過去分詞＋語句：〜された…）",
+    "quote": "The cuts are part of a plan announced in November to reduce the division's workforce by 5%.",
+    "quoteJa": "今回の削減は、同部門の人員を5%減らすという11月に発表された計画の一環だ。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "a plan announced in November は「11月に発表された計画」。過去分詞 announced が in November という語句を伴って、後ろから名詞 a plan を修飾している。名詞と過去分詞の間に which was が省略されていると考えると分かりやすい（a plan which was announced in November）。名詞と過去分詞は「計画が発表される」という受け身の関係になる。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "① a plan announced in November（過去分詞：発表された計画＝受け身）② a company announcing a plan（現在分詞：計画を発表している会社＝能動）。修飾される名詞が「〜する側」なら -ing、「〜される側」なら過去分詞を選ぶ。また announced 1語だけなら前に置けず、in November のような語句を伴うときは名詞の後ろに置く。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では「the report ------- by the committee」のような空所に、submitted / submitting / submit から選ばせる問題が頻出。後ろに by〜 や目的語が無ければ過去分詞を選ぶのが基本。Part 7 では、長い名詞句の中の過去分詞を動詞と取り違えると文の主語・動詞を見失うので、was などの be 動詞が無いことを確認する。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "Please review the documents attached to this e-mail.（このメールに添付された書類をご確認ください。）／The products shipped last week will arrive on Monday.（先週発送された商品は月曜に届きます。）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "ボーイングは12月9日、民間機部門の従業員約2,500人に解雇予告を出す準備に入った。11月に発表した「約5万人いる同部門の5%を削減する」計画の一環で、希望退職は募らず、追加削減の可能性も否定していない。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "人員削減には、辞めた人の後任を補充しない自然減と、会社が対象者を決める解雇がある。技術者組合によると年間の自然減は約4.9%で、それを待つだけでは人件費を早く減らせない。一方で737 MAXは月47機への増産(ramp-up)を控えており、経験者を失えば主翼・胴体工程の滞りが長引くおそれがある。"
+    },
+    {
+      "heading": "📌 3. 他社・過去の人員削減",
+      "body": "ボーイング自身も2024年10月、機械工約3万3,000人のストライキで生産が止まるなか、全従業員の約10%にあたる約1万7,000人の削減を発表した。予定していた一時帰休(furlough)は取りやめ、第3四半期には約50億ドルの損失を計上した。エアバスは同じ2024年10月、防衛・宇宙部門で2026年半ばまでに最大2,500人を減らすと発表したが、強制的な解雇は行わない方針を示し、のちに削減数を2,043人に下方修正した。前者は危機下での一斉削減、後者は時間をかけた自主的な削減という違いがある。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "パナソニックホールディングスは2025年5月、国内外で計1万人の人員削減を発表し、国内では早期退職(early retirement)を募った。2026年2月時点で応募は計画を上回る約1万2,000人に達し、退職金の負担増から営業利益見通しを3,200億円から2,900億円へ引き下げた。削減が想定を超えると、短期的には費用が膨らむ例である。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "ramp-up",
+      "pos": "名",
+      "ja": "増産、立ち上げ拡大",
+      "gloss": "（＝生産量を段階的に引き上げていくこと）",
+      "example": {
+        "en": "The ramp-up of the new factory will take about six months.",
+        "ja": "新工場の生産拡大には約6か月かかる見込みだ。"
+      }
+    },
+    {
+      "term": "furlough",
+      "pos": "名",
+      "ja": "一時帰休",
+      "gloss": "（＝雇用を保ったまま一定期間休ませること）",
+      "example": {
+        "en": "Some staff were placed on furlough during the slow season.",
+        "ja": "閑散期に一部の従業員が一時帰休となった。"
+      }
+    },
+    {
+      "term": "early retirement",
+      "pos": "熟",
+      "ja": "早期退職",
+      "gloss": "（＝定年より前に退職すること）",
+      "example": {
+        "en": "He accepted the company's offer of early retirement.",
+        "ja": "彼は会社の早期退職の提案を受け入れた。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Boeing prepares to issue layoff notices to 2,500 staff",
+      "publisher": "RTÉ (Reuters)",
+      "url": "https://www.rte.ie/news/business/2026/1209/1602348-boeing-layoffs/",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Boeing is cutting about 2,500 airplane jobs through layoffs",
+      "publisher": "Quartz",
+      "url": "https://qz.com/boeing-layoffs-commercial-airplane-jobs-737-output-120926",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Boeing will lay off 10% of employees as a strike shuts down airplane production",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2024/10/11/nx-s1-5150759/boeing-layoffs-machinists-strike",
+      "date": "2024-10-11"
+    },
+    {
+      "title": "Airbus to cut up to 2,500 jobs in defence and space unit",
+      "publisher": "Euronews",
+      "url": "https://www.euronews.com/business/2024/10/16/airbus-to-cut-up-to-2500-jobs-in-defence-and-space-unit-says-source",
+      "date": "2024-10-16"
+    },
+    {
+      "title": "Panasonic Cuts Profit Estimates on Restructuring Costs",
+      "publisher": "Adnkronos",
+      "url": "https://english.adnkronos.com/2026/02/04/panasonic-cuts-profit-estimates-on-restructuring-costs/",
+      "date": "2026-02-04"
+    }
+  ]
+}
