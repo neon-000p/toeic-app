@@ -510,5 +510,23 @@
       "url": "https://english.adnkronos.com/2026/05/15/japan-megabank-groups-net-profits-top-5-t-yen-for-1st-time/",
       "date": "2026-05-15"
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2026-12-10-1647/00.mp3",
+      "audio/2026-12-10-1647/01.mp3",
+      "audio/2026-12-10-1647/02.mp3",
+      "audio/2026-12-10-1647/03.mp3",
+      "audio/2026-12-10-1647/04.mp3",
+      "audio/2026-12-10-1647/05.mp3",
+      "audio/2026-12-10-1647/06.mp3",
+      "audio/2026-12-10-1647/07.mp3",
+      "audio/2026-12-10-1647/08.mp3"
+    ],
+    "voice": "Leda",
+    "bytes": 205932,
+    "model": "gemini-3.1-flash-tts-preview",
+    "madeAt": "2026-12-10T07:50:58.400Z",
+    "trimmed": true
+  }
 }
