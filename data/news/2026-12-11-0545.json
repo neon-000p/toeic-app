@@ -1,0 +1,495 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-11-0545",
+  "date": "2026-12-11",
+  "time": "05:45",
+  "createdAt": "2026-12-11T05:45:00+09:00",
+  "genre": "テクノロジー",
+  "genreEn": "Technology",
+  "sample": false,
+  "title": {
+    "en": "Nvidia to Keep Ownership of AI Systems It Sells Abroad",
+    "ja": "エヌビディア、海外向けAI機器を自社保有に"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "Nvidia CEO Jensen Huang told American lawmakers on December 10 that the company will change how it sells AI chips overseas.",
+            "ja": "エヌビディアのジェンスン・フアンCEOは12月10日、米国の議員に対し、同社がAI半導体の海外での販売方法を変えると述べた。"
+          },
+          {
+            "en": "Instead of selling chips to regional cloud providers, which rent computing power to other businesses, Nvidia will supply complete computer systems.",
+            "ja": "同社は、他の企業に計算能力を貸し出す地域のクラウド事業者にチップを販売する代わりに、完成したコンピューターシステムを提供する。"
+          },
+          {
+            "en": "The company will keep ownership of these systems for their entire useful life.",
+            "ja": "同社はこれらのシステムの所有権を、耐用期間を通じて保持する。"
+          },
+          {
+            "en": "Cloud partners will also have to disclose who their customers are.",
+            "ja": "クラウドの提携先は、自社の顧客が誰であるかも開示しなければならなくなる。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The change follows reports that chips sold to a cloud company in Southeast Asia were diverted to China.",
+            "ja": "今回の変更は、東南アジアのクラウド企業に販売されたチップが中国へ流されたとの報道を受けたものだ。"
+          },
+          {
+            "en": "Sales of advanced AI chips to China are restricted for security reasons.",
+            "ja": "高性能なAI半導体の中国への販売は、安全保障上の理由から制限されている。"
+          },
+          {
+            "en": "Huang admitted that some of the company's chips had been smuggled into China, but he said Nvidia had complied with the law.",
+            "ja": "フアン氏は同社のチップの一部が中国へ密輸されていたことを認めたが、エヌビディアは法律を順守してきたと述べた。"
+          },
+          {
+            "en": "By owning the systems, Nvidia says it can verify where every machine is and who is using it.",
+            "ja": "システムを自社で保有することで、すべての機械がどこにあり、誰が使っているかを確認できると同社は説明している。"
+          },
+          {
+            "en": "Lawmakers are also preparing new measures that would further restrict chip sales.",
+            "ja": "議員らは、チップの販売をさらに制限する新たな措置も準備している。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "What will cloud partners be required to do?",
+      "promptJa": "クラウドの提携先は何をすることを求められますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Pay higher prices for each chip",
+          "ja": "チップ1つごとに高い価格を払う"
+        },
+        {
+          "key": "B",
+          "text": "Disclose who their customers are",
+          "ja": "顧客が誰であるかを開示する"
+        },
+        {
+          "key": "C",
+          "text": "Move their data centers to the United States",
+          "ja": "データセンターを米国に移す"
+        },
+        {
+          "key": "D",
+          "text": "Stop renting computing power to businesses",
+          "ja": "企業への計算能力の貸し出しをやめる"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落の最後の文に Cloud partners will also have to disclose who their customers are. とあり、disclose who their customers are がそのまま一致する。(A) チップの価格の話は本文に無い。(C) データセンターの移転は本文に無い情報。(D) 本文では、クラウド事業者は他の企業に計算能力を貸し出す存在として説明されているだけで、それをやめるとは書かれていない。",
+      "evidence": {
+        "p": 0,
+        "s": 3
+      },
+      "tip": "設問の be required to do は、本文の have to do の言い換え。Part 7 では「義務」を表す表現（must / have to / be required to / be obligated to）が入れ替わって出るので、同じ意味のグループとしてまとめて覚えておくと根拠の文を速く見つけられる。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why is Nvidia changing the way it sells chips overseas?",
+      "promptJa": "エヌビディアはなぜ海外でのチップの販売方法を変えるのですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Demand in Southeast Asia has fallen.",
+          "ja": "東南アジアの需要が落ちたから"
+        },
+        {
+          "key": "B",
+          "text": "Cloud providers asked for lower prices.",
+          "ja": "クラウド事業者が値下げを求めたから"
+        },
+        {
+          "key": "C",
+          "text": "Chips sold in Southeast Asia were reportedly sent to China.",
+          "ja": "東南アジアで売ったチップが中国へ渡ったと報じられたから"
+        },
+        {
+          "key": "D",
+          "text": "The government banned all chip exports.",
+          "ja": "政府がチップの輸出をすべて禁止したから"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第2段落の最初の文に The change follows reports that chips sold to a cloud company in Southeast Asia were diverted to China. とあり、変更のきっかけが「東南アジアで売ったチップが中国へ流された」という報道であることが分かる。(C) の were reportedly sent to は were diverted to の言い換え。(A) 需要の減少は本文に無い。(B) 値下げの要求も本文に無い。(D) 本文で制限されているのは「中国への高性能AI半導体の販売」であり、すべての輸出が禁止されたわけではない（本文と食い違う内容）。",
+      "evidence": {
+        "p": 1,
+        "s": 0
+      },
+      "tip": "Why の設問では、本文の follows（〜を受けて）、because of、due to、in response to など「原因・きっかけ」を示す語を探す。正解の選択肢は divert → send のように別の語で言い換えられていることが多い。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "ownership",
+      "pos": "名",
+      "ja": "所有権、所有",
+      "gloss": "",
+      "example": {
+        "en": "The ownership of the building will change next month.",
+        "ja": "その建物の所有権は来月移る。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "supply",
+      "pos": "動",
+      "ja": "供給する、提供する",
+      "gloss": "",
+      "example": {
+        "en": "Our company supplies office furniture to local schools.",
+        "ja": "当社は地元の学校に事務用家具を供給している。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "useful life",
+      "pos": "熟",
+      "ja": "耐用年数、耐用期間",
+      "gloss": "（＝機械や設備を問題なく使える期間のこと）",
+      "example": {
+        "en": "The printer has a useful life of about five years.",
+        "ja": "そのプリンターの耐用年数は約5年だ。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "disclose",
+      "pos": "動",
+      "ja": "開示する、公表する",
+      "gloss": "",
+      "example": {
+        "en": "The company must disclose its sales figures every quarter.",
+        "ja": "その会社は四半期ごとに売上高を開示しなければならない。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "divert",
+      "pos": "動",
+      "ja": "（別の方向へ）流す、転用する",
+      "gloss": "（＝本来の行き先や目的とは違う所へ回すこと）",
+      "example": {
+        "en": "The shipment was diverted to another warehouse because of the storm.",
+        "ja": "嵐のため、その荷物は別の倉庫へ回された。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "restrict",
+      "pos": "動",
+      "ja": "制限する",
+      "gloss": "",
+      "example": {
+        "en": "Access to the server room is restricted to authorized staff.",
+        "ja": "サーバー室への立ち入りは許可された社員に制限されている。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "comply with",
+      "pos": "熟",
+      "ja": "（規則・法律）に従う、順守する",
+      "gloss": "",
+      "example": {
+        "en": "All suppliers must comply with our safety rules.",
+        "ja": "すべての納入業者は当社の安全規則に従わなければならない。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "verify",
+      "pos": "動",
+      "ja": "確認する、検証する",
+      "gloss": "",
+      "example": {
+        "en": "Please verify your address before you submit the form.",
+        "ja": "用紙を提出する前に住所を確認してください。"
+      }
+    }
+  ],
+  "glossary": {
+    "lawmakers": {
+      "lemma": "lawmaker",
+      "pos": "名",
+      "ja": "議員",
+      "note": ""
+    },
+    "overseas": {
+      "lemma": "overseas",
+      "pos": "副",
+      "ja": "海外で、海外へ",
+      "note": ""
+    },
+    "regional": {
+      "lemma": "regional",
+      "pos": "形",
+      "ja": "地域の",
+      "note": ""
+    },
+    "cloud": {
+      "lemma": "cloud",
+      "pos": "名",
+      "ja": "クラウド",
+      "note": "ネット経由で計算機を貸すサービス"
+    },
+    "providers": {
+      "lemma": "provider",
+      "pos": "名",
+      "ja": "提供者、事業者",
+      "note": ""
+    },
+    "rent": {
+      "lemma": "rent",
+      "pos": "動",
+      "ja": "賃貸する、貸す",
+      "note": "rent A to B：AをBに貸す"
+    },
+    "computing": {
+      "lemma": "computing",
+      "pos": "名",
+      "ja": "計算、情報処理",
+      "note": "computing power：計算能力"
+    },
+    "supply": {
+      "lemma": "supply",
+      "pos": "動",
+      "ja": "供給する",
+      "note": ""
+    },
+    "complete": {
+      "lemma": "complete",
+      "pos": "形",
+      "ja": "完全な、一式そろった",
+      "note": ""
+    },
+    "ownership": {
+      "lemma": "ownership",
+      "pos": "名",
+      "ja": "所有権",
+      "note": ""
+    },
+    "entire": {
+      "lemma": "entire",
+      "pos": "形",
+      "ja": "全体の",
+      "note": ""
+    },
+    "useful": {
+      "lemma": "useful",
+      "pos": "形",
+      "ja": "役に立つ",
+      "note": "useful life：耐用年数"
+    },
+    "disclose": {
+      "lemma": "disclose",
+      "pos": "動",
+      "ja": "開示する",
+      "note": ""
+    },
+    "follows": {
+      "lemma": "follow",
+      "pos": "動",
+      "ja": "〜に続く、〜を受ける",
+      "note": ""
+    },
+    "diverted": {
+      "lemma": "divert",
+      "pos": "動",
+      "ja": "流す、転用する",
+      "note": "be diverted to：〜へ流される"
+    },
+    "advanced": {
+      "lemma": "advanced",
+      "pos": "形",
+      "ja": "高度な、先進の",
+      "note": ""
+    },
+    "restricted": {
+      "lemma": "restrict",
+      "pos": "動",
+      "ja": "制限する",
+      "note": ""
+    },
+    "security": {
+      "lemma": "security",
+      "pos": "名",
+      "ja": "安全保障、安全",
+      "note": ""
+    },
+    "admitted": {
+      "lemma": "admit",
+      "pos": "動",
+      "ja": "認める",
+      "note": "admit that ～：～だと認める"
+    },
+    "smuggled": {
+      "lemma": "smuggle",
+      "pos": "動",
+      "ja": "密輸する",
+      "note": ""
+    },
+    "complied": {
+      "lemma": "comply",
+      "pos": "動",
+      "ja": "従う、順守する",
+      "note": "comply with：〜に従う"
+    },
+    "owning": {
+      "lemma": "own",
+      "pos": "動",
+      "ja": "所有する",
+      "note": ""
+    },
+    "verify": {
+      "lemma": "verify",
+      "pos": "動",
+      "ja": "確認する",
+      "note": ""
+    },
+    "preparing": {
+      "lemma": "prepare",
+      "pos": "動",
+      "ja": "準備する",
+      "note": ""
+    },
+    "measures": {
+      "lemma": "measure",
+      "pos": "名",
+      "ja": "措置、対策",
+      "note": ""
+    },
+    "further": {
+      "lemma": "further",
+      "pos": "副",
+      "ja": "さらに",
+      "note": ""
+    },
+    "restrict": {
+      "lemma": "restrict",
+      "pos": "動",
+      "ja": "制限する",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "手段を表す By＋動名詞（〜することによって）",
+    "quote": "By owning the systems, Nvidia says it can verify where every machine is and who is using it.",
+    "quoteJa": "システムを自社で保有することで、すべての機械がどこにあり、誰が使っているかを確認できると同社は説明している。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "By owning the systems の by は「〜によって」という手段・方法を表す前置詞。前置詞の後ろに動詞を置くときは -ing 形（動名詞）にするので、by own ではなく by owning となる。文の骨組みは Nvidia says it can verify …（同社は…を確認できると言う）で、By owning the systems が「どうやって確認するのか」という手段を文頭で示している。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "① 接続詞を使うと Because Nvidia owns the systems, it can verify … とも書けるが、by＋動名詞のほうが「方法」であることがはっきりする。② 似た形の with は道具（with a computer：コンピューターで）、through は経路・媒介（through a partner：提携先を通じて）を表す。「〜することで」と行為そのものを手段にするときは by＋-ing を使う。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では「------- using the new software, staff can save time.」のように空所に by を選ばせる問題や、「By ------- the form online, …」で動名詞 completing を選ばせる問題が頻出。前置詞の直後に動詞の原形（complete）や to 不定詞（to complete）は置けない、と覚えておけば消去できる。Part 7 では「How can customers receive a discount?」の根拠として By signing up … の文が使われやすい。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "By sharing the schedule in advance, we can avoid delays.（予定を事前に共有することで、遅れを防げます）／By ordering in bulk, the store reduced its costs.（まとめて注文することで、その店はコストを下げた）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "2026年12月10日、エヌビディアのフアンCEOは米下院情報委員会の非公開の聴取で、海外の地域クラウド事業者にチップを売り切る方式をやめ、システムを自社保有のまま提供すると表明した。東南アジアの顧客経由で中国へ流出した疑いを受けた対応だ。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "米国は安全保障上の理由から、高性能AI半導体の中国向け販売を輸出規制(export controls)で制限している。だが一度売った製品は転売されると追跡が難しく、規制の抜け穴になる。そこで同社は所有権を手放さず、クラウド事業者に最終利用者(end user)の開示を求め、定期的な現地点検と追跡ソフトで設置場所と利用者を確かめる仕組みに切り替える。"
+    },
+    {
+      "heading": "📌 3. 他社の対中輸出トラブル",
+      "body": "米半導体設計ソフト大手ケイデンス・デザイン・システムズは2025年7月、別名を使った中国の国防系大学への製品輸出をめぐって有罪を認め、1億4000万ドル超の罰金(penalty)などを支払うことで合意した。販売時に相手の正体を見抜けなかったことが、巨額の支払いにつながった。一方、台湾のTSMCは、自社製の部品が制裁対象の中国企業のAI半導体から見つかった問題で、設計を依頼してきた中国の取引先への出荷を止めた。2025年4月には、10億ドル以上の罰金を科される可能性があると報じられた。前者は事後に罰を受け、後者は問題の取引先との取引を断って対応したという違いがある。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "半導体製造装置大手の東京エレクトロンは、米国などの対中規制の強化を受けて中国向け売上の比率が下がっている。一時は4割を超えていた比率が、2026年3月期には約34%まで低下した。一方でAI向けの需要を取り込み、同期の売上高は2兆4435億円と過去最高を更新した。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "export controls",
+      "pos": "熟",
+      "ja": "輸出規制",
+      "gloss": "（＝国が安全保障などの理由で、特定の製品を特定の国へ売ることを制限するしくみ）",
+      "example": {
+        "en": "The new export controls will affect our sales in Asia.",
+        "ja": "新しい輸出規制はアジアでの当社の売上に影響する。"
+      }
+    },
+    {
+      "term": "end user",
+      "pos": "名",
+      "ja": "最終利用者",
+      "gloss": "（＝製品を実際に使う人や会社のこと。途中の販売店や代理店ではない）",
+      "example": {
+        "en": "The distributor must report the end user of each order.",
+        "ja": "販売代理店は注文ごとに最終利用者を報告しなければならない。"
+      }
+    },
+    {
+      "term": "penalty",
+      "pos": "名",
+      "ja": "罰金、違約金",
+      "gloss": "",
+      "example": {
+        "en": "Late payments will result in a penalty of 2%.",
+        "ja": "支払いが遅れると2%の違約金が発生します。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
+      "publisher": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Huang vows to limit Nvidia chip sales, pledges loyalty to US government",
+      "publisher": "Semafor",
+      "url": "https://semafor.com/article/12/10/2026/huang-vows-to-limit-nvidia-chip-sales-pledges-loyalty-to-us-government",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Cadence Design Systems Agrees to Plead Guilty and Pay Over $140 Million for Unlawfully Exporting to China",
+      "publisher": "U.S. Department of Justice",
+      "url": "https://www.justice.gov/opa/pr/cadence-design-systems-agrees-plead-guilty-and-pay-over-140-million-unlawfully-exporting",
+      "date": "2025-07-28"
+    },
+    {
+      "title": "US may fine TSMC $1B over chip allegedly used in Huawei AI processor",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2025/04/09/us-may-fine-tsmc-1b-over-chip-allegedly-used-in-huawei-ai-processor",
+      "date": "2025-04-09"
+    },
+    {
+      "title": "Forget ASML: Tokyo Electron Has More China Sales at Stake in the MATCH Act",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/forget-asml-tokyo-electron-has-more-china-sales-at-stake-in-the-match-act"
+    }
+  ]
+}
