@@ -1,0 +1,514 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-10-1647",
+  "date": "2026-12-10",
+  "time": "16:47",
+  "createdAt": "2026-12-10T16:47:00+09:00",
+  "genre": "金融",
+  "genreEn": "Finance",
+  "sample": false,
+  "title": {
+    "en": "Fed Raises Interest Rates Again and Signals More Hikes",
+    "ja": "FRBが再利上げ、来年も追加利上げを示唆"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "The U.S. Federal Reserve raised its key interest rate by a quarter of a percentage point on Wednesday.",
+            "ja": "米連邦準備制度理事会（FRB）は水曜日、主要政策金利を0.25%引き上げた。"
+          },
+          {
+            "en": "The new target range is 4% to 4.25%, and the decision was unanimous.",
+            "ja": "新たな誘導目標は4〜4.25%で、決定は全会一致だった。"
+          },
+          {
+            "en": "It was the central bank's second rate increase this year, following a hike in September.",
+            "ja": "9月の利上げに続き、FRBにとって今年2回目の利上げとなる。"
+          },
+          {
+            "en": "Officials also signaled that they expect two more increases in 2027.",
+            "ja": "当局者らは、2027年にさらに2回の利上げを見込んでいることも示した。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The Fed is raising rates because inflation, or the rise in prices, has stayed higher than its goal.",
+            "ja": "FRBが利上げを続けるのは、インフレ、つまり物価の上昇が目標を上回ったままだからだ。"
+          },
+          {
+            "en": "Higher rates make borrowing more expensive for businesses and consumers.",
+            "ja": "金利が上がると、企業や消費者にとって借り入れのコストが高くなる。"
+          },
+          {
+            "en": "As a result, loans for homes, cars and equipment could cost more next year.",
+            "ja": "その結果、来年は住宅や車、設備のためのローンが割高になる可能性がある。"
+          },
+          {
+            "en": "President Donald Trump, who has called for lower rates, criticized the decision.",
+            "ja": "利下げを求めてきたドナルド・トランプ大統領は、今回の決定を批判した。"
+          },
+          {
+            "en": "However, the Fed's chair said that political pressure does not affect the bank's independence.",
+            "ja": "しかしFRB議長は、政治的な圧力が中央銀行の独立性に影響することはないと述べた。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "What is the Fed's new target range for its key interest rate?",
+      "promptJa": "FRBの主要政策金利の新しい誘導目標はいくらですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "3.75% to 4%",
+          "ja": "3.75〜4%"
+        },
+        {
+          "key": "B",
+          "text": "4% to 4.25%",
+          "ja": "4〜4.25%"
+        },
+        {
+          "key": "C",
+          "text": "4.25% to 4.5%",
+          "ja": "4.25〜4.5%"
+        },
+        {
+          "key": "D",
+          "text": "4.5% to 4.75%",
+          "ja": "4.5〜4.75%"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落2文目に The new target range is 4% to 4.25%（新たな誘導目標は4〜4.25%）とある。(A) 3.75〜4% は本文に無い数字で、利上げ前の水準を連想させる引っかけ。(C) は 4.25 という本文の数字を使って範囲をずらしたもの。(D) は本文に無い数字である。1文目の a quarter of a percentage point（0.25%）は引き上げ幅であり、新しい金利の水準そのものではない点にも注意。",
+      "evidence": {
+        "p": 0,
+        "s": 1
+      },
+      "tip": "数字を問う設問では、設問のキーワード（target range）を本文で探し、その直後の数字を確認する。引き上げ幅（0.25%）など、別の意味の数字と取り違えないようにする。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why is the Fed raising interest rates?",
+      "promptJa": "FRBはなぜ金利を引き上げているのですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "To help companies borrow more money",
+          "ja": "企業がもっと借りられるようにするため"
+        },
+        {
+          "key": "B",
+          "text": "Because prices have risen faster than its goal",
+          "ja": "物価上昇が目標を上回っているため"
+        },
+        {
+          "key": "C",
+          "text": "Because the President asked for higher rates",
+          "ja": "大統領が利上げを求めたため"
+        },
+        {
+          "key": "D",
+          "text": "To prepare for a new chair in 2027",
+          "ja": "2027年の新議長に備えるため"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第2段落1文目に The Fed is raising rates because inflation, or the rise in prices, has stayed higher than its goal（物価の上昇が目標を上回ったままだから）とあり、(B) はこれを言い換えている。(A) は2文目の「借り入れのコストが高くなる」と逆の内容。(C) は4文目の「大統領は利下げを求め、決定を批判した」と逆。(D) 新議長の話は本文に無く、2027 は追加利上げを見込む年である。",
+      "evidence": {
+        "p": 1,
+        "s": 0
+      },
+      "tip": "Why の設問は、本文の because / as a result / so などの理由・結果を表す語の周辺に根拠があることが多い。正解の選択肢は本文の語句（stayed higher than its goal）を別の表現（risen faster than its goal）に言い換えていることが多い。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "unanimous",
+      "pos": "形",
+      "ja": "全会一致の、満場一致の",
+      "gloss": "",
+      "example": {
+        "en": "The board's decision to open a new office was unanimous.",
+        "ja": "新しい事務所を開くという取締役会の決定は全会一致だった。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "signal",
+      "pos": "動",
+      "ja": "示唆する、合図する",
+      "gloss": "",
+      "example": {
+        "en": "The manager signaled that the deadline might be extended.",
+        "ja": "部長は締め切りが延長されるかもしれないことを示唆した。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "following",
+      "pos": "前",
+      "ja": "〜に続いて、〜の後で",
+      "gloss": "",
+      "example": {
+        "en": "Following the meeting, lunch will be served in the cafeteria.",
+        "ja": "会議の後、社員食堂で昼食が出されます。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "inflation",
+      "pos": "名",
+      "ja": "インフレ、物価上昇",
+      "gloss": "（＝物やサービスの値段が全体的に上がり続けること）",
+      "example": {
+        "en": "Rising inflation has increased the cost of office supplies.",
+        "ja": "インフレの進行で事務用品のコストが上がっている。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "borrowing",
+      "pos": "名",
+      "ja": "借り入れ",
+      "gloss": "",
+      "example": {
+        "en": "The company reduced its borrowing to lower its interest costs.",
+        "ja": "その会社は利息の負担を減らすため借り入れを減らした。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "equipment",
+      "pos": "名",
+      "ja": "設備、機器",
+      "gloss": "",
+      "example": {
+        "en": "The factory will replace its old equipment next spring.",
+        "ja": "その工場は来春、古い設備を入れ替える予定だ。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "criticize",
+      "pos": "動",
+      "ja": "批判する",
+      "gloss": "",
+      "example": {
+        "en": "Some customers criticized the new pricing plan.",
+        "ja": "一部の顧客は新しい料金プランを批判した。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "independence",
+      "pos": "名",
+      "ja": "独立、自主性",
+      "gloss": "",
+      "example": {
+        "en": "The auditors must maintain their independence from the company.",
+        "ja": "監査人は会社からの独立性を保たなければならない。"
+      }
+    }
+  ],
+  "glossary": {
+    "raised": {
+      "lemma": "raise",
+      "pos": "動",
+      "ja": "引き上げる",
+      "note": ""
+    },
+    "interest": {
+      "lemma": "interest",
+      "pos": "名",
+      "ja": "利子、金利",
+      "note": "interest rate：金利"
+    },
+    "percentage": {
+      "lemma": "percentage",
+      "pos": "名",
+      "ja": "割合、パーセント",
+      "note": "percentage point：（％の差を表す）ポイント"
+    },
+    "target": {
+      "lemma": "target",
+      "pos": "名",
+      "ja": "目標",
+      "note": ""
+    },
+    "range": {
+      "lemma": "range",
+      "pos": "名",
+      "ja": "範囲、幅",
+      "note": "target range：誘導目標の幅"
+    },
+    "unanimous": {
+      "lemma": "unanimous",
+      "pos": "形",
+      "ja": "全会一致の",
+      "note": ""
+    },
+    "central": {
+      "lemma": "central",
+      "pos": "形",
+      "ja": "中央の",
+      "note": "central bank：中央銀行"
+    },
+    "increase": {
+      "lemma": "increase",
+      "pos": "名",
+      "ja": "増加、引き上げ",
+      "note": ""
+    },
+    "increases": {
+      "lemma": "increase",
+      "pos": "名",
+      "ja": "増加、引き上げ",
+      "note": ""
+    },
+    "following": {
+      "lemma": "following",
+      "pos": "前",
+      "ja": "〜に続いて",
+      "note": ""
+    },
+    "hike": {
+      "lemma": "hike",
+      "pos": "名",
+      "ja": "引き上げ",
+      "note": "rate hike：利上げ"
+    },
+    "officials": {
+      "lemma": "official",
+      "pos": "名",
+      "ja": "当局者、役員",
+      "note": ""
+    },
+    "signaled": {
+      "lemma": "signal",
+      "pos": "動",
+      "ja": "示唆する",
+      "note": ""
+    },
+    "expect": {
+      "lemma": "expect",
+      "pos": "動",
+      "ja": "予想する、見込む",
+      "note": ""
+    },
+    "inflation": {
+      "lemma": "inflation",
+      "pos": "名",
+      "ja": "インフレ",
+      "note": ""
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "名",
+      "ja": "目標",
+      "note": ""
+    },
+    "borrowing": {
+      "lemma": "borrowing",
+      "pos": "名",
+      "ja": "借り入れ",
+      "note": ""
+    },
+    "expensive": {
+      "lemma": "expensive",
+      "pos": "形",
+      "ja": "高価な",
+      "note": ""
+    },
+    "consumers": {
+      "lemma": "consumer",
+      "pos": "名",
+      "ja": "消費者",
+      "note": ""
+    },
+    "loans": {
+      "lemma": "loan",
+      "pos": "名",
+      "ja": "ローン、融資",
+      "note": ""
+    },
+    "equipment": {
+      "lemma": "equipment",
+      "pos": "名",
+      "ja": "設備、機器",
+      "note": "数えられない名詞"
+    },
+    "president": {
+      "lemma": "president",
+      "pos": "名",
+      "ja": "大統領、社長",
+      "note": ""
+    },
+    "criticized": {
+      "lemma": "criticize",
+      "pos": "動",
+      "ja": "批判する",
+      "note": ""
+    },
+    "chair": {
+      "lemma": "chair",
+      "pos": "名",
+      "ja": "議長",
+      "note": ""
+    },
+    "political": {
+      "lemma": "political",
+      "pos": "形",
+      "ja": "政治的な",
+      "note": ""
+    },
+    "pressure": {
+      "lemma": "pressure",
+      "pos": "名",
+      "ja": "圧力",
+      "note": ""
+    },
+    "affect": {
+      "lemma": "affect",
+      "pos": "動",
+      "ja": "影響する",
+      "note": ""
+    },
+    "independence": {
+      "lemma": "independence",
+      "pos": "名",
+      "ja": "独立、自主性",
+      "note": ""
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "動",
+      "ja": "求める",
+      "note": "call for〜：〜を求める"
+    },
+    "decision": {
+      "lemma": "decision",
+      "pos": "名",
+      "ja": "決定",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "関係代名詞 who の非制限用法（固有名詞, who＋V〜,：〜してきた…は）",
+    "quote": "President Donald Trump, who has called for lower rates, criticized the decision.",
+    "quoteJa": "利下げを求めてきたドナルド・トランプ大統領は、今回の決定を批判した。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "President Donald Trump, who has called for lower rates, criticized the decision. の文の骨組みは President Donald Trump criticized the decision（トランプ大統領は決定を批判した）。カンマで挟まれた who has called for lower rates は、主語の人物について「利下げを求めてきた」という補足情報を加えている。これを関係代名詞の非制限用法と呼ぶ。人物がすでに名前で特定されているので、「どの人か」を絞り込む働きではなく、説明を付け足す働きになる。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "① 2文に分けると President Donald Trump has called for lower rates. He criticized the decision. となる。② カンマ無しの制限用法 The manager who called me yesterday is in Osaka.（昨日電話してきた部長は大阪にいる）は、複数いる部長の中から「どの部長か」を特定する。固有名詞や「my father」のように1人に決まる語の後ろでは、カンマ付きの非制限用法を使う。また非制限用法では that は使えない。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では「Ms. Tanaka, ------- joined the firm in 2020, will lead the project.」のような空所で、who / which / whom / whose から選ばせる問題が頻出。先行詞が人で、空所の後ろに動詞が続くなら who を選ぶ。カンマの後ろに that は入らないので、that は消去できる。Part 7 では、カンマで挟まれた部分を一度飛ばして読むと、主語と動詞（Trump … criticized）がつかみやすい。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "Mr. Sato, who has worked in our sales team for ten years, will become the new manager.（営業部で10年働いてきた佐藤さんが新しい部長になります。）／Our CEO, who visited the factory last week, praised the staff.（先週工場を訪れたCEOは、スタッフを称賛した。）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "FRBは12月9日、政策金利(policy rate)を0.25%引き上げ、誘導目標を4〜4.25%とした。9月に続く今年2回目の利上げで、投票は全会一致。当局者の見通しでは、2027年にもさらに2回の利上げが見込まれている。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "中央銀行が政策金利を上げると、銀行が企業や家計に貸すときの金利も上がる。借り手は返済の負担が増えるため、設備投資や住宅購入を控え、需要が落ち着いて物価上昇が抑えられる。一方、銀行は貸出金利と預金金利の差から得る純金利収入(net interest income)が増えやすく、利上げは業種によって逆風にも追い風にもなる。"
+    },
+    {
+      "heading": "📌 3. 他社では利上げにどう向き合ったか",
+      "body": "逆風を受けた例が米住宅大手レナーだ。住宅ローン金利(mortgage rate)の高止まりで買い手が減るなか、値引きなどの購入支援で販売戸数を保つ道を選んだ。その結果、2026年第1四半期の住宅販売の粗利益率は15.2%と、前年同期の18.7%から大きく下がった。反対に追い風を受けたのがJPモルガン・チェースだ。年初には年2回の利下げを前提にしていたが、2026年7月の第2四半期決算で、純金利収入の通期見通しを1,030億ドルから1,055億ドルへ引き上げた。借り手側の会社は利益率を削られ、貸し手側の会社は収益を伸ばしたという違いがある。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "日本でも日銀の利上げで貸出金利が上がり、三菱UFJフィナンシャル・グループなど3メガバンクの2026年3月期の純利益は合計5.26兆円と、2年連続で過去最高を更新した。三菱UFJは2026年7月、時価総額でトヨタ自動車を初めて上回り、時事通信はその理由を日銀の利上げによる収益環境の改善と伝えた。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "policy rate",
+      "pos": "熟",
+      "ja": "政策金利",
+      "gloss": "（＝中央銀行が景気や物価を調整するために決める基準の金利）",
+      "example": {
+        "en": "The central bank kept its policy rate unchanged this month.",
+        "ja": "中央銀行は今月、政策金利を据え置いた。"
+      }
+    },
+    {
+      "term": "net interest income",
+      "pos": "熟",
+      "ja": "純金利収入",
+      "gloss": "（＝銀行が貸出の利息から預金の利息を引いて得る収入）",
+      "example": {
+        "en": "The bank's net interest income grew by 8% last year.",
+        "ja": "その銀行の純金利収入は昨年8%増えた。"
+      }
+    },
+    {
+      "term": "mortgage rate",
+      "pos": "熟",
+      "ja": "住宅ローン金利",
+      "gloss": "（＝家を買うために借りるお金にかかる金利）",
+      "example": {
+        "en": "Many buyers are waiting for the mortgage rate to fall.",
+        "ja": "多くの買い手が住宅ローン金利の低下を待っている。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fed raises rates, signals two more hikes coming in 2027 despite Trump's protests",
+      "publisher": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "MUFG Becomes Japan's Most Valuable Firm for 1st Time",
+      "publisher": "Adnkronos",
+      "url": "https://english.adnkronos.com/2026/07/13/mufg-becomes-japans-most-valuable-firm-for-1st-time/",
+      "date": "2026-07-13"
+    },
+    {
+      "title": "Lennar Reports First Quarter 2026 Results",
+      "publisher": "Lennar",
+      "url": "https://investors.lennar.com/press-releases/2026/03-12-2026-203055658",
+      "date": "2026-03-12"
+    },
+    {
+      "title": "JPMorgan Chase posts record profit in Q2 2026",
+      "publisher": "Quartz",
+      "url": "https://qz.com/jpmorgan-chase-record-profit-q2-2026-earnings-071426",
+      "date": "2026-07-14"
+    },
+    {
+      "title": "Japan Megabank Groups' Net Profits Top 5 T. Yen for 1st Time",
+      "publisher": "Adnkronos",
+      "url": "https://english.adnkronos.com/2026/05/15/japan-megabank-groups-net-profits-top-5-t-yen-for-1st-time/",
+      "date": "2026-05-15"
+    }
+  ]
+}
