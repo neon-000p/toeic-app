@@ -491,5 +491,23 @@
       "publisher": "TIKR",
       "url": "https://www.tikr.com/blog/forget-asml-tokyo-electron-has-more-china-sales-at-stake-in-the-match-act"
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2026-12-11-0545/00.mp3",
+      "audio/2026-12-11-0545/01.mp3",
+      "audio/2026-12-11-0545/02.mp3",
+      "audio/2026-12-11-0545/03.mp3",
+      "audio/2026-12-11-0545/04.mp3",
+      "audio/2026-12-11-0545/05.mp3",
+      "audio/2026-12-11-0545/06.mp3",
+      "audio/2026-12-11-0545/07.mp3",
+      "audio/2026-12-11-0545/08.mp3"
+    ],
+    "voice": "Leda",
+    "bytes": 230124,
+    "model": "gemini-3.1-flash-tts-preview",
+    "madeAt": "2026-12-10T20:50:06.914Z",
+    "trimmed": true
+  }
 }
