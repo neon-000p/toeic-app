@@ -514,5 +514,24 @@
       "url": "https://www.yakubutsu.mhlw.go.jp/social/2025/20251117.html",
       "date": "2025-11-17"
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2026-12-12-0539/00.mp3",
+      "audio/2026-12-12-0539/01.mp3",
+      "audio/2026-12-12-0539/02.mp3",
+      "audio/2026-12-12-0539/03.mp3",
+      "audio/2026-12-12-0539/04.mp3",
+      "audio/2026-12-12-0539/05.mp3",
+      "audio/2026-12-12-0539/06.mp3",
+      "audio/2026-12-12-0539/07.mp3",
+      "audio/2026-12-12-0539/08.mp3",
+      "audio/2026-12-12-0539/09.mp3"
+    ],
+    "voice": "Leda",
+    "bytes": 242072,
+    "model": "gemini-3.1-flash-tts-preview",
+    "madeAt": "2026-12-11T20:40:55.959Z",
+    "trimmed": true
+  }
 }
