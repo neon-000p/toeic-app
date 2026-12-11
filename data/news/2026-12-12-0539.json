@@ -1,0 +1,518 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-12-0539",
+  "date": "2026-12-12",
+  "time": "05:39",
+  "createdAt": "2026-12-12T05:39:00+09:00",
+  "genre": "小売・消費",
+  "genreEn": "Retail & Consumer",
+  "sample": false,
+  "title": {
+    "en": "U.S. Ban on Hemp THC Products Hits Retailers",
+    "ja": "米国でヘンプTHC製品の禁止、小売に打撃"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "A new federal rule on hemp products took effect across the U.S. on Friday.",
+            "ja": "ヘンプ（産業用大麻）製品に関する新たな連邦規則が、金曜日に米国全土で施行された。"
+          },
+          {
+            "en": "It limits each container to 0.4 milligrams of THC, the ingredient that makes users feel high.",
+            "ja": "この規則は、利用者に陶酔感をもたらす成分であるTHCの量を、1容器あたり0.4ミリグラムまでに制限する。"
+          },
+          {
+            "en": "Because most popular drinks and gummies contain far more, the rule works as a ban on them.",
+            "ja": "人気の飲料やグミの大半はこれをはるかに上回る量を含むため、この規則は事実上それらの販売禁止として機能する。"
+          },
+          {
+            "en": "Before the deadline, Total Wine kept nearly 100 stores in 10 states open until midnight.",
+            "ja": "期限を前に、トータルワインは10州の100店近くを深夜0時まで営業させた。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The restrictions were approved by Congress as part of a 2025 spending package.",
+            "ja": "この規制は、2025年の歳出法の一部として議会で承認されたものだ。"
+          },
+          {
+            "en": "Industry groups wanted lawmakers to delay the rule, but no deal was reached in time.",
+            "ja": "業界団体は議員に規則の延期を求めたが、期限までに合意には至らなかった。"
+          },
+          {
+            "en": "A federal judge in Texas also refused their request to block it.",
+            "ja": "テキサス州の連邦判事も、規則の差し止めを求める業界側の申し立てを退けた。"
+          },
+          {
+            "en": "Even before Friday, some farmers stopped growing hemp, and some businesses cut staff to reduce costs.",
+            "ja": "金曜日を待たずに、ヘンプの栽培をやめた農家や、コスト削減のために人員を減らした企業もあった。"
+          },
+          {
+            "en": "Retailers now have to clear their shelves, although it is unclear how strictly the rule will be enforced.",
+            "ja": "小売店は今後、商品を棚から撤去しなければならないが、規則がどれほど厳しく執行されるかはまだ分からない。"
+          },
+          {
+            "en": "Total Wine's chief executive called the ban a major setback for consumers.",
+            "ja": "トータルワインの最高経営責任者は、この禁止措置を消費者にとって大きな後退だと批判した。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "How many stores did Total Wine keep open until midnight before the deadline?",
+      "promptJa": "期限の前に、トータルワインは何店舗を深夜0時まで営業させましたか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "About 10 stores",
+          "ja": "約10店"
+        },
+        {
+          "key": "B",
+          "text": "Nearly 100 stores",
+          "ja": "100店近く"
+        },
+        {
+          "key": "C",
+          "text": "About 400 stores",
+          "ja": "約400店"
+        },
+        {
+          "key": "D",
+          "text": "About 1,000 stores",
+          "ja": "約1,000店"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落の最終文に Total Wine kept nearly 100 stores in 10 states open until midnight とある。(A) の 10 は店舗数ではなく「州の数」で、本文の別の数字を使った引っかけ。(C) の400、(D) の1,000はいずれも本文に出てこない数字。",
+      "evidence": {
+        "p": 0,
+        "s": 3
+      },
+      "tip": "数字を問う設問では、本文に複数の数字（100・10）が並ぶことが多い。設問の名詞（stores）が数字の直後にあるかを確かめ、「何の数か」を取り違えないこと。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why does the new rule work as a ban on most popular drinks and gummies?",
+      "promptJa": "新しい規則が人気の飲料やグミの大半に対して事実上の禁止として機能するのはなぜですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "They are sold without a state license.",
+          "ja": "州の免許なしで売られているから"
+        },
+        {
+          "key": "B",
+          "text": "They contain much more THC than the limit allows.",
+          "ja": "上限よりはるかに多くのTHCを含むから"
+        },
+        {
+          "key": "C",
+          "text": "They are made outside the country.",
+          "ja": "国外で製造されているから"
+        },
+        {
+          "key": "D",
+          "text": "A judge ordered stores to stop selling them.",
+          "ja": "判事が販売中止を命じたから"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落3文目に Because most popular drinks and gummies contain far more, the rule works as a ban on them. とあり、far more（はるかに多く）が上限0.4ミリグラムよりもTHCが多いことを指す。(A) の免許、(C) の製造国は本文にない情報。(D) は本文と逆で、判事は業界の差し止め請求を退けただけで、販売中止を命じたわけではない。",
+      "evidence": {
+        "p": 0,
+        "s": 2
+      },
+      "tip": "Why で始まる設問は、本文の Because / so / to不定詞 の部分に答えがあることが多い。far more のような比較表現は「何と比べて多いのか」（ここでは直前の0.4ミリグラムの上限）を補って読むこと。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "federal",
+      "pos": "形",
+      "ja": "連邦の、国の",
+      "gloss": "",
+      "example": {
+        "en": "The company must follow both state and federal tax rules.",
+        "ja": "その会社は州と連邦の両方の税のルールに従わなければならない。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "container",
+      "pos": "名",
+      "ja": "容器、入れ物",
+      "gloss": "",
+      "example": {
+        "en": "Please store the samples in a sealed container.",
+        "ja": "サンプルは密閉容器に保管してください。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "ingredient",
+      "pos": "名",
+      "ja": "成分、原材料",
+      "gloss": "",
+      "example": {
+        "en": "The label lists every ingredient used in the product.",
+        "ja": "ラベルには製品に使われているすべての原材料が記載されている。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "approve",
+      "pos": "動",
+      "ja": "承認する",
+      "gloss": "",
+      "example": {
+        "en": "The board approved the budget for next year.",
+        "ja": "取締役会は来年度の予算を承認した。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "delay",
+      "pos": "動・名",
+      "ja": "延期する、遅らせる／遅れ",
+      "gloss": "",
+      "example": {
+        "en": "We had to delay the product launch until March.",
+        "ja": "製品の発売を3月まで延期しなければならなかった。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "deadline",
+      "pos": "名",
+      "ja": "締め切り、期限",
+      "gloss": "",
+      "example": {
+        "en": "The deadline for submitting the report is Friday.",
+        "ja": "報告書の提出期限は金曜日です。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "retailer",
+      "pos": "名",
+      "ja": "小売業者、小売店",
+      "gloss": "",
+      "example": {
+        "en": "The retailer plans to open five new outlets next year.",
+        "ja": "その小売業者は来年5つの新店舗を開く予定だ。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "setback",
+      "pos": "名",
+      "ja": "後退、つまずき",
+      "gloss": "",
+      "example": {
+        "en": "The shipping delay was a setback for the project.",
+        "ja": "配送の遅れはプロジェクトにとってつまずきとなった。"
+      }
+    }
+  ],
+  "glossary": {
+    "federal": {
+      "lemma": "federal",
+      "pos": "形",
+      "ja": "連邦の",
+      "note": "米国では州(state)に対して国全体のこと"
+    },
+    "hemp": {
+      "lemma": "hemp",
+      "pos": "名",
+      "ja": "ヘンプ、産業用大麻",
+      "note": ""
+    },
+    "products": {
+      "lemma": "product",
+      "pos": "名",
+      "ja": "製品",
+      "note": ""
+    },
+    "took effect": {
+      "lemma": "take effect",
+      "pos": "熟",
+      "ja": "施行される、効力を生じる",
+      "note": ""
+    },
+    "limits": {
+      "lemma": "limit",
+      "pos": "動",
+      "ja": "制限する",
+      "note": "limit A to B：AをBまでに制限する"
+    },
+    "container": {
+      "lemma": "container",
+      "pos": "名",
+      "ja": "容器",
+      "note": ""
+    },
+    "ingredient": {
+      "lemma": "ingredient",
+      "pos": "名",
+      "ja": "成分、原材料",
+      "note": ""
+    },
+    "gummies": {
+      "lemma": "gummy",
+      "pos": "名",
+      "ja": "グミ",
+      "note": ""
+    },
+    "contain": {
+      "lemma": "contain",
+      "pos": "動",
+      "ja": "含む",
+      "note": ""
+    },
+    "ban": {
+      "lemma": "ban",
+      "pos": "名・動",
+      "ja": "禁止（する）",
+      "note": ""
+    },
+    "deadline": {
+      "lemma": "deadline",
+      "pos": "名",
+      "ja": "締め切り、期限",
+      "note": ""
+    },
+    "restrictions": {
+      "lemma": "restriction",
+      "pos": "名",
+      "ja": "制限、規制",
+      "note": ""
+    },
+    "approved": {
+      "lemma": "approve",
+      "pos": "動",
+      "ja": "承認する",
+      "note": ""
+    },
+    "spending package": {
+      "lemma": "spending package",
+      "pos": "熟",
+      "ja": "歳出法案",
+      "note": "政府の支出をまとめて決める法律"
+    },
+    "industry": {
+      "lemma": "industry",
+      "pos": "名",
+      "ja": "業界、産業",
+      "note": ""
+    },
+    "lawmakers": {
+      "lemma": "lawmaker",
+      "pos": "名",
+      "ja": "議員",
+      "note": ""
+    },
+    "delay": {
+      "lemma": "delay",
+      "pos": "動",
+      "ja": "延期する",
+      "note": ""
+    },
+    "reached": {
+      "lemma": "reach",
+      "pos": "動",
+      "ja": "（合意に）達する",
+      "note": "reach a deal：合意に達する"
+    },
+    "in time": {
+      "lemma": "in time",
+      "pos": "熟",
+      "ja": "間に合って",
+      "note": "on time（時間通りに）と区別"
+    },
+    "refused": {
+      "lemma": "refuse",
+      "pos": "動",
+      "ja": "拒否する",
+      "note": ""
+    },
+    "request": {
+      "lemma": "request",
+      "pos": "名",
+      "ja": "要請、申し立て",
+      "note": ""
+    },
+    "block": {
+      "lemma": "block",
+      "pos": "動",
+      "ja": "阻止する、差し止める",
+      "note": ""
+    },
+    "staff": {
+      "lemma": "staff",
+      "pos": "名",
+      "ja": "従業員、職員",
+      "note": "集合名詞"
+    },
+    "reduce": {
+      "lemma": "reduce",
+      "pos": "動",
+      "ja": "減らす",
+      "note": ""
+    },
+    "retailers": {
+      "lemma": "retailer",
+      "pos": "名",
+      "ja": "小売業者",
+      "note": ""
+    },
+    "shelves": {
+      "lemma": "shelf",
+      "pos": "名",
+      "ja": "棚",
+      "note": "shelf の複数形"
+    },
+    "strictly": {
+      "lemma": "strictly",
+      "pos": "副",
+      "ja": "厳しく",
+      "note": ""
+    },
+    "enforced": {
+      "lemma": "enforce",
+      "pos": "動",
+      "ja": "執行する、施行する",
+      "note": ""
+    },
+    "chief executive": {
+      "lemma": "chief executive",
+      "pos": "熟",
+      "ja": "最高経営責任者",
+      "note": "CEO のこと"
+    },
+    "setback": {
+      "lemma": "setback",
+      "pos": "名",
+      "ja": "後退、つまずき",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "間接疑問文（it is unclear how＋副詞＋S＋V：どれほど〜かは分からない）",
+    "quote": "Retailers now have to clear their shelves, although it is unclear how strictly the rule will be enforced.",
+    "quoteJa": "小売店は今後、商品を棚から撤去しなければならないが、規則がどれほど厳しく執行されるかはまだ分からない。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "how strictly the rule will be enforced は「規則がどれほど厳しく執行されるか」という意味の間接疑問文で、it is unclear（〜は不明だ）の本当の主語になっている（形式主語 it）。疑問詞 how の直後に副詞 strictly がくっつき、そのあとは the rule will be enforced と「主語＋動詞」の平叙文の語順になるのがポイント。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "① 直接疑問文なら How strictly will the rule be enforced?（助動詞 will が主語の前）。間接疑問文になると will は主語の後ろに戻る。② ×it is unclear how strictly will the rule be enforced は誤り。③ how のほか、it is unclear whether the rule will be enforced（執行されるかどうか）、when the rule will take effect（いつ施行されるか）のように whether／when でも同じ形を作れる。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では「Please let us know ------- many copies you need.」の空所に how を選ばせる問題や、疑問詞の後ろの語順（S＋V）を問う問題が出る。Part 7 では it is unclear ／ has not been decided の後ろが「まだ決まっていないこと」なので、NOT問題や推測問題の根拠になりやすい。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "It is still unclear how long the delivery will take.（配送にどのくらい時間がかかるかはまだ分かりません）／Could you tell me how much the repair will cost?（修理にいくらかかるか教えていただけますか）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "2026年12月11日、ヘンプ由来のTHCを1容器0.4mgまでとする連邦の上限が発効した。根拠は2025年の歳出法。テキサス州の連邦地裁は業界の差し止め請求を退け、議会も期限までに延期や修正で合意できなかった。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "ヘンプはTHCの少ない農作物として合法化されたが、抽出したTHCを加えた飲料やグミが酒販店などで売られ、事実上の抜け穴になっていた。新ルールは容器単位の上限でこれを閉じる。上限を超える製品は規制物質として扱われ、売り続ければ法令遵守(compliance)の問題になる。ただし取り締まりの強さはまだ見えない。"
+    },
+    {
+      "heading": "📌 3. 州ごとの対応の違い",
+      "body": "カリフォルニア州は2024年9月、知事の緊急規則(emergency regulation)で、THCが検出される食品・飲料の販売を禁じた（9月24日発効）。業界の提訴は10月に退けられ、州は2025年5月に事業者のほぼすべてが従っていると発表した。一方ミネソタ州は2022年の州法で低用量のTHC飲料を合法として管理し、市場は約2億ドルに育った。小売大手ターゲットも2025年10月、州内の一部店舗で試験販売(test run)を始めた。前者は禁止で市場を消し、後者は上限と免許の下で市場を育てた点が対照的だ。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "日本でも2024年12月12日の改正大麻取締法の施行で、CBD製品にTHCの残留限度値（水溶液は0.1ppm）が設けられた。2025年11月には東京都の買上調査で、株式会社バランスドが販売する飲料「ピローCBDナイトドリンク」から限度値を超えるTHCが検出され、厚生労働省が麻薬に当たる疑いがあるとして購入・摂取しないよう呼びかけた。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "compliance",
+      "pos": "名",
+      "ja": "法令遵守、コンプライアンス",
+      "gloss": "（＝法律や規則をきちんと守ること）",
+      "example": {
+        "en": "All new employees must complete compliance training in their first month.",
+        "ja": "新入社員は全員、最初の1か月でコンプライアンス研修を受けなければならない。"
+      }
+    },
+    {
+      "term": "emergency regulation",
+      "pos": "熟",
+      "ja": "緊急規則",
+      "gloss": "（＝通常の手続きを省いて急いで定める規則）",
+      "example": {
+        "en": "The city issued an emergency regulation to limit water use during the drought.",
+        "ja": "市は干ばつの間、水の使用を制限する緊急規則を出した。"
+      }
+    },
+    {
+      "term": "test run",
+      "pos": "熟",
+      "ja": "試験運用、試験販売",
+      "gloss": "（＝本格的に始める前に小さく試してみること）",
+      "example": {
+        "en": "We will do a test run of the new ordering system next week.",
+        "ja": "来週、新しい発注システムの試験運用を行います。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hemp industry calls ban that takes effect Friday devastating as hope dims for a last-minute deal",
+      "publisher": "Bangor Daily News (AP)",
+      "url": "https://www.bangordailynews.com/2026/12/10/nation/hemp-industry-calls-ban-that-takes-effect-friday-devastating-as-hope-dims-for-a-last-minute-deal/",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Total Wine CEO criticizes federal hemp THC ban as it takes effect",
+      "publisher": "Quartz",
+      "url": "https://qz.com/total-wine-ceo-hemp-thc-ban-setback-consumers-121126",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "What the new federal hemp ban means for THC drinks and gummies",
+      "publisher": "Axios",
+      "url": "https://www.axios.com/2026/12/11/federal-thc-ban-drinks-gummies-hemp",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "California businesses in near-universal compliance with prohibition of intoxicating hemp products",
+      "publisher": "Office of Governor Gavin Newsom",
+      "url": "https://www.gov.ca.gov/2025/05/08/california-businesses-in-near-universal-compliance-with-prohibition-of-intoxicating-hemp-products-harmful-to-youth/1",
+      "date": "2025-05-08"
+    },
+    {
+      "title": "残留限度値を超えるΔ9-THCが検出された製品に対する注意喚起について",
+      "publisher": "厚生労働省",
+      "url": "https://www.yakubutsu.mhlw.go.jp/social/2025/20251117.html",
+      "date": "2025-11-17"
+    }
+  ]
+}
