@@ -1,0 +1,504 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-11-1635",
+  "date": "2026-12-11",
+  "time": "16:35",
+  "createdAt": "2026-12-11T16:35:00+09:00",
+  "genre": "企業決算",
+  "genreEn": "Corporate Earnings",
+  "sample": false,
+  "title": {
+    "en": "Volkswagen to Spend 3.5 Billion Euros on Job Cuts",
+    "ja": "VW、人員削減に35億ユーロを計上"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "Volkswagen said on December 8 that it will book about 3.5 billion euros to pay for job cuts.",
+            "ja": "フォルクスワーゲンは12月8日、人員削減の費用として約35億ユーロを計上すると発表した。"
+          },
+          {
+            "en": "The carmaker plans to cut about 7,500 jobs in Germany through severance programs, mainly in office roles rather than factory work.",
+            "ja": "同社は、退職金制度を通じてドイツで約7,500人を削減する計画で、対象は主に工場の現場ではなく事務系の職種だ。"
+          },
+          {
+            "en": "Including early retirement offers, about 15,000 positions at Volkswagen and Audi will be affected.",
+            "ja": "早期退職の募集を含めると、フォルクスワーゲンとアウディで約1万5,000人分の職に影響が及ぶ。"
+          },
+          {
+            "en": "The company also lowered its 2026 sales forecast to about 310 billion euros, down from 315 billion euros.",
+            "ja": "同社はまた、2026年の売上高見通しを3,150億ユーロから約3,100億ユーロに引き下げた。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The company said both programs are voluntary, so workers can choose whether to leave.",
+            "ja": "同社によると、どちらの制度も自主的なもので、従業員は辞めるかどうかを自分で選べる。"
+          },
+          {
+            "en": "To speed up the process, it will give an extra payment of up to 50,000 euros to employees who sign an agreement by the end of February.",
+            "ja": "手続きを早めるため、2月末までに合意書に署名した従業員には、最大5万ユーロの上乗せ金を支払う。"
+          },
+          {
+            "en": "The cuts are part of a larger plan to reduce costs, as the carmaker faces weak demand in China and strong competition.",
+            "ja": "今回の削減は、中国での需要の弱さと激しい競争に直面する同社の、より大きなコスト削減計画の一部だ。"
+          },
+          {
+            "en": "Under its longer-term plan, the company aims to cut many more jobs by 2030.",
+            "ja": "長期計画のもとで、同社は2030年までにさらに多くの人員を削減することを目指している。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "How many positions will be affected when early retirement offers are included?",
+      "promptJa": "早期退職の募集を含めると、何人分の職に影響が及びますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "About 3,500",
+          "ja": "約3,500人分"
+        },
+        {
+          "key": "B",
+          "text": "About 7,500",
+          "ja": "約7,500人分"
+        },
+        {
+          "key": "C",
+          "text": "About 15,000",
+          "ja": "約1万5,000人分"
+        },
+        {
+          "key": "D",
+          "text": "About 50,000",
+          "ja": "約5万人分"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第1段落の3文目に Including early retirement offers, about 15,000 positions at Volkswagen and Audi will be affected. とあり、早期退職を含めた数は約1万5,000人分である。(A) 3,500 は人数ではなく費用（35億ユーロ＝3.5 billion euros）の数字を使った引っかけ。(B) 7,500 は退職金制度による削減数で、早期退職を含む前の数字。(D) 50,000 は人数ではなく、上乗せ金の上限額（最大5万ユーロ）の数字。",
+      "evidence": {
+        "p": 0,
+        "s": 2
+      },
+      "tip": "設問の when ... are included は、本文の Including ...（〜を含めると）の言い換え。Part 7 の数字問題では、本文に似た数字が複数並ぶので、「何の数字か」（人数か金額か、何を含むか）を条件の語句とセットで確認すること。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why will some employees receive an extra payment?",
+      "promptJa": "一部の従業員が上乗せ金を受け取るのはなぜですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "They have worked at the company the longest",
+          "ja": "最も長く勤めているから"
+        },
+        {
+          "key": "B",
+          "text": "They sign an agreement by the end of February",
+          "ja": "2月末までに合意書に署名するから"
+        },
+        {
+          "key": "C",
+          "text": "They agree to move to a factory in China",
+          "ja": "中国の工場への異動に同意するから"
+        },
+        {
+          "key": "D",
+          "text": "They work in factory jobs rather than offices",
+          "ja": "事務職でなく工場で働いているから"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第2段落の2文目に it will give an extra payment of up to 50,000 euros to employees who sign an agreement by the end of February とあり、上乗せ金の条件は「2月末までに合意書に署名すること」。目的は To speed up the process（手続きを早めるため）である。(A) 勤続年数の話は本文に無い。(C) 中国は需要が弱い市場として出てくるだけで、異動の話は無い。(D) 本文では削減の対象は主に事務系（office roles）で、工場勤務とは逆の内容。",
+      "evidence": {
+        "p": 1,
+        "s": 1
+      },
+      "tip": "Why 問題では、本文の To＋動詞（〜するために）や who＋動詞（〜する人に）の部分が根拠になりやすい。設問の receive an extra payment は本文の give an extra payment を受け手の側から言い換えた表現なので、give/receive、sell/buy のような視点の入れ替えに注意する。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "book",
+      "pos": "動",
+      "ja": "（費用・利益を）計上する",
+      "gloss": "（＝帳簿に正式に記録すること）",
+      "example": {
+        "en": "The company booked a loss of two million dollars last quarter.",
+        "ja": "その会社は前四半期に200万ドルの損失を計上した。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "severance",
+      "pos": "名",
+      "ja": "退職金、解雇手当",
+      "gloss": "",
+      "example": {
+        "en": "Employees who leave will receive severance based on their years of service.",
+        "ja": "退職する従業員は勤続年数に応じた退職金を受け取る。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "retirement",
+      "pos": "名",
+      "ja": "退職、引退",
+      "gloss": "",
+      "example": {
+        "en": "Ms. Lee will celebrate her retirement after 30 years with the firm.",
+        "ja": "リーさんは会社での30年を経て退職を迎える。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "forecast",
+      "pos": "名・動",
+      "ja": "予測、見通し／予測する",
+      "gloss": "",
+      "example": {
+        "en": "The sales forecast for next year will be shared at Monday's meeting.",
+        "ja": "来年の売上予測は月曜の会議で共有される。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "voluntary",
+      "pos": "形",
+      "ja": "自主的な、任意の",
+      "gloss": "",
+      "example": {
+        "en": "Attendance at the training session is voluntary.",
+        "ja": "研修会への参加は任意です。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "agreement",
+      "pos": "名",
+      "ja": "合意、契約（書）",
+      "gloss": "",
+      "example": {
+        "en": "Please return the signed agreement by Friday.",
+        "ja": "署名済みの契約書を金曜までに返送してください。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "demand",
+      "pos": "名・動",
+      "ja": "需要／要求する",
+      "gloss": "",
+      "example": {
+        "en": "Demand for the new model was higher than expected.",
+        "ja": "新モデルへの需要は予想より高かった。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "competition",
+      "pos": "名",
+      "ja": "競争、競合",
+      "gloss": "",
+      "example": {
+        "en": "Strong competition has forced the store to lower its prices.",
+        "ja": "激しい競争のため、その店は値下げせざるを得なくなった。"
+      }
+    }
+  ],
+  "glossary": {
+    "book": {
+      "lemma": "book",
+      "pos": "動",
+      "ja": "計上する",
+      "note": "「本」ではなく会計の動詞"
+    },
+    "carmaker": {
+      "lemma": "carmaker",
+      "pos": "名",
+      "ja": "自動車メーカー",
+      "note": ""
+    },
+    "severance": {
+      "lemma": "severance",
+      "pos": "名",
+      "ja": "退職金",
+      "note": ""
+    },
+    "programs": {
+      "lemma": "program",
+      "pos": "名",
+      "ja": "制度、計画",
+      "note": ""
+    },
+    "mainly": {
+      "lemma": "mainly",
+      "pos": "副",
+      "ja": "主に",
+      "note": ""
+    },
+    "roles": {
+      "lemma": "role",
+      "pos": "名",
+      "ja": "職務、役割",
+      "note": ""
+    },
+    "rather": {
+      "lemma": "rather",
+      "pos": "副",
+      "ja": "むしろ",
+      "note": "rather than A：Aではなく"
+    },
+    "including": {
+      "lemma": "include",
+      "pos": "前",
+      "ja": "〜を含めて",
+      "note": ""
+    },
+    "retirement": {
+      "lemma": "retirement",
+      "pos": "名",
+      "ja": "退職",
+      "note": ""
+    },
+    "offers": {
+      "lemma": "offer",
+      "pos": "名",
+      "ja": "申し出、募集",
+      "note": ""
+    },
+    "positions": {
+      "lemma": "position",
+      "pos": "名",
+      "ja": "職、ポスト",
+      "note": ""
+    },
+    "affected": {
+      "lemma": "affect",
+      "pos": "動",
+      "ja": "影響を受ける",
+      "note": "be affected：影響を受ける"
+    },
+    "lowered": {
+      "lemma": "lower",
+      "pos": "動",
+      "ja": "引き下げた",
+      "note": ""
+    },
+    "forecast": {
+      "lemma": "forecast",
+      "pos": "名",
+      "ja": "見通し、予測",
+      "note": ""
+    },
+    "voluntary": {
+      "lemma": "voluntary",
+      "pos": "形",
+      "ja": "自主的な",
+      "note": ""
+    },
+    "choose": {
+      "lemma": "choose",
+      "pos": "動",
+      "ja": "選ぶ",
+      "note": ""
+    },
+    "whether": {
+      "lemma": "whether",
+      "pos": "接",
+      "ja": "〜かどうか",
+      "note": ""
+    },
+    "speed": {
+      "lemma": "speed up",
+      "pos": "熟",
+      "ja": "早める",
+      "note": "speed up：速める"
+    },
+    "process": {
+      "lemma": "process",
+      "pos": "名",
+      "ja": "手続き",
+      "note": ""
+    },
+    "extra": {
+      "lemma": "extra",
+      "pos": "形",
+      "ja": "追加の",
+      "note": ""
+    },
+    "payment": {
+      "lemma": "payment",
+      "pos": "名",
+      "ja": "支払い",
+      "note": ""
+    },
+    "employees": {
+      "lemma": "employee",
+      "pos": "名",
+      "ja": "従業員",
+      "note": ""
+    },
+    "sign": {
+      "lemma": "sign",
+      "pos": "動",
+      "ja": "署名する",
+      "note": ""
+    },
+    "agreement": {
+      "lemma": "agreement",
+      "pos": "名",
+      "ja": "合意書",
+      "note": ""
+    },
+    "reduce": {
+      "lemma": "reduce",
+      "pos": "動",
+      "ja": "減らす",
+      "note": ""
+    },
+    "faces": {
+      "lemma": "face",
+      "pos": "動",
+      "ja": "直面する",
+      "note": ""
+    },
+    "demand": {
+      "lemma": "demand",
+      "pos": "名",
+      "ja": "需要",
+      "note": ""
+    },
+    "competition": {
+      "lemma": "competition",
+      "pos": "名",
+      "ja": "競争",
+      "note": ""
+    },
+    "aims": {
+      "lemma": "aim",
+      "pos": "動",
+      "ja": "目指す",
+      "note": "aim to do：〜することを目指す"
+    }
+  },
+  "grammar": {
+    "topic": "目的を表す to不定詞（副詞的用法：To＋動詞〜, S＋V：〜するために）",
+    "quote": "To speed up the process, it will give an extra payment of up to 50,000 euros to employees who sign an agreement by the end of February.",
+    "quoteJa": "手続きを早めるため、2月末までに合意書に署名した従業員には、最大5万ユーロの上乗せ金を支払う。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "文頭の To speed up the process は「手続きを早めるために」という目的を表す to不定詞の副詞的用法。文の骨組みは it will give an extra payment …（同社は上乗せ金を支払う）で、To＋動詞の原形〜 が「何のためにそうするのか」を前置きしている。文頭に置くときは、後ろにカンマを打って主節と区切るのが普通。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "① 目的をはっきりさせたいときは In order to speed up the process, … と書ける。意味は同じで、より改まった言い方。② 主節の後ろに回して It will give an extra payment to speed up the process. としてもよい。③ 同じ to＋動詞でも、文頭の To speed up … , は「目的」、The company plans to cut … の to cut は plan の目的語（名詞的用法）で、働きが違う。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では「------- meet the deadline, the team worked overtime.」の空所に In order to を選ばせる問題が頻出。so that（後ろは S＋V）や because of（後ろは名詞）は、後ろに動詞の原形が来ないので消去できる。Part 7 では「Why is the company offering …?」の根拠が To＋動詞〜 の部分に書かれていることが多い。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "To reduce shipping costs, we will combine orders from both offices.（配送費を減らすため、両事務所の注文をまとめます）／In order to avoid delays, please submit the form by Friday.（遅れを避けるため、金曜までに書類を提出してください）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "フォルクスワーゲン（VW）は2026年12月8日、人員削減の費用として約35億ユーロを今年度に計上すると発表した。ドイツ国内で約7,500人を早期に減らし、部分退職を含めると対象は約1万5,000人。2026年の売上高見通しも約3,150億ユーロから約3,100億ユーロへ下げた。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "大規模な事業再構築(restructuring)では、割増退職金などの費用を一時的な損失として先にまとめて計上する。ドイツは労使協定による雇用保障(job security)が強く一方的な解雇が難しいため、上乗せ退職金や早期退職で自主的に辞めてもらう方法が中心だ。人件費という固定費(fixed costs)が毎年減れば、先に払った費用は数年で取り戻せる。"
+    },
+    {
+      "heading": "📌 3. 他社のリストラ手法",
+      "body": "同じドイツのメルセデス・ベンツは2034年末まで強制解雇をしない協定があり、2025年4月から高額の退職金で希望者を募ったが、退職者は目標を下回ったと報じられた。2026年12月からは事務系社員3万人超に最大42万2,000ユーロを示す新たな募集を始めた。部品大手のボッシュは2025年9月、車載部門で2030年までに約1万3,000人の削減を発表し、年25億ユーロのコスト不足を埋めるため事業売却や物流の簡素化も組み合わせた。メルセデスは高額の退職金で個人の判断を促し、ボッシュは期間を長く取って人件費以外も削った点が異なる。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "日産自動車は2025年5月、2027年度までに世界で約2万人を削減し、完成車工場を17から10に減らす再建計画を発表した。同時に発表した2024年度決算は、販売不振とリストラ費用で約6,709億円の純損失だった。費用を先に計上して固定費を下げる点はVWと同じだが、日産は工場閉鎖まで踏み込んだ。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "restructuring",
+      "pos": "名",
+      "ja": "事業再構築、リストラ",
+      "gloss": "（＝事業や組織の形を大きく作り直すこと）",
+      "example": {
+        "en": "The restructuring will combine our two sales teams into one.",
+        "ja": "今回の再編で、2つの営業チームが1つに統合される。"
+      }
+    },
+    {
+      "term": "job security",
+      "pos": "熟",
+      "ja": "雇用保障、雇用の安定",
+      "gloss": "（＝職を失う心配がない状態）",
+      "example": {
+        "en": "Many applicants value job security more than a high salary.",
+        "ja": "多くの応募者は高い給料よりも雇用の安定を重視している。"
+      }
+    },
+    {
+      "term": "fixed costs",
+      "pos": "熟",
+      "ja": "固定費",
+      "gloss": "（＝売上に関係なく毎月かかる費用。家賃や人件費など）",
+      "example": {
+        "en": "Moving to a smaller office cut our fixed costs by 20 percent.",
+        "ja": "小さな事務所に移ったことで、固定費が20％減った。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Volkswagen to Take €3.5 Billion Hit on Job Cuts as Turnaround Speeds Up",
+      "publisher": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/vw-to-take-3-5-billion-hit-on-job-cuts-as-turnaround-speeds-up",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Volkswagen pays €3.5bn price for restructuring",
+      "publisher": "BusinessDay",
+      "url": "https://www.businessday.co.za/motoring/2026-12-09-volkswagen-pays-35bn-price-for-restructuring/",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Mercedes-Benz plans voluntary exit scheme for 30,000 employees with payouts up to €422,000",
+      "publisher": "Business Today",
+      "url": "https://www.businesstoday.in/auto/story/mercedes-benz-plans-voluntary-exit-scheme-for-30000-employees-with-payouts-up-to-eu422000-570237-2026-11-30",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Germany's Bosch to cut 13,000 jobs at its auto parts business",
+      "publisher": "Euronews",
+      "url": "https://www.euronews.com/2025/09/26/germanys-bosch-to-cut-13000-jobs-at-its-auto-parts-business",
+      "date": "2025-09-26"
+    },
+    {
+      "title": "Nissan to shed 20,000 jobs as Japanese automaker reports loss",
+      "publisher": "Euronews",
+      "url": "https://www.euronews.com/2025/05/13/nissan-to-shed-20000-jobs-as-japanese-automaker-reports-loss",
+      "date": "2025-05-13"
+    }
+  ]
+}
