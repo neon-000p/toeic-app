@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 1,
+  "type": "part3",
+  "id": "2026-12-13-0408-2",
+  "date": "2026-12-13",
+  "time": "04:08",
+  "scene": "オフィス移転｜新オフィスの会議室家具の見積もり比較と発注先の決定",
+  "speakers": [
+    {
+      "tag": "W",
+      "role": "女性",
+      "accent": "en-GB"
+    },
+    {
+      "tag": "M",
+      "role": "男性",
+      "accent": "en-CA"
+    }
+  ],
+  "lines": [
+    {
+      "tag": "W",
+      "en": "Kevin, have you had a chance to look over the two quotes for the conference room furniture at our new office?",
+      "ja": "ケビン、新しいオフィスの会議室家具の見積もり2件に、目を通す時間はありましたか。"
+    },
+    {
+      "tag": "M",
+      "en": "I have. Brightline is asking four thousand dollars, and Oakfield wants about thirty-two hundred for the same tables and chairs.",
+      "ja": "はい。同じテーブルと椅子で、ブライトラインは4,000ドル、オークフィールドは約3,200ドルです。"
+    },
+    {
+      "tag": "W",
+      "en": "Oakfield is cheaper, then. Is there a catch?",
+      "ja": "では、オークフィールドのほうが安いですね。何か落とし穴はありますか。"
+    },
+    {
+      "tag": "M",
+      "en": "Their delivery takes six weeks, and we move in on the first of next month.",
+      "ja": "納品に6週間かかるんです。私たちは来月1日に入居します。"
+    },
+    {
+      "tag": "W",
+      "en": "That means we'd be holding meetings without any chairs for two weeks.",
+      "ja": "つまり、2週間は椅子なしで会議をすることになりますね。"
+    },
+    {
+      "tag": "M",
+      "en": "Exactly. Brightline can deliver within ten days, and they'll set everything up at no extra charge.",
+      "ja": "そのとおりです。ブライトラインは10日以内に納品でき、追加料金なしですべて組み立ててくれます。"
+    },
+    {
+      "tag": "W",
+      "en": "Well, I'd rather not start off in an empty room. Let's go with Brightline.",
+      "ja": "それなら、空っぽの部屋で始めるのは避けたいですね。ブライトラインにしましょう。"
+    },
+    {
+      "tag": "M",
+      "en": "All right. I'll need someone to sign off on the order before Friday, though.",
+      "ja": "わかりました。ただ、金曜日までに誰かに注文を承認してもらう必要があります。"
+    },
+    {
+      "tag": "W",
+      "en": "Send it to me, and I'll take care of it this afternoon.",
+      "ja": "私に送ってください。今日の午後に処理します。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "What problem does the man mention about Oakfield?",
+      "promptJa": "男性はオークフィールドについてどんな問題を挙げていますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Its prices have recently gone up.",
+          "ja": "最近値上がりした。"
+        },
+        {
+          "key": "B",
+          "text": "It does not sell matching chairs.",
+          "ja": "そろいの椅子を売っていない。"
+        },
+        {
+          "key": "C",
+          "text": "Its products would arrive too late.",
+          "ja": "製品の到着が遅すぎる。"
+        },
+        {
+          "key": "D",
+          "text": "It charges extra for assembly.",
+          "ja": "組み立てに追加料金がかかる。"
+        }
+      ],
+      "answer": "C",
+      "evidence": [
+        3
+      ],
+      "explanation": "女性に Is there a catch? と聞かれ、男性は Their delivery takes six weeks, and we move in on the first of next month と答えている。入居に納品が間に合わないことを arrive too late と言い換えた C が正解。D の追加料金は、もう一方のブライトラインが at no extra charge と「かからない」側として出てくる話。",
+      "tip": "2社の比較では、各社の特徴を言った直後に主語が入れ替わる。extra charge のような語がどちらの会社の話かを、社名と一緒に覚える。"
+    },
+    {
+      "id": "q2",
+      "type": "intent",
+      "prompt": "What does the woman mean when she says, \"I'd rather not start off in an empty room\"?",
+      "promptJa": "女性が \"I'd rather not start off in an empty room\" と言う際、何を意図していますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "She prefers the faster option.",
+          "ja": "早いほうの案がよい。"
+        },
+        {
+          "key": "B",
+          "text": "She wants to delay the move.",
+          "ja": "引っ越しを遅らせたい。"
+        },
+        {
+          "key": "C",
+          "text": "She thinks the room is too large.",
+          "ja": "部屋が広すぎると思っている。"
+        },
+        {
+          "key": "D",
+          "text": "She plans to reuse old furniture.",
+          "ja": "古い家具を使い回すつもりだ。"
+        }
+      ],
+      "answer": "A",
+      "evidence": [
+        5,
+        6
+      ],
+      "explanation": "直前で男性が Brightline can deliver within ten days と早さを伝え、女性はこの発言のすぐ後に Let's go with Brightline と決めている。家具のない部屋で始めたくない＝高くても早く届く方を選ぶという意味なので A が正解。B は「空の部屋を避ける」別の方法に見えるが、移転日を動かす話は会話に出てこない。",
+      "tip": "intent の設問は、引用文の直前の発言と直後の決定で意味が決まる。引用文だけを字義どおりに訳して選ばない。"
+    },
+    {
+      "id": "q3",
+      "type": "infer",
+      "prompt": "What is suggested about the woman?",
+      "promptJa": "女性について何が示唆されていますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "She will meet with Brightline on Friday.",
+          "ja": "金曜日にブライトラインと会う。"
+        },
+        {
+          "key": "B",
+          "text": "She did not know the move date.",
+          "ja": "移転日を知らなかった。"
+        },
+        {
+          "key": "C",
+          "text": "She prefers the cheaper supplier.",
+          "ja": "安いほうの業者がよいと考えている。"
+        },
+        {
+          "key": "D",
+          "text": "She has authority to approve purchases.",
+          "ja": "購入を承認する権限がある。"
+        }
+      ],
+      "answer": "D",
+      "evidence": [
+        7,
+        8
+      ],
+      "explanation": "男性が someone to sign off on the order（注文を承認してくれる人）が必要だと言うと、女性は Send it to me と引き受けている。ここから女性に承認の権限があると推測できるので D が正解。A の Friday は承認の期限であって、ブライトラインと会う日ではない。",
+      "tip": "infer は、相手の依頼に「私に送って」と応じるような、役割が透けて見えるやりとりから作られる。誰が何を引き受けたかに注目する。"
+    }
+  ],
+  "glossary": {
+    "look over": {
+      "lemma": "look over",
+      "pos": "熟",
+      "ja": "ざっと目を通す",
+      "note": "review / check の言い換え",
+      "example": {
+        "en": "Could you look over this contract before I send it to the client?",
+        "ja": "顧客に送る前に、この契約書に目を通してもらえますか。"
+      }
+    },
+    "quotes": {
+      "lemma": "quote",
+      "pos": "名",
+      "ja": "見積もり、見積額",
+      "note": "estimate と同じ意味。動詞 quote は「見積もる」",
+      "example": {
+        "en": "We received three quotes for repainting the lobby.",
+        "ja": "ロビーの塗り直しについて3件の見積もりを受け取った。"
+      }
+    },
+    "a catch": {
+      "lemma": "catch",
+      "pos": "名",
+      "ja": "落とし穴、隠れた欠点",
+      "note": "Is there a catch?（何か裏があるの？）の形で、うまい話を確かめるときに使う",
+      "example": {
+        "en": "The membership is free for a year, but the catch is that you must sign up for two.",
+        "ja": "会費は1年間無料だが、2年契約が条件という落とし穴がある。"
+      }
+    },
+    "move in": {
+      "lemma": "move in",
+      "pos": "熟",
+      "ja": "入居する、引っ越してくる",
+      "note": "反対は move out（退去する）",
+      "example": {
+        "en": "The new tenants will move in on the fifteenth of next month.",
+        "ja": "新しい入居者は来月15日に入居します。"
+      }
+    },
+    "set everything up": {
+      "lemma": "set up",
+      "pos": "熟",
+      "ja": "設置する、組み立てる",
+      "note": "assemble / install の言い換え",
+      "example": {
+        "en": "The technician will set up the new printers in the morning.",
+        "ja": "技術者が午前中に新しいプリンターを設置します。"
+      }
+    },
+    "at no extra charge": {
+      "lemma": "at no extra charge",
+      "pos": "熟",
+      "ja": "追加料金なしで",
+      "note": "free / at no additional cost の言い換え",
+      "example": {
+        "en": "Customers can have their purchases gift-wrapped at no extra charge.",
+        "ja": "購入品は追加料金なしでギフト包装してもらえます。"
+      }
+    },
+    "start off": {
+      "lemma": "start off",
+      "pos": "熟",
+      "ja": "（ある状態で）始める、スタートする",
+      "note": "begin の言い換え",
+      "example": {
+        "en": "Let's start off the meeting with a quick review of last week's sales.",
+        "ja": "会議は先週の売上の簡単な振り返りから始めましょう。"
+      }
+    },
+    "go with": {
+      "lemma": "go with",
+      "pos": "熟",
+      "ja": "〜に決める、〜を選ぶ",
+      "note": "choose / select の言い換え",
+      "example": {
+        "en": "After comparing the designs, the client decided to go with the blue logo.",
+        "ja": "デザインを比べた結果、顧客は青いロゴに決めた。"
+      }
+    },
+    "sign off on": {
+      "lemma": "sign off on",
+      "pos": "熟",
+      "ja": "〜を承認する、〜に許可を出す",
+      "note": "approve の言い換え。選択肢では approve / authorize に置き換わる",
+      "example": {
+        "en": "The director has to sign off on any purchase over five hundred dollars.",
+        "ja": "500ドルを超える購入はすべて部長の承認が必要だ。"
+      }
+    },
+    "take care of": {
+      "lemma": "take care of",
+      "pos": "熟",
+      "ja": "〜を処理する、引き受ける",
+      "note": "handle / deal with の言い換え",
+      "example": {
+        "en": "Don't worry about the invoices; I'll take care of them today.",
+        "ja": "請求書は心配しないで。今日私が処理します。"
+      }
+    }
+  },
+  "point": {
+    "flow": "依頼（見積もりの確認） → 2案の提示（価格） → 安い案の欠点（納期） → 決定と理由 → 承認の段取り",
+    "items": [
+      {
+        "title": "2案が出たら「価格・時間・付帯条件」の3点を社名ごとに並べる",
+        "body": "比較と決定の会話では、まず価格が出て、次に安い方の欠点、最後に高い方の利点が出る。社名ごとに3点を並べて聞けば、detail の誤答（もう一方の会社の特徴）を外せる。"
+      },
+      {
+        "title": "決定の一言の直前に intent の引用がある",
+        "body": "Let's go with ... のような決定の前に、遠回しな気持ちの表現（I'd rather not ...）が置かれやすい。その表現は「どちらを選ぶか」の理由になっているので、決定とセットで意味を取る。"
+      },
+      {
+        "title": "決定後の段取りに役割のヒントが出る",
+        "body": "決まったあとは承認・発注・期限の話になり、「誰が承認するか」「誰に送るか」で話し手の立場が分かる。infer の設問はこの最後のやりとりから作られることが多い。"
+      }
+    ]
+  }
+}

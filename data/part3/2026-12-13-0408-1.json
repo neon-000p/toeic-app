@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "type": "part3",
+  "id": "2026-12-13-0408-1",
+  "date": "2026-12-13",
+  "time": "04:08",
+  "scene": "出張・移動｜展示会出張のホテル予約の取り消しと宿泊先の変更",
+  "speakers": [
+    {
+      "tag": "W",
+      "role": "女性",
+      "accent": "en-AU"
+    },
+    {
+      "tag": "M",
+      "role": "男性",
+      "accent": "en-US"
+    }
+  ],
+  "lines": [
+    {
+      "tag": "W",
+      "en": "Daniel, the Harborview Hotel just e-mailed me. They've canceled our reservation for the trade show in Denton.",
+      "ja": "ダニエル、ハーバービュー・ホテルからメールが来ました。デントンの見本市のための私たちの予約が取り消されたそうです。"
+    },
+    {
+      "tag": "M",
+      "en": "Canceled? We booked those three rooms back in March. Did they give a reason?",
+      "ja": "取り消し？ あの3部屋は3月に予約したんですよ。理由は言っていましたか。"
+    },
+    {
+      "tag": "W",
+      "en": "A water pipe broke on two floors, so they're turning away guests until the end of the month.",
+      "ja": "2つの階で水道管が破裂したので、月末まで宿泊客の受け入れを断っているそうです。"
+    },
+    {
+      "tag": "M",
+      "en": "That's bad timing. Most places near the convention center must be full by now.",
+      "ja": "間の悪いことですね。コンベンションセンターの近くは、もうほとんど満室でしょう。"
+    },
+    {
+      "tag": "W",
+      "en": "The only hotel with rooms left is twenty minutes away by train, and it charges a hundred and forty dollars per night.",
+      "ja": "空室があるのは電車で20分離れたホテルだけで、1泊140ドルかかります。"
+    },
+    {
+      "tag": "M",
+      "en": "That's twenty dollars over our travel budget, but we don't have much choice.",
+      "ja": "出張予算を20ドル超えますが、ほかに選択肢はあまりありませんね。"
+    },
+    {
+      "tag": "W",
+      "en": "Should I go ahead and reserve it before those rooms are gone, too?",
+      "ja": "その部屋もなくなる前に、予約を進めてしまいましょうか。"
+    },
+    {
+      "tag": "M",
+      "en": "Yes, please. I'll run it by our manager this afternoon so the extra cost gets approved.",
+      "ja": "はい、お願いします。追加の費用が承認されるよう、今日の午後に部長に相談しておきます。"
+    },
+    {
+      "tag": "W",
+      "en": "Great. I'll also let the others know they'll need to leave earlier each morning.",
+      "ja": "よかった。ほかの人たちにも、毎朝早めに出る必要があると伝えておきます。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "gist",
+      "prompt": "What are the speakers mainly discussing?",
+      "promptJa": "話し手たちは主に何について話していますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Preparing a booth for a trade show",
+          "ja": "見本市のブースの準備"
+        },
+        {
+          "key": "B",
+          "text": "Finding a different place to stay",
+          "ja": "別の宿泊先を探すこと"
+        },
+        {
+          "key": "C",
+          "text": "Changing the dates of a business trip",
+          "ja": "出張の日程を変えること"
+        },
+        {
+          "key": "D",
+          "text": "Repairing a broken water pipe",
+          "ja": "壊れた水道管の修理"
+        }
+      ],
+      "answer": "B",
+      "evidence": [
+        0,
+        1
+      ],
+      "explanation": "冒頭で女性が They've canceled our reservation と伝え、その後は代わりのホテルの話が続く。会話全体は「別の宿泊先を探す」ことなので B が正解。D の water pipe は予約が取り消された理由として出てくるだけで、話し手たちが修理するわけではない。",
+      "tip": "gist は冒頭2行で決まる。中盤に出る具体的な語（water pipe）は「理由」の部品であって、話題そのものではない。"
+    },
+    {
+      "id": "q2",
+      "type": "detail",
+      "prompt": "What does the man say about the room rate?",
+      "promptJa": "男性は部屋の料金について何と言っていますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "It was agreed on in March.",
+          "ja": "3月に合意したものである。"
+        },
+        {
+          "key": "B",
+          "text": "It includes the train fare.",
+          "ja": "電車賃が含まれている。"
+        },
+        {
+          "key": "C",
+          "text": "It will be paid by the hotel.",
+          "ja": "ホテルが負担する。"
+        },
+        {
+          "key": "D",
+          "text": "It is more than the budget allows.",
+          "ja": "予算で認められる額を超えている。"
+        }
+      ],
+      "answer": "D",
+      "evidence": [
+        4,
+        5
+      ],
+      "explanation": "女性が a hundred and forty dollars per night と料金を伝え、男性が That's twenty dollars over our travel budget と答えている。over our travel budget を more than the budget allows と言い換えた D が正解。A の March は最初のホテルを予約した時期で、新しいホテルの料金とは関係がない。",
+      "tip": "料金や数字を問う設問は、数字を言った人と、それに反応した人の2行を続けて聞く。評価（over budget）は反応側に出る。"
+    },
+    {
+      "id": "q3",
+      "type": "next",
+      "prompt": "What will the man do this afternoon?",
+      "promptJa": "男性は今日の午後に何をしますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Speak with his supervisor about costs",
+          "ja": "費用について上司と話す"
+        },
+        {
+          "key": "B",
+          "text": "Reserve rooms near the convention center",
+          "ja": "コンベンションセンター近くの部屋を予約する"
+        },
+        {
+          "key": "C",
+          "text": "Tell his coworkers to leave earlier",
+          "ja": "同僚に早めに出るよう伝える"
+        },
+        {
+          "key": "D",
+          "text": "Send an e-mail to the hotel",
+          "ja": "ホテルにメールを送る"
+        }
+      ],
+      "answer": "A",
+      "evidence": [
+        7
+      ],
+      "explanation": "男性は I'll run it by our manager this afternoon と言っている。run it by our manager（部長に相談する）を speak with his supervisor と言い換えた A が正解。C の「早めに出るよう伝える」は最後に女性が引き受けた仕事で、男性の行動ではない。",
+      "tip": "次の行動の設問は、I'll ... を言ったのが誰かで決まる。最後の2行で男女が別々の作業を引き受けるので、主語を取り違えない。"
+    }
+  ],
+  "glossary": {
+    "trade show": {
+      "lemma": "trade show",
+      "pos": "熟",
+      "ja": "見本市、展示会",
+      "note": "exhibition / fair と言い換えられる",
+      "example": {
+        "en": "Our company will display its new printers at the trade show in May.",
+        "ja": "当社は5月の見本市で新しいプリンターを展示します。"
+      }
+    },
+    "booked": {
+      "lemma": "book",
+      "pos": "動",
+      "ja": "予約する",
+      "note": "選択肢では reserve に言い換えられる",
+      "example": {
+        "en": "I booked a table for four at the restaurant near the station.",
+        "ja": "駅の近くのレストランに4人分の席を予約しました。"
+      }
+    },
+    "turning away": {
+      "lemma": "turn away",
+      "pos": "熟",
+      "ja": "（客などを）断る、受け入れない",
+      "note": "refuse / not accept の言い換え",
+      "example": {
+        "en": "The museum had to turn away visitors because it was too crowded.",
+        "ja": "混雑しすぎていたため、美術館は来館者を断らなければならなかった。"
+      }
+    },
+    "convention center": {
+      "lemma": "convention center",
+      "pos": "熟",
+      "ja": "コンベンションセンター、会議場",
+      "note": "選択肢では venue（会場）と言い換えられることが多い",
+      "example": {
+        "en": "The annual sales conference will be held at the city convention center.",
+        "ja": "年次営業会議は市のコンベンションセンターで開かれます。"
+      }
+    },
+    "per night": {
+      "lemma": "per night",
+      "pos": "熟",
+      "ja": "1泊につき",
+      "note": "per person（1人につき）、per hour（1時間につき）と同じ形",
+      "example": {
+        "en": "The hotel charges ninety dollars per night, including breakfast.",
+        "ja": "そのホテルは朝食込みで1泊90ドルです。"
+      }
+    },
+    "travel budget": {
+      "lemma": "travel budget",
+      "pos": "熟",
+      "ja": "出張予算、旅費の予算",
+      "note": "over budget（予算超過）、within budget（予算内）もよく出る",
+      "example": {
+        "en": "Please keep your hotel costs within the travel budget.",
+        "ja": "宿泊費は出張予算の範囲内に収めてください。"
+      }
+    },
+    "go ahead and": {
+      "lemma": "go ahead and do",
+      "pos": "熟",
+      "ja": "（ためらわず）進めて〜する",
+      "note": "許可を求める Should I go ahead and ...? の形で頻出",
+      "example": {
+        "en": "You can go ahead and order the supplies without waiting for me.",
+        "ja": "私を待たずに備品を注文してしまって構いません。"
+      }
+    },
+    "run it by": {
+      "lemma": "run A by B",
+      "pos": "熟",
+      "ja": "AについてBの意見を聞く、Bに確認を取る",
+      "note": "consult / check with の言い換え",
+      "example": {
+        "en": "Let me run the new schedule by my manager before I confirm it.",
+        "ja": "確定する前に、新しい日程を上司に確認させてください。"
+      }
+    },
+    "let the others know": {
+      "lemma": "let A know",
+      "pos": "熟",
+      "ja": "Aに知らせる",
+      "note": "inform / tell の言い換え",
+      "example": {
+        "en": "Please let me know if you can't attend the meeting on Monday.",
+        "ja": "月曜日の会議に出られない場合はお知らせください。"
+      }
+    }
+  },
+  "point": {
+    "flow": "問題の発生（予約の取り消し） → 原因 → 代替案 → 費用の制約 → 予約と承認の分担",
+    "items": [
+      {
+        "title": "問題と解決の会話は「何が起きた・なぜ・代わりは・誰が何をする」で聞く",
+        "body": "冒頭で問題が告げられ、すぐ後に理由、中盤で代わりの案、終盤で分担が出る。gist は冒頭、detail は中盤の代替案の条件、next は終盤の I'll ... から出ると予測して、4つの枠を埋めるつもりで聞く。"
+      },
+      {
+        "title": "代替案には必ず「欠点」が付く",
+        "body": "代わりの案が出たら、距離・料金・時間などの欠点が続くのが定型。欠点への反応（over budget / we don't have much choice）が detail や intent の根拠になるので、案と欠点と反応をセットで押さえる。"
+      },
+      {
+        "title": "終盤の分担は主語ごとにメモする",
+        "body": "最後の2〜3行で、男女がそれぞれ別の作業を引き受ける。誤答には相手が引き受けた作業が必ず混ぜられるので、I'll の直前の話者を確かめてから選ぶ。"
+      }
+    ]
+  }
+}
