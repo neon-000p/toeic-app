@@ -1,0 +1,514 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-12-1635",
+  "date": "2026-12-12",
+  "time": "16:35",
+  "createdAt": "2026-12-12T16:35:00+09:00",
+  "genre": "エネルギー",
+  "genreEn": "Energy",
+  "sample": false,
+  "title": {
+    "en": "Iowa Utility Wants Data Centers to Pay Their Own Way",
+    "ja": "米電力会社、データセンターに設備費負担を要求"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "MidAmerican Energy, a major power supplier in Iowa, has asked state regulators to approve new rules for its largest customers.",
+            "ja": "アイオワ州の大手電力会社ミッドアメリカン・エナジーは、最大規模の顧客向けの新しいルールを承認するよう、州の規制当局に求めた。"
+          },
+          {
+            "en": "The plan would cover any customer that needs more than 50 megawatts of power, such as a large data center.",
+            "ja": "この計画は、大規模なデータセンターのように50メガワットを超える電力を必要とするすべての顧客が対象となる。"
+          },
+          {
+            "en": "It would require these customers to pay for the new power plants and transmission lines built to serve them.",
+            "ja": "こうした顧客には、自らに電力を供給するために建設される新しい発電所や送電線の費用を負担することが求められる。"
+          },
+          {
+            "en": "The company wants the rules to take effect on February 1, 2027.",
+            "ja": "同社は、このルールを2027年2月1日に発効させたい考えだ。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "Because data centers use huge amounts of electricity, utilities often need costly new equipment to serve them.",
+            "ja": "データセンターは大量の電力を使うため、電力会社はその供給のために費用のかかる設備を新たに用意しなければならないことが多い。"
+          },
+          {
+            "en": "Under the proposal, a data center would still owe a minimum bill even if it uses less power than projected.",
+            "ja": "提案では、データセンターは見込みより電力の使用が少なかった場合でも、最低料金を支払う義務を負う。"
+          },
+          {
+            "en": "The utility says this protects existing customers from unexpected costs.",
+            "ja": "同社は、これにより既存の顧客を想定外の費用から守れると説明している。"
+          },
+          {
+            "en": "It also argues that large users can help lower rates for everyone else.",
+            "ja": "さらに、大口の利用者はほかのすべての顧客の料金を引き下げる助けにもなると主張している。"
+          },
+          {
+            "en": "However, the state's consumer advocate has raised a conditional objection, so the final terms may change.",
+            "ja": "ただし、州の消費者代弁機関が条件付きの異議を申し立てており、最終的な条件は変わる可能性がある。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "Which customers would be covered by the new rules?",
+      "promptJa": "新しいルールの対象となるのはどの顧客ですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "All homes and small businesses in the state",
+          "ja": "州内のすべての家庭と中小企業"
+        },
+        {
+          "key": "B",
+          "text": "Customers that need more than 50 megawatts of power",
+          "ja": "50メガワット超の電力が必要な顧客"
+        },
+        {
+          "key": "C",
+          "text": "Only companies that build their own power plants",
+          "ja": "自前の発電所を建てる企業だけ"
+        },
+        {
+          "key": "D",
+          "text": "Customers that use less power than projected",
+          "ja": "見込みより電力使用が少ない顧客"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落の第2文に The plan would cover any customer that needs more than 50 megawatts of power とある。(A) の「家庭や中小企業」は、本文ではむしろルールで守られる側（既存の顧客）であり誤り。(C) は本文にない内容で、本文では発電所を建てるのは電力会社であり、顧客はその費用を払う側。(D) は第2段落で最低料金の説明に出てくる条件で、対象顧客の定義ではない。",
+      "evidence": {
+        "p": 0,
+        "s": 1
+      },
+      "tip": "「誰が対象か」を問う設問は、cover／apply to／be eligible for などの語の直後を探す。本文の別の場所に出てくる条件（less power than projected）を使った引っかけに注意する。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "According to the utility, why should data centers pay a minimum bill?",
+      "promptJa": "電力会社によると、データセンターが最低料金を払うべきなのはなぜですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "To protect existing customers from unexpected costs",
+          "ja": "既存顧客を想定外の費用から守るため"
+        },
+        {
+          "key": "B",
+          "text": "To encourage data centers to use less power",
+          "ja": "データセンターの節電を促すため"
+        },
+        {
+          "key": "C",
+          "text": "To pay for the consumer advocate's review",
+          "ja": "消費者代弁機関の審査費用を払うため"
+        },
+        {
+          "key": "D",
+          "text": "To lower the cost of building data centers",
+          "ja": "データセンターの建設費を下げるため"
+        }
+      ],
+      "answer": "A",
+      "explanation": "正解は (A)。第2段落の第2文で最低料金の仕組みを説明し、続く第3文に The utility says this protects existing customers from unexpected costs とある。this は直前の「最低料金」を指す。(B) は本文にない内容で、最低料金はむしろ使用量が少なくても払う仕組み。(C) の consumer advocate は本文に出てくるが、異議を申し立てた側であり費用の話ではない。(D) は本文にない内容で、下がるとされているのは「ほかの顧客の料金（rates）」であり建設費ではない。",
+      "evidence": {
+        "p": 1,
+        "s": 2
+      },
+      "tip": "According to ～ で始まる設問は、その人物・組織の発言（says／argues）を探す。this／it などの指示語が何を指すかを前の文で確かめると根拠がはっきりする。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "supplier",
+      "pos": "名",
+      "ja": "供給業者、供給元",
+      "gloss": "",
+      "example": {
+        "en": "Our new supplier can deliver the parts within two days.",
+        "ja": "新しい供給業者は部品を2日以内に納品できる。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "regulator",
+      "pos": "名",
+      "ja": "規制当局",
+      "gloss": "（＝業界のルールを決めて監督する役所のこと）",
+      "example": {
+        "en": "The regulator asked the bank to submit more documents.",
+        "ja": "規制当局はその銀行に追加の書類を提出するよう求めた。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "approve",
+      "pos": "動",
+      "ja": "承認する",
+      "gloss": "",
+      "example": {
+        "en": "The manager approved the budget for the new project.",
+        "ja": "部長は新しいプロジェクトの予算を承認した。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "transmission",
+      "pos": "名",
+      "ja": "送電",
+      "gloss": "（＝発電所から使う場所まで電気を送ること）",
+      "example": {
+        "en": "The new transmission line will bring power to the factory next year.",
+        "ja": "新しい送電線は来年、その工場に電力を届ける予定だ。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "take effect",
+      "pos": "熟",
+      "ja": "発効する、効力を生じる",
+      "gloss": "",
+      "example": {
+        "en": "The new travel policy will take effect on April 1.",
+        "ja": "新しい出張規定は4月1日に発効する。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "proposal",
+      "pos": "名",
+      "ja": "提案、提案書",
+      "gloss": "",
+      "example": {
+        "en": "Please send your proposal to the client by Friday.",
+        "ja": "金曜日までに提案書を顧客に送ってください。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "existing",
+      "pos": "形",
+      "ja": "既存の、現在の",
+      "gloss": "",
+      "example": {
+        "en": "The update will be free for existing customers.",
+        "ja": "そのアップデートは既存の顧客には無料で提供される。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "objection",
+      "pos": "名",
+      "ja": "異議、反対",
+      "gloss": "",
+      "example": {
+        "en": "No one raised an objection to the new schedule.",
+        "ja": "新しい日程に異議を唱えた人はいなかった。"
+      }
+    }
+  ],
+  "glossary": {
+    "major": {
+      "lemma": "major",
+      "pos": "形",
+      "ja": "主要な、大手の",
+      "note": ""
+    },
+    "supplier": {
+      "lemma": "supplier",
+      "pos": "名",
+      "ja": "供給業者",
+      "note": ""
+    },
+    "regulators": {
+      "lemma": "regulator",
+      "pos": "名",
+      "ja": "規制当局",
+      "note": ""
+    },
+    "approve": {
+      "lemma": "approve",
+      "pos": "動",
+      "ja": "承認する",
+      "note": ""
+    },
+    "cover": {
+      "lemma": "cover",
+      "pos": "動",
+      "ja": "対象とする",
+      "note": "ここでは「（規則が）〜に適用される」"
+    },
+    "megawatts": {
+      "lemma": "megawatt",
+      "pos": "名",
+      "ja": "メガワット",
+      "note": "100万ワット。電力の大きさの単位"
+    },
+    "require": {
+      "lemma": "require",
+      "pos": "動",
+      "ja": "求める、義務づける",
+      "note": "require A to do で「Aに〜するよう求める」"
+    },
+    "plants": {
+      "lemma": "plant",
+      "pos": "名",
+      "ja": "発電所、工場",
+      "note": "power plant で発電所"
+    },
+    "transmission": {
+      "lemma": "transmission",
+      "pos": "名",
+      "ja": "送電",
+      "note": ""
+    },
+    "serve": {
+      "lemma": "serve",
+      "pos": "動",
+      "ja": "（顧客に）供給する",
+      "note": "電力会社などが顧客にサービスを提供すること"
+    },
+    "take effect": {
+      "lemma": "take effect",
+      "pos": "熟",
+      "ja": "発効する",
+      "note": ""
+    },
+    "huge": {
+      "lemma": "huge",
+      "pos": "形",
+      "ja": "巨大な、莫大な",
+      "note": ""
+    },
+    "amounts": {
+      "lemma": "amount",
+      "pos": "名",
+      "ja": "量",
+      "note": ""
+    },
+    "utilities": {
+      "lemma": "utility",
+      "pos": "名",
+      "ja": "公益事業会社",
+      "note": "電気・ガス・水道の会社"
+    },
+    "costly": {
+      "lemma": "costly",
+      "pos": "形",
+      "ja": "費用のかかる",
+      "note": ""
+    },
+    "equipment": {
+      "lemma": "equipment",
+      "pos": "名",
+      "ja": "設備、機器",
+      "note": "数えられない名詞"
+    },
+    "proposal": {
+      "lemma": "proposal",
+      "pos": "名",
+      "ja": "提案",
+      "note": ""
+    },
+    "owe": {
+      "lemma": "owe",
+      "pos": "動",
+      "ja": "支払う義務がある",
+      "note": ""
+    },
+    "minimum": {
+      "lemma": "minimum",
+      "pos": "形",
+      "ja": "最低限の",
+      "note": ""
+    },
+    "bill": {
+      "lemma": "bill",
+      "pos": "名",
+      "ja": "請求書、料金",
+      "note": ""
+    },
+    "projected": {
+      "lemma": "project",
+      "pos": "動",
+      "ja": "見込む、予測する",
+      "note": "than projected で「見込みより」"
+    },
+    "protects": {
+      "lemma": "protect",
+      "pos": "動",
+      "ja": "守る",
+      "note": "protect A from B で「AをBから守る」"
+    },
+    "existing": {
+      "lemma": "existing",
+      "pos": "形",
+      "ja": "既存の",
+      "note": ""
+    },
+    "unexpected": {
+      "lemma": "unexpected",
+      "pos": "形",
+      "ja": "想定外の",
+      "note": ""
+    },
+    "argues": {
+      "lemma": "argue",
+      "pos": "動",
+      "ja": "主張する",
+      "note": ""
+    },
+    "rates": {
+      "lemma": "rate",
+      "pos": "名",
+      "ja": "料金",
+      "note": "電気料金の単価のこと"
+    },
+    "consumer advocate": {
+      "lemma": "consumer advocate",
+      "pos": "名",
+      "ja": "消費者代弁機関",
+      "note": "消費者の利益を代表して意見を出す機関"
+    },
+    "conditional": {
+      "lemma": "conditional",
+      "pos": "形",
+      "ja": "条件付きの",
+      "note": ""
+    },
+    "objection": {
+      "lemma": "objection",
+      "pos": "名",
+      "ja": "異議",
+      "note": ""
+    },
+    "terms": {
+      "lemma": "term",
+      "pos": "名",
+      "ja": "条件",
+      "note": "契約・規則などの中身"
+    }
+  },
+  "grammar": {
+    "topic": "require＋A＋to不定詞（Aに〜するよう求める・義務づける）",
+    "quote": "It would require these customers to pay for the new power plants and transmission lines built to serve them.",
+    "quoteJa": "こうした顧客には、自らに電力を供給するために建設される新しい発電所や送電線の費用を負担することが求められる。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "require＋人（A）＋to＋動詞の原形 で「Aに〜するよう求める／義務づける」。この文では require が動詞、these customers が「求められる相手」、to pay for 〜 が「求める内容」になっている。主語の It は前の文の the plan（計画）を指し、would は「（承認されれば）〜することになる」という仮定の含みを持つ。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "① 受動態にすると These customers would be required to pay for 〜（顧客は〜の支払いを求められる）。TOEIC では be required to do の形でもよく出る。② that節でも書ける：It would require that these customers pay for 〜（that節の動詞は原形 pay になる）。③ 同じ「動詞＋A＋to do」の形をとる動詞に ask／allow／encourage／enable がある。×require these customers paying のように動名詞にはしない。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では「All visitors are required ------- a badge.」の空所に to wear を選ばせる問題が定番。require の後ろが to不定詞か、that節なら動詞が原形かを問う。Part 7 では社内通知の「Employees are required to 〜」が「義務・必須事項」を表し、詳細問題の根拠になりやすい。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "The new policy requires all staff to complete safety training by March.（新しい方針により、全スタッフは3月までに安全研修を修了しなければならない）／Visitors are required to sign in at the front desk.（来訪者は受付で記帳する必要があります）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "米アイオワ州の電力会社ミッドアメリカン・エナジーは12月上旬、需要が50メガワットを超える大口顧客向けの新しい料金ルールを州の規制当局に申請した。開始の希望日は2027年2月1日。州の消費者代弁機関は条件付きで異議を出している。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "電力会社は大口の顧客のために発電所や送電線を新しく建てるが、その費用を通常の電気料金で回収すると、一般の家庭にも負担が回る。そこで大口顧客だけの料金区分(rate class)を作り、設備費を本人に負わせる。計画より電力を使わなかった場合も最低料金を取るのは、建てた設備が使われなくても費用を回収できるようにするためだ。"
+    },
+    {
+      "heading": "📌 3. 他社のデータセンター料金",
+      "body": "AEPオハイオは2025年7月、契約した電力量の85%分を、使用量にかかわらず最長12年間払わせる料金の承認を受けた。導入後の契約は5,642メガワットで、導入前の1万2,219メガワットの半分以下にとどまる。ドミニオン・エナジーは2025年11月、25メガワット以上の顧客向けの料金区分の承認を受けた（2027年1月開始）。送電費をピーク需要の85%以上を基準に請求し、前払いの担保(collateral)も求める。前者は長い支払い期間で、後者は担保で回収を確実にする点が異なる。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "日本でも東京電力パワーグリッドなどの送配電会社が、2026年10月1日からデータセンターなど大口需要家の系統接続(grid connection)に新ルールを適用した。供給の承諾から3か月以内に工事費負担金を入金しないと、申し込みは取り消される。東京エリアのデータセンターの申し込みは2025年8月末時点で約1,500万キロワットに上る。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "rate class",
+      "pos": "熟",
+      "ja": "料金区分",
+      "gloss": "（＝使い方や規模ごとに分けた料金のグループのこと）",
+      "example": {
+        "en": "Small shops and large factories are placed in different rate classes.",
+        "ja": "小さな店と大きな工場は、別々の料金区分に分けられている。"
+      }
+    },
+    {
+      "term": "collateral",
+      "pos": "名",
+      "ja": "担保",
+      "gloss": "（＝支払えなくなったときに備えて先に差し出しておくお金や財産）",
+      "example": {
+        "en": "The bank asked for collateral before approving the loan.",
+        "ja": "銀行は融資を承認する前に担保を求めた。"
+      }
+    },
+    {
+      "term": "grid connection",
+      "pos": "熟",
+      "ja": "系統接続",
+      "gloss": "（＝発電所や工場を電力網につなぐこと）",
+      "example": {
+        "en": "The new factory is still waiting for its grid connection.",
+        "ja": "新しい工場はまだ電力網への接続を待っている。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "MidAmerican seeks to shield utility customers from data center energy costs",
+      "publisher": "KWQC (Iowa Capital Dispatch)",
+      "url": "https://www.kwqc.com/2026/12/09/midamerican-seeks-shield-utility-customers-data-center-energy-costs/",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Iowa Utility Says Data Centers Can Help Keep Power Rates Low For Everyone Else",
+      "publisher": "Daily Caller",
+      "url": "https://dailycaller.com/2026/12/10/midamerican-energy-data-centers-iowa-utilities-commission-large-load-tariff/",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Ohio regulators approve AEP data center interconnection rules",
+      "publisher": "Utility Dive",
+      "url": "https://www.utilitydive.com/news/Ohio-regulators-approve-aep-data-center-interconnection-rules/752690/",
+      "date": "2025-07-09"
+    },
+    {
+      "title": "SCC approves Chesterfield gas plant and Dominion rate hike, creates new rate class for data centers",
+      "publisher": "Virginia Mercury",
+      "url": "https://virginiamercury.com/2025/11/25/scc-approves-chesterfield-gas-plant-and-dominion-rate-hike-creates-new-rate-class-for-data-centers/",
+      "date": "2025-11-25"
+    },
+    {
+      "title": "データセンターなど需要側の系統接続に新ルール、工事費負担金は供給承諾から3か月以内に",
+      "publisher": "GRID CAPITAL",
+      "url": "https://gridcapital.co.jp/2026/11/09/demand-side-grid-connection-rules-2026/",
+      "date": "2026-11-09"
+    }
+  ]
+}
