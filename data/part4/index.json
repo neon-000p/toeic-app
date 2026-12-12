@@ -1,8 +1,28 @@
 {
   "schemaVersion": 1,
   "type": "part4",
-  "updatedAt": "2026-12-06T04:12:31+09:00",
+  "updatedAt": "2026-12-13T04:08:00+09:00",
   "items": [
+    {
+      "no": 37,
+      "id": "2026-12-13-0408-2",
+      "date": "2026-12-13",
+      "time": "04:08",
+      "talkType": "broadcast",
+      "kind": "放送",
+      "questions": 3,
+      "file": "2026-12-13-0408-2.json"
+    },
+    {
+      "no": 36,
+      "id": "2026-12-13-0408-1",
+      "date": "2026-12-13",
+      "time": "04:08",
+      "talkType": "voicemail",
+      "kind": "留守番電話",
+      "questions": 3,
+      "file": "2026-12-13-0408-1.json"
+    },
     {
       "no": 35,
       "id": "2026-12-06-0408-2",

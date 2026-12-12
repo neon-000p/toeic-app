@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "type": "part4",
+  "id": "2026-12-13-0408-2",
+  "date": "2026-12-13",
+  "time": "04:08",
+  "createdAt": "2026-12-13T04:08:00+09:00",
+  "sample": false,
+  "scene": "放送｜交通情報：橋の補修工事による車線規制と迂回路の案内",
+  "talkType": "broadcast",
+  "intro": "Questions 1 through 3 refer to the following broadcast.",
+  "speaker": {
+    "tag": "M",
+    "role": "男性",
+    "accent": "en-CA"
+  },
+  "lines": [
+    {
+      "en": "Good morning, this is Tom Hayes with your eight o'clock traffic update on Radio Lakeview.",
+      "ja": "おはようございます。ラジオ・レイクビュー、8時の交通情報をトム・ヘイズがお伝えします。"
+    },
+    {
+      "en": "Starting today, repair work on the Millbrook Bridge will close two of its four lanes for the next three weeks.",
+      "ja": "本日から3週間、ミルブルック橋の補修工事のため、4車線のうち2車線が閉鎖されます。"
+    },
+    {
+      "en": "Crews are replacing damaged sections of the road surface, and the city wants the job wrapped up before winter sets in.",
+      "ja": "作業班が路面の傷んだ部分を取り替えており、市は冬が本格的に始まる前に工事を終えたい考えです。"
+    },
+    {
+      "en": "As a result, the drive across the bridge, which usually takes five minutes, is taking closer to twenty this morning.",
+      "ja": "その結果、ふだんは5分で渡れる橋が、今朝は20分近くかかっています。"
+    },
+    {
+      "en": "If you're heading downtown, you may want to take Route 9 instead.",
+      "ja": "中心街へ向かう方は、代わりに9号線を使うとよいでしょう。"
+    },
+    {
+      "en": "It adds a few kilometers, but traffic there is moving smoothly.",
+      "ja": "数キロ遠回りになりますが、そちらは車の流れが順調です。"
+    },
+    {
+      "en": "Bus riders should also allow extra time, since the number 14 bus crosses the bridge.",
+      "ja": "14番のバスは橋を渡るので、バスをご利用の方も時間に余裕を持ってください。"
+    },
+    {
+      "en": "The city has posted a map of other routes on its Web site.",
+      "ja": "市はほかの経路の地図をウェブサイトに掲載しています。"
+    },
+    {
+      "en": "I'll be back with another update at eight thirty, right after the weather.",
+      "ja": "8時30分、天気予報のすぐ後に次の情報をお伝えします。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who",
+      "prompt": "Who most likely is the speaker?",
+      "promptJa": "話し手は誰だと考えられますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "A city government official",
+          "ja": "市の職員"
+        },
+        {
+          "key": "B",
+          "text": "A member of a repair crew",
+          "ja": "補修作業班の一員"
+        },
+        {
+          "key": "C",
+          "text": "A local bus driver",
+          "ja": "地元のバスの運転手"
+        },
+        {
+          "key": "D",
+          "text": "A radio traffic reporter",
+          "ja": "ラジオの交通情報のリポーター"
+        }
+      ],
+      "answer": "D",
+      "evidence": [
+        0
+      ],
+      "explanation": "冒頭で your eight o'clock traffic update on Radio Lakeview と名乗っているので、ラジオで交通情報を伝える人物と分かる。D が正解。A の city は工事を進めている側や地図を掲載した側として出てくるだけで、話し手自身ではない。",
+      "tip": "放送の who は1文目の with your ... update on Radio ... の形で決まる。後半に出てくる city や bus は、話の中の登場者にすぎない。"
+    },
+    {
+      "id": "q2",
+      "type": "detail",
+      "prompt": "Why is the work being done now?",
+      "promptJa": "工事はなぜ今行われているのですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "To reduce the number of lanes",
+          "ja": "車線の数を減らすため"
+        },
+        {
+          "key": "B",
+          "text": "To finish before the cold season",
+          "ja": "寒い季節の前に終えるため"
+        },
+        {
+          "key": "C",
+          "text": "To add a special lane for buses",
+          "ja": "バス専用の車線を加えるため"
+        },
+        {
+          "key": "D",
+          "text": "To follow a request from drivers",
+          "ja": "運転者からの要望に応えるため"
+        }
+      ],
+      "answer": "B",
+      "evidence": [
+        1,
+        2
+      ],
+      "explanation": "工事の告知の後で the city wants the job wrapped up before winter sets in と理由を述べている。wrapped up を finish、before winter sets in を before the cold season と言い換えた B が正解。A の「車線を減らす」は工事中の結果であって、工事の目的ではない。",
+      "tip": "「なぜ今」を問う設問は、before ... や by ... の時期を表す句に根拠がある。工事の結果（閉鎖）と目的を取り違えさせる誤答に注意する。"
+    },
+    {
+      "id": "q3",
+      "type": "infer",
+      "prompt": "What does the speaker imply about Route 9?",
+      "promptJa": "話し手は9号線について何をほのめかしていますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "It is less crowded than the bridge.",
+          "ja": "橋より混んでいない。"
+        },
+        {
+          "key": "B",
+          "text": "It is shorter than the usual route.",
+          "ja": "いつもの経路より短い。"
+        },
+        {
+          "key": "C",
+          "text": "It will be closed for three weeks.",
+          "ja": "3週間閉鎖される。"
+        },
+        {
+          "key": "D",
+          "text": "It is used by the number 14 bus.",
+          "ja": "14番のバスが通る。"
+        }
+      ],
+      "answer": "A",
+      "evidence": [
+        4,
+        5
+      ],
+      "explanation": "9号線を勧めたあと、It adds a few kilometers, but traffic there is moving smoothly と述べている。橋が20分近くかかっているのに対し、9号線は流れが順調なので、橋より空いていると推測できる。A が正解。B は adds a few kilometers（数キロ増える）と逆で、距離はむしろ長い。",
+      "tip": "infer は but の後ろに答えがあることが多い。but の前の欠点（遠回り）を正解と取り違えないよう、どちらが利点かを確かめる。"
+    }
+  ],
+  "glossary": {
+    "traffic update": {
+      "lemma": "traffic update",
+      "pos": "熟",
+      "ja": "交通情報",
+      "note": "放送の冒頭の定型。weather update、news update も同じ形",
+      "example": {
+        "en": "Listen to the traffic update before you leave for the airport.",
+        "ja": "空港へ出発する前に交通情報を聞いてください。"
+      }
+    },
+    "lanes": {
+      "lemma": "lane",
+      "pos": "名",
+      "ja": "車線",
+      "note": "close a lane（車線を閉鎖する）の形で工事のニュースに頻出",
+      "example": {
+        "en": "One lane of the highway will be closed for repairs tonight.",
+        "ja": "今夜は補修のため高速道路の1車線が閉鎖されます。"
+      }
+    },
+    "crews": {
+      "lemma": "crew",
+      "pos": "名",
+      "ja": "作業班、作業員の一団",
+      "note": "飛行機・船の「乗員」だけでなく、工事や清掃の作業班も指す",
+      "example": {
+        "en": "Cleaning crews will work in the building over the weekend.",
+        "ja": "週末は清掃作業員がビルで作業します。"
+      }
+    },
+    "road surface": {
+      "lemma": "road surface",
+      "pos": "熟",
+      "ja": "路面",
+      "note": "選択肢では pavement と言い換えられることがある",
+      "example": {
+        "en": "Heavy rain made the road surface slippery this morning.",
+        "ja": "今朝は大雨で路面が滑りやすくなった。"
+      }
+    },
+    "wrapped up": {
+      "lemma": "wrap up",
+      "pos": "熟",
+      "ja": "終える、仕上げる",
+      "note": "finish / complete の言い換え",
+      "example": {
+        "en": "Let's wrap up the meeting and continue the discussion tomorrow.",
+        "ja": "会議はここで終えて、議論は明日続けましょう。"
+      }
+    },
+    "sets in": {
+      "lemma": "set in",
+      "pos": "熟",
+      "ja": "（悪天候・季節などが）始まる、本格化する",
+      "note": "winter / rain / the cold などが主語になる",
+      "example": {
+        "en": "We should finish painting the outside before the rainy season sets in.",
+        "ja": "梅雨が始まる前に外壁の塗装を終えるべきだ。"
+      }
+    },
+    "as a result": {
+      "lemma": "as a result",
+      "pos": "熟",
+      "ja": "その結果",
+      "note": "原因の後に影響を述べる合図。影響の数字が続きやすい",
+      "example": {
+        "en": "The supplier raised its prices; as a result, we changed vendors.",
+        "ja": "仕入れ先が値上げしたため、その結果、取引先を替えた。"
+      }
+    },
+    "heading downtown": {
+      "lemma": "head downtown",
+      "pos": "熟",
+      "ja": "中心街へ向かう",
+      "note": "head for / head to（〜へ向かう）と同じ動詞 head",
+      "example": {
+        "en": "Many shoppers head downtown on Saturday for the holiday sales.",
+        "ja": "土曜日は多くの買い物客が年末セールのために中心街へ向かう。"
+      }
+    },
+    "moving smoothly": {
+      "lemma": "move smoothly",
+      "pos": "熟",
+      "ja": "（交通が）順調に流れる",
+      "note": "反対は be backed up / be held up（渋滞している）",
+      "example": {
+        "en": "After the accident was cleared, traffic began moving smoothly again.",
+        "ja": "事故が片付くと、交通は再び順調に流れ始めた。"
+      }
+    },
+    "allow extra time": {
+      "lemma": "allow extra time",
+      "pos": "熟",
+      "ja": "時間に余裕を持つ",
+      "note": "allow は「（時間などを）見込んでおく」の意味",
+      "example": {
+        "en": "Please allow extra time for security checks at the airport.",
+        "ja": "空港の保安検査のため、時間に余裕を持ってお越しください。"
+      }
+    }
+  },
+  "point": {
+    "flow": "名乗りと主題 → 状況（車線規制） → 理由 → 影響（5分が20分に） → 代わりの手段（9号線） → 注意（バス利用者） → 次回の予告",
+    "items": [
+      {
+        "title": "交通情報は「何が・なぜ・どれだけ・どうすれば」の順に来る",
+        "body": "放送の交通情報は、規制の中身、理由、影響の数字、代わりの手段の順に並ぶのが定型。設問もこの順に作られるので、4つの枠を用意して聞くと根拠の位置が予測しやすい。"
+      },
+      {
+        "title": "影響の数字は「通常」と「今日」の対で覚える",
+        "body": "usually takes five minutes / closer to twenty this morning のように、ふだんの数字と今日の数字が対になって出る。誤答は片方だけを入れ替えて作られるので、どちらが通常でどちらが今日かを区別して聞く。"
+      },
+      {
+        "title": "代わりの手段には but で利点と欠点が並ぶ",
+        "body": "迂回路や代替手段は、欠点（遠回り・時間がかかる）と利点（空いている・無料）が but でつながれて紹介される。infer や detail の正解はたいてい but の後ろの利点側にある。"
+      }
+    ]
+  }
+}

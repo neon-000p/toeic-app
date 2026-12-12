@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "type": "part4",
+  "id": "2026-12-13-0408-1",
+  "date": "2026-12-13",
+  "time": "04:08",
+  "createdAt": "2026-12-13T04:08:00+09:00",
+  "sample": false,
+  "scene": "留守番電話｜修理業者からのコピー機の部品待ちと代替機の無料貸し出し",
+  "talkType": "voicemail",
+  "intro": "Questions 1 through 3 refer to the following telephone message.",
+  "speaker": {
+    "tag": "W",
+    "role": "女性",
+    "accent": "en-GB"
+  },
+  "lines": [
+    {
+      "en": "Hello, this is Paula Grant from Redstone Office Services, returning your call about the copier on your fourth floor.",
+      "ja": "もしもし、レッドストーン・オフィスサービスのポーラ・グラントです。4階のコピー機の件で、折り返しお電話しています。"
+    },
+    {
+      "en": "Our technician looked at it yesterday, and the problem is a worn-out part in the paper feeder.",
+      "ja": "昨日当社の技術者が点検したところ、給紙装置の部品がすり減っていることが原因でした。"
+    },
+    {
+      "en": "Unfortunately, that part is out of stock at our warehouse, so it won't arrive for another eight days.",
+      "ja": "あいにくその部品は当社の倉庫で在庫切れのため、届くまでにあと8日かかります。"
+    },
+    {
+      "en": "I know your team prints a lot of reports at the end of the month.",
+      "ja": "御社のチームが月末に多くの報告書を印刷なさることは承知しています。"
+    },
+    {
+      "en": "In the meantime, we can lend you a smaller machine at no charge.",
+      "ja": "その間、小型の機械を無料でお貸しすることができます。"
+    },
+    {
+      "en": "It handles about thirty pages a minute, compared with sixty on your current model.",
+      "ja": "現在の機種の毎分60枚と比べて、毎分約30枚の処理能力です。"
+    },
+    {
+      "en": "So it's not as fast, but it should keep things moving until the repair is done.",
+      "ja": "ですから速さは劣りますが、修理が終わるまで業務を滞らせずに済むはずです。"
+    },
+    {
+      "en": "If you'd like us to drop it off, please call me back at 555-0182 before four o'clock tomorrow.",
+      "ja": "お届けをご希望でしたら、明日の4時までに555-0182へ折り返しお電話ください。"
+    },
+    {
+      "en": "That way, we can deliver it on Thursday morning.",
+      "ja": "そうすれば、木曜日の午前中にお届けできます。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "gist",
+      "prompt": "Why is the speaker calling?",
+      "promptJa": "話し手はなぜ電話をかけていますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "To schedule a technician's first visit",
+          "ja": "技術者の初回訪問を予約するため"
+        },
+        {
+          "key": "B",
+          "text": "To confirm an order of copy paper",
+          "ja": "コピー用紙の注文を確認するため"
+        },
+        {
+          "key": "C",
+          "text": "To explain a delay in a repair",
+          "ja": "修理の遅れを説明するため"
+        },
+        {
+          "key": "D",
+          "text": "To ask about a monthly report",
+          "ja": "月次報告書について尋ねるため"
+        }
+      ],
+      "answer": "C",
+      "evidence": [
+        0,
+        2
+      ],
+      "explanation": "冒頭で returning your call about the copier と用件を示し、部品が out of stock で it won't arrive for another eight days と伝えている。修理がすぐには終わらないことの説明なので C が正解。A の technician は昨日すでに点検に来ているので「初回訪問の予約」ではない。",
+      "tip": "留守電の目的は、名乗りの直後の about ... と、その後に来る Unfortunately の文で決まる。Unfortunately の後ろは問題の中身。"
+    },
+    {
+      "id": "q2",
+      "type": "intent",
+      "prompt": "What does the speaker mean when she says, \"I know your team prints a lot of reports at the end of the month\"?",
+      "promptJa": "話し手が \"I know your team prints a lot of reports at the end of the month\" と言う際、何を意図していますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "She realizes the delay is inconvenient.",
+          "ja": "遅れが不都合だと理解している。"
+        },
+        {
+          "key": "B",
+          "text": "She wants to print the reports herself.",
+          "ja": "自分で報告書を印刷したい。"
+        },
+        {
+          "key": "C",
+          "text": "She thinks the copier is used too often.",
+          "ja": "コピー機の使いすぎだと思っている。"
+        },
+        {
+          "key": "D",
+          "text": "She needs the reports by the end of the month.",
+          "ja": "月末までに報告書が必要だ。"
+        }
+      ],
+      "answer": "A",
+      "evidence": [
+        2,
+        3
+      ],
+      "explanation": "直前で部品が届くまで8日かかると伝えたうえでこの発言をし、直後に In the meantime と代替機を申し出ている。月末の印刷が多い時期に修理が遅れるのは困るだろう、と相手の事情を気づかう意味なので A が正解。C は「すり減った部品」から連想させる引っかけで、使いすぎを責める流れはない。",
+      "tip": "引用文の直後に In the meantime や So が続くときは、引用文が「だから代わりを出します」の前置きになっている。"
+    },
+    {
+      "id": "q3",
+      "type": "next",
+      "prompt": "What is the listener asked to do?",
+      "promptJa": "聞き手は何をするよう求められていますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Send the reports by Thursday",
+          "ja": "木曜日までに報告書を送る"
+        },
+        {
+          "key": "B",
+          "text": "Return a call by a deadline",
+          "ja": "期限までに折り返し電話する"
+        },
+        {
+          "key": "C",
+          "text": "Pick up a machine at a warehouse",
+          "ja": "倉庫で機械を受け取る"
+        },
+        {
+          "key": "D",
+          "text": "Choose a faster copier model",
+          "ja": "より速いコピー機の機種を選ぶ"
+        }
+      ],
+      "answer": "B",
+      "evidence": [
+        7
+      ],
+      "explanation": "終盤で please call me back at 555-0182 before four o'clock tomorrow と頼んでいる。call me back を return a call、before four o'clock tomorrow を by a deadline と言い換えた B が正解。C は drop it off（届ける）の逆で、業者が届けるのであって聞き手が取りに行くわけではない。",
+      "tip": "依頼は please の後ろの動詞と、before / by の期限をまとめて聞く。選択肢では期限が deadline のような抽象語に置き換わることが多い。"
+    }
+  ],
+  "glossary": {
+    "returning your call": {
+      "lemma": "return one's call",
+      "pos": "熟",
+      "ja": "折り返し電話する",
+      "note": "留守電の冒頭の定型。I'm returning your call about ... で用件が続く",
+      "example": {
+        "en": "Hi, this is Mark from the bank, returning your call from this morning.",
+        "ja": "銀行のマークです。今朝のお電話の折り返しでご連絡しました。"
+      }
+    },
+    "technician": {
+      "lemma": "technician",
+      "pos": "名",
+      "ja": "技術者、修理担当者",
+      "note": "repair person と言い換えられる",
+      "example": {
+        "en": "A technician will come to check the air conditioner on Monday.",
+        "ja": "月曜日に技術者がエアコンの点検に来ます。"
+      }
+    },
+    "worn-out": {
+      "lemma": "worn-out",
+      "pos": "形",
+      "ja": "すり減った、使い古した",
+      "note": "選択肢では old / damaged と言い換えられる",
+      "example": {
+        "en": "Please replace the worn-out carpet in the lobby before the inspection.",
+        "ja": "点検の前に、ロビーのすり減ったカーペットを取り替えてください。"
+      }
+    },
+    "paper feeder": {
+      "lemma": "paper feeder",
+      "pos": "熟",
+      "ja": "給紙装置",
+      "note": "paper jam（紙詰まり）とセットで出る",
+      "example": {
+        "en": "The paper feeder on this printer can hold up to 500 sheets.",
+        "ja": "このプリンターの給紙装置は最大500枚入ります。"
+      }
+    },
+    "out of stock": {
+      "lemma": "out of stock",
+      "pos": "熟",
+      "ja": "在庫切れで",
+      "note": "unavailable の言い換え。反対は in stock",
+      "example": {
+        "en": "The blue model is out of stock, but we expect more next week.",
+        "ja": "青のモデルは在庫切れですが、来週入荷の予定です。"
+      }
+    },
+    "in the meantime": {
+      "lemma": "in the meantime",
+      "pos": "熟",
+      "ja": "その間に、それまでの間",
+      "note": "代わりの手段を出す合図。meanwhile と同じ",
+      "example": {
+        "en": "Your new card will arrive in a week; in the meantime, use this temporary one.",
+        "ja": "新しいカードは1週間で届きます。それまではこの仮のカードをお使いください。"
+      }
+    },
+    "at no charge": {
+      "lemma": "at no charge",
+      "pos": "熟",
+      "ja": "無料で",
+      "note": "free / for free の言い換え",
+      "example": {
+        "en": "Customers can exchange items at no charge within thirty days.",
+        "ja": "お客様は30日以内なら無料で商品を交換できます。"
+      }
+    },
+    "compared with": {
+      "lemma": "compared with",
+      "pos": "熟",
+      "ja": "〜と比べて",
+      "note": "比較の数字が対になって出る合図",
+      "example": {
+        "en": "Sales rose ten percent compared with the same month last year.",
+        "ja": "売上は前年同月と比べて10パーセント伸びた。"
+      }
+    },
+    "keep things moving": {
+      "lemma": "keep things moving",
+      "pos": "熟",
+      "ja": "（業務などを）滞らせない、回し続ける",
+      "note": "keep ... going と同じ発想",
+      "example": {
+        "en": "Our temporary staff helped keep things moving during the busy season.",
+        "ja": "繁忙期には派遣スタッフのおかげで業務が滞らずに済んだ。"
+      }
+    },
+    "drop it off": {
+      "lemma": "drop off",
+      "pos": "熟",
+      "ja": "届ける、置いていく",
+      "note": "deliver の言い換え。反対は pick up（取りに行く）",
+      "example": {
+        "en": "I'll drop off the signed contract at your office this afternoon.",
+        "ja": "今日の午後、署名済みの契約書を御社にお届けします。"
+      }
+    },
+    "call me back": {
+      "lemma": "call back",
+      "pos": "熟",
+      "ja": "折り返し電話する",
+      "note": "選択肢では return a call に置き換わる",
+      "example": {
+        "en": "Could you ask Ms. Lee to call me back when she's available?",
+        "ja": "リーさんの手が空いたら、折り返し電話をくださるようお伝えいただけますか。"
+      }
+    }
+  },
+  "point": {
+    "flow": "名乗りと用件 → 原因（部品の摩耗） → 問題（在庫切れで遅れる） → 代替案（無料の代替機） → 依頼と期限",
+    "items": [
+      {
+        "title": "業者からの留守電は「用件・問題・代案・依頼」の4段で聞く",
+        "body": "名乗りの直後に用件（about ...）、Unfortunately の後に問題、In the meantime の後に代わりの案、please の後に依頼が来る。この4つの合図語を待ち構えて聞けば、3問の根拠がどの段にあるかを先に予測できる。"
+      },
+      {
+        "title": "代替案の数字は「通常と比べて」で出る",
+        "body": "代わりの品やサービスは compared with のように、今のものとの比較で説明される。どちらの数字がどちらのものかを取り違えさせる誤答が作られやすいので、数字を聞いたら持ち主を一緒にメモする。"
+      },
+      {
+        "title": "依頼は動詞・期限・手段をまとめて言い換えで探す",
+        "body": "最後の依頼文は、選択肢で動詞（call me back → return a call）も期限（before four → by a deadline）も言い換えられる。本文の語がそのまま入った選択肢は、行為者の入れ替えなどの引っかけであることが多い。"
+      }
+    ]
+  }
+}
