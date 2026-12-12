@@ -510,5 +510,23 @@
       "url": "https://gridcapital.co.jp/2026/11/09/demand-side-grid-connection-rules-2026/",
       "date": "2026-11-09"
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2026-12-12-1635/00.mp3",
+      "audio/2026-12-12-1635/01.mp3",
+      "audio/2026-12-12-1635/02.mp3",
+      "audio/2026-12-12-1635/03.mp3",
+      "audio/2026-12-12-1635/04.mp3",
+      "audio/2026-12-12-1635/05.mp3",
+      "audio/2026-12-12-1635/06.mp3",
+      "audio/2026-12-12-1635/07.mp3",
+      "audio/2026-12-12-1635/08.mp3"
+    ],
+    "voice": "Leda",
+    "bytes": 240492,
+    "model": "gemini-3.1-flash-tts-preview",
+    "madeAt": "2026-12-12T07:40:25.493Z",
+    "trimmed": true
+  }
 }
