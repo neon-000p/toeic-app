@@ -58,7 +58,7 @@ async function lineClips(set, id, voices) {
     const l = set.lines[i];
     const base = String(i).padStart(2, '0');
     process.stdout.write(`  行 ${i + 1}/${set.lines.length} `);
-    const pcm = await tts('Say this line naturally, at a steady pace: ' + lib.speechText(l.en),
+    const pcm = await tts({ text: lib.speechText(l.en), style: 'natural, at a steady pace' },
       lib.oneVoice(voices[l.tag]));
     const r = writeAudio(dir, base, [pcm]);
     lib.trimSilence(path.join(dir, r.name), KBPS);
@@ -115,13 +115,12 @@ async function build(file, force) {
     const c = chunks[i];
     let text, speechConfig;
     if (c.tags.length < 2) {
-      text = 'Say this naturally, as part of a conversation, at a steady pace: ' +
-        lib.speechText(c.lines.map((l) => l.en).join(' '));
+      text = { text: lib.speechText(c.lines.map((l) => l.en).join(' ')),
+        style: 'natural, as part of a conversation, at a steady pace' };
       speechConfig = lib.oneVoice(VOICES[c.tags[0]]);
     } else {
-      text = 'Read the following conversation naturally, at a steady pace suitable for an English ' +
-        'listening test. Do not add any words of your own.\n\n' +
-        c.lines.map((l) => `${l.tag}: ${lib.speechText(l.en)}`).join('\n');
+      text = { style: 'natural, at a steady pace suitable for an English listening test',
+        turns: c.lines.map((l) => ({ speaker: l.tag, text: lib.speechText(l.en) })) };
       speechConfig = lib.twoVoices(c.tags, VOICES);
     }
     process.stdout.write(`  ${i + 1}/${chunks.length} [${c.tags.join(',')}] `);

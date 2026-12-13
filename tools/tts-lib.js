@@ -13,7 +13,10 @@ const path = require('path');
 const { execFileSync } = require('child_process');
 
 const HOST = 'https://generativelanguage.googleapis.com/v1beta';
-const MODEL = process.env.GEMINI_TTS_MODEL || 'gemini-3.1-flash-tts-preview';
+/* gemini-3.1-flash-tts-preview は 2026-12-18 で止まるため 3.8 に移る。
+   安く済ませたいときは Secret ではなく環境変数 GEMINI_TTS_MODEL に
+   gemini-3.8-flash-lite-tts を入れれば切り替わる。 */
+const MODEL = process.env.GEMINI_TTS_MODEL || 'gemini-3.8-flash-tts';
 const KEY = process.env.GEMINI_API_KEY || '';
 
 const RATE = 24000;   /* 返ってくる PCM は 24kHz モノラル 16bit 固定 */
@@ -29,7 +32,41 @@ let last = 0;
 
 /* ---------------- API ---------------- */
 
-async function tts(text, speechConfig) {
+/* 3.8 からは text を一字一句そのまま読む。「Read this ...:」のような指示を
+   text に入れると、それも読み上げてしまう。読み方の指示は style に分け、
+   会話は1行ずつ part にして speaker を付ける（「M: ...」の書き方はやめる）。
+     tts('Hello.', cfg)                                   … 指示なし
+     tts({ text: 'Hello.', style: '...' }, cfg)           … 1人
+     tts({ turns: [{ speaker: 'M', text: '...' }, ...], style: '...' }, cfg) … 2人 */
+function toParts(req) {
+  if (typeof req === 'string') return [{ text: req }];
+  const meta = (extra) => Object.assign({}, extra, req.style ? { style: req.style } : {});
+  if (Array.isArray(req.turns)) {
+    return req.turns.map((t) => ({ text: t.text, speech_metadata: meta({ speaker: t.speaker }) }));
+  }
+  const m = meta({});
+  return [Object.keys(m).length ? { text: req.text, speech_metadata: m } : { text: req.text }];
+}
+
+/* 3.8 は既定で WAV（ヘッダー付き）を返す。下の responseFormat で生PCM を頼んでいるが、
+   万一ヘッダー付きで返ってきても二重にならないよう、ここで data 部分だけ取り出す。 */
+function pcmOf(buf) {
+  if (buf.length < 12 || buf.toString('ascii', 0, 4) !== 'RIFF' || buf.toString('ascii', 8, 12) !== 'WAVE') return buf;
+  let o = 12;
+  while (o + 8 <= buf.length) {
+    const id = buf.toString('ascii', o, o + 4);
+    const n = buf.readUInt32LE(o + 4);
+    if (id === 'fmt ') {
+      const rate = buf.readUInt32LE(o + 12);
+      if (rate !== RATE) throw new Error(`想定外のサンプリング周波数 ${rate}Hz が返った`);
+    }
+    if (id === 'data') return buf.subarray(o + 8, o + 8 + n);
+    o += 8 + n + (n & 1);
+  }
+  throw new Error('WAV の中に data が見つからない');
+}
+
+async function tts(req, speechConfig) {
   if (!KEY) throw new Error('GEMINI_API_KEY が渡っていません');
 
   for (let n = 1; ; n++) {
@@ -40,8 +77,12 @@ async function tts(text, speechConfig) {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'x-goog-api-key': KEY },
       body: JSON.stringify({
-        contents: [{ parts: [{ text }] }],
-        generationConfig: { responseModalities: ['AUDIO'], speechConfig }
+        contents: [{ role: 'user', parts: toParts(req) }],
+        generationConfig: {
+          responseModalities: ['AUDIO'],
+          speechConfig,
+          responseFormat: { audio: { mimeType: 'AUDIO_L16', sampleRate: RATE } }
+        }
       })
     });
 
@@ -52,7 +93,7 @@ async function tts(text, speechConfig) {
     if (r.ok) {
       const parts = j?.candidates?.[0]?.content?.parts || [];
       const d = parts.find((p) => p?.inlineData?.data)?.inlineData?.data;
-      if (d) return Buffer.from(d, 'base64');
+      if (d) return pcmOf(Buffer.from(d, 'base64'));
       throw new Error(`音声が返らなかった（${j?.candidates?.[0]?.finishReason || '理由不明'}）`);
     }
 

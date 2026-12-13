@@ -105,4 +105,12 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           git commit -m "読み上げ音声を追加 [audio]"
-          git push
+          # 作っている途中で別の教材が main に入ると、そのまま push しても
+          # 「先に進んでいる」と断られる（10月からの失敗はほぼこれ）。
+          # 最新の main に載せ直してから push し、ぶつかったら少し待って3回まで試す。
+          for i in 1 2 3; do
+            if git pull --rebase origin main && git push; then exit 0; fi
+            echo "push できなかったので $((i * 10)) 秒待ってやり直します（$i/3）"
+            sleep $((i * 10))
+          done
+          exit 1

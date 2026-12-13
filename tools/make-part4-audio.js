@@ -75,7 +75,7 @@ async function lineClips(set, id, voice) {
     const l = set.lines[i];
     const base = String(i).padStart(2, '0');
     process.stdout.write(`  文 ${i + 1}/${set.lines.length} `);
-    const pcm = await tts('Say this line naturally, at a steady pace: ' + lib.speechText(l.en),
+    const pcm = await tts({ text: lib.speechText(l.en), style: 'natural, at a steady pace' },
       lib.oneVoice(voice));
     const r = writeAudio(dir, base, [pcm]);
     lib.trimSilence(path.join(dir, r.name), KBPS);
@@ -128,17 +128,15 @@ async function build(file, force) {
     `前置き1回 + トーク1回 + 文ごと ${set.lines.length}回の呼び出し`);
 
   process.stdout.write('  前置き ');
-  const introPcm = await tts(
-    'Read this announcement clearly and neutrally, as the narrator of an English listening test: ' +
-    lib.speechText(introOf(set)), lib.oneVoice(NARRATOR));
+  const introPcm = await tts({ text: lib.speechText(introOf(set)),
+    style: 'clear and neutral, as the narrator of an English listening test' }, lib.oneVoice(NARRATOR));
   console.log('できました');
 
   process.stdout.write('  トーク ');
-  const talkPcm = await tts(
-    'Read the following text naturally, at a steady pace suitable for an English listening test, ' +
-    (STYLE[set.talkType] || STYLE.talk) + '. Do not add any words of your own.\n\n' +
-    lib.speechText(set.lines.map((l) => l.en).join(' ')),
-    lib.oneVoice(voice));
+  const talkPcm = await tts({
+    text: lib.speechText(set.lines.map((l) => l.en).join(' ')),
+    style: 'natural, at a steady pace suitable for an English listening test, ' +
+      (STYLE[set.talkType] || STYLE.talk) }, lib.oneVoice(voice));
   console.log('できました');
 
   if (!hasFfmpeg()) console.log('  ffmpeg が無いので WAV のまま置きます（容量が大きいので注意）');
