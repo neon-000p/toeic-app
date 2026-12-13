@@ -1404,16 +1404,20 @@
     /* ---- 音声合成（Gemini TTS） ----
        返るのは 24kHz モノラル 16bit の生PCM。WAV ヘッダーを付けて鳴らす。
        複数話者は1回の呼び出しで最大2人までなので、3人以上は1行ずつ作って繋ぐ。
-       アクセント（米・英・豪）は指定できない。 */
+       アクセント（米・英・豪）は指定できない。
+       3.8 からは text を一字一句そのまま読むので、読み方の指示は style に分け、
+       会話は1行ずつ part にして speaker を付ける（tools/tts-lib.js と同じ）。 */
 
-    var TTS_MODEL = 'gemini-3.1-flash-tts-preview';
+    var TTS_MODEL = 'gemini-3.8-flash-tts';
+    /* 2026-12-18 に止まったプレビュー版。設定に残っていても使わない */
+    var TTS_RETIRED = /^gemini-[\d.]+-(flash|pro)-(preview-tts|tts-preview)$/;
     var TTS_VOICES = { M: 'Puck', W: 'Kore', M2: 'Charon', W2: 'Leda' };
     var PCM_RATE = 24000;
 
     function ttsCfg() {
       var c = read('gemini', {}) || {};
       return {
-        model: c.ttsModel || TTS_MODEL,
+        model: (c.ttsModel && !TTS_RETIRED.test(c.ttsModel)) ? c.ttsModel : TTS_MODEL,
         voices: c.ttsVoices || TTS_VOICES
       };
     }
@@ -1451,12 +1455,44 @@
       return new Promise(function (res) { setTimeout(res, ms); });
     }
 
-    function ttsOnce(text, speechConfig) {
+    /* req は { text, style } か { turns: [{ speaker, text }], style } */
+    function ttsParts(req) {
+      function meta(extra) {
+        var m = {};
+        Object.keys(extra || {}).forEach(function (k) { m[k] = extra[k]; });
+        if (req.style) m.style = req.style;
+        return m;
+      }
+      if (req.turns) {
+        return req.turns.map(function (t) { return { text: t.text, speech_metadata: meta({ speaker: t.speaker }) }; });
+      }
+      return [req.style ? { text: req.text, speech_metadata: meta({}) } : { text: req.text }];
+    }
+
+    /* 3.8 は既定で WAV（ヘッダー付き）を返す。生PCM を頼んでいるが、
+       ヘッダー付きで返っても二重にならないよう data 部分だけ取り出す */
+    function pcmOf(u8) {
+      function tag(o) { return String.fromCharCode(u8[o], u8[o + 1], u8[o + 2], u8[o + 3]); }
+      if (u8.length < 12 || tag(0) !== 'RIFF' || tag(8) !== 'WAVE') return u8;
+      var dv = new DataView(u8.buffer, u8.byteOffset, u8.byteLength), o = 12;
+      while (o + 8 <= u8.length) {
+        var n = dv.getUint32(o + 4, true);
+        if (tag(o) === 'data') return u8.subarray(o + 8, o + 8 + n);
+        o += 8 + n + (n & 1);
+      }
+      throw new Error('音声の形式が読めませんでした');
+    }
+
+    function ttsOnce(req, speechConfig) {
       return sleep(Math.max(0, TTS_GAP - (Date.now() - ttsLast))).then(function () {
         ttsLast = Date.now();
         return call('/models/' + encodeURIComponent(ttsCfg().model) + ':generateContent', {
-          contents: [{ parts: [{ text: text }] }],
-          generationConfig: { responseModalities: ['AUDIO'], speechConfig: speechConfig }
+          contents: [{ role: 'user', parts: ttsParts(req) }],
+          generationConfig: {
+            responseModalities: ['AUDIO'],
+            speechConfig: speechConfig,
+            responseFormat: { audio: { mimeType: 'AUDIO_L16', sampleRate: PCM_RATE } }
+          }
         });
       }).then(function (j) {
         var c = j && j.candidates && j.candidates[0];
@@ -1464,15 +1500,15 @@
         var d = null;
         parts.forEach(function (pt) { if (!d && pt && pt.inlineData && pt.inlineData.data) d = pt.inlineData.data; });
         if (!d) throw new Error('音声が返りませんでした' + (c && c.finishReason ? '（' + c.finishReason + '）' : ''));
-        return b64ToBytes(d);
+        return pcmOf(b64ToBytes(d));
       });
     }
 
-    function ttsCall(text, speechConfig) {
-      return ttsOnce(text, speechConfig).catch(function (e) {
+    function ttsCall(req, speechConfig) {
+      return ttsOnce(req, speechConfig).catch(function (e) {
         if (!e || e.status !== 429) throw e;
         return sleep(Math.max(e.retryAfter || 0, 8) * 1000).then(function () {
-          return ttsOnce(text, speechConfig);
+          return ttsOnce(req, speechConfig);
         });
       });
     }
@@ -1497,15 +1533,14 @@
     function chunkAudio(chunk, voices) {
       /* 話者が1人だけのかたまりは multiSpeaker が使えないので単独指定にする */
       if (chunk.tags.length < 2) {
-        return ttsCall('Say this naturally, as part of a conversation, at a steady pace: ' +
-          TTS.forSpeech(chunk.lines.map(function (l) { return l.en; }).join(' ')),
+        return ttsCall({ text: TTS.forSpeech(chunk.lines.map(function (l) { return l.en; }).join(' ')),
+          style: 'natural, as part of a conversation, at a steady pace' },
           { voiceConfig: { prebuiltVoiceConfig: { voiceName: voices[chunk.tags[0]] || 'Kore' } } });
       }
-      return ttsCall(
-        'Read the following conversation naturally, at a steady pace suitable for an English listening test. ' +
-        'Do not add any words of your own.\n\n' +
-        chunk.lines.map(function (l) { return l.tag + ': ' + TTS.forSpeech(l.en); }).join('\n'),
-        {
+      return ttsCall({
+        style: 'natural, at a steady pace suitable for an English listening test',
+        turns: chunk.lines.map(function (l) { return { speaker: l.tag, text: TTS.forSpeech(l.en) }; })
+      }, {
           multiSpeakerVoiceConfig: {
             speakerVoiceConfigs: chunk.tags.map(function (t) {
               return { speaker: t, voiceConfig: { prebuiltVoiceConfig: { voiceName: voices[t] || 'Kore' } } };

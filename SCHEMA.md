@@ -304,7 +304,7 @@ Part 3（会話問題）。**1ファイル＝1セット＝1回分**。会話1本
   "file": "audio/2026-09-13-0530.mp3",
   "sec": 42.3,
   "bytes": 254011,
-  "model": "gemini-3.1-flash-tts-preview",
+  "model": "gemini-3.8-flash-tts",
   "madeAt": "2026-09-13T05:40:11.000Z"
 }
 ```
@@ -411,7 +411,7 @@ Part 3 との違いは3つ。**話し手が1人**なので `speakers`（配列�
   "lines": ["audio/2026-09-17-0901-1/00.mp3"],
   "voice": "Puck",
   "narrator": "Charon",
-  "model": "gemini-3.1-flash-tts-preview",
+  "model": "gemini-3.8-flash-tts",
   "madeAt": "2026-09-17T09:40:11.000Z"
 }
 ```
