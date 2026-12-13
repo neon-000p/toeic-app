@@ -1,0 +1,486 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-13-1635",
+  "date": "2026-12-13",
+  "time": "16:35",
+  "createdAt": "2026-12-13T16:35:00+09:00",
+  "genre": "地政学",
+  "genreEn": "Geopolitics",
+  "sample": false,
+  "title": {
+    "en": "Canada and India Agree to Cut Tariffs on Nearly All Trade",
+    "ja": "カナダとインド、貿易のほぼ全品目で関税削減へ"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "Canada and India concluded talks on a free trade agreement on Saturday, after the two prime ministers met in Ottawa.",
+            "ja": "カナダとインドは土曜日、両国首相がオタワで会談した後、自由貿易協定の交渉を妥結した。"
+          },
+          {
+            "en": "The deal will reduce or remove tariffs on more than 95% of trade between the two countries.",
+            "ja": "この協定により、両国間の貿易の95%超で関税が削減または撤廃される。"
+          },
+          {
+            "en": "For example, India's tariff on Canadian potash, a mineral used in farm fertilizer, will fall from more than 8% to zero.",
+            "ja": "例えば、農業用肥料に使われる鉱物であるカナダ産カリに対するインドの関税は、8%超からゼロに下がる。"
+          },
+          {
+            "en": "Canadian makers of agricultural equipment will also gain tariff-free access to India's market.",
+            "ja": "カナダの農業機械メーカーも、インド市場に関税なしで参入できるようになる。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The leaders also agreed not only to expand trade but also to develop and produce defense equipment together.",
+            "ja": "両首脳はまた、貿易の拡大だけでなく、防衛装備品の共同開発・生産でも合意した。"
+          },
+          {
+            "en": "However, some details still need to be finalized, so the two governments aim to sign the deal in 2027.",
+            "ja": "ただし一部の細部はまだ詰める必要があるため、両政府は2027年の協定署名を目指している。"
+          },
+          {
+            "en": "The pact marks a reset in relations, which collapsed in 2023 over the killing of an activist in Canada.",
+            "ja": "この協定は、カナダ国内での活動家殺害をめぐって2023年に崩れた両国関係の立て直しを示すものだ。"
+          },
+          {
+            "en": "Both countries also want to reduce their reliance on the United States, which has raised tariffs on imports from many countries.",
+            "ja": "両国はまた、多くの国からの輸入品に関税を引き上げてきた米国への依存を減らしたいと考えている。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "What will happen to India's tariff on Canadian potash?",
+      "promptJa": "カナダ産カリに対するインドの関税はどうなりますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "It will fall to 8%.",
+          "ja": "8%に下がる"
+        },
+        {
+          "key": "B",
+          "text": "It will be removed completely.",
+          "ja": "完全に撤廃される"
+        },
+        {
+          "key": "C",
+          "text": "It will be cut on 95% of shipments.",
+          "ja": "出荷の95%で引き下げられる"
+        },
+        {
+          "key": "D",
+          "text": "It will stay the same until 2027.",
+          "ja": "2027年まで変わらない"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落3文目に India's tariff on Canadian potash ... will fall from more than 8% to zero とあり、ゼロになる＝完全に撤廃される、と言い換えた (B) が正解。(A) の 8% は「下がる前」の水準で、本文の数字を逆に使った引っかけ。(C) の 95% は協定全体で関税が下がる貿易の割合で、カリの話ではない「別の数字」。(D) の 2027年は協定の署名を目指す年で、関税が据え置かれるとは書かれていない（本文にない情報）。",
+      "evidence": {
+        "p": 0,
+        "s": 2
+      },
+      "tip": "from A to B（AからBへ）の数字の問題では、変化前の A と変化後の B を取り違えないこと。to zero が removed completely のように、正解は数字を言葉に言い換えた形になりやすい。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why do the two governments plan to sign the deal in 2027 rather than now?",
+      "promptJa": "両政府が今ではなく2027年に協定へ署名する予定なのはなぜですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Some details have not been finalized yet.",
+          "ja": "一部の細部がまだ確定していない"
+        },
+        {
+          "key": "B",
+          "text": "The two leaders have not met yet.",
+          "ja": "両首脳がまだ会っていない"
+        },
+        {
+          "key": "C",
+          "text": "The United States asked them to wait.",
+          "ja": "米国が待つよう求めた"
+        },
+        {
+          "key": "D",
+          "text": "They must first agree on defense equipment.",
+          "ja": "先に防衛装備品で合意が必要"
+        }
+      ],
+      "answer": "A",
+      "explanation": "正解は (A)。第2段落2文目に some details still need to be finalized, so the two governments aim to sign the deal in 2027 とあり、so の前が理由になっている。(B) は本文と逆で、両首脳はオタワで会談している。(C) 米国が待つよう求めたという記述は本文にない。(D) 防衛装備品の共同開発・生産はすでに合意したと書かれており、署名が遅れる理由ではない。",
+      "evidence": {
+        "p": 1,
+        "s": 1
+      },
+      "tip": "理由を問う設問では、because だけでなく so（だから）の前後にも注目する。「A, so B」なら A が理由、B が結果。本文の still need to be finalized が選択肢では have not been finalized yet と言い換えられている。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "concluded",
+      "pos": "動",
+      "ja": "（交渉などを）まとめる、締結する",
+      "gloss": "",
+      "example": {
+        "en": "The two companies concluded the contract talks last week.",
+        "ja": "両社は先週、契約交渉をまとめた。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "tariffs",
+      "pos": "名",
+      "ja": "関税",
+      "gloss": "（＝輸入品にかかる税のこと）",
+      "example": {
+        "en": "Higher tariffs have made imported parts more expensive.",
+        "ja": "関税の引き上げで、輸入部品が値上がりした。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "agricultural",
+      "pos": "形",
+      "ja": "農業の",
+      "gloss": "",
+      "example": {
+        "en": "The company sells agricultural machines to farmers in Asia.",
+        "ja": "その会社はアジアの農家に農業機械を販売している。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "access",
+      "pos": "名",
+      "ja": "参入（の機会）、利用（する権利）",
+      "gloss": "",
+      "example": {
+        "en": "All employees have access to the new database.",
+        "ja": "全従業員が新しいデータベースを利用できる。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "finalized",
+      "pos": "動",
+      "ja": "最終決定する、確定させる",
+      "gloss": "",
+      "example": {
+        "en": "The schedule for the conference will be finalized by Friday.",
+        "ja": "会議の日程は金曜日までに確定する。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "pact",
+      "pos": "名",
+      "ja": "協定、条約",
+      "gloss": "",
+      "example": {
+        "en": "The two firms signed a pact to share delivery trucks.",
+        "ja": "両社は配送トラックを共同利用する協定に署名した。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "reliance",
+      "pos": "名",
+      "ja": "依存",
+      "gloss": "",
+      "example": {
+        "en": "We want to reduce our reliance on a single supplier.",
+        "ja": "当社は1社の供給業者への依存を減らしたい。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "collapsed",
+      "pos": "動",
+      "ja": "崩壊する、（急に）崩れる",
+      "gloss": "",
+      "example": {
+        "en": "The merger talks collapsed after the two sides disagreed on price.",
+        "ja": "価格で折り合わず、合併交渉は決裂した。"
+      }
+    }
+  ],
+  "glossary": {
+    "concluded": {
+      "lemma": "conclude",
+      "pos": "動",
+      "ja": "まとめる、締結する",
+      "note": "conclude talks で「交渉をまとめる」"
+    },
+    "free trade agreement": {
+      "lemma": "free trade agreement",
+      "pos": "熟",
+      "ja": "自由貿易協定",
+      "note": "略して FTA"
+    },
+    "prime ministers": {
+      "lemma": "prime minister",
+      "pos": "名",
+      "ja": "首相",
+      "note": ""
+    },
+    "reduce": {
+      "lemma": "reduce",
+      "pos": "動",
+      "ja": "減らす",
+      "note": ""
+    },
+    "remove": {
+      "lemma": "remove",
+      "pos": "動",
+      "ja": "取り除く",
+      "note": ""
+    },
+    "tariffs": {
+      "lemma": "tariff",
+      "pos": "名",
+      "ja": "関税",
+      "note": ""
+    },
+    "tariff": {
+      "lemma": "tariff",
+      "pos": "名",
+      "ja": "関税",
+      "note": ""
+    },
+    "potash": {
+      "lemma": "potash",
+      "pos": "名",
+      "ja": "カリ（肥料原料）",
+      "note": ""
+    },
+    "mineral": {
+      "lemma": "mineral",
+      "pos": "名",
+      "ja": "鉱物",
+      "note": ""
+    },
+    "fertilizer": {
+      "lemma": "fertilizer",
+      "pos": "名",
+      "ja": "肥料",
+      "note": ""
+    },
+    "agricultural": {
+      "lemma": "agricultural",
+      "pos": "形",
+      "ja": "農業の",
+      "note": ""
+    },
+    "equipment": {
+      "lemma": "equipment",
+      "pos": "名",
+      "ja": "機器、装備",
+      "note": ""
+    },
+    "tariff-free": {
+      "lemma": "tariff-free",
+      "pos": "形",
+      "ja": "関税なしの",
+      "note": ""
+    },
+    "access": {
+      "lemma": "access",
+      "pos": "名",
+      "ja": "参入、利用",
+      "note": "access to ～ で「～への参入・利用」"
+    },
+    "expand": {
+      "lemma": "expand",
+      "pos": "動",
+      "ja": "拡大する",
+      "note": ""
+    },
+    "defense": {
+      "lemma": "defense",
+      "pos": "名",
+      "ja": "防衛",
+      "note": ""
+    },
+    "finalized": {
+      "lemma": "finalize",
+      "pos": "動",
+      "ja": "確定させる",
+      "note": ""
+    },
+    "governments": {
+      "lemma": "government",
+      "pos": "名",
+      "ja": "政府",
+      "note": ""
+    },
+    "aim": {
+      "lemma": "aim",
+      "pos": "動",
+      "ja": "目指す",
+      "note": ""
+    },
+    "pact": {
+      "lemma": "pact",
+      "pos": "名",
+      "ja": "協定",
+      "note": ""
+    },
+    "reset": {
+      "lemma": "reset",
+      "pos": "名",
+      "ja": "立て直し",
+      "note": ""
+    },
+    "relations": {
+      "lemma": "relations",
+      "pos": "名",
+      "ja": "関係",
+      "note": ""
+    },
+    "collapsed": {
+      "lemma": "collapse",
+      "pos": "動",
+      "ja": "崩壊する",
+      "note": "talks collapsed で「交渉が決裂した」"
+    },
+    "activist": {
+      "lemma": "activist",
+      "pos": "名",
+      "ja": "活動家",
+      "note": ""
+    },
+    "reliance": {
+      "lemma": "reliance",
+      "pos": "名",
+      "ja": "依存",
+      "note": ""
+    },
+    "imports": {
+      "lemma": "import",
+      "pos": "名",
+      "ja": "輸入品",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "相関接続詞 not only A but also B（AだけでなくBも：A と B は同じ形をそろえる）",
+    "quote": "The leaders also agreed not only to expand trade but also to develop and produce defense equipment together.",
+    "quoteJa": "両首脳はまた、貿易の拡大だけでなく、防衛装備品の共同開発・生産でも合意した。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "not only A but also B は「AだけでなくBも」を表す相関接続詞。引用文では agreed の後ろに to expand trade（A）と to develop and produce defense equipment（B）が並び、どちらも to不定詞でそろっている。A と B を同じ品詞・同じ形にそろえる（並列）のが最大のルール。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "同じ意味は B as well as A でも言える：The leaders agreed to develop defense equipment as well as to expand trade.（B が強調される点に注意）。also は省略されて not only A but B となることもある。誤りの例：not only to expand trade but also developing equipment（to不定詞と動名詞で形がそろっていない）。"
+      },
+      {
+        "heading": "TOEIC での出題",
+        "body": "Part 5 では not only を見たら but (also) を選ぶ問題、または but also の後ろに A と同じ形の語を選ぶ問題が定番。both A and B、either A or B、neither A nor B と組み合わせ（not only は but、both は and）を混同させる選択肢に注意。主語に使う Not only A but also B は動詞を B に合わせる。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "The new system will not only save time but also reduce errors.（新システムは時間を節約するだけでなく、ミスも減らします。）／Ms. Lee is responsible not only for sales but also for customer support.（リー氏は営業だけでなく顧客サポートも担当しています。）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "2026年12月12日（土）、カナダのカーニー首相とインドのモディ首相がオタワで会談し、自由貿易協定の交渉妥結を発表した。両国間貿易の95%超で関税を削減・撤廃し、カナダ産カリ肥料の関税は8%超からゼロになる。署名は2027年の予定だ。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "自由貿易協定では「どの品目を、どこまで下げるか」が交渉の焦点になる。インドは自国の産業を守るため、自動車など敏感な品目では一定の数量までだけ低い関税を認める関税割当(tariff-rate quota)を使うことが多い。また、第三国の製品が協定国を経由して安く入り込まないよう、どこで作られた製品かを決める原産地規則(rules of origin)も重要だ。"
+    },
+    {
+      "heading": "📌 3. 先行したEUと英国",
+      "body": "EUは2026年1月27日にインドとのFTA交渉を妥結した。インドは欧州車への関税を110%から段階的に最低10%まで下げるが、対象は年25万台までの枠に限られる。協定はまだ発効しておらず、欧州の自動車メーカーが実際に恩恵を受けるのは発効後になる。一方、英国とインドの協定は2026年7月15日に発効し、スコッチウイスキーの関税は150%から75%へ即時に半減、10年かけて40%まで下がる。英国はすでに企業が関税削減を使える段階にあり、妥結止まりのEU、署名前のカナダとはそこが違う。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "スズキはインドを世界最大の輸出拠点(export hub)と位置づけている。2025年11月の報道では、トヨタ、ホンダと合わせた日本の自動車大手3社のインド投資は約110億ドルにのぼり、このうちスズキが約80億ドルを投じて、インドの年間生産能力を約250万台から400万台に引き上げる計画だ。中国への依存を減らし、インドで作って輸出する動きだ。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "tariff-rate quota",
+      "pos": "名",
+      "ja": "関税割当",
+      "gloss": "（＝一定の数量までは低い関税、それを超えると高い関税をかける仕組み）",
+      "example": {
+        "en": "The country set a tariff-rate quota for imported rice.",
+        "ja": "その国は輸入米に関税割当を設けた。"
+      }
+    },
+    {
+      "term": "rules of origin",
+      "pos": "名",
+      "ja": "原産地規則",
+      "gloss": "（＝製品がどの国で作られたかを判定するルール）",
+      "example": {
+        "en": "Our products must meet the rules of origin to qualify for lower duties.",
+        "ja": "低い関税を受けるには、当社製品が原産地規則を満たす必要がある。"
+      }
+    },
+    {
+      "term": "export hub",
+      "pos": "名",
+      "ja": "輸出拠点",
+      "gloss": "（＝海外向けの製品をまとめて生産・出荷する拠点）",
+      "example": {
+        "en": "The company plans to make its new factory an export hub for Asia.",
+        "ja": "同社は新工場をアジア向けの輸出拠点にする計画だ。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Canada, India announce trade deal to reduce or eliminate nearly all tariffs",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/canada-india-free-trade-deal-tariffs/",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Carney, Modi agree to trade and defense pacts in Canada-India reset",
+      "publisher": "The Japan Times (Bloomberg)",
+      "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/carney-modi-trade-defense-canada-india/",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "India and the EU clinch the 'mother of all deals' in a historic trade agreement",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2026/01/27/nx-s1-5689875/india-eu-trade-agreement",
+      "date": "2026-01-27"
+    },
+    {
+      "title": "India-UK trade deal comes into effect: What's cheaper in each country now?",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/7/15/india-uk-trade-deal-comes-into-effect-whats-cheaper-in-each-country-now",
+      "date": "2026-07-15"
+    },
+    {
+      "title": "Toyota, Suzuki and Honda turn India into a car production hub in pivot away from China",
+      "publisher": "The Star (Reuters)",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2025/11/05/toyota-suzuki-and-honda-turn-india-into-a-car-production-hub-in-pivot-away-from-china",
+      "date": "2025-11-05"
+    }
+  ]
+}
