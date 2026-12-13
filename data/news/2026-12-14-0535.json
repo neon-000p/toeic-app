@@ -1,0 +1,502 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-14-0535",
+  "date": "2026-12-14",
+  "time": "05:35",
+  "createdAt": "2026-12-14T05:35:00+09:00",
+  "genre": "宇宙",
+  "genreEn": "Space",
+  "sample": false,
+  "title": {
+    "en": "Blue Origin Raises Over $10 Billion from Outside Investors",
+    "ja": "ブルーオリジン、初の外部調達で100億ドル超"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "Blue Origin, the space company owned by Jeff Bezos, has raised over $10 billion in its first funding round with outside investors.",
+            "ja": "ジェフ・ベゾス氏が所有する宇宙企業ブルーオリジンは、外部投資家を迎えた初の資金調達ラウンドで100億ドル超を調達した。"
+          },
+          {
+            "en": "The deal, announced on December 7, values the company at more than $140 billion.",
+            "ja": "12月7日に発表されたこの取引で、同社の評価額は1,400億ドルを超えた。"
+          },
+          {
+            "en": "Bezos co-led the round, and large technology firms, including Amazon, also invested.",
+            "ja": "ベゾス氏が今回のラウンドを共同で主導し、アマゾンをはじめとする大手テクノロジー企業も出資した。"
+          },
+          {
+            "en": "Demand was strong, so the company received more offers than it needed.",
+            "ja": "需要が強かったため、同社には必要額を上回る出資の申し込みが集まった。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "Until now, Bezos has paid for the business mainly by selling his own shares in the online retailer.",
+            "ja": "これまでベゾス氏は、主に自身が持つこのネット小売大手の株を売ることで事業の資金を賄ってきた。"
+          },
+          {
+            "en": "The new money will help the company increase the number of launches of its large rocket.",
+            "ja": "新たな資金は、同社が大型ロケットの打ち上げ回数を増やす助けとなる。"
+          },
+          {
+            "en": "It will also fund two planned satellite projects: an internet network and a group of data centers in orbit.",
+            "ja": "また、計画中の2つの衛星事業、つまりインターネット網と、軌道上に置くデータセンター群にも資金を充てる。"
+          },
+          {
+            "en": "The investment puts the company in a stronger position to compete with SpaceX, which went public in June.",
+            "ja": "この出資により同社は、6月に株式を上場したスペースXと競争するうえで、より有利な立場に立つ。"
+          },
+          {
+            "en": "It is also the first time that outside investors have put a clear value on the business.",
+            "ja": "外部の投資家がこの事業にはっきりと値を付けたのも、今回が初めてである。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "How much is Blue Origin worth after the new funding round?",
+      "promptJa": "新たな資金調達ラウンドの後、ブルーオリジンの価値はいくらですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "About $10 billion",
+          "ja": "約100億ドル"
+        },
+        {
+          "key": "B",
+          "text": "More than $140 billion",
+          "ja": "1,400億ドル超"
+        },
+        {
+          "key": "C",
+          "text": "Exactly $7 billion",
+          "ja": "ちょうど70億ドル"
+        },
+        {
+          "key": "D",
+          "text": "Less than $100 billion",
+          "ja": "1,000億ドル未満"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落2文目に The deal ... values the company at more than $140 billion とあり、取引によって会社全体が1,400億ドル超と評価されたことが分かる。(A) の 100億ドルは「調達した金額」で、会社の価値ではない。本文の別の数字を使った引っかけ。(C) の 7 は発表日（December 7）の数字で、金額ではない。(D) は本文の「1,400億ドル超」と逆の内容。",
+      "evidence": {
+        "p": 0,
+        "s": 1
+      },
+      "tip": "「いくら集めたか（raise）」と「会社がいくらと評価されたか（value / valuation）」は別の数字。動詞 value A at＋金額（Aを〜と評価する）を見つけたら、その金額が会社の価値だと判断する。"
+    },
+    {
+      "id": "q2",
+      "type": "not",
+      "prompt": "What is NOT mentioned as a use of the new money?",
+      "promptJa": "新たな資金の使い道として述べられていないものはどれですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Launching its large rocket more often",
+          "ja": "大型ロケットをより多く打ち上げる"
+        },
+        {
+          "key": "B",
+          "text": "Building an internet network",
+          "ja": "インターネット網を作る"
+        },
+        {
+          "key": "C",
+          "text": "Setting up data centers in orbit",
+          "ja": "軌道上にデータセンターを置く"
+        },
+        {
+          "key": "D",
+          "text": "Buying a rival space company",
+          "ja": "競合の宇宙企業を買収する"
+        }
+      ],
+      "answer": "D",
+      "explanation": "正解は (D)。第2段落2文目に打ち上げ回数を増やすこと（A）、3文目に2つの衛星事業としてインターネット網（B）と軌道上のデータセンター（C）が書かれている。競合企業の買収はどこにも書かれておらず、(D) が正解。SpaceX は「競争相手」として出てくるだけで、買収の対象ではない。",
+      "evidence": {
+        "p": 1,
+        "s": 2
+      },
+      "tip": "NOT 問題は、選択肢を1つずつ本文と照らし合わせて消していく。本文に登場する固有名詞（ここでは SpaceX）を使った「本文にない情報」の選択肢に注意する。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "raised",
+      "pos": "動",
+      "ja": "（資金を）調達する、集める",
+      "gloss": "",
+      "example": {
+        "en": "The startup raised $5 million from local investors.",
+        "ja": "その新興企業は地元の投資家から500万ドルを調達した。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "funding round",
+      "pos": "名",
+      "ja": "資金調達ラウンド",
+      "gloss": "（＝投資家からまとめてお金を集める1回ごとの機会のこと）",
+      "example": {
+        "en": "The company plans to hold another funding round next year.",
+        "ja": "その会社は来年、もう一度資金調達ラウンドを行う予定だ。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "investors",
+      "pos": "名",
+      "ja": "投資家",
+      "gloss": "",
+      "example": {
+        "en": "The CEO met with investors to explain the new plan.",
+        "ja": "CEOは新計画を説明するため投資家と面会した。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "values",
+      "pos": "動",
+      "ja": "（金額で）〜を評価する",
+      "gloss": "",
+      "example": {
+        "en": "The agreement values the building at $20 million.",
+        "ja": "その契約では建物の価値を2,000万ドルと評価している。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "demand",
+      "pos": "名",
+      "ja": "需要",
+      "gloss": "",
+      "example": {
+        "en": "Demand for the new printer was higher than expected.",
+        "ja": "新型プリンターの需要は予想以上だった。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "fund",
+      "pos": "動",
+      "ja": "〜に資金を出す",
+      "gloss": "",
+      "example": {
+        "en": "The city will fund the new library project.",
+        "ja": "市が新しい図書館の事業に資金を出す。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "launches",
+      "pos": "名",
+      "ja": "（ロケットの）打ち上げ、（製品の）発売",
+      "gloss": "（＝ロケットを宇宙へ送り出すこと。ビジネスでは新製品の発売の意味でもよく出る）",
+      "example": {
+        "en": "The product launch has been moved to May.",
+        "ja": "製品の発売は5月に変更された。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "compete with",
+      "pos": "熟",
+      "ja": "〜と競争する",
+      "gloss": "",
+      "example": {
+        "en": "Small shops find it hard to compete with large online stores.",
+        "ja": "小さな店は大手ネット通販と競争するのが難しい。"
+      }
+    }
+  ],
+  "glossary": {
+    "owned": {
+      "lemma": "own",
+      "pos": "動",
+      "ja": "所有する",
+      "note": ""
+    },
+    "raised": {
+      "lemma": "raise",
+      "pos": "動",
+      "ja": "（資金を）調達する",
+      "note": "raise money で「資金を集める」"
+    },
+    "funding round": {
+      "lemma": "funding round",
+      "pos": "名",
+      "ja": "資金調達ラウンド",
+      "note": ""
+    },
+    "outside": {
+      "lemma": "outside",
+      "pos": "形",
+      "ja": "外部の",
+      "note": ""
+    },
+    "investors": {
+      "lemma": "investor",
+      "pos": "名",
+      "ja": "投資家",
+      "note": ""
+    },
+    "deal": {
+      "lemma": "deal",
+      "pos": "名",
+      "ja": "取引、契約",
+      "note": ""
+    },
+    "announced": {
+      "lemma": "announce",
+      "pos": "動",
+      "ja": "発表する",
+      "note": ""
+    },
+    "values": {
+      "lemma": "value",
+      "pos": "動",
+      "ja": "評価する",
+      "note": "value A at＋金額で「Aを〜と評価する」"
+    },
+    "co-led": {
+      "lemma": "co-lead",
+      "pos": "動",
+      "ja": "共同で主導する",
+      "note": "co- は「共同の」"
+    },
+    "firms": {
+      "lemma": "firm",
+      "pos": "名",
+      "ja": "会社",
+      "note": ""
+    },
+    "including": {
+      "lemma": "including",
+      "pos": "前",
+      "ja": "〜を含めて",
+      "note": ""
+    },
+    "invested": {
+      "lemma": "invest",
+      "pos": "動",
+      "ja": "投資する",
+      "note": ""
+    },
+    "demand": {
+      "lemma": "demand",
+      "pos": "名",
+      "ja": "需要",
+      "note": ""
+    },
+    "received": {
+      "lemma": "receive",
+      "pos": "動",
+      "ja": "受け取る",
+      "note": ""
+    },
+    "offers": {
+      "lemma": "offer",
+      "pos": "名",
+      "ja": "申し出",
+      "note": ""
+    },
+    "mainly": {
+      "lemma": "mainly",
+      "pos": "副",
+      "ja": "主に",
+      "note": ""
+    },
+    "shares": {
+      "lemma": "share",
+      "pos": "名",
+      "ja": "株",
+      "note": ""
+    },
+    "retailer": {
+      "lemma": "retailer",
+      "pos": "名",
+      "ja": "小売業者",
+      "note": "online retailer で「ネット小売」"
+    },
+    "increase": {
+      "lemma": "increase",
+      "pos": "動",
+      "ja": "増やす",
+      "note": ""
+    },
+    "launches": {
+      "lemma": "launch",
+      "pos": "名",
+      "ja": "打ち上げ",
+      "note": ""
+    },
+    "fund": {
+      "lemma": "fund",
+      "pos": "動",
+      "ja": "資金を出す",
+      "note": ""
+    },
+    "planned": {
+      "lemma": "planned",
+      "pos": "形",
+      "ja": "計画中の",
+      "note": ""
+    },
+    "satellite": {
+      "lemma": "satellite",
+      "pos": "名",
+      "ja": "人工衛星",
+      "note": ""
+    },
+    "orbit": {
+      "lemma": "orbit",
+      "pos": "名",
+      "ja": "軌道",
+      "note": "in orbit で「軌道上で」"
+    },
+    "investment": {
+      "lemma": "investment",
+      "pos": "名",
+      "ja": "投資、出資",
+      "note": ""
+    },
+    "position": {
+      "lemma": "position",
+      "pos": "名",
+      "ja": "立場",
+      "note": ""
+    },
+    "compete with": {
+      "lemma": "compete with",
+      "pos": "熟",
+      "ja": "〜と競争する",
+      "note": ""
+    },
+    "went public": {
+      "lemma": "go public",
+      "pos": "熟",
+      "ja": "株式を上場する",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "It is the first time that＋S＋現在完了（〜するのは初めてだ）",
+    "quote": "It is also the first time that outside investors have put a clear value on the business.",
+    "quoteJa": "外部の投資家がこの事業にはっきりと値を付けたのも、今回が初めてである。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "It is the first time that＋S＋have / has＋過去分詞 で「Sが〜するのは（今回が）初めてだ」を表す。It は後ろの that 節の内容を指す形式的な主語。the first time のあとの that 節では、「今までに一度もなかったことが今起きた」という経験の意味を出すため、現在完了（have put）を使うのが基本。also は「（上場の話に加えて）これもまた」と前の文とのつながりを示している。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "・Outside investors have never put a clear value on the business before.（外部の投資家がこの事業に値を付けたことはこれまで一度もなかった）と、never … before で言い換えられる。\n・過去の話にすると It was the first time that＋S＋had＋過去分詞（過去完了）になる：It was the first time that the company had raised outside money.\n・This is the first time S have … のように It の代わりに This を使うこともある。"
+      },
+      {
+        "heading": "TOEIC での出題",
+        "body": "Part 5 では the first time that ___ の空所に、have visited（現在完了）と visit / will visit などを並べる問題が出る。「It is the first time」なら現在完了、「It was the first time」なら過去完了を選ぶ、という時制の対応が鍵。Part 7 では for the first time（初めて）と言い換えられ、「初めての出来事はどれか」を問う設問の根拠になりやすい。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "・It is the first time that our team has worked with an overseas client.（当チームが海外の顧客と仕事をするのは今回が初めてです）\n・This is the first time we have offered free shipping on all orders.（全注文の送料無料は今回が初めてです）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "ブルーオリジンは2026年12月7日、創業以来初めて外部の投資家から出資を受け、100億ドル超を調達したと発表した。評価額(valuation)は1,400億ドル超。ベゾス氏と投資会社が共同で主導し、アマゾンや大手AI・半導体企業も加わった。申し込みは募集額を上回った。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "上場していない会社が資金を集めるときは、新しく株を発行して投資家に買ってもらう。その1株の値段に株数を掛けたものが会社全体の評価額になる。ブルーオリジンはこれまで、ベゾス氏がアマゾン株を売ったお金で支えられてきたため、外部の株主(shareholder)が値を付けたのは今回が初めて。"
+    },
+    {
+      "heading": "📌 3. 他社の宇宙企業の資金集め",
+      "body": "スペースXは2026年6月、新規株式公開(initial public offering)で1株135ドルの株を売り、約750億ドルを調達した。史上最大の上場で、企業価値は約1.77兆ドルと評価され、初日の終値は公開価格を19%上回った。ファイアフライ・エアロスペースは2025年8月、1株45ドルで上場して約8億6,800万ドルを調達した。初日の株価も大きく上がった。同じ上場でも、スペースXの調達額はファイアフライの約86倍で、事業規模の差がそのまま金額に表れた。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "北海道のロケット企業インターステラテクノロジズは2026年1月、金融グループや不動産会社などを引受先とする増資などで、総額201億円の資金調達を完了した。国内の未上場宇宙スタートアップとしては過去最大規模で、累計の調達額は446億円に達した。資金は主に開発中の小型ロケットと、その製造体制の強化に充てる。ブルーオリジンと同じく、上場前に外部の出資で開発費を賄う形を取っている。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "valuation",
+      "pos": "名",
+      "ja": "評価額、企業価値の評価",
+      "gloss": "（＝会社全体がいくらの価値があるかを金額で示したもの）",
+      "example": {
+        "en": "The bank's valuation of the property was lower than the seller hoped.",
+        "ja": "その物件に対する銀行の評価額は、売り手の希望より低かった。"
+      }
+    },
+    {
+      "term": "shareholder",
+      "pos": "名",
+      "ja": "株主",
+      "gloss": "（＝会社の株を持っている人や会社のこと）",
+      "example": {
+        "en": "The company will send a report to every shareholder in March.",
+        "ja": "その会社は3月に全株主へ報告書を送る。"
+      }
+    },
+    {
+      "term": "initial public offering",
+      "pos": "名",
+      "ja": "新規株式公開（IPO）",
+      "gloss": "（＝会社が初めて株を一般の投資家に売り出し、上場すること）",
+      "example": {
+        "en": "The firm used money from its initial public offering to open new offices.",
+        "ja": "その会社は新規株式公開で得た資金を新しい事務所の開設に使った。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Blue Origin raises $10B at valuation north of $140B in first outside funding round",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/article/blue-origin-raises-10b-at-valuation-north-of-140b-in-first-outside-funding-round-170146341.html",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Blue Origin closed its first outside funding round at a valuation of more than $140 billion",
+      "publisher": "Quartz",
+      "url": "https://qz.com/blue-origin-first-outside-funding-round-valuation-120726",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "SpaceX IPO debuts in US markets, Musk becomes world's first trillionaire",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/6/12/spacex-ipo-debuts-in-us-markets-musk-becomes-worlds-first-trillionaire",
+      "date": "2026-06-12"
+    },
+    {
+      "title": "Firefly Aerospace shares rise in Nasdaq debut after $868M IPO",
+      "publisher": "SiliconANGLE",
+      "url": "https://siliconangle.com/2025/08/07/firefly-aerospace-shares-rise-34-nasdaq-debut-868m-ipo/",
+      "date": "2025-08-07"
+    },
+    {
+      "title": "インターステラテクノロジズ、シリーズFで総額201億円調達",
+      "publisher": "BRIDGE",
+      "url": "https://thebridge.jp/2026/01/interstellar-technologies-raises-201-billion-yen-series-f",
+      "date": "2026-01-16"
+    }
+  ]
+}
