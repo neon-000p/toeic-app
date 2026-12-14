@@ -510,5 +510,23 @@
       "url": "https://www.softbank.jp/business/news/2026/0713-01",
       "date": "2026-07-13"
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2026-12-15-0535/00.mp3",
+      "audio/2026-12-15-0535/01.mp3",
+      "audio/2026-12-15-0535/02.mp3",
+      "audio/2026-12-15-0535/03.mp3",
+      "audio/2026-12-15-0535/04.mp3",
+      "audio/2026-12-15-0535/05.mp3",
+      "audio/2026-12-15-0535/06.mp3",
+      "audio/2026-12-15-0535/07.mp3",
+      "audio/2026-12-15-0535/08.mp3"
+    ],
+    "voice": "Leda",
+    "bytes": 239436,
+    "model": "gemini-3.8-flash-tts",
+    "madeAt": "2026-12-14T20:39:55.905Z",
+    "trimmed": true
+  }
 }
