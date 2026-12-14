@@ -1,0 +1,514 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-15-0535",
+  "date": "2026-12-15",
+  "time": "05:35",
+  "createdAt": "2026-12-15T05:35:00+09:00",
+  "genre": "生成AI",
+  "genreEn": "Generative AI",
+  "sample": false,
+  "title": {
+    "en": "G20 Leaders Debate Rules for Powerful AI",
+    "ja": "G20首脳、強力なAIのルールを議論"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "World leaders met in Miami on Monday for a two-day G20 summit, with artificial intelligence at the top of the agenda.",
+            "ja": "世界の首脳が月曜日、2日間のG20首脳会議のためにマイアミに集まり、人工知能（AI）が最大の議題となった。"
+          },
+          {
+            "en": "Several leaders warned that powerful AI tools could cause serious harm without clear rules.",
+            "ja": "複数の首脳は、明確なルールがなければ、強力なAIツールが深刻な害をもたらしかねないと警告した。"
+          },
+          {
+            "en": "Canada's prime minister proposed a new global board to coordinate safety testing before advanced AI models are released.",
+            "ja": "カナダの首相は、高度なAIモデルが公開される前の安全試験を調整する、新たな国際的な委員会を提案した。"
+          },
+          {
+            "en": "The board would also track safety incidents and share information among member countries.",
+            "ja": "この委員会は、安全上の事故を追跡し、加盟国の間で情報を共有する役割も担う。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The proposal is modeled on an existing body that sets voluntary standards for banks around the world.",
+            "ja": "この提案は、世界の銀行に向けて任意の基準を定めている既存の組織を手本にしている。"
+          },
+          {
+            "en": "However, the United States, which is hosting the summit, opposes most new rules for the industry.",
+            "ja": "しかし、首脳会議の議長国である米国は、業界に対する新たなルールのほとんどに反対している。"
+          },
+          {
+            "en": "U.S. officials argue that strict regulation could slow down the fast-growing sector.",
+            "ja": "米国の当局者は、厳しい規制が急成長する業界の勢いをそぐおそれがあると主張している。"
+          },
+          {
+            "en": "Because the G20 makes decisions by consensus, a single member can block a joint statement on AI.",
+            "ja": "G20は全会一致で物事を決めるため、1つの加盟国だけでもAIに関する共同声明を阻むことができる。"
+          },
+          {
+            "en": "As a result, few experts expect a binding agreement this week, but many see the talks as a first step.",
+            "ja": "そのため、今週中に拘束力のある合意ができると見る専門家はほとんどいないが、多くはこの協議を第一歩とみている。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "What did Canada's prime minister propose at the summit?",
+      "promptJa": "カナダの首相は首脳会議で何を提案しましたか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "A ban on all new AI tools",
+          "ja": "新しいAIツールの全面禁止"
+        },
+        {
+          "key": "B",
+          "text": "A global board to coordinate AI safety testing",
+          "ja": "AIの安全試験を調整する国際的な委員会"
+        },
+        {
+          "key": "C",
+          "text": "A new tax on technology companies",
+          "ja": "IT企業への新しい税"
+        },
+        {
+          "key": "D",
+          "text": "A bank to fund AI research",
+          "ja": "AI研究に資金を出す銀行"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落3文目に Canada's prime minister proposed a new global board to coordinate safety testing before advanced AI models are released とある。(A) は「ルールを定めるべきだ」という警告を「全面禁止」に言い過ぎた選択肢で、本文にない。(C) の税の話は本文に出てこない。(D) は第2段落の「銀行向けの基準を作る組織を手本にした」という部分の bank を流用した引っかけで、提案の中身ではない。",
+      "evidence": {
+        "p": 0,
+        "s": 2
+      },
+      "tip": "設問の主語（Canada's prime minister）と動詞（propose）をそのまま本文で探すと根拠の文がすぐ見つかる。本文の別の場所にある語（bank）を使った選択肢は、意味が合っているかを必ず確かめる。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why do few experts expect a binding agreement this week?",
+      "promptJa": "今週、拘束力のある合意ができると見る専門家がほとんどいないのはなぜですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "The summit lasts only one day.",
+          "ja": "首脳会議が1日しかない"
+        },
+        {
+          "key": "B",
+          "text": "One member can block a joint statement.",
+          "ja": "1か国が共同声明を阻める"
+        },
+        {
+          "key": "C",
+          "text": "Canada has withdrawn its proposal.",
+          "ja": "カナダが提案を取り下げた"
+        },
+        {
+          "key": "D",
+          "text": "Most leaders see no risk in AI.",
+          "ja": "大半の首脳がAIに危険はないと見ている"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第2段落4文目に Because the G20 makes decisions by consensus, a single member can block a joint statement on AI とあり、次の文が As a result（その結果）で「拘束力のある合意を予想する専門家は少ない」と続く。新ルールに反対する米国が1か国で止められる、という因果関係。(A) は本文の two-day（2日間）と食い違う。(C) カナダが提案を取り下げたという記述はない。(D) は本文と逆で、複数の首脳は深刻な害を警告している。",
+      "evidence": {
+        "p": 1,
+        "s": 3
+      },
+      "tip": "Why を問う設問では、Because / As a result / so など理由と結果をつなぐ語に注目する。As a result で始まる文の「直前の文」が理由になっていることが多い。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "agenda",
+      "pos": "名",
+      "ja": "議題、予定表",
+      "gloss": "",
+      "example": {
+        "en": "The budget will be the first item on the agenda at Friday's meeting.",
+        "ja": "予算は金曜日の会議の最初の議題になる。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "coordinate",
+      "pos": "動",
+      "ja": "調整する、まとめる",
+      "gloss": "",
+      "example": {
+        "en": "Our team will coordinate the delivery schedule with the supplier.",
+        "ja": "私たちのチームが納入業者と配送日程を調整する。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "release",
+      "pos": "動・名",
+      "ja": "公開する、発売する；公開",
+      "gloss": "",
+      "example": {
+        "en": "The company plans to release its new software in March.",
+        "ja": "その会社は3月に新しいソフトを公開する予定だ。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "incident",
+      "pos": "名",
+      "ja": "事故、出来事",
+      "gloss": "",
+      "example": {
+        "en": "Please report any safety incident to your manager immediately.",
+        "ja": "安全上の事故があれば、すぐに上司に報告してください。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "proposal",
+      "pos": "名",
+      "ja": "提案、企画案",
+      "gloss": "",
+      "example": {
+        "en": "The board approved the proposal to open a new office in Osaka.",
+        "ja": "取締役会は大阪に新事務所を開く提案を承認した。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "oppose",
+      "pos": "動",
+      "ja": "反対する",
+      "gloss": "",
+      "example": {
+        "en": "Several employees opposed the plan to change working hours.",
+        "ja": "何人かの社員が勤務時間を変更する計画に反対した。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "consensus",
+      "pos": "名",
+      "ja": "全会一致、合意",
+      "gloss": "",
+      "example": {
+        "en": "The managers reached a consensus on the new travel policy.",
+        "ja": "管理職たちは新しい出張規定について合意に達した。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "binding",
+      "pos": "形",
+      "ja": "拘束力のある",
+      "gloss": "（＝守る義務があること）",
+      "example": {
+        "en": "Both companies signed a binding contract last week.",
+        "ja": "両社は先週、拘束力のある契約に署名した。"
+      }
+    }
+  ],
+  "glossary": {
+    "summit": {
+      "lemma": "summit",
+      "pos": "名",
+      "ja": "首脳会議",
+      "note": ""
+    },
+    "artificial intelligence": {
+      "lemma": "artificial intelligence",
+      "pos": "名",
+      "ja": "人工知能",
+      "note": "AI と略す"
+    },
+    "agenda": {
+      "lemma": "agenda",
+      "pos": "名",
+      "ja": "議題",
+      "note": "at the top of the agenda で「最大の議題」"
+    },
+    "warned": {
+      "lemma": "warn",
+      "pos": "動",
+      "ja": "警告する",
+      "note": "warn that＋S＋V の形でよく使う"
+    },
+    "powerful": {
+      "lemma": "powerful",
+      "pos": "形",
+      "ja": "強力な",
+      "note": ""
+    },
+    "harm": {
+      "lemma": "harm",
+      "pos": "名",
+      "ja": "害、損害",
+      "note": ""
+    },
+    "rules": {
+      "lemma": "rule",
+      "pos": "名",
+      "ja": "ルール、規則",
+      "note": ""
+    },
+    "proposed": {
+      "lemma": "propose",
+      "pos": "動",
+      "ja": "提案する",
+      "note": ""
+    },
+    "global": {
+      "lemma": "global",
+      "pos": "形",
+      "ja": "世界的な",
+      "note": ""
+    },
+    "coordinate": {
+      "lemma": "coordinate",
+      "pos": "動",
+      "ja": "調整する",
+      "note": ""
+    },
+    "advanced": {
+      "lemma": "advanced",
+      "pos": "形",
+      "ja": "高度な、先進的な",
+      "note": ""
+    },
+    "released": {
+      "lemma": "release",
+      "pos": "動",
+      "ja": "公開する、発売する",
+      "note": "be released で「公開される」"
+    },
+    "track": {
+      "lemma": "track",
+      "pos": "動",
+      "ja": "追跡する、記録する",
+      "note": ""
+    },
+    "incidents": {
+      "lemma": "incident",
+      "pos": "名",
+      "ja": "事故、出来事",
+      "note": ""
+    },
+    "proposal": {
+      "lemma": "proposal",
+      "pos": "名",
+      "ja": "提案",
+      "note": ""
+    },
+    "modeled on": {
+      "lemma": "model on",
+      "pos": "熟",
+      "ja": "〜を手本にする",
+      "note": "be modeled on A で「Aを手本にしている」"
+    },
+    "existing": {
+      "lemma": "existing",
+      "pos": "形",
+      "ja": "既存の",
+      "note": ""
+    },
+    "voluntary": {
+      "lemma": "voluntary",
+      "pos": "形",
+      "ja": "任意の、自主的な",
+      "note": ""
+    },
+    "standards": {
+      "lemma": "standard",
+      "pos": "名",
+      "ja": "基準",
+      "note": ""
+    },
+    "hosting": {
+      "lemma": "host",
+      "pos": "動",
+      "ja": "主催する",
+      "note": ""
+    },
+    "opposes": {
+      "lemma": "oppose",
+      "pos": "動",
+      "ja": "反対する",
+      "note": ""
+    },
+    "officials": {
+      "lemma": "official",
+      "pos": "名",
+      "ja": "当局者、役人",
+      "note": ""
+    },
+    "strict": {
+      "lemma": "strict",
+      "pos": "形",
+      "ja": "厳しい",
+      "note": ""
+    },
+    "regulation": {
+      "lemma": "regulation",
+      "pos": "名",
+      "ja": "規制",
+      "note": ""
+    },
+    "sector": {
+      "lemma": "sector",
+      "pos": "名",
+      "ja": "業界、部門",
+      "note": ""
+    },
+    "consensus": {
+      "lemma": "consensus",
+      "pos": "名",
+      "ja": "全会一致、合意",
+      "note": "by consensus で「全会一致で」"
+    },
+    "block": {
+      "lemma": "block",
+      "pos": "動",
+      "ja": "阻む、妨げる",
+      "note": ""
+    },
+    "joint statement": {
+      "lemma": "joint statement",
+      "pos": "名",
+      "ja": "共同声明",
+      "note": ""
+    },
+    "binding": {
+      "lemma": "binding",
+      "pos": "形",
+      "ja": "拘束力のある",
+      "note": ""
+    },
+    "agreement": {
+      "lemma": "agreement",
+      "pos": "名",
+      "ja": "合意、協定",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "受動態（be＋過去分詞：〜される）と be modeled on",
+    "quote": "The proposal is modeled on an existing body that sets voluntary standards for banks around the world.",
+    "quoteJa": "この提案は、世界の銀行に向けて任意の基準を定めている既存の組織を手本にしている。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "is modeled on は受動態（be動詞＋過去分詞）。能動態の model A on B（BをもとにAを作る）を、A（The proposal）を主語にして言い直した形で、「AはBを手本にしている」という意味になる。誰が手本にしたか（by〜）は分かりきっているので書かない。同じ記事の before advanced AI models are released（モデルが公開される前に）も受動態で、「公開する側」ではなく「公開されるモデル」を主語にしている。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "・能動態にすると Canada modeled the proposal on an existing body.（カナダはその提案を既存の組織を手本に作った）。\n・be based on（〜に基づいている）もほぼ同じ意味で、The proposal is based on an existing body. と言い換えられる。\n・before companies release advanced AI models（企業が公開する前に）と能動態にすると、主語が「企業」に変わる。"
+      },
+      {
+        "heading": "TOEIC での出題",
+        "body": "Part 5 では、主語が「〜される側」（the report, the package, the proposal）のときに空所へ be＋過去分詞を選ばせる問題が定番。is modeling / modeled（過去形）/ has modeled が引っかけになる。空所の直後に目的語（名詞）が無く、前置詞（on, by, to）が続いていれば受動態の可能性が高い。be modeled on, be based on, be located in などは前置詞ごと覚えておく。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "・Our new training program is modeled on the one used at the head office.（新しい研修制度は本社のものを手本にしている）\n・All invoices must be submitted by the end of the month.（請求書はすべて月末までに提出されなければならない）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "2026年12月14〜15日の米マイアミのG20首脳会議で、AIのルールづくりが主な議題になった。カナダのカーニー首相は新しいAIモデルを公開前に確かめる国際組織を提案したが、議長国の米国は規制に反対している。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "手本は各国の金融当局でつくる金融安定理事会（FSB）だ。法的な強制力のない国際基準、いわゆるソフトロー(soft law)を定め、各国が自国の法律で実行する。AIでも同じ形で、公開前の安全試験の進め方や、事故が起きた時の報告(incident reporting)のルールをそろえる狙いだ。G20は全会一致が原則で、1か国でも反対すれば共同声明は出せない。"
+    },
+    {
+      "heading": "📌 3. 他地域のAIルール",
+      "body": "EUは2024年に包括的なAI法を成立させたが、産業界の反発を受け、2026年5月に修正案（デジタル・オムニバス）で合意した。リスクの高いAIに課す義務の対応期限(compliance deadline)を、2026年8月から2027年12月へ延ばした。一方、米カリフォルニア州は2025年9月にSB53を成立させ、最先端AIの開発企業に、重大な安全上の事故を15日以内に州当局へ報告するよう義務づけた。EUは義務の開始を遅らせて企業に時間を与え、カリフォルニアは対象を大手に絞って報告だけを先に義務化した。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "日本は2025年9月にAI推進法を全面施行したが、罰則のない「促進型」の法律で、企業には国の指針に沿った自主的な対応を求めている。ソフトバンクは2022年7月に独自の「AI倫理ポリシー」を定め、社内規程やチェックシートを整えてきた。2026年7月には、その経験をもとに他社のAI管理体制づくりを支援するサービスを始めた。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "soft law",
+      "pos": "名",
+      "ja": "ソフトロー",
+      "gloss": "（＝法的な強制力はないが、各国や企業が自主的に守る指針や基準のこと）",
+      "example": {
+        "en": "The industry guidelines are soft law, but most members follow them.",
+        "ja": "その業界指針はソフトローだが、ほとんどの会員が守っている。"
+      }
+    },
+    {
+      "term": "incident reporting",
+      "pos": "名",
+      "ja": "事故報告",
+      "gloss": "（＝事故や不具合が起きたとき、決められた相手に知らせる手続きのこと）",
+      "example": {
+        "en": "The factory updated its incident reporting system last month.",
+        "ja": "その工場は先月、事故報告の仕組みを新しくした。"
+      }
+    },
+    {
+      "term": "compliance deadline",
+      "pos": "名",
+      "ja": "対応期限",
+      "gloss": "（＝新しい規則を守れるよう準備を終えなければならない期限のこと）",
+      "example": {
+        "en": "Many small firms asked for more time before the compliance deadline.",
+        "ja": "多くの中小企業が対応期限の前にもっと時間がほしいと求めた。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "The need for AI guardrails brings some early consensus among world leaders at the G20 summit",
+      "publisher": "AP (via MPR News)",
+      "url": "https://www.mprnews.org/story/2026/12/14/the-need-for-ai-guardrails-brings-some-early-consensus-among-world-leaders-at-the-g20-summit",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Carney says AI is a potential threat to humanity. He's pushing G20 leaders to rein it in",
+      "publisher": "CBC News (via Radio Canada International)",
+      "url": "https://ici.radio-canada.ca/rci/en/news/2307219/carney-says-ai-is-a-potential-threat-to-humanity-hes-pushing-g20-leaders-to-rein-it-in",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "EU legislators agree to delay for high-risk AI rules",
+      "publisher": "Hogan Lovells",
+      "url": "https://www.hoganlovells.com/en/publications/eu-legislators-agree-to-delay-for-highrisk-ai-rules",
+      "date": "2026-05-07"
+    },
+    {
+      "title": "California landmark AI safety law SB 53: Newsom signs",
+      "publisher": "Fortune",
+      "url": "https://fortune.com/2025/09/30/california-landmark-ai-safety-law-sb-53-newsom-signs-silicon-valley-protect-whistleblowers/",
+      "date": "2025-09-30"
+    },
+    {
+      "title": "企業のAIリスク対策を支援する「AIガバナンス策定支援サービス」を提供開始",
+      "publisher": "ソフトバンク",
+      "url": "https://www.softbank.jp/business/news/2026/0713-01",
+      "date": "2026-07-13"
+    }
+  ]
+}
