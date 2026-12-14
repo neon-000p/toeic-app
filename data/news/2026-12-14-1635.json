@@ -1,0 +1,514 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-14-1635",
+  "date": "2026-12-14",
+  "time": "16:35",
+  "createdAt": "2026-12-14T16:35:00+09:00",
+  "genre": "雇用・人事",
+  "genreEn": "Employment & HR",
+  "sample": false,
+  "title": {
+    "en": "U.S. Freezes Kroger's Green Card Requests Over Layoffs",
+    "ja": "米労働省、クローガーの永住権申請を停止"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "The U.S. Labor Department has stopped processing green card applications from Kroger, a major grocery chain.",
+            "ja": "米労働省は、大手スーパーチェーンのクローガーから出されたグリーンカード（永住権）の申請の審査を停止した。"
+          },
+          {
+            "en": "A green card allows a foreign worker to live and work in the country permanently.",
+            "ja": "グリーンカードがあれば、外国人労働者はその国で永続的に暮らし、働くことができる。"
+          },
+          {
+            "en": "The department is investigating whether the company hired foreign staff after cutting similar jobs held by Americans.",
+            "ja": "同省は、同社が米国人の就いていた同様の職を削減した後に外国人の社員を雇ったかどうかを調べている。"
+          },
+          {
+            "en": "In its applications, Kroger stated that it had not laid off workers in comparable positions.",
+            "ja": "クローガーは申請書の中で、同等の職の従業員を解雇したことはないと記載していた。"
+          },
+          {
+            "en": "However, officials say the company had cut many technology jobs in 2025.",
+            "ja": "しかし当局によれば、同社は2025年に多くの技術職を削減していたという。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The case matters because Kroger plans to eliminate about 3,000 corporate positions over three years.",
+            "ja": "この件が重要なのは、クローガーが3年かけて本社部門の職を約3,000削減する計画だからだ。"
+          },
+          {
+            "en": "That is roughly 37% of its corporate staff, as the company expands its use of artificial intelligence.",
+            "ja": "これは本社部門の人員の約37%にあたり、同社は人工知能（AI）の活用を広げている。"
+          },
+          {
+            "en": "Employers that sponsor foreign staff must show that no qualified American applicant is available.",
+            "ja": "外国人社員の身元を保証して永住権を申請する雇用主は、条件を満たす米国人の応募者がいないことを示さなければならない。"
+          },
+          {
+            "en": "No wrongdoing has been proven, and the freeze will last only during the investigation.",
+            "ja": "不正はまだ証明されておらず、審査の停止は調査が続く間に限られる。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "About how many corporate positions does Kroger plan to eliminate?",
+      "promptJa": "クローガーは本社部門の職を約いくつ削減する予定ですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "About 300",
+          "ja": "約300"
+        },
+        {
+          "key": "B",
+          "text": "About 1,000",
+          "ja": "約1,000"
+        },
+        {
+          "key": "C",
+          "text": "About 3,000",
+          "ja": "約3,000"
+        },
+        {
+          "key": "D",
+          "text": "About 37,000",
+          "ja": "約37,000"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第2段落1文目に Kroger plans to eliminate about 3,000 corporate positions over three years とある。(A) は本文にない数字。(B) も本文にない数字で、「だいたいこのくらいだろう」という思い込みを誘う選択肢。(D) は次の文の 37%（削減の割合）を人数のように見せた引っかけで、本文の別の数字を使っている。",
+      "evidence": {
+        "p": 1,
+        "s": 0
+      },
+      "tip": "数字を問う設問では、設問のキーワード（eliminate, corporate positions）と同じ語がある文を探し、その文の数字を選ぶ。近くにある割合（%）や年（2025）は引っかけになりやすいので単位まで確かめる。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why is the Labor Department investigating Kroger?",
+      "promptJa": "労働省はなぜクローガーを調査しているのですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "It raised grocery prices too quickly.",
+          "ja": "食品の値上げが急すぎた"
+        },
+        {
+          "key": "B",
+          "text": "It may have hired foreign staff after cutting similar jobs.",
+          "ja": "同様の職を削減後に外国人を雇った可能性"
+        },
+        {
+          "key": "C",
+          "text": "It refused to use artificial intelligence.",
+          "ja": "AIの利用を拒んだ"
+        },
+        {
+          "key": "D",
+          "text": "It failed to pay store workers on time.",
+          "ja": "店舗従業員への給与支払いが遅れた"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落3文目に The department is investigating whether the company hired foreign staff after cutting similar jobs held by Americans とあり、これを言い換えている。(A) の値上げは本文に出てこない。(C) は本文と逆で、同社はむしろAIの活用を広げている（第2段落2文目）。(D) の給与支払いも本文にない情報。",
+      "evidence": {
+        "p": 0,
+        "s": 2
+      },
+      "tip": "Why 型の設問は、本文の because / whether / investigating のような「理由・目的」を示す語の近くに根拠がある。正解の選択肢は may have hired のように本文を言い換えた形で出るので、語句ではなく意味が一致するものを選ぶ。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "application",
+      "pos": "名",
+      "ja": "申請、申込書",
+      "gloss": "",
+      "example": {
+        "en": "Please submit your application by Friday.",
+        "ja": "金曜日までに申請書を提出してください。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "green card",
+      "pos": "名",
+      "ja": "グリーンカード、永住権",
+      "gloss": "（＝外国人が米国に永く住み、働くことを認める許可証のこと）",
+      "example": {
+        "en": "After ten years in the company's U.S. office, she finally received her green card.",
+        "ja": "その会社の米国事務所で10年働いた後、彼女はついにグリーンカードを取得した。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "investigation",
+      "pos": "名",
+      "ja": "調査",
+      "gloss": "",
+      "example": {
+        "en": "The manager started an investigation into the missing shipment.",
+        "ja": "マネージャーは行方不明の出荷品について調査を始めた。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "comparable",
+      "pos": "形",
+      "ja": "同等の、匹敵する",
+      "gloss": "",
+      "example": {
+        "en": "The new office offers comparable space at a lower rent.",
+        "ja": "新しい事務所は、より安い家賃で同等の広さがある。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "eliminate",
+      "pos": "動",
+      "ja": "削減する、なくす",
+      "gloss": "",
+      "example": {
+        "en": "The new software will eliminate most paper forms.",
+        "ja": "新しいソフトウェアで紙の書類のほとんどがなくなる。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "sponsor",
+      "pos": "動",
+      "ja": "（ビザ申請などで）身元を保証する、後援する",
+      "gloss": "",
+      "example": {
+        "en": "Our company agreed to sponsor the local marathon this year.",
+        "ja": "当社は今年、地元のマラソン大会を後援することに同意した。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "qualified",
+      "pos": "形",
+      "ja": "資格のある、適任の",
+      "gloss": "",
+      "example": {
+        "en": "We are looking for a qualified accountant to join our team.",
+        "ja": "当チームに加わる有資格の会計士を探しています。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "applicant",
+      "pos": "名",
+      "ja": "応募者、申請者",
+      "gloss": "",
+      "example": {
+        "en": "Each applicant will be contacted within two weeks.",
+        "ja": "応募者全員に2週間以内に連絡します。"
+      }
+    }
+  ],
+  "glossary": {
+    "processing": {
+      "lemma": "process",
+      "pos": "動",
+      "ja": "処理する、審査する",
+      "note": ""
+    },
+    "applications": {
+      "lemma": "application",
+      "pos": "名",
+      "ja": "申請、申込書",
+      "note": ""
+    },
+    "grocery": {
+      "lemma": "grocery",
+      "pos": "名",
+      "ja": "食料品（店）",
+      "note": "grocery chain で「スーパーのチェーン」"
+    },
+    "chain": {
+      "lemma": "chain",
+      "pos": "名",
+      "ja": "チェーン店",
+      "note": ""
+    },
+    "green card": {
+      "lemma": "green card",
+      "pos": "名",
+      "ja": "永住権カード",
+      "note": ""
+    },
+    "allows": {
+      "lemma": "allow",
+      "pos": "動",
+      "ja": "許す、可能にする",
+      "note": "allow A to do で「Aが〜できるようにする」"
+    },
+    "permanently": {
+      "lemma": "permanently",
+      "pos": "副",
+      "ja": "永続的に",
+      "note": ""
+    },
+    "investigating": {
+      "lemma": "investigate",
+      "pos": "動",
+      "ja": "調査する",
+      "note": ""
+    },
+    "whether": {
+      "lemma": "whether",
+      "pos": "接",
+      "ja": "〜かどうか",
+      "note": ""
+    },
+    "hired": {
+      "lemma": "hire",
+      "pos": "動",
+      "ja": "雇う",
+      "note": ""
+    },
+    "staff": {
+      "lemma": "staff",
+      "pos": "名",
+      "ja": "社員、職員",
+      "note": "集合的に「社員たち」を表す"
+    },
+    "similar": {
+      "lemma": "similar",
+      "pos": "形",
+      "ja": "同様の",
+      "note": ""
+    },
+    "stated": {
+      "lemma": "state",
+      "pos": "動",
+      "ja": "述べる、記載する",
+      "note": ""
+    },
+    "laid off": {
+      "lemma": "lay off",
+      "pos": "熟",
+      "ja": "解雇する",
+      "note": "一時的・業績理由の解雇に使う"
+    },
+    "comparable": {
+      "lemma": "comparable",
+      "pos": "形",
+      "ja": "同等の",
+      "note": ""
+    },
+    "positions": {
+      "lemma": "position",
+      "pos": "名",
+      "ja": "職、地位",
+      "note": ""
+    },
+    "officials": {
+      "lemma": "official",
+      "pos": "名",
+      "ja": "当局者、役人",
+      "note": ""
+    },
+    "eliminate": {
+      "lemma": "eliminate",
+      "pos": "動",
+      "ja": "削減する、なくす",
+      "note": ""
+    },
+    "corporate": {
+      "lemma": "corporate",
+      "pos": "形",
+      "ja": "本社の、企業の",
+      "note": ""
+    },
+    "roughly": {
+      "lemma": "roughly",
+      "pos": "副",
+      "ja": "おおよそ",
+      "note": ""
+    },
+    "expands": {
+      "lemma": "expand",
+      "pos": "動",
+      "ja": "広げる、拡大する",
+      "note": ""
+    },
+    "artificial intelligence": {
+      "lemma": "artificial intelligence",
+      "pos": "名",
+      "ja": "人工知能（AI）",
+      "note": ""
+    },
+    "employers": {
+      "lemma": "employer",
+      "pos": "名",
+      "ja": "雇用主",
+      "note": ""
+    },
+    "sponsor": {
+      "lemma": "sponsor",
+      "pos": "動",
+      "ja": "身元を保証する",
+      "note": "ビザ・永住権の文脈で「保証人となって申請する」"
+    },
+    "qualified": {
+      "lemma": "qualified",
+      "pos": "形",
+      "ja": "資格のある、適任の",
+      "note": ""
+    },
+    "applicant": {
+      "lemma": "applicant",
+      "pos": "名",
+      "ja": "応募者",
+      "note": ""
+    },
+    "wrongdoing": {
+      "lemma": "wrongdoing",
+      "pos": "名",
+      "ja": "不正行為",
+      "note": ""
+    },
+    "proven": {
+      "lemma": "prove",
+      "pos": "動",
+      "ja": "証明する",
+      "note": "prove の過去分詞。proved も使う"
+    },
+    "freeze": {
+      "lemma": "freeze",
+      "pos": "名",
+      "ja": "凍結、停止",
+      "note": ""
+    },
+    "investigation": {
+      "lemma": "investigation",
+      "pos": "名",
+      "ja": "調査",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "過去完了（had＋過去分詞：過去のある時点より前のこと）",
+    "quote": "In its applications, Kroger stated that it had not laid off workers in comparable positions.",
+    "quoteJa": "クローガーは申請書の中で、同等の職の従業員を解雇したことはないと記載していた。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "had＋過去分詞（過去完了）は、「過去のある時点」よりさらに前に起きたこと・その時点までの経験を表す。この文では stated（申請書に書いた時点＝過去）が基準で、「解雇していない」のはそれより前の話なので had not laid off と過去完了になる。lay off（解雇する）の過去分詞は laid off。次の文の the company had cut many technology jobs も同じく、「申請より前に削減していた」という時間の前後関係を示している。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "・Kroger stated that it did not lay off workers. と過去形にすると、「書いた時点」と「解雇していない時期」の前後関係がぼやける。\n・直接話法にすると Kroger stated, \"We have not laid off workers.\"（現在完了）。間接話法で時制が1つ過去にずれ、have → had になる（時制の一致）。\n・By the time the manager arrived, the meeting had already started.（部長が着いた時には会議はもう始まっていた）も同じ使い方。"
+      },
+      {
+        "heading": "TOEIC での出題",
+        "body": "Part 5 では、文中に過去形の動詞（stated, arrived, realized）や by the time＋過去形 があるとき、空所に had＋過去分詞を選ばせる問題が定番。have laid off（現在完了）や lay off（現在形）が引っかけの選択肢になる。Part 7 では、過去完了の部分が「それ以前に起きていたこと」を表すので、出来事の順番を問う設問の根拠になりやすい。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "・The client said that it had already paid the invoice.（顧客は請求書をすでに支払ったと述べた）\n・We had completed the inspection before the new equipment arrived.（新しい機器が届く前に点検を終えていた）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "米労働省は2026年12月10日、クローガーの永住権申請の審査を止めた。同社は2025年に技術・データ分析の職を削った一方、申請書では「同等の職での解雇はない」と書いた疑いがある。10月には本社職約3,000人を3年で減らす計画も公表していた。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "米国で外国人社員にグリーンカードを出すには、会社がまず労働証明(labor certification)、通称PERMを取る必要がある。「同じ仕事をこなせる米国人の応募者がいない」ことを示す手続きだ。直前に同じ職種の米国人を解雇していれば、その人たちに声をかけたかが問われる。AIで本社職を減らしつつ外国人を採ると、説明が食い違いやすい。"
+    },
+    {
+      "heading": "📌 3. 他社ではどうだったか",
+      "body": "マイクロソフトは2026年10月8日、アドビやIT企業6社とともにPERMの対象から外され、申請の受付も審査も止まった。政府は「複数の連邦調査」を理由に挙げたが、停止の期限は示されていない。一方ウォルマートは同年2月、米国とカナダの全従業員約160万人に8時間のAI基礎講座を無料で開いた。ファーナーCEOも「数年後も人数はほぼ今と同じ」と大量解雇を否定している。前者は人を減らしながら外から採る姿勢を問われ、後者は今いる社員へのリスキリング(reskilling)を選んだ点が違う。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "みずほフィナンシャルグループは2026年2月、AIで事務の業務を今後10年で最大5,000人分減らす方針を示した。ただし解雇はせず、個人向け営業や資産運用の部門へ配置転換(redeployment)する計画で、2026〜28年度にはAIの開発・導入に最大1,000億円を投じる。人ではなく仕事の中身を入れ替えるやり方だ。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "labor certification",
+      "pos": "名",
+      "ja": "労働証明",
+      "gloss": "（＝外国人を雇う前に、同じ仕事に就ける国内の人がいないことを政府に認めてもらう手続きのこと）",
+      "example": {
+        "en": "The company spent six months getting a labor certification for its new engineer.",
+        "ja": "その会社は新しいエンジニアの労働証明を得るのに6か月かかった。"
+      }
+    },
+    {
+      "term": "reskilling",
+      "pos": "名",
+      "ja": "リスキリング、学び直し",
+      "gloss": "（＝社員に新しい仕事に必要な技能を身につけさせること）",
+      "example": {
+        "en": "The bank offers a reskilling program for staff whose jobs are changing.",
+        "ja": "その銀行は、仕事内容が変わる社員向けにリスキリングの研修を用意している。"
+      }
+    },
+    {
+      "term": "redeployment",
+      "pos": "名",
+      "ja": "配置転換、再配置",
+      "gloss": "（＝社員を別の部署や仕事に移すこと）",
+      "example": {
+        "en": "The redeployment of sales staff to the new branch will begin in April.",
+        "ja": "営業担当者の新支店への配置転換は4月に始まる。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "US Labor Department suspends Kroger green card applications, investigates foreign hiring",
+      "publisher": "Reuters (via Investing.com)",
+      "url": "https://www.investing.com/news/stock-market-news/us-labor-department-suspends-kroger-green-card-applications-investigates-foreign-hiring-5080991",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "U.S. suspends Kroger's green card applications",
+      "publisher": "Supermarket News",
+      "url": "https://www.supermarketnews.com/grocery-operations/u-s-suspends-kroger-s-green-card-applications",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "US Suspends Green Card Labor Certifications for Microsoft, Adobe, Six IT Firms",
+      "publisher": "Channel Insider",
+      "url": "https://www.channelinsider.com/ai/news-us-perm-suspension-microsoft-adobe-it-services-firms/",
+      "date": "2026-10-09"
+    },
+    {
+      "title": "How Walmart CEO John Furner is using his father's lessons—and AI—to steer a $1 trillion giant",
+      "publisher": "Fortune",
+      "url": "https://fortune.com/2026/03/10/walmart-ceo-john-furner-leadership-strategy-walmart-learned-from-father/",
+      "date": "2026-03-10"
+    },
+    {
+      "title": "銀行事務のAI代替広がる みずほ5000人分削減、営業や運用に配置転換",
+      "publisher": "日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUB270ZC0X20C26A2000000/",
+      "date": "2026-02-27"
+    }
+  ]
+}
