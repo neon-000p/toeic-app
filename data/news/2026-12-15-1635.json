@@ -1,0 +1,514 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-15-1635",
+  "date": "2026-12-15",
+  "time": "16:35",
+  "createdAt": "2026-12-15T16:35:00+09:00",
+  "genre": "テクノロジー",
+  "genreEn": "Technology",
+  "sample": false,
+  "title": {
+    "en": "EU Clears France's Plan to Keep Under-15s off Social Media",
+    "ja": "EU、仏の15歳未満SNS禁止案を容認"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "On Monday, the European Commission said it would not block France's plan to ban social media for children under 15.",
+            "ja": "月曜日、欧州委員会は、15歳未満の子どものSNS利用を禁止するフランスの計画を阻止しないと表明した。"
+          },
+          {
+            "en": "The decision clears the way for one of the strictest online rules in Europe.",
+            "ja": "この判断により、欧州で最も厳しい部類のネット規制への道が開かれた。"
+          },
+          {
+            "en": "However, the plan is not yet law, because the French parliament still needs to approve it.",
+            "ja": "ただし、フランス議会の承認がまだ必要なため、この計画はまだ法律にはなっていない。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "An earlier version of the ban was struck down by a French court in August.",
+            "ja": "禁止案の以前の版は、8月にフランスの裁判所によって無効とされた。"
+          },
+          {
+            "en": "The government then revised its draft in September to address concerns raised by the court and the Commission.",
+            "ja": "そこで政府は9月、裁判所と欧州委員会が示した懸念に対応するため、法案を修正した。"
+          },
+          {
+            "en": "Under the new plan, some younger teenagers could still use social media if their parents give permission.",
+            "ja": "新しい計画では、親が許可すれば、一部の低年齢の10代は引き続きSNSを使える可能性がある。"
+          },
+          {
+            "en": "Major platforms would also have to check the age of their users, possibly from 2027.",
+            "ja": "また大手のSNS事業者は、早ければ2027年から利用者の年齢を確認しなければならなくなる。"
+          },
+          {
+            "en": "For these platforms, the rule could mean extra costs for age checks and fewer young users.",
+            "ja": "こうした事業者にとって、この規制は年齢確認のための追加費用と若い利用者の減少を意味しうる。"
+          },
+          {
+            "en": "The EU is also discussing its own minimum age for social media, so other countries may follow.",
+            "ja": "EUもSNSの独自の最低年齢を議論しており、他の国々が後に続く可能性がある。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "According to the article, when was an earlier version of the ban struck down?",
+      "promptJa": "記事によると、禁止案の以前の版が無効とされたのはいつですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "In January",
+          "ja": "1月"
+        },
+        {
+          "key": "B",
+          "text": "In August",
+          "ja": "8月"
+        },
+        {
+          "key": "C",
+          "text": "In September",
+          "ja": "9月"
+        },
+        {
+          "key": "D",
+          "text": "In December",
+          "ja": "12月"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第2段落1文目に An earlier version of the ban was struck down by a French court in August. とある。(C) の September は、政府が法案を「修正した」時期（第2段落2文目）で、無効とされた時期ではない。(D) は欧州委員会が判断を示した現在の時期を連想させる引っかけで、本文では On Monday としか書かれていない。(A) の January は本文に出てこない。",
+      "evidence": {
+        "p": 1,
+        "s": 0
+      },
+      "tip": "Part 7 で「いつ」を問われたら、本文の月・年をすべて拾い、それぞれが「何の出来事の日付か」を確かめる。別の出来事の日付が引っかけの選択肢に並ぶのが定番。"
+    },
+    {
+      "id": "q2",
+      "type": "not",
+      "prompt": "What is NOT stated about France's plan?",
+      "promptJa": "フランスの計画について述べられていないものはどれですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "It still needs approval from parliament.",
+          "ja": "まだ議会の承認が必要だ"
+        },
+        {
+          "key": "B",
+          "text": "It was revised in September.",
+          "ja": "9月に修正された"
+        },
+        {
+          "key": "C",
+          "text": "It will charge platforms a fee for each young user.",
+          "ja": "若い利用者1人ごとに事業者から料金を取る"
+        },
+        {
+          "key": "D",
+          "text": "It may require platforms to check users' ages.",
+          "ja": "事業者に年齢確認を求める可能性がある"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第2段落5文目には extra costs for age checks（年齢確認のための追加費用）とあるが、これは事業者が自ら負う費用のことで、利用者1人ごとに料金を取るという記述はどこにもない。(A) は第1段落3文目 the French parliament still needs to approve it、(B) は第2段落2文目 revised its draft in September、(D) は第2段落4文目 Major platforms would also have to check the age of their users と一致するので、いずれも本文に述べられている。",
+      "evidence": {
+        "p": 1,
+        "s": 4
+      },
+      "tip": "NOT 問題は選択肢を1つずつ本文と照合し、述べられているものを消していく。本文の語（costs）を一部だけ借りて意味を変えた選択肢が正解（＝本文にない内容）になりやすい。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "block",
+      "pos": "動・名",
+      "ja": "阻止する、妨げる；障害",
+      "gloss": "",
+      "example": {
+        "en": "The city council blocked the plan to build a new parking lot.",
+        "ja": "市議会は新しい駐車場を建てる計画を阻止した。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "approve",
+      "pos": "動",
+      "ja": "承認する",
+      "gloss": "",
+      "example": {
+        "en": "The manager approved my request for a day off.",
+        "ja": "部長は私の休暇申請を承認した。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "version",
+      "pos": "名",
+      "ja": "版、型",
+      "gloss": "",
+      "example": {
+        "en": "Please send me the latest version of the contract.",
+        "ja": "契約書の最新版を送ってください。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "revised",
+      "pos": "動",
+      "ja": "修正した、改訂した（revise の過去形）",
+      "gloss": "",
+      "example": {
+        "en": "We revised the budget after the client changed the schedule.",
+        "ja": "顧客が日程を変えたので、私たちは予算を修正した。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "address",
+      "pos": "動",
+      "ja": "（問題などに）対処する、取り組む",
+      "gloss": "",
+      "example": {
+        "en": "The new policy addresses complaints about long waiting times.",
+        "ja": "新しい方針は待ち時間が長いという苦情に対処するものだ。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "permission",
+      "pos": "名",
+      "ja": "許可",
+      "gloss": "",
+      "example": {
+        "en": "Employees need permission from a supervisor to work from home.",
+        "ja": "在宅勤務には上司の許可が必要だ。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "platforms",
+      "pos": "名",
+      "ja": "プラットフォーム（platform の複数形）",
+      "gloss": "（＝SNSや動画サイトなど、多くの人が使うネット上のサービスの土台のこと）",
+      "example": {
+        "en": "The company sells its products on several online platforms.",
+        "ja": "その会社は複数のネット上のプラットフォームで商品を売っている。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "extra",
+      "pos": "形",
+      "ja": "追加の、余分の",
+      "gloss": "",
+      "example": {
+        "en": "There is an extra charge for express delivery.",
+        "ja": "速達配送には追加料金がかかる。"
+      }
+    }
+  ],
+  "glossary": {
+    "block": {
+      "lemma": "block",
+      "pos": "動",
+      "ja": "阻止する",
+      "note": ""
+    },
+    "ban": {
+      "lemma": "ban",
+      "pos": "動",
+      "ja": "禁止する",
+      "note": "名詞「禁止」としても使う"
+    },
+    "children": {
+      "lemma": "child",
+      "pos": "名",
+      "ja": "子ども",
+      "note": ""
+    },
+    "clears": {
+      "lemma": "clear",
+      "pos": "動",
+      "ja": "（障害を）取り除く",
+      "note": "clear the way for〜：〜への道を開く"
+    },
+    "strictest": {
+      "lemma": "strict",
+      "pos": "形",
+      "ja": "厳しい",
+      "note": "最上級"
+    },
+    "online": {
+      "lemma": "online",
+      "pos": "形",
+      "ja": "ネット上の",
+      "note": ""
+    },
+    "rules": {
+      "lemma": "rule",
+      "pos": "名",
+      "ja": "規則",
+      "note": ""
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "副",
+      "ja": "しかし",
+      "note": ""
+    },
+    "parliament": {
+      "lemma": "parliament",
+      "pos": "名",
+      "ja": "議会",
+      "note": ""
+    },
+    "approve": {
+      "lemma": "approve",
+      "pos": "動",
+      "ja": "承認する",
+      "note": ""
+    },
+    "earlier": {
+      "lemma": "early",
+      "pos": "形",
+      "ja": "以前の",
+      "note": "比較級"
+    },
+    "version": {
+      "lemma": "version",
+      "pos": "名",
+      "ja": "版",
+      "note": ""
+    },
+    "struck": {
+      "lemma": "strike",
+      "pos": "動",
+      "ja": "（strike down で）無効にする",
+      "note": "strike-struck-struck"
+    },
+    "court": {
+      "lemma": "court",
+      "pos": "名",
+      "ja": "裁判所",
+      "note": ""
+    },
+    "revised": {
+      "lemma": "revise",
+      "pos": "動",
+      "ja": "修正する",
+      "note": ""
+    },
+    "draft": {
+      "lemma": "draft",
+      "pos": "名",
+      "ja": "草案",
+      "note": ""
+    },
+    "address": {
+      "lemma": "address",
+      "pos": "動",
+      "ja": "対処する",
+      "note": ""
+    },
+    "concerns": {
+      "lemma": "concern",
+      "pos": "名",
+      "ja": "懸念",
+      "note": ""
+    },
+    "raised": {
+      "lemma": "raise",
+      "pos": "動",
+      "ja": "（問題を）提起する",
+      "note": ""
+    },
+    "teenagers": {
+      "lemma": "teenager",
+      "pos": "名",
+      "ja": "10代の若者",
+      "note": "13〜19歳"
+    },
+    "permission": {
+      "lemma": "permission",
+      "pos": "名",
+      "ja": "許可",
+      "note": ""
+    },
+    "major": {
+      "lemma": "major",
+      "pos": "形",
+      "ja": "大手の、主要な",
+      "note": ""
+    },
+    "platforms": {
+      "lemma": "platform",
+      "pos": "名",
+      "ja": "プラットフォーム",
+      "note": ""
+    },
+    "check": {
+      "lemma": "check",
+      "pos": "動",
+      "ja": "確認する",
+      "note": ""
+    },
+    "possibly": {
+      "lemma": "possibly",
+      "pos": "副",
+      "ja": "ひょっとすると",
+      "note": ""
+    },
+    "extra": {
+      "lemma": "extra",
+      "pos": "形",
+      "ja": "追加の",
+      "note": ""
+    },
+    "costs": {
+      "lemma": "cost",
+      "pos": "名",
+      "ja": "費用",
+      "note": ""
+    },
+    "discussing": {
+      "lemma": "discuss",
+      "pos": "動",
+      "ja": "議論する",
+      "note": "discuss about とは言わない"
+    },
+    "minimum": {
+      "lemma": "minimum",
+      "pos": "形",
+      "ja": "最低の",
+      "note": ""
+    },
+    "follow": {
+      "lemma": "follow",
+      "pos": "動",
+      "ja": "後に続く",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "助動詞 could＋条件の if 節（〜すれば…できる可能性がある）",
+    "quote": "Under the new plan, some younger teenagers could still use social media if their parents give permission.",
+    "quoteJa": "新しい計画では、親が許可すれば、一部の低年齢の10代は引き続きSNSを使える可能性がある。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "主節 some younger teenagers could still use social media に、条件を表す if their parents give permission が続く形。could は can の過去形だが、ここでは過去ではなく「（条件がそろえば）〜できる可能性がある」という控えめな見通しを表す。計画はまだ法律になっていないので、will（確実に〜する）ではなく could でぼかしている。if 節の中は未来のことでも現在形（give）を使う点にも注意。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "・can にすると Some younger teenagers can use social media if their parents give permission.（〜使える）と、すでに決まったルールのように聞こえる。\n・if を as long as（〜する限り）や with（〜があれば）で言い換えると、… could still use social media with their parents' permission. となる。\n・同じ記事の the rule could mean extra costs も「〜を意味しうる」という可能性の could。"
+      },
+      {
+        "heading": "TOEIC での出題",
+        "body": "Part 5 では if 節の動詞の形が狙われる。If the shipment ------ on time, we could start the project.（arrives が正解、will arrive は誤り）のように、条件の if 節では未来でも現在形を選ぶ。Part 7 では could / may / might を含む文が「確定した事実」なのか「可能性」なのかを区別させる設問が多く、確定と言い切った選択肢は誤りになりやすい。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "・We could finish the report by Friday if the data arrives tomorrow.（データが明日届けば、金曜までに報告書を仕上げられるかもしれません）\n・If you need more time, we could move the meeting to next week.（もっと時間が必要なら、会議を来週に移すこともできます）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "欧州委員会は2026年12月14日、フランスの「15歳未満のSNS禁止」計画を止めないと表明した。8月に憲法評議会が旧案を無効とし、政府は9月に修正案を出していた。施行には議会の再承認が要り、年齢確認の義務は2027年からとなる可能性がある。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "EUでは、加盟国がネット上のサービスに独自の規制をかける場合、事前に欧州委員会へ案を通知し、EU全体のルールとぶつからないか審査を受ける。今回はその審査を通った形だ。禁止を実際に機能させる鍵は、利用者が本当に15歳以上かを確かめる年齢確認(age verification)で、その仕組みづくりと費用は主にSNS事業者が負う。"
+    },
+    {
+      "heading": "📌 3. 他国の年齢規制はどうだったか",
+      "body": "オーストラリアは2025年12月10日、世界に先駆けて16歳未満のSNS利用を禁止した。規制当局によると、開始から約半月で各社が約470万の未成年アカウントへのアクセスを止めた。マレーシアは2026年6月1日に16歳未満の禁止を始めたが、対象を国内利用者800万人以上の大手に絞り、16歳未満と判定された利用者には写真や動画を移すための1か月の猶予期間(grace period)を設けた。前者は一斉に大量のアカウントを止める形、後者は対象を大手に限り移行期間を置く形という違いがある。"
+    },
+    {
+      "heading": "📌 4. 日本では",
+      "body": "日本は一律禁止をとらない。こども家庭庁の有識者作業部会は2026年12月7日、大手SNS事業者に年齢確認を義務づけ、保護者による管理機能(parental controls)の提供も求める骨子をまとめた。重大な違反には罰則も設ける。国は2026年度にLINEヤフーなどから青少年の利用者情報の扱いを聞き取っており、2027年の通常国会に改正法案の提出を目指す。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "age verification",
+      "pos": "名",
+      "ja": "年齢確認",
+      "gloss": "（＝利用者が決められた年齢に達しているかを確かめる手続きのこと）",
+      "example": {
+        "en": "The website added age verification before customers can buy wine.",
+        "ja": "そのサイトはワインを買う前に年齢確認を加えた。"
+      }
+    },
+    {
+      "term": "grace period",
+      "pos": "名",
+      "ja": "猶予期間",
+      "gloss": "（＝新しいルールや支払いに対応するまで待ってもらえる期間のこと）",
+      "example": {
+        "en": "Customers have a ten-day grace period to pay the bill.",
+        "ja": "顧客には請求書の支払いに10日間の猶予期間がある。"
+      }
+    },
+    {
+      "term": "parental controls",
+      "pos": "名",
+      "ja": "保護者による管理機能",
+      "gloss": "（＝子どもの利用時間や見られる内容を親が設定できる機能のこと）",
+      "example": {
+        "en": "The new tablet comes with simple parental controls.",
+        "ja": "その新しいタブレットには簡単な保護者向け管理機能が付いている。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "EU gives France greenlight to ban under-15s from social media",
+      "publisher": "Euronews",
+      "url": "https://www.euronews.com/2026/12/14/eu-gives-france-greenlight-to-ban-under-15s-from-social-media",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "France social media ban for under-15s cleared by EU Commission",
+      "publisher": "The Connexion",
+      "url": "https://www.connexionfrance.com/news/european-commission-will-not-block-french-plans-for-social-media-ban-for-under-15s/835221",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Social media platforms removed 4.7 million accounts after Australia banned them for children younger than 16",
+      "publisher": "PBS NewsHour (AP)",
+      "url": "https://www.pbs.org/newshour/world/social-media-platforms-removed-4-7-million-accounts-after-australia-banned-them-for-children-younger-than-16",
+      "date": "2026-01-16"
+    },
+    {
+      "title": "Malaysia enforces ban on social media accounts for children younger than 16",
+      "publisher": "WTOP (AP)",
+      "url": "https://wtop.com/social-media/2026/06/malaysia-enforces-ban-on-social-media-accounts-for-children-younger-than-16/",
+      "date": "2026-06-01"
+    },
+    {
+      "title": "子のＳＮＳ、年齢確認厳格化を 事業者に罰則も―こども家庭庁作業部会",
+      "publisher": "時事通信",
+      "url": "https://www.jiji.com/jc/article?k=2026120700448&g=soc&m=rss",
+      "date": "2026-12-07"
+    }
+  ]
+}
