@@ -1,0 +1,518 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-17-0535",
+  "date": "2026-12-17",
+  "time": "05:35",
+  "createdAt": "2026-12-17T05:35:00+09:00",
+  "genre": "小売・消費",
+  "genreEn": "Retail & Consumer",
+  "sample": false,
+  "title": {
+    "en": "U.S. Retail Sales Flat as Cheaper Gas Frees Up Spending",
+    "ja": "米小売売上高は横ばい、ガソリン安で他の消費に余力"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "U.S. retail sales were unchanged in November, the Commerce Department said on Wednesday.",
+            "ja": "米商務省は水曜日、11月の米小売売上高が前月から横ばいだったと発表した。"
+          },
+          {
+            "en": "The flat result followed a revised 0.3% increase in October.",
+            "ja": "この横ばいは、10月の0.3%増（改定値）に続くものだった。"
+          },
+          {
+            "en": "The main reason was cheaper gasoline, which pulled sales at gas stations down 5.3%.",
+            "ja": "主な要因はガソリンの値下がりで、これによりガソリンスタンドの売上高は5.3%減少した。"
+          },
+          {
+            "en": "Excluding gas stations, however, retail sales rose 0.5%, a sign that shoppers are still willing to spend.",
+            "ja": "しかし、ガソリンスタンドを除くと小売売上高は0.5%増えており、消費者がなお積極的にお金を使おうとしていることを示している。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "Gas prices fell about 11% last month, leaving consumers with more money for other purchases.",
+            "ja": "先月はガソリン価格が約11%下がり、消費者はほかの買い物に回せるお金が増えた。"
+          },
+          {
+            "en": "Online retailers saw sales climb 0.9%, while clothing stores reported a 1.8% gain.",
+            "ja": "ネット通販業者の売上高は0.9%伸び、衣料品店は1.8%の増加となった。"
+          },
+          {
+            "en": "Sporting goods, hobby and book stores also posted strong results, with sales rising 1.9%.",
+            "ja": "スポーツ用品・趣味用品・書籍の店も好調で、売上高は1.9%増えた。"
+          },
+          {
+            "en": "Economists had expected core sales, which are closest to overall consumer spending, to rise 0.4%.",
+            "ja": "エコノミストは、個人消費全体に最も近いとされるコア売上高が0.4%増えると予想していた。"
+          },
+          {
+            "en": "The data are not adjusted for inflation, but they suggest that consumer demand remains firm.",
+            "ja": "このデータは物価の変動を調整していないが、消費者の需要が底堅いことを示している。"
+          },
+          {
+            "en": "Still, gas prices were about 50 cents higher than a year earlier.",
+            "ja": "それでも、ガソリン価格は1年前より約50セント高い水準にあった。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "How much did retail sales rise when gas stations are excluded?",
+      "promptJa": "ガソリンスタンドを除くと、小売売上高はどれだけ増えましたか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "0.3%",
+          "ja": "0.3%"
+        },
+        {
+          "key": "B",
+          "text": "0.4%",
+          "ja": "0.4%"
+        },
+        {
+          "key": "C",
+          "text": "0.5%",
+          "ja": "0.5%"
+        },
+        {
+          "key": "D",
+          "text": "0.9%",
+          "ja": "0.9%"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第1段落最後の文に「Excluding gas stations, however, retail sales rose 0.5%」とあります。(A) 0.3% は10月の増加率（改定値）、(B) 0.4% はエコノミストが予想していたコア売上高の伸び、(D) 0.9% はネット通販業者の伸び率で、いずれも本文の別の数字を使った引っかけです。",
+      "evidence": {
+        "p": 0,
+        "s": 3
+      },
+      "tip": "数字を問う設問では、設問の条件（ここでは when gas stations are excluded）と同じ言い換え（Excluding gas stations）を本文から探し、その直後の数字を取りましょう。本文に出てくる別の数字はほぼ必ず誤答選択肢に使われます。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "According to the article, why were total retail sales flat in November?",
+      "promptJa": "記事によると、11月の小売売上高全体が横ばいだったのはなぜですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Online sales dropped sharply.",
+          "ja": "ネット通販の売上が急減した"
+        },
+        {
+          "key": "B",
+          "text": "Gasoline became cheaper.",
+          "ja": "ガソリンが安くなった"
+        },
+        {
+          "key": "C",
+          "text": "Many clothing stores closed.",
+          "ja": "多くの衣料品店が閉店した"
+        },
+        {
+          "key": "D",
+          "text": "Economists lowered their forecast.",
+          "ja": "エコノミストが予想を下げた"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落3文目に「The main reason was cheaper gasoline, which pulled sales at gas stations down 5.3%」とあり、ガソリン安でスタンドの売上が減ったことが横ばいの主因です。(A) ネット通販は0.9%増えており本文と逆の内容です。(C) 衣料品店はむしろ1.8%増で、閉店の話は本文にありません。(D) エコノミストの予想（0.4%増）は出てきますが、予想を下げたという記述はなく、売上が横ばいになった理由でもありません。",
+      "evidence": {
+        "p": 0,
+        "s": 2
+      },
+      "tip": "why を問う設問では、本文の The main reason was ～ / because / due to などの理由を示す表現を探しましょう。正解は本文の語句（cheaper gasoline）を言い換えた選択肢（Gasoline became cheaper）になることが多いです。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "unchanged",
+      "pos": "形",
+      "ja": "変わらない、横ばいの",
+      "gloss": "",
+      "example": {
+        "en": "The price of the service will remain unchanged next year.",
+        "ja": "そのサービスの料金は来年も変わらない。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "revised",
+      "pos": "形",
+      "ja": "改定された、修正された",
+      "gloss": "",
+      "example": {
+        "en": "Please check the revised schedule for the sales meeting.",
+        "ja": "営業会議の修正版スケジュールを確認してください。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "willing",
+      "pos": "形",
+      "ja": "（～する）意思がある、前向きな",
+      "gloss": "",
+      "example": {
+        "en": "Our manager is willing to discuss a flexible work plan.",
+        "ja": "私たちの上司は柔軟な勤務計画について話し合う意思がある。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "purchase",
+      "pos": "名・動",
+      "ja": "購入（品）；購入する",
+      "gloss": "",
+      "example": {
+        "en": "Customers can return a purchase within 30 days.",
+        "ja": "お客様は購入品を30日以内に返品できる。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "retailer",
+      "pos": "名",
+      "ja": "小売業者、小売店",
+      "gloss": "",
+      "example": {
+        "en": "The retailer plans to open five new stores next spring.",
+        "ja": "その小売業者は来春に新店舗を5つ開く予定だ。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "gain",
+      "pos": "名・動",
+      "ja": "増加、利益；得る",
+      "gloss": "",
+      "example": {
+        "en": "The company reported a 5% gain in quarterly sales.",
+        "ja": "その会社は四半期の売上高が5%増えたと発表した。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "post",
+      "pos": "動",
+      "ja": "（業績・結果を）計上する、発表する",
+      "gloss": "",
+      "example": {
+        "en": "The firm posted record profits last year.",
+        "ja": "その会社は昨年、過去最高の利益を計上した。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "adjust",
+      "pos": "動",
+      "ja": "調整する",
+      "gloss": "",
+      "example": {
+        "en": "We adjusted the budget after the price increase.",
+        "ja": "値上げを受けて、私たちは予算を調整した。"
+      }
+    }
+  ],
+  "glossary": {
+    "retail": {
+      "lemma": "retail",
+      "pos": "名",
+      "ja": "小売",
+      "note": ""
+    },
+    "unchanged": {
+      "lemma": "unchanged",
+      "pos": "形",
+      "ja": "横ばいの、変わらない",
+      "note": ""
+    },
+    "revised": {
+      "lemma": "revised",
+      "pos": "形",
+      "ja": "改定された",
+      "note": "統計では「改定値」の意味"
+    },
+    "increase": {
+      "lemma": "increase",
+      "pos": "名",
+      "ja": "増加",
+      "note": ""
+    },
+    "gasoline": {
+      "lemma": "gasoline",
+      "pos": "名",
+      "ja": "ガソリン",
+      "note": "gas と略すことが多い"
+    },
+    "pulled": {
+      "lemma": "pull",
+      "pos": "動",
+      "ja": "引っぱった",
+      "note": "pull A down で「Aを押し下げる」"
+    },
+    "excluding": {
+      "lemma": "excluding",
+      "pos": "前",
+      "ja": "～を除いて",
+      "note": ""
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "副",
+      "ja": "しかしながら",
+      "note": ""
+    },
+    "willing": {
+      "lemma": "willing",
+      "pos": "形",
+      "ja": "前向きな",
+      "note": "be willing to do で「～する意思がある」"
+    },
+    "leaving": {
+      "lemma": "leave",
+      "pos": "動",
+      "ja": "（ある状態に）しておく",
+      "note": "leave A with B で「AにBを残す」"
+    },
+    "purchases": {
+      "lemma": "purchase",
+      "pos": "名",
+      "ja": "購入品、買い物",
+      "note": ""
+    },
+    "retailers": {
+      "lemma": "retailer",
+      "pos": "名",
+      "ja": "小売業者",
+      "note": ""
+    },
+    "climb": {
+      "lemma": "climb",
+      "pos": "動",
+      "ja": "上昇する",
+      "note": "see A climb で「Aが上昇する」"
+    },
+    "reported": {
+      "lemma": "report",
+      "pos": "動",
+      "ja": "報告した、発表した",
+      "note": ""
+    },
+    "gain": {
+      "lemma": "gain",
+      "pos": "名",
+      "ja": "増加",
+      "note": ""
+    },
+    "posted": {
+      "lemma": "post",
+      "pos": "動",
+      "ja": "計上した",
+      "note": "post strong results で「好業績を上げる」"
+    },
+    "economists": {
+      "lemma": "economist",
+      "pos": "名",
+      "ja": "エコノミスト",
+      "note": ""
+    },
+    "expected": {
+      "lemma": "expect",
+      "pos": "動",
+      "ja": "予想した",
+      "note": "expect A to do で「Aが～すると予想する」"
+    },
+    "core": {
+      "lemma": "core",
+      "pos": "形",
+      "ja": "中核の",
+      "note": "core sales は一部品目を除いた売上高"
+    },
+    "closest": {
+      "lemma": "close",
+      "pos": "形",
+      "ja": "最も近い",
+      "note": ""
+    },
+    "overall": {
+      "lemma": "overall",
+      "pos": "形",
+      "ja": "全体の",
+      "note": ""
+    },
+    "consumer": {
+      "lemma": "consumer",
+      "pos": "名",
+      "ja": "消費者",
+      "note": ""
+    },
+    "spending": {
+      "lemma": "spending",
+      "pos": "名",
+      "ja": "支出、消費",
+      "note": ""
+    },
+    "adjusted": {
+      "lemma": "adjust",
+      "pos": "動",
+      "ja": "調整された",
+      "note": "adjusted for inflation で「物価調整済みの」"
+    },
+    "inflation": {
+      "lemma": "inflation",
+      "pos": "名",
+      "ja": "物価上昇、インフレ",
+      "note": ""
+    },
+    "suggest": {
+      "lemma": "suggest",
+      "pos": "動",
+      "ja": "示唆する",
+      "note": ""
+    },
+    "demand": {
+      "lemma": "demand",
+      "pos": "名",
+      "ja": "需要",
+      "note": ""
+    },
+    "remains": {
+      "lemma": "remain",
+      "pos": "動",
+      "ja": "～のままである",
+      "note": ""
+    },
+    "firm": {
+      "lemma": "firm",
+      "pos": "形",
+      "ja": "堅調な",
+      "note": "名詞の firm（会社）と区別"
+    },
+    "earlier": {
+      "lemma": "earlier",
+      "pos": "副",
+      "ja": "以前に",
+      "note": "a year earlier で「1年前」"
+    }
+  },
+  "grammar": {
+    "topic": "付帯状況の with（with＋名詞＋分詞：～が…しながら・～が…した状態で）",
+    "quote": "Sporting goods, hobby and book stores also posted strong results, with sales rising 1.9%.",
+    "quoteJa": "スポーツ用品・趣味用品・書籍の店も好調で、売上高は1.9%増えた。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "〈with＋名詞＋現在分詞〉は「（名詞）が～している状態で」と、主文の内容に状況や結果を付け加える「付帯状況の with」です。ここでは with sales rising 1.9% で「売上高が1.9%伸びて」と、posted strong results（好調だった）の中身を数字で補っています。名詞と分詞の間に「主語と動詞」の関係（sales are rising）があるのがポイントです。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "接続詞を使うと …posted strong results, and their sales rose 1.9%. と書けます。名詞が「～される」側なら過去分詞を使い、with the contract signed（契約が結ばれた状態で）となります。分詞の代わりに形容詞や副詞を置く with the door open / with sales up 1.9% の形もよく見られます。"
+      },
+      {
+        "heading": "TOEIC での出題",
+        "body": "Part 5 では with + 名詞 + (rising / risen / rise / to rise) のように分詞の形を選ばせる問題が出ます。名詞が自分で動く（sales rise）なら現在分詞、されるもの（the report completed）なら過去分詞と判断します。Part 7 の決算記事では with profits up 10% のような形で数字の補足に頻出します。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "The project ended on schedule, with all tasks completed by Friday.（金曜までに全作業を終え、計画は予定通り完了した）／ Our team met the sales goal, with online orders increasing by 20%.（オンライン注文が20%増え、チームは売上目標を達成した）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "米商務省が12月16日に発表した11月の小売売上高は前月比で横ばいだった。ガソリン価格が約11%下がり、ガソリンスタンドの売上高が5.3%減ったためだ。一方、スタンドを除くと0.5%増え、ネット通販は0.9%、衣料品店は1.8%伸びた。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "小売売上高は物価の変動を差し引かない金額の統計なので、ガソリンが値下がりすると、給油量が同じでも売上は減って見える。そこで市場は、値動きの大きい一部の品目を除いたコア小売売上高(core retail sales)を重視する。GDPの個人消費に最も近い数字とされ、エコノミストは11月を0.4%増と予想していた。"
+    },
+    {
+      "heading": "📌 3. 米小売大手の明暗",
+      "body": "ウォルマートは11月に発表した直近の四半期決算で、既存店売上高(comparable sales)が2.9%増え、米国のネット通販は23%伸びた。年間の売上見通しを4.9〜5.2%増に引き上げ、年内3度目の上方修正となった。一方、ホームデポは同じ時期の既存店売上高が2.2%増にとどまり、通期の見通しも約1.4%増だった。日用品を安く速く届ける会社と、住宅まわりの出費に頼る会社とで、消費の伸びの取り込み方に差が出た。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "イオンは2026年9月、全国約1万店でプライベートブランド(private brand)145品目を期間限定で値下げした。帝国データバンクによると、同月の飲食料品の値上げは4,923品目と年内最多だった。同社は12月2日からも緑茶飲料4品目を値下げし、物価高で節約する客を自社ブランドの安さで引き留めている。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "core retail sales",
+      "pos": "熟",
+      "ja": "コア小売売上高",
+      "gloss": "（＝値動きの大きい一部の品目を除いた小売売上高のこと）",
+      "example": {
+        "en": "Analysts watch core retail sales to judge consumer demand.",
+        "ja": "アナリストは消費者の需要を判断するためにコア小売売上高を注視する。"
+      }
+    },
+    {
+      "term": "comparable sales",
+      "pos": "熟",
+      "ja": "既存店売上高",
+      "gloss": "（＝開店から一定期間たった店だけで比べた売上高のこと）",
+      "example": {
+        "en": "The chain's comparable sales rose 3% in the spring.",
+        "ja": "そのチェーンの既存店売上高は春に3%増えた。"
+      }
+    },
+    {
+      "term": "private brand",
+      "pos": "熟",
+      "ja": "プライベートブランド、自社ブランド",
+      "gloss": "（＝小売業者が独自に企画して売る商品のこと）",
+      "example": {
+        "en": "The supermarket sells its private brand coffee at a lower price.",
+        "ja": "そのスーパーは自社ブランドのコーヒーを安い価格で売っている。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Retail sales flat in November as gas station sales drop",
+      "publisher": "WPXI (Associated Press)",
+      "url": "https://www.wpxi.com/news/business/retail-sales-flatten/YF3RWUPJ643T7MMYTFMC4PANXM/",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "U.S. retail sales flat in November as gas prices fell",
+      "publisher": "UPI",
+      "url": "https://www.upi.com/Top_News/US/2026/12/16/november-2026-retail-sales-flat-falling-gas-prices/5821797445935",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Walmart raises its outlook for the year for the 3rd time after a solid quarter, fueled by e-commerce",
+      "publisher": "WPXI (Associated Press)",
+      "url": "https://www.wpxi.com/news/business/walmart-raises/EWZMVZKFEE7HDHEIZFU6BXGY4I/",
+      "date": "2026-11-19"
+    },
+    {
+      "title": "The Home Depot Announces Third Quarter Fiscal 2026 Results; Updates Fiscal 2026 Guidance",
+      "publisher": "Finviz (PR Newswire)",
+      "url": "https://finviz.com/news/423768/the-home-depot-announces-third-quarter-fiscal-2026-results-updates-fiscal-2026-guidance",
+      "date": "2026-11-17"
+    },
+    {
+      "title": "【イオン】トップバリュ145品目を期間限定値下げ",
+      "publisher": "ヨムーノ",
+      "url": "https://yomuno.jp/posts/141716",
+      "date": "2026-08-30"
+    }
+  ]
+}
