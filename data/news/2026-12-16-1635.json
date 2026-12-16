@@ -508,5 +508,24 @@
       "url": "https://www.novuna.co.uk/media/xg1i4vg0/novuna-review-of-the-year-2025-26.pdf",
       "date": ""
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2026-12-16-1635/00.mp3",
+      "audio/2026-12-16-1635/01.mp3",
+      "audio/2026-12-16-1635/02.mp3",
+      "audio/2026-12-16-1635/03.mp3",
+      "audio/2026-12-16-1635/04.mp3",
+      "audio/2026-12-16-1635/05.mp3",
+      "audio/2026-12-16-1635/06.mp3",
+      "audio/2026-12-16-1635/07.mp3",
+      "audio/2026-12-16-1635/08.mp3",
+      "audio/2026-12-16-1635/09.mp3"
+    ],
+    "voice": "Leda",
+    "bytes": 234680,
+    "model": "gemini-3.8-flash-tts",
+    "madeAt": "2026-12-16T07:41:02.631Z",
+    "trimmed": true
+  }
 }
