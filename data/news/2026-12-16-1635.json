@@ -1,0 +1,512 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-16-1635",
+  "date": "2026-12-16",
+  "time": "16:35",
+  "createdAt": "2026-12-16T16:35:00+09:00",
+  "genre": "金融",
+  "genreEn": "Finance",
+  "sample": false,
+  "title": {
+    "en": "UK Regulator Drops £9.1 Billion Car Loan Compensation Plan",
+    "ja": "英当局、91億ポンドの自動車ローン補償策を撤回"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "Britain's financial regulator, the Financial Conduct Authority (FCA), has abandoned its plan to compensate millions of car buyers.",
+            "ja": "英国の金融規制当局である金融行為監督機構（FCA）は、数百万人の自動車購入者に補償する計画を撤回した。"
+          },
+          {
+            "en": "The industry-wide scheme was expected to cost lenders about £9.1 billion.",
+            "ja": "この業界一律の制度は、貸し手に約91億ポンドの負担が生じると見込まれていた。"
+          },
+          {
+            "en": "On Tuesday, the regulator said it had found more errors in the data used to design the plan.",
+            "ja": "同当局は火曜日、計画の設計に使ったデータにさらに誤りが見つかったと発表した。"
+          },
+          {
+            "en": "It also said that a replacement scheme was very unlikely.",
+            "ja": "また、代わりの制度を設ける可能性は極めて低いとも述べた。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The plan followed a Supreme Court ruling on hidden commissions, which are fees paid by lenders to car dealers.",
+            "ja": "この計画は、隠れた手数料に関する最高裁判所の判決を受けたものだった。この手数料とは、貸し手が自動車販売店に支払う報酬のことである。"
+          },
+          {
+            "en": "Under the scheme, customers would have received an average of about £830 per loan agreement.",
+            "ja": "制度のもとでは、顧客はローン契約1件あたり平均約830ポンドを受け取るはずだった。"
+          },
+          {
+            "en": "However, several lenders had challenged the plan in court, and a hearing was planned for February.",
+            "ja": "しかし複数の貸し手がこの計画に法的に異議を申し立てており、2月に審理が予定されていた。"
+          },
+          {
+            "en": "Now, each lender must handle complaints individually through the normal process.",
+            "ja": "今後は、各貸し手が通常の手続きで苦情を個別に処理しなければならない。"
+          },
+          {
+            "en": "Customers who are not satisfied can still take their case to an independent ombudsman.",
+            "ja": "結果に納得できない顧客は、引き続き独立したオンブズマン（苦情処理機関）に申し立てることができる。"
+          },
+          {
+            "en": "Some critics warn that consumers may lose a simple, coordinated way to get their money back.",
+            "ja": "一部の批判的な人々は、消費者がお金を取り戻すための簡単で統一された手段を失うおそれがあると警告している。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "How much was the scheme expected to cost lenders?",
+      "promptJa": "この制度は貸し手にどれくらいの負担になると見込まれていましたか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "About £830",
+          "ja": "約830ポンド"
+        },
+        {
+          "key": "B",
+          "text": "About £7.5 billion",
+          "ja": "約75億ポンド"
+        },
+        {
+          "key": "C",
+          "text": "About £9.1 billion",
+          "ja": "約91億ポンド"
+        },
+        {
+          "key": "D",
+          "text": "About £16 billion",
+          "ja": "約160億ポンド"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第1段落2文目に The industry-wide scheme was expected to cost lenders about £9.1 billion. とある。(A) の 830ポンドは、顧客1人が契約1件あたりに受け取るはずだった平均額（第2段落2文目）で、業界全体の負担額ではない。(B) の 75億ポンドと (D) の 160億ポンドは本文に出てこない数字。",
+      "evidence": {
+        "p": 0,
+        "s": 1
+      },
+      "tip": "Part 7 の数字問題では「誰にとっての、何の金額か」を確かめる。全体の総額と1件あたりの平均額が同じ本文に並ぶと、片方が引っかけの選択肢になる。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why did the regulator abandon the plan?",
+      "promptJa": "規制当局はなぜその計画を撤回したのですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "The Supreme Court ordered it to stop.",
+          "ja": "最高裁が中止を命じたから"
+        },
+        {
+          "key": "B",
+          "text": "It found more errors in its data.",
+          "ja": "データにさらに誤りが見つかったから"
+        },
+        {
+          "key": "C",
+          "text": "Lenders had already paid all customers.",
+          "ja": "貸し手がすでに全顧客に支払ったから"
+        },
+        {
+          "key": "D",
+          "text": "Consumer groups asked it to cancel the plan.",
+          "ja": "消費者団体が中止を求めたから"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落3文目に the regulator said it had found more errors in the data used to design the plan とあり、これが撤回の理由。(A) の最高裁は、計画のきっかけになった判決を出した存在（第2段落1文目）で、中止を命じたわけではない。(C) のような記述は本文にない。(D) は逆で、批判的な人々は制度がなくなることを心配している（第2段落最終文）。",
+      "evidence": {
+        "p": 0,
+        "s": 2
+      },
+      "tip": "理由を問う設問では、本文に出てくる固有名詞（ここでは Supreme Court）を使った誤答に注意する。名前が本文にあっても、本文での役割と選択肢の内容が一致しているかを確かめる。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "abandon",
+      "pos": "動",
+      "ja": "（計画などを）断念する、撤回する",
+      "gloss": "",
+      "example": {
+        "en": "The company abandoned its plan to open a new office in Osaka.",
+        "ja": "その会社は大阪に新しい事務所を開く計画を断念した。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "compensate",
+      "pos": "動",
+      "ja": "補償する、埋め合わせる",
+      "gloss": "",
+      "example": {
+        "en": "The airline will compensate passengers for the delay.",
+        "ja": "その航空会社は遅延について乗客に補償する。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "lender",
+      "pos": "名",
+      "ja": "貸し手、融資元",
+      "gloss": "",
+      "example": {
+        "en": "Several lenders offered the company a loan.",
+        "ja": "複数の貸し手がその会社に融資を申し出た。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "regulator",
+      "pos": "名",
+      "ja": "規制当局",
+      "gloss": "",
+      "example": {
+        "en": "The regulator approved the new product last week.",
+        "ja": "規制当局は先週、その新製品を承認した。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "replacement",
+      "pos": "名",
+      "ja": "代わりのもの、後任",
+      "gloss": "",
+      "example": {
+        "en": "We are looking for a replacement for our sales manager.",
+        "ja": "当社は営業部長の後任を探している。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "commission",
+      "pos": "名",
+      "ja": "手数料、歩合",
+      "gloss": "（＝商品を売ったり紹介したりした人に支払われる報酬のこと）",
+      "example": {
+        "en": "Sales staff receive a commission on each contract.",
+        "ja": "営業担当者は契約ごとに手数料を受け取る。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "handle",
+      "pos": "動",
+      "ja": "処理する、対応する",
+      "gloss": "",
+      "example": {
+        "en": "Our support team handles about 200 complaints a day.",
+        "ja": "当社のサポートチームは1日に約200件の苦情に対応している。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "coordinated",
+      "pos": "形",
+      "ja": "統一のとれた、調整された",
+      "gloss": "",
+      "example": {
+        "en": "The two departments made a coordinated effort to cut costs.",
+        "ja": "2つの部署は連携してコスト削減に取り組んだ。"
+      }
+    }
+  ],
+  "glossary": {
+    "regulator": {
+      "lemma": "regulator",
+      "pos": "名",
+      "ja": "規制当局",
+      "note": ""
+    },
+    "abandoned": {
+      "lemma": "abandon",
+      "pos": "動",
+      "ja": "撤回した、断念した",
+      "note": "abandon a plan で「計画を取りやめる」"
+    },
+    "compensate": {
+      "lemma": "compensate",
+      "pos": "動",
+      "ja": "補償する",
+      "note": "compensate A for B で「BについてAに補償する」"
+    },
+    "scheme": {
+      "lemma": "scheme",
+      "pos": "名",
+      "ja": "制度、計画",
+      "note": "英国英語では公的な制度によく使う"
+    },
+    "expected": {
+      "lemma": "expect",
+      "pos": "動",
+      "ja": "見込む",
+      "note": "be expected to do で「〜すると見込まれる」"
+    },
+    "lenders": {
+      "lemma": "lender",
+      "pos": "名",
+      "ja": "貸し手",
+      "note": ""
+    },
+    "lender": {
+      "lemma": "lender",
+      "pos": "名",
+      "ja": "貸し手",
+      "note": ""
+    },
+    "errors": {
+      "lemma": "error",
+      "pos": "名",
+      "ja": "誤り",
+      "note": ""
+    },
+    "design": {
+      "lemma": "design",
+      "pos": "動",
+      "ja": "設計する",
+      "note": ""
+    },
+    "replacement": {
+      "lemma": "replacement",
+      "pos": "名",
+      "ja": "代わりのもの",
+      "note": ""
+    },
+    "unlikely": {
+      "lemma": "unlikely",
+      "pos": "形",
+      "ja": "ありそうにない",
+      "note": ""
+    },
+    "ruling": {
+      "lemma": "ruling",
+      "pos": "名",
+      "ja": "判決、裁定",
+      "note": ""
+    },
+    "hidden": {
+      "lemma": "hidden",
+      "pos": "形",
+      "ja": "隠れた",
+      "note": ""
+    },
+    "commissions": {
+      "lemma": "commission",
+      "pos": "名",
+      "ja": "手数料",
+      "note": ""
+    },
+    "fees": {
+      "lemma": "fee",
+      "pos": "名",
+      "ja": "料金、報酬",
+      "note": ""
+    },
+    "dealers": {
+      "lemma": "dealer",
+      "pos": "名",
+      "ja": "販売店",
+      "note": ""
+    },
+    "received": {
+      "lemma": "receive",
+      "pos": "動",
+      "ja": "受け取る",
+      "note": ""
+    },
+    "average": {
+      "lemma": "average",
+      "pos": "名",
+      "ja": "平均",
+      "note": "an average of＋数で「平均〜」"
+    },
+    "agreement": {
+      "lemma": "agreement",
+      "pos": "名",
+      "ja": "契約",
+      "note": ""
+    },
+    "challenged": {
+      "lemma": "challenge",
+      "pos": "動",
+      "ja": "異議を唱える",
+      "note": "challenge A in court で「Aを法廷で争う」"
+    },
+    "hearing": {
+      "lemma": "hearing",
+      "pos": "名",
+      "ja": "審理、公聴会",
+      "note": ""
+    },
+    "handle": {
+      "lemma": "handle",
+      "pos": "動",
+      "ja": "処理する",
+      "note": ""
+    },
+    "complaints": {
+      "lemma": "complaint",
+      "pos": "名",
+      "ja": "苦情",
+      "note": ""
+    },
+    "individually": {
+      "lemma": "individually",
+      "pos": "副",
+      "ja": "個別に",
+      "note": ""
+    },
+    "satisfied": {
+      "lemma": "satisfied",
+      "pos": "形",
+      "ja": "満足した",
+      "note": ""
+    },
+    "independent": {
+      "lemma": "independent",
+      "pos": "形",
+      "ja": "独立した",
+      "note": ""
+    },
+    "ombudsman": {
+      "lemma": "ombudsman",
+      "pos": "名",
+      "ja": "苦情処理機関",
+      "note": "苦情を中立の立場で裁く人・機関"
+    },
+    "critics": {
+      "lemma": "critic",
+      "pos": "名",
+      "ja": "批判する人",
+      "note": ""
+    },
+    "coordinated": {
+      "lemma": "coordinated",
+      "pos": "形",
+      "ja": "統一された、調整された",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "関係代名詞 which の非制限用法（, which〜：直前の名詞を補足説明する）",
+    "quote": "The plan followed a Supreme Court ruling on hidden commissions, which are fees paid by lenders to car dealers.",
+    "quoteJa": "この計画は、隠れた手数料に関する最高裁判所の判決を受けたものだった。この手数料とは、貸し手が自動車販売店に支払う報酬のことである。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "名詞（hidden commissions）の後ろにコンマを置き、which で始まる節を続ける「非制限用法」。コンマの前で文はいったん完結しており、which 以下は「ちなみに、それは〜だ」と付け足しの説明をする。ここでは which are fees … で「隠れた手数料とは何か」を説明している。fees の後ろの paid by lenders は過去分詞の後置修飾（貸し手によって支払われる手数料）。"
+      },
+      {
+        "heading": "書き換え",
+        "body": "…hidden commissions. These are fees paid by lenders to car dealers. と2文に分けても意味は同じ。which は and they（＝and these commissions）と考えると分かりやすい。コンマの無い制限用法 commissions which are … にすると「（いろいろある手数料のうち）〜という手数料」と範囲を絞る意味になる。"
+      },
+      {
+        "heading": "TOEIC での狙われ方",
+        "body": "Part 5 ではコンマの直後の空所に関係代名詞を選ばせる問題が出る。コンマの後ろには that は使えないので、物なら which、人なら who を選ぶ。また Part 7 では、which 以下に専門語の言い換え（定義）が書かれていることが多く、語の意味を問う設問の根拠になる。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "Please read the attached contract, which explains the new payment terms.（添付の契約書をお読みください。新しい支払条件が説明されています。）／We moved to the Osaka office, which is closer to our main client.（大阪事務所に移りました。主要取引先に近い場所です。）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "英金融行為監督機構(FCA)は12月15日、自動車ローンの補償制度を撤回した。業界の負担は約91億ポンドと見込まれていた。設計データに新たな分類の誤りが見つかり、2月の審判所での審理で制度を守ることをやめた。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "問題は、販売店がローンを紹介した見返りに貸し手から受け取る手数料。顧客に十分知らされないまま金利が上乗せされた点が不適切販売(mis-selling)とされた。FCAは業界一律の消費者補償(redress)で一気に片づけるつもりだったが、今後は各社が通常の苦情手続きで原則8週間以内に回答し、不満があれば金融オンブズマンに持ち込む形に戻る。"
+    },
+    {
+      "heading": "📌 3. 過去の補償問題",
+      "body": "1件目は英国のPPI（ローン返済保険）の不適切販売。2011年から苦情1件ずつ補償が進み、2019年8月29日の申請期限を経て、同年12月までの支払いは累計383億ポンドに達した。英国史上最大の消費者補償である。2件目はロイズ銀行グループ。自動車ローン部門ブラックホースを抱え、19.5億ポンドの引当金(provision)を積んだうえで、2026年春にFCAの最終案を確認しても積み増しは不要とした。PPIは苦情1件ずつの処理が約9年続いて巨額化したのに対し、ロイズは早い段階で損失を見積もって備えた点が違う。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "三菱HCキャピタルの英国子会社（ブランド名Novuna）もこの問題の影響を受けた。同社の2025/26年度の報告書によると、自動車ローン手数料に関する引当金の計上が主因で、税引前利益が前年より4,150万ポンド減った。業界一律の制度がなくなったため、同社も苦情件数や支払額の見積もりを自社で立て直すことになる。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "mis-selling",
+      "pos": "名",
+      "ja": "不適切販売",
+      "gloss": "（＝商品の中身やリスクを十分説明せずに売ること）",
+      "example": {
+        "en": "The bank paid customers after a mis-selling case.",
+        "ja": "その銀行は不適切販売の問題を受けて顧客に支払いをした。"
+      }
+    },
+    {
+      "term": "redress",
+      "pos": "名",
+      "ja": "救済、補償",
+      "gloss": "（＝不当な扱いを受けた人に損害を埋め合わせること）",
+      "example": {
+        "en": "Customers can seek redress if the product was faulty.",
+        "ja": "製品に欠陥があれば、顧客は補償を求めることができる。"
+      }
+    },
+    {
+      "term": "provision",
+      "pos": "名",
+      "ja": "引当金",
+      "gloss": "（＝将来の支払いに備えて、先に費用として計上しておくお金のこと）",
+      "example": {
+        "en": "The company set aside a provision for possible refunds.",
+        "ja": "その会社は返金に備えて引当金を計上した。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "FCA scraps £9.1bn motor finance compensation scheme after admitting more data errors",
+      "publisher": "AOL (PA Media)",
+      "url": "https://www.aol.co.uk/articles/fca-scraps-9-1bn-motor-080713000.html",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "FCA Abandons £9.1bn Car Finance Compensation Scheme After Discovering Further Data Errors",
+      "publisher": "International Business Times",
+      "url": "https://www.ibtimes.sg/fca-abandons-9-1bn-car-finance-compensation-scheme-after-discovering-further-data-errors-97541",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "Banks pay £38bn over PPI in 'largest consumer redress in history'",
+      "publisher": "AOL",
+      "url": "https://www.aol.com/news/ppi-misselling-banks-fca-compensation-total-100349583.html",
+      "date": ""
+    },
+    {
+      "title": "Lloyds sticks with GBP2 billion motor finance provision",
+      "publisher": "Morningstar",
+      "url": "https://www.morningstar.co.uk/uk/news/AN_1775114321274785000/lloyds-sticks-with-gbp2-billion-motor-finance-provision-.aspx",
+      "date": "2026-04-02"
+    },
+    {
+      "title": "Novuna Review of the Year 2025/26",
+      "publisher": "Novuna (Mitsubishi HC Capital UK)",
+      "url": "https://www.novuna.co.uk/media/xg1i4vg0/novuna-review-of-the-year-2025-26.pdf",
+      "date": ""
+    }
+  ]
+}
