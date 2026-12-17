@@ -494,5 +494,22 @@
       "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/030126-japans-nyk-suspends-strait-of-hormuz-transit-after-missile-attacks",
       "date": "2026-03-01"
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2026-12-17-1635/00.mp3",
+      "audio/2026-12-17-1635/01.mp3",
+      "audio/2026-12-17-1635/02.mp3",
+      "audio/2026-12-17-1635/03.mp3",
+      "audio/2026-12-17-1635/04.mp3",
+      "audio/2026-12-17-1635/05.mp3",
+      "audio/2026-12-17-1635/06.mp3",
+      "audio/2026-12-17-1635/07.mp3"
+    ],
+    "voice": "Leda",
+    "bytes": 201568,
+    "model": "gemini-3.8-flash-tts",
+    "madeAt": "2026-12-17T07:39:53.241Z",
+    "trimmed": true
+  }
 }
