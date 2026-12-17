@@ -1,0 +1,522 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-18-0535",
+  "date": "2026-12-18",
+  "time": "05:35",
+  "createdAt": "2026-12-18T05:35:00+09:00",
+  "genre": "医療",
+  "genreEn": "Healthcare",
+  "sample": false,
+  "title": {
+    "en": "U.S. Approves First Blood Test for Many Cancers",
+    "ja": "米国、複数のがんを調べる血液検査を初承認"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "On Tuesday, U.S. health regulators approved the first blood test that screens for many types of cancer at once.",
+            "ja": "火曜日、米国の保健当局は、多くの種類のがんを一度に調べる初の血液検査を承認した。"
+          },
+          {
+            "en": "The test, called Galleri, is made by the American company Grail.",
+            "ja": "「Galleri（ガレリ）」と呼ばれるこの検査は、米企業のGrail（グレイル）が手がけている。"
+          },
+          {
+            "en": "It is approved for adults aged 50 and older who show no signs of cancer.",
+            "ja": "対象は、がんの兆候が見られない50歳以上の成人である。"
+          },
+          {
+            "en": "On the same day, the company lowered its price from $949 to $799.",
+            "ja": "同じ日、同社は価格を949ドルから799ドルに引き下げた。"
+          },
+          {
+            "en": "The new price applies to patients who pay for the test themselves.",
+            "ja": "新価格は、検査費用を自分で支払う患者に適用される。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The approval is an important milestone, but it does not guarantee insurance coverage.",
+            "ja": "今回の承認は重要な節目だが、保険が適用されることを保証するものではない。"
+          },
+          {
+            "en": "Most health insurance plans still do not pay for the test.",
+            "ja": "ほとんどの医療保険は、今も検査費用を支払っていない。"
+          },
+          {
+            "en": "The test also has limits: in studies, it missed about two-thirds of cancers.",
+            "ja": "この検査には限界もあり、研究ではがんの約3分の2を見逃した。"
+          },
+          {
+            "en": "Because of this, a negative result does not prove that a person is cancer-free.",
+            "ja": "そのため、陰性の結果が出ても、その人にがんがないことの証明にはならない。"
+          },
+          {
+            "en": "Regulators also chose not to call it an \"early\" detection test.",
+            "ja": "当局はまた、これを「早期」発見の検査とは呼ばないことにした。"
+          },
+          {
+            "en": "Rival companies sell similar tests without this approval, so the decision gives the company an advantage.",
+            "ja": "競合各社はこの承認なしに類似の検査を販売しており、今回の決定は同社に優位性をもたらす。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "What is the new price for patients who pay for the test themselves?",
+      "promptJa": "検査費用を自分で支払う患者にとっての新しい価格はいくらですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "$949",
+          "ja": "949ドル"
+        },
+        {
+          "key": "B",
+          "text": "$799",
+          "ja": "799ドル"
+        },
+        {
+          "key": "C",
+          "text": "$850",
+          "ja": "850ドル"
+        },
+        {
+          "key": "D",
+          "text": "$500",
+          "ja": "500ドル"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落4文目に the company lowered its price from $949 to $799 とあり、続く5文目で The new price applies to patients who pay for the test themselves. と、この新価格が自費の患者向けであることが分かる。(A) の $949 は値下げ前の旧価格で、from $949 の from（〜から）を見落とすと選んでしまう。(C) の $850 と (D) の $500 は本文にない数字である。",
+      "evidence": {
+        "p": 0,
+        "s": 3
+      },
+      "tip": "from A to B（AからBへ）は変化を表す定番の形で、Part 7 では「変化前の数字」がそのまま誤答に使われる。new / current / previous など、設問がどちらの時点を聞いているかを先に確認する。"
+    },
+    {
+      "id": "q2",
+      "type": "not",
+      "prompt": "What is NOT mentioned as a limit or problem of the test?",
+      "promptJa": "この検査の限界や問題点として述べられていないものはどれですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Most insurance plans do not pay for it.",
+          "ja": "ほとんどの保険が支払わない"
+        },
+        {
+          "key": "B",
+          "text": "It missed many cancers in studies.",
+          "ja": "研究で多くのがんを見逃した"
+        },
+        {
+          "key": "C",
+          "text": "It takes several months to get results.",
+          "ja": "結果が出るまで数か月かかる"
+        },
+        {
+          "key": "D",
+          "text": "A negative result does not prove a person is cancer-free.",
+          "ja": "陰性でもがんがない証明にならない"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。結果が出るまでの期間については本文のどこにも書かれていない。(A) は第2段落2文目の Most health insurance plans still do not pay for the test、(B) は第2段落3文目の it missed about two-thirds of cancers（about two-thirds を many と言い換えている）、(D) は第2段落4文目の a negative result does not prove that a person is cancer-free に対応しており、いずれも本文に記載がある。",
+      "evidence": {
+        "p": 1,
+        "s": 2
+      },
+      "tip": "NOT問題では、選択肢が本文の言い換え（about two-thirds → many）になっていることが多い。語句が完全に一致しなくても、意味が同じなら「書かれている」と判断して消していく。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "regulator",
+      "pos": "名",
+      "ja": "規制当局、監督官庁",
+      "gloss": "",
+      "example": {
+        "en": "The company must send the safety report to regulators by March.",
+        "ja": "その会社は3月までに安全報告書を規制当局に提出しなければならない。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "approve",
+      "pos": "動",
+      "ja": "承認する、認可する",
+      "gloss": "",
+      "example": {
+        "en": "The manager approved the budget for the new project.",
+        "ja": "部長は新しいプロジェクトの予算を承認した。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "screen",
+      "pos": "名・動",
+      "ja": "（病気などを）検査する、ふるい分ける",
+      "gloss": "（＝多くの人の中から病気の人や条件に合う人を調べて見つけること）",
+      "example": {
+        "en": "Our HR team screens all applicants before the interview.",
+        "ja": "人事チームは面接の前に全応募者を選考する。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "milestone",
+      "pos": "名",
+      "ja": "節目、重要な段階",
+      "gloss": "",
+      "example": {
+        "en": "Opening our tenth store was a major milestone for the company.",
+        "ja": "10店舗目の開店は、会社にとって大きな節目だった。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "guarantee",
+      "pos": "名・動",
+      "ja": "保証する、確約する",
+      "gloss": "",
+      "example": {
+        "en": "We cannot guarantee delivery by Friday.",
+        "ja": "金曜日までの配達はお約束できません。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "coverage",
+      "pos": "名",
+      "ja": "（保険の）補償、適用範囲",
+      "gloss": "",
+      "example": {
+        "en": "The new plan offers better dental coverage for employees.",
+        "ja": "新しいプランでは、従業員の歯科の補償が手厚くなる。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "rival",
+      "pos": "名・形",
+      "ja": "競合する、競争相手（の）",
+      "gloss": "",
+      "example": {
+        "en": "A rival firm opened a store across the street.",
+        "ja": "競合する会社が通りの向かいに店を開いた。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "advantage",
+      "pos": "名",
+      "ja": "優位性、利点",
+      "gloss": "",
+      "example": {
+        "en": "Fast delivery gives us an advantage over other suppliers.",
+        "ja": "迅速な配送は、他の業者に対する当社の強みだ。"
+      }
+    }
+  ],
+  "glossary": {
+    "health": {
+      "lemma": "health",
+      "pos": "名",
+      "ja": "健康、保健",
+      "note": "health regulators で「保健当局」"
+    },
+    "regulators": {
+      "lemma": "regulator",
+      "pos": "名",
+      "ja": "規制当局",
+      "note": ""
+    },
+    "approved": {
+      "lemma": "approve",
+      "pos": "動",
+      "ja": "承認した",
+      "note": "be approved for 〜 で「〜向けに承認される」"
+    },
+    "screens": {
+      "lemma": "screen",
+      "pos": "動",
+      "ja": "検査する",
+      "note": "screen for 〜 で「〜がないか調べる」"
+    },
+    "types": {
+      "lemma": "type",
+      "pos": "名",
+      "ja": "種類",
+      "note": ""
+    },
+    "at once": {
+      "lemma": "at once",
+      "pos": "熟",
+      "ja": "一度に、同時に",
+      "note": ""
+    },
+    "adults": {
+      "lemma": "adult",
+      "pos": "名",
+      "ja": "成人",
+      "note": ""
+    },
+    "aged": {
+      "lemma": "aged",
+      "pos": "形",
+      "ja": "〜歳の",
+      "note": "aged 50 and older で「50歳以上の」"
+    },
+    "signs": {
+      "lemma": "sign",
+      "pos": "名",
+      "ja": "兆候、しるし",
+      "note": ""
+    },
+    "lowered": {
+      "lemma": "lower",
+      "pos": "動",
+      "ja": "下げた",
+      "note": ""
+    },
+    "applies": {
+      "lemma": "apply",
+      "pos": "動",
+      "ja": "適用される",
+      "note": "apply to 〜 で「〜に当てはまる」"
+    },
+    "approval": {
+      "lemma": "approval",
+      "pos": "名",
+      "ja": "承認",
+      "note": ""
+    },
+    "milestone": {
+      "lemma": "milestone",
+      "pos": "名",
+      "ja": "節目",
+      "note": ""
+    },
+    "guarantee": {
+      "lemma": "guarantee",
+      "pos": "動",
+      "ja": "保証する",
+      "note": ""
+    },
+    "insurance": {
+      "lemma": "insurance",
+      "pos": "名",
+      "ja": "保険",
+      "note": ""
+    },
+    "coverage": {
+      "lemma": "coverage",
+      "pos": "名",
+      "ja": "補償、適用",
+      "note": "insurance coverage で「保険の適用」"
+    },
+    "plans": {
+      "lemma": "plan",
+      "pos": "名",
+      "ja": "（保険の）プラン",
+      "note": ""
+    },
+    "limits": {
+      "lemma": "limit",
+      "pos": "名",
+      "ja": "限界",
+      "note": ""
+    },
+    "missed": {
+      "lemma": "miss",
+      "pos": "動",
+      "ja": "見逃した",
+      "note": ""
+    },
+    "two-thirds": {
+      "lemma": "two-thirds",
+      "pos": "名",
+      "ja": "3分の2",
+      "note": ""
+    },
+    "negative": {
+      "lemma": "negative",
+      "pos": "形",
+      "ja": "陰性の",
+      "note": "検査では positive（陽性）の反対"
+    },
+    "result": {
+      "lemma": "result",
+      "pos": "名",
+      "ja": "結果",
+      "note": ""
+    },
+    "prove": {
+      "lemma": "prove",
+      "pos": "動",
+      "ja": "証明する",
+      "note": ""
+    },
+    "cancer-free": {
+      "lemma": "cancer-free",
+      "pos": "形",
+      "ja": "がんのない",
+      "note": "-free は「〜のない」（tax-free など）"
+    },
+    "chose": {
+      "lemma": "choose",
+      "pos": "動",
+      "ja": "選んだ",
+      "note": "choose not to do で「〜しないことにする」"
+    },
+    "detection": {
+      "lemma": "detection",
+      "pos": "名",
+      "ja": "発見、検出",
+      "note": ""
+    },
+    "rival": {
+      "lemma": "rival",
+      "pos": "形",
+      "ja": "競合する",
+      "note": ""
+    },
+    "similar": {
+      "lemma": "similar",
+      "pos": "形",
+      "ja": "似た、類似の",
+      "note": ""
+    },
+    "decision": {
+      "lemma": "decision",
+      "pos": "名",
+      "ja": "決定",
+      "note": ""
+    },
+    "advantage": {
+      "lemma": "advantage",
+      "pos": "名",
+      "ja": "優位性",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "不定詞の否定形（choose not to do：〜しないことを選ぶ）",
+    "quote": "Regulators also chose not to call it an \"early\" detection test.",
+    "quoteJa": "当局はまた、これを「早期」発見の検査とは呼ばないことにした。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "to不定詞を否定するときは、not を to の直前に置いて not to do とする。chose not to call it 〜 は「それを〜と呼ばないことを選んだ」という意味で、否定されているのは choose（選ぶ）ではなく call（呼ぶ）の部分である。call A B（AをBと呼ぶ）の形も含まれている。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "chose not to call it 〜（呼ばないことにした＝あえて呼ばなかった）と did not choose to call it 〜（呼ぶことを選ばなかった）は、not の位置で意味の重点が変わる。前者は「呼ばない」という意図的な判断をはっきり示す。同じ形を取る動詞に decide not to do、try not to do、promise not to do、ask A not to do がある。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では to not do や not do のような誤った語順の選択肢が並び、not to do を選ばせる問題が出る。特に ask / remind / advise A not to do（Aに〜しないよう頼む・念を押す・助言する）は社内通知の定番。Part 7 では decided not to 〜 が「計画の中止・見送り」を表し、設問の根拠になりやすい。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "The board decided not to raise prices this year.（取締役会は今年は値上げしないことを決めた）／Please remind staff not to leave their laptops in meeting rooms.（ノートPCを会議室に置き忘れないよう、社員に念を押してください）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "12月15日、米食品医薬品局（FDA）は50歳以上向けに、1回の採血で複数のがんを調べる検査を初めて承認した。同社は同日、自費価格(self-pay price)を949ドルから799ドルへ16%下げ、株価は約9%下がった。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "米国では、国の承認と保険で払われるかどうかは別の手続きだ。承認は「安全で効果がある」という国の判断にすぎず、保険会社や公的保険が費用を払う保険償還(reimbursement)は、別の審査や法律で決まる。そのため承認の直後は、利用者の多くが全額を自分で払う。値下げで、保険が付くまでの間も受けやすくした形だ。"
+    },
+    {
+      "heading": "📌 3. 他社は承認と保険をどう進めたか",
+      "body": "米Guardant Healthは2024年7月、大腸がんの血液検査でFDA承認を得た。それまでは自費895ドルで売り、公的保険の対象外だった。承認後の2025年4月から、公的保険が1件1,495ドルを払うようになった。一方、米Exact Sciencesは2025年9月、承認を待たずに自社の検査室だけで行う臨床検査室開発検査(laboratory-developed test)として、複数がんの血液検査を689ドルで発売した。保険は使えない。前者は承認を先に取って保険につなげ、後者は低価格で早く市場に出た。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "名古屋大学発のCraifは、尿でがんのリスクを調べる検査を2022年から販売し、導入医療機関は2,500を超えた。保険が使えない分、岡山県新庄村は交付金で住民負担ゼロの検査を始め、電成社は福利厚生として社員に提供している。同社は2026年12月11日に約15億円を調達し、米国での保険適用を見込んだ製品の立ち上げに充てるとした。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "self-pay price",
+      "pos": "名",
+      "ja": "自費価格",
+      "gloss": "（＝保険を使わず利用者が全額を払うときの価格のこと）",
+      "example": {
+        "en": "The clinic lists its self-pay price for each checkup on its website.",
+        "ja": "そのクリニックは、各健診の自費価格をウェブサイトに載せている。"
+      }
+    },
+    {
+      "term": "reimbursement",
+      "pos": "名",
+      "ja": "保険償還、払い戻し",
+      "gloss": "（＝かかった費用を保険会社や会社があとから支払うこと）",
+      "example": {
+        "en": "Submit your receipts by Friday to receive reimbursement for travel costs.",
+        "ja": "出張費の払い戻しを受けるには、金曜までに領収書を提出してください。"
+      }
+    },
+    {
+      "term": "laboratory-developed test",
+      "pos": "名",
+      "ja": "臨床検査室開発検査",
+      "gloss": "（＝検査会社が自社の検査室だけで開発・実施する検査のこと）",
+      "example": {
+        "en": "The lab offers a laboratory-developed test that is not sold to other companies.",
+        "ja": "その検査会社は、他社には販売しない自社開発の検査を提供している。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
+      "publisher": "U.S. Food and Drug Administration",
+      "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "Exact Sciences Launches Cancerguard, First-of-Its-Kind Multi-Cancer Early Detection Blood Test",
+      "publisher": "Business Wire",
+      "url": "https://www.businesswire.com/news/home/20250910938880/en/Exact-Sciences-Launches-Cancerguard-First-of-Its-Kind-Multi-Cancer-Early-Detection-Blood-Test",
+      "date": "2025-09-10"
+    },
+    {
+      "title": "FDA approves Grail's Galleri as first multi-cancer blood test as company cuts price and growth outlook",
+      "publisher": "Stock Analysis",
+      "url": "https://stockanalysis.com/news/fda-approves-grail-galleri-cancer-blood-test/",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "Medicare To Reimburse Guardant Health's Shield Colorectal Cancer Test At $1,495 Starting April 2025",
+      "publisher": "Benzinga",
+      "url": "https://www.benzinga.com/25/03/44259889/medicare-to-reimburse-guardant-healths-shield-colorectal-cancer-test-at-1495-starting-april-2025-analyst-sees-as-positive-development",
+      "date": "2025-03-11"
+    },
+    {
+      "title": "尿を用いたがんリスク検査「マイシグナル」を手がける「Craif」が15億円調達",
+      "publisher": "創業手帳",
+      "url": "https://sogyotecho.jp/news/20261211craif/",
+      "date": "2026-12-11"
+    }
+  ]
+}
