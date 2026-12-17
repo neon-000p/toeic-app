@@ -1,0 +1,498 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-17-1635",
+  "date": "2026-12-17",
+  "time": "16:35",
+  "createdAt": "2026-12-17T16:35:00+09:00",
+  "genre": "エネルギー",
+  "genreEn": "Energy",
+  "sample": false,
+  "title": {
+    "en": "Tanker Attacks Near Hormuz Push Oil Prices Higher",
+    "ja": "ホルムズ付近でタンカー攻撃、原油価格が上昇"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "Oil prices jumped more than 3% on Wednesday after new attacks on tankers near the Strait of Hormuz.",
+            "ja": "水曜日、ホルムズ海峡付近でタンカーへの新たな攻撃があったことを受け、原油価格は3%以上急伸した。"
+          },
+          {
+            "en": "The narrow waterway is the main sea route for oil shipped out of the region.",
+            "ja": "この狭い海峡は、同地域から積み出される原油の主要な海上ルートである。"
+          },
+          {
+            "en": "Iran's military said four tankers were on fire and announced what it called a new phase of control over ship traffic.",
+            "ja": "イランの軍は、タンカー4隻が炎上していると発表し、船舶の通航に対する「新たな管理段階」と称するものを宣言した。"
+          },
+          {
+            "en": "Separately, drones hit tankers that were loading fuel at ports outside the strait.",
+            "ja": "これとは別に、海峡の外の港で燃料を積み込んでいたタンカーも無人機の攻撃を受けた。"
+          },
+          {
+            "en": "A surprise drop in crude stocks in the United States also helped lift prices.",
+            "ja": "米国の原油在庫が予想外に減少したことも、価格の押し上げにつながった。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "According to the International Energy Agency, oil exports from the region fell by nearly one million barrels a day in November.",
+            "ja": "国際エネルギー機関（IEA）によると、11月の同地域からの石油輸出は日量100万バレル近く減少した。"
+          },
+          {
+            "en": "Shipping costs have also risen, because owners must pay more for insurance to sail through dangerous waters.",
+            "ja": "危険な海域を航行するために船主が保険料を多く払わなければならず、輸送費も上昇している。"
+          },
+          {
+            "en": "Many forecasters still expect global supply to exceed demand next year, so the price gains may be limited.",
+            "ja": "多くの予測機関は依然として来年は世界の供給が需要を上回ると見ており、そのため価格の上昇は限定的になる可能性がある。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "According to the article, how much did oil exports from the region fall in November?",
+      "promptJa": "記事によると、11月に同地域からの石油輸出はどれだけ減少しましたか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "By more than 3%",
+          "ja": "3%超"
+        },
+        {
+          "key": "B",
+          "text": "By four tankers a day",
+          "ja": "1日あたりタンカー4隻分"
+        },
+        {
+          "key": "C",
+          "text": "By nearly one million barrels a day",
+          "ja": "日量100万バレル近く"
+        },
+        {
+          "key": "D",
+          "text": "By about half",
+          "ja": "約半分"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。 According to the International Energy Agency, oil exports from the region fell by nearly one million barrels a day in November. とある（第2段落1文目）。(A) の「3%超」は輸出ではなく原油価格の上昇幅（第1段落1文目）。(B) の「4隻」は炎上したとされるタンカーの数で、1日あたりの輸出量ではない。(D) の「約半分」は本文にない情報である。",
+      "evidence": {
+        "p": 1,
+        "s": 0
+      },
+      "tip": "数字を問う問題では、本文の別の数字（3%、4隻）や本文にない数字が誤答に使われる。設問の主語（ここでは exports）と同じ主語の文を探し、その文の数字だけを選ぶ。"
+    },
+    {
+      "id": "q2",
+      "type": "not",
+      "prompt": "What is NOT mentioned as a reason oil prices rose?",
+      "promptJa": "原油価格が上昇した理由として述べられていないものはどれですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Attacks on tankers near the strait",
+          "ja": "海峡付近でのタンカー攻撃"
+        },
+        {
+          "key": "B",
+          "text": "Drone strikes on ships loading fuel",
+          "ja": "燃料積み込み中の船への無人機攻撃"
+        },
+        {
+          "key": "C",
+          "text": "A drop in crude stocks in the United States",
+          "ja": "米国の原油在庫の減少"
+        },
+        {
+          "key": "D",
+          "text": "A decision by producers to cut output",
+          "ja": "産油国による減産の決定"
+        }
+      ],
+      "answer": "D",
+      "explanation": "正解は (D)。産油国の減産については本文のどこにも書かれていない。(A) は第1段落1文目の attacks on oil tankers near the Strait of Hormuz、(B) は第1段落4文目の drones hit tankers that were loading fuel、(C) は第1段落5文目の A surprise drop in crude stocks in the United States also helped lift prices に対応しており、いずれも本文に記載がある。",
+      "evidence": {
+        "p": 0,
+        "s": 4
+      },
+      "tip": "NOT問題は、選択肢を1つずつ本文と照らし合わせ、書かれているものを消していく。also helped lift prices のような also は「理由が複数ある」合図なので、その前後をまとめて確認する。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "tanker",
+      "pos": "名",
+      "ja": "タンカー（油などを運ぶ大型船）",
+      "gloss": "（＝石油やガスなどの液体を大量に運ぶ専用の船のこと）",
+      "example": {
+        "en": "The tanker will unload its cargo at the port tomorrow.",
+        "ja": "そのタンカーは明日、港で積み荷を降ろす予定だ。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "waterway",
+      "pos": "名",
+      "ja": "水路、航路",
+      "gloss": "（＝船が通る海峡・運河・川などのこと）",
+      "example": {
+        "en": "The canal is an important waterway for container ships.",
+        "ja": "その運河はコンテナ船にとって重要な航路だ。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "separately",
+      "pos": "副",
+      "ja": "別に、個別に",
+      "gloss": "",
+      "example": {
+        "en": "Please submit your travel expenses separately from your invoice.",
+        "ja": "出張経費は請求書とは別に提出してください。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "lift",
+      "pos": "動",
+      "ja": "（価格・数値を）押し上げる",
+      "gloss": "",
+      "example": {
+        "en": "Strong holiday sales helped lift the company's quarterly profit.",
+        "ja": "年末商戦の好調な売上が、その会社の四半期利益を押し上げた。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "according to",
+      "pos": "熟",
+      "ja": "〜によると",
+      "gloss": "",
+      "example": {
+        "en": "According to the schedule, the shipment will arrive on Monday.",
+        "ja": "予定表によると、その荷物は月曜日に届く。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "insurance",
+      "pos": "名",
+      "ja": "保険、保険料",
+      "gloss": "",
+      "example": {
+        "en": "The company pays for health insurance for all full-time employees.",
+        "ja": "その会社は全正社員の健康保険料を負担している。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "exceed",
+      "pos": "動",
+      "ja": "〜を上回る、超える",
+      "gloss": "",
+      "example": {
+        "en": "Orders for the new printer exceeded our forecast.",
+        "ja": "新型プリンターの受注は当社の予測を上回った。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "forecaster",
+      "pos": "名",
+      "ja": "予測する人・機関",
+      "gloss": "",
+      "example": {
+        "en": "Most forecasters expect sales to improve next quarter.",
+        "ja": "大半の予測担当者は、来期に売上が改善すると見ている。"
+      }
+    }
+  ],
+  "glossary": {
+    "jumped": {
+      "lemma": "jump",
+      "pos": "動",
+      "ja": "急上昇する",
+      "note": ""
+    },
+    "tankers": {
+      "lemma": "tanker",
+      "pos": "名",
+      "ja": "タンカー",
+      "note": ""
+    },
+    "narrow": {
+      "lemma": "narrow",
+      "pos": "形",
+      "ja": "狭い",
+      "note": ""
+    },
+    "waterway": {
+      "lemma": "waterway",
+      "pos": "名",
+      "ja": "水路、航路",
+      "note": ""
+    },
+    "route": {
+      "lemma": "route",
+      "pos": "名",
+      "ja": "経路、ルート",
+      "note": ""
+    },
+    "shipped": {
+      "lemma": "ship",
+      "pos": "動",
+      "ja": "出荷する、輸送する",
+      "note": ""
+    },
+    "region": {
+      "lemma": "region",
+      "pos": "名",
+      "ja": "地域",
+      "note": ""
+    },
+    "announced": {
+      "lemma": "announce",
+      "pos": "動",
+      "ja": "発表する",
+      "note": ""
+    },
+    "phase": {
+      "lemma": "phase",
+      "pos": "名",
+      "ja": "段階",
+      "note": ""
+    },
+    "traffic": {
+      "lemma": "traffic",
+      "pos": "名",
+      "ja": "往来、交通量",
+      "note": "ship traffic：船舶の通航"
+    },
+    "separately": {
+      "lemma": "separately",
+      "pos": "副",
+      "ja": "別に",
+      "note": ""
+    },
+    "drones": {
+      "lemma": "drone",
+      "pos": "名",
+      "ja": "無人機",
+      "note": ""
+    },
+    "loading": {
+      "lemma": "load",
+      "pos": "動",
+      "ja": "積み込む",
+      "note": ""
+    },
+    "surprise": {
+      "lemma": "surprise",
+      "pos": "形",
+      "ja": "予想外の",
+      "note": "名詞の前で形容詞的に使う"
+    },
+    "crude": {
+      "lemma": "crude",
+      "pos": "形",
+      "ja": "未精製の（原油の）",
+      "note": "crude oil：原油"
+    },
+    "stocks": {
+      "lemma": "stock",
+      "pos": "名",
+      "ja": "在庫",
+      "note": "ここでは株ではなく在庫の意味"
+    },
+    "lift": {
+      "lemma": "lift",
+      "pos": "動",
+      "ja": "押し上げる",
+      "note": ""
+    },
+    "supply": {
+      "lemma": "supply",
+      "pos": "名",
+      "ja": "供給",
+      "note": ""
+    },
+    "according to": {
+      "lemma": "according to",
+      "pos": "熟",
+      "ja": "〜によると",
+      "note": ""
+    },
+    "exports": {
+      "lemma": "export",
+      "pos": "名",
+      "ja": "輸出（量）",
+      "note": ""
+    },
+    "barrels": {
+      "lemma": "barrel",
+      "pos": "名",
+      "ja": "バレル（原油の単位）",
+      "note": "1バレル＝約159リットル"
+    },
+    "insurance": {
+      "lemma": "insurance",
+      "pos": "名",
+      "ja": "保険",
+      "note": ""
+    },
+    "sail": {
+      "lemma": "sail",
+      "pos": "動",
+      "ja": "航行する",
+      "note": ""
+    },
+    "gains": {
+      "lemma": "gain",
+      "pos": "名",
+      "ja": "上昇、増加",
+      "note": ""
+    },
+    "limited": {
+      "lemma": "limited",
+      "pos": "形",
+      "ja": "限られた",
+      "note": ""
+    },
+    "forecasters": {
+      "lemma": "forecaster",
+      "pos": "名",
+      "ja": "予測する人・機関",
+      "note": ""
+    },
+    "exceed": {
+      "lemma": "exceed",
+      "pos": "動",
+      "ja": "上回る",
+      "note": ""
+    },
+    "demand": {
+      "lemma": "demand",
+      "pos": "名",
+      "ja": "需要",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "関係代名詞 what を使った what it called 〜（〜と称するもの・いわゆる〜）",
+    "quote": "Iran's military said four tankers were on fire and announced what it called a new phase of control over ship traffic.",
+    "quoteJa": "イランの軍は、タンカー4隻が炎上していると発表し、船舶の通航に対する「新たな管理段階」と称するものを宣言した。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "what は「先行詞を含む関係代名詞」で、the thing(s) which と同じ意味を表す。what it called a new phase of control は「それ（イランの軍）が『新たな管理段階』と呼んだもの」という名詞のかたまりで、動詞 announced の目的語になっている。call A B（AをBと呼ぶ）の A が what に置き換わって前に出た形。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "it announced what it called a new phase ＝ it announced the thing which it called a new phase。what it called は「本人たちがそう呼んでいるだけで、書き手は同意していない」という距離を置いた言い方になる。似た表現に what is called（いわゆる）、what we call（私たちが〜と呼ぶもの）がある。例：He is what is called a self-made man.（彼はいわゆるたたき上げだ）"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では空所の後ろに「主語＋動詞」があり、目的語が欠けている（call の後ろに目的語が無い）のに、前に先行詞となる名詞が無い場合は what が正解になる。先行詞がある場合は which / that を選ぶ。例：The manager explained ------- the team needed.（what が正解）。Part 7 では what it called 〜 が「発表者側の言い分」であることを読み取らせる問題につながる。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "The supplier offered what it called a special discount, but the price was the same as last year.（その仕入れ先は「特別値引き」と称するものを提示したが、価格は昨年と同じだった）／Please send me what you have prepared so far.（これまでに準備したものを送ってください）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "12月16日、イラン革命防衛隊はホルムズ海峡でタンカー4隻が炎上したと発表し、イラクのバスラ沖でも積み込み中のタンカーが無人機の攻撃を受けた。北海ブレント先物は3%超上げて1バレル86ドル台で終え、米原油在庫が予想に反し210万バレル減ったことも支えになった。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "産油国が原油を売りたくても、船が通れなければ市場には届かない。攻撃が続くと船主には戦争保険料(war risk premium)が上乗せされ、その分が運賃に跳ね返る。IEAによると11月の湾岸地域からの石油輸出は日量100万バレル近く減った。一方で来年は供給過剰になるとの見方も根強く、それが価格の上げ幅を抑えている。"
+    },
+    {
+      "heading": "📌 3. 海峡を避ける2つのやり方",
+      "body": "サウジアラムコは2026年3月、ホルムズ海峡を通らない迂回ルート(bypass route)である東西パイプラインを日量700万バレルの全能力で動かし、紅海側のヤンブー港から輸出を続けた。だが9月には無人機攻撃で一部が止まり、迂回路も標的になった。一方インドでは2026年3月以降、リライアンスなどの製油会社がロシアや西アフリカ、中南米へ調達先を広げ、HSBCによると原油輸入量は紛争前の水準にほぼ戻った。サウジは運ぶ道を変え、インドは買う相手を変えて供給を保った。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "日本郵船は2026年3月、ミサイル攻撃を受けてホルムズ海峡の航行を一時停止した。商船三井の社長は9月、混乱が想定より長引くと述べた。政府は3月から国家備蓄(strategic reserves)と民間備蓄を合わせて過去最大の45日分の放出を決め、製油会社は米国産原油の調達を増やした。ただ中東からは約3週間で届く原油が、米国からは約55日かかる。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "war risk premium",
+      "pos": "名",
+      "ja": "戦争保険料",
+      "gloss": "（＝紛争地域を通る船に上乗せされる保険料のこと）",
+      "example": {
+        "en": "The shipping company passed the war risk premium on to its customers.",
+        "ja": "その海運会社は戦争保険料を顧客に転嫁した。"
+      }
+    },
+    {
+      "term": "bypass route",
+      "pos": "名",
+      "ja": "迂回ルート",
+      "gloss": "（＝問題のある場所を避けて通る別の道のこと）",
+      "example": {
+        "en": "The truck drivers used a bypass route to avoid the closed bridge.",
+        "ja": "トラック運転手たちは通行止めの橋を避けるため迂回ルートを使った。"
+      }
+    },
+    {
+      "term": "strategic reserves",
+      "pos": "名",
+      "ja": "国家備蓄",
+      "gloss": "（＝緊急時に備えて国が蓄えておく石油などのこと）",
+      "example": {
+        "en": "The government released part of its strategic reserves to calm prices.",
+        "ja": "政府は価格を落ち着かせるため国家備蓄の一部を放出した。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Iran says oil tankers on fire in Hormuz, announces new 'phase of management'",
+      "publisher": "The Korea Times (Reuters)",
+      "url": "https://www.koreatimes.co.kr/world/20261217/iran-says-oil-tankers-on-fire-in-hormuz-announces-new-phase-of-management",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Oil prices rise 3% on Middle East tanker attacks",
+      "publisher": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/oi-price-today-wti-brent-hormuz.html",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Gulf attacks wipe out oil supply recovery as Saudi and UAE output slumps, IEA says",
+      "publisher": "The National",
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/11/gulf-attacks-wipe-out-oil-supply-recovery-as-saudi-and-uae-output-slumps-iea-says/",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "From Yanbu to Sohar: Tracking Saudi Arabia's alternative oil routes",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/9/17/from-yanbu-to-sohar-tracking-saudi-arabias-alternative-oil-routes",
+      "date": "2026-09-17"
+    },
+    {
+      "title": "Japan's NYK suspends Strait of Hormuz transit after missile attacks",
+      "publisher": "S&P Global",
+      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/030126-japans-nyk-suspends-strait-of-hormuz-transit-after-missile-attacks",
+      "date": "2026-03-01"
+    }
+  ]
+}
