@@ -502,5 +502,24 @@
       "url": "https://www.businesstoday.in/auto/story/maruti-suzuki-strengthens-global-ev-lead-with-50000-exports-in-just-over-a-year-564471-2026-10-29",
       "date": "2026-10-29"
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2026-12-18-1635/00.mp3",
+      "audio/2026-12-18-1635/01.mp3",
+      "audio/2026-12-18-1635/02.mp3",
+      "audio/2026-12-18-1635/03.mp3",
+      "audio/2026-12-18-1635/04.mp3",
+      "audio/2026-12-18-1635/05.mp3",
+      "audio/2026-12-18-1635/06.mp3",
+      "audio/2026-12-18-1635/07.mp3",
+      "audio/2026-12-18-1635/08.mp3",
+      "audio/2026-12-18-1635/09.mp3"
+    ],
+    "voice": "Leda",
+    "bytes": 218552,
+    "model": "gemini-3.8-flash-tts",
+    "madeAt": "2026-12-18T07:40:09.222Z",
+    "trimmed": true
+  }
 }
