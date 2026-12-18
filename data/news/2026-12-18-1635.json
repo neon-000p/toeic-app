@@ -1,0 +1,506 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-18-1635",
+  "date": "2026-12-18",
+  "time": "16:35",
+  "createdAt": "2026-12-18T16:35:00+09:00",
+  "genre": "地政学",
+  "genreEn": "Geopolitics",
+  "sample": false,
+  "title": {
+    "en": "EU and India Sign a Major Trade Deal",
+    "ja": "EUとインド、大型の自由貿易協定に署名"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "The EU and India signed a free trade agreement on Wednesday after nearly 20 years of talks.",
+            "ja": "EUとインドは水曜日、20年近くに及んだ交渉を経て自由貿易協定に署名した。"
+          },
+          {
+            "en": "The deal creates a market of about two billion people.",
+            "ja": "この協定により、人口約20億人の市場が生まれる。"
+          },
+          {
+            "en": "India will gradually reduce its tariffs, or taxes on imported goods, on most products from the EU.",
+            "ja": "インドは、EUからのほとんどの製品について、関税（輸入品にかかる税）を段階的に引き下げる。"
+          },
+          {
+            "en": "For example, duties on European cars will fall from 110% to 10%, but only for up to 250,000 vehicles a year.",
+            "ja": "たとえば欧州車の関税は110%から10%に下がるが、対象は年間25万台までに限られる。"
+          },
+          {
+            "en": "Duties on European wine will also drop sharply.",
+            "ja": "欧州産ワインの関税も大幅に下がる。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The agreement is not in effect yet, because it still needs approval from the European Parliament.",
+            "ja": "協定はまだ発効していない。欧州議会の承認がまだ必要だからだ。"
+          },
+          {
+            "en": "Officials expect it to start sometime in 2027.",
+            "ja": "当局者は、2027年中の発効を見込んでいる。"
+          },
+          {
+            "en": "Both sides hope to lower their dependence on the US by building new trade partnerships.",
+            "ja": "双方とも、新たな貿易の提携関係を築くことで、米国への依存を減らしたいと考えている。"
+          },
+          {
+            "en": "Most Indian exports will also be able to enter the EU without tariffs.",
+            "ja": "インドの輸出品の大半も、関税なしでEUに入れるようになる。"
+          },
+          {
+            "en": "European leaders say they expect their exports to India to double over time.",
+            "ja": "欧州の首脳らは、インド向けの輸出がいずれ倍増すると見込んでいると述べている。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "What will happen to India's tariffs on European cars?",
+      "promptJa": "インドの欧州車に対する関税はどうなりますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "They will be removed for all vehicles.",
+          "ja": "すべての車で撤廃される"
+        },
+        {
+          "key": "B",
+          "text": "They will rise to 110%.",
+          "ja": "110%に上がる"
+        },
+        {
+          "key": "C",
+          "text": "They will fall to 10% for a limited number of cars.",
+          "ja": "台数を限って10%に下がる"
+        },
+        {
+          "key": "D",
+          "text": "They will be cut only for electric cars.",
+          "ja": "電気自動車だけ下がる"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第1段落4文目に duties on European cars will fall from 110% to 10%, but only for up to 250,000 vehicles a year とあり、「年25万台まで」という台数の上限付きで10%に下がることが分かる。(A) は「すべての車で撤廃」としているが、本文は10%への引き下げで、上限もあるので誤り。(B) の110%は現在の関税率で、引き下げ前の数字を使った引っかけ。(D) の電気自動車は本文に出てこない情報なので誤り。",
+      "evidence": {
+        "p": 0,
+        "s": 3
+      },
+      "tip": "Part 7 では本文の「前後の数字（110%→10%）」を入れ替えた選択肢がよく出る。from A to B の向きを確認し、but only for のような条件の付け足しを言い換えた選択肢（a limited number）を選ぶ。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why has the agreement not taken effect yet?",
+      "promptJa": "協定がまだ発効していないのはなぜですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "It still needs approval from the European Parliament.",
+          "ja": "欧州議会の承認がまだ必要だから"
+        },
+        {
+          "key": "B",
+          "text": "India has decided to reject it.",
+          "ja": "インドが拒否を決めたから"
+        },
+        {
+          "key": "C",
+          "text": "The US has asked both sides to stop it.",
+          "ja": "米国が中止を求めたから"
+        },
+        {
+          "key": "D",
+          "text": "The two sides are still discussing car prices.",
+          "ja": "車の価格をまだ協議中だから"
+        }
+      ],
+      "answer": "A",
+      "explanation": "正解は (A)。第2段落1文目に The agreement is not in effect yet, because it still needs approval from the European Parliament とあり、理由は because 以下に書かれている。(B) インドが拒否したという記述はなく、すでに署名している。(C) 米国は「依存を減らしたい相手」として出てくるだけで、中止を求めたとは書かれていない。(D) 交渉は署名で終わっており、車の価格を協議中という情報は本文にない。",
+      "evidence": {
+        "p": 1,
+        "s": 0
+      },
+      "tip": "Why 型の設問は、本文の because / since / due to の直後が答えになることが多い。設問の has not taken effect と本文の is not in effect のような言い換えを手がかりに、根拠の文を素早く見つける。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "agreement",
+      "pos": "名",
+      "ja": "協定、合意",
+      "gloss": "",
+      "example": {
+        "en": "The two companies reached an agreement on the new delivery schedule.",
+        "ja": "両社は新しい配送スケジュールについて合意に達した。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "gradually",
+      "pos": "副",
+      "ja": "徐々に、段階的に",
+      "gloss": "",
+      "example": {
+        "en": "The company will gradually move its staff to the new office.",
+        "ja": "その会社は社員を徐々に新しいオフィスへ移す。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "reduce",
+      "pos": "動",
+      "ja": "減らす、引き下げる",
+      "gloss": "",
+      "example": {
+        "en": "We need to reduce printing costs by 10% this year.",
+        "ja": "今年は印刷費を10%削減する必要がある。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "tariffs",
+      "pos": "名",
+      "ja": "関税",
+      "gloss": "（＝輸入品にかかる税金のこと）",
+      "example": {
+        "en": "Higher tariffs have raised the price of imported parts.",
+        "ja": "関税が上がり、輸入部品の価格が上昇した。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "in effect",
+      "pos": "熟",
+      "ja": "有効で、実施されて",
+      "gloss": "",
+      "example": {
+        "en": "The new travel policy will be in effect from April 1.",
+        "ja": "新しい出張規定は4月1日から有効になる。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "approval",
+      "pos": "名",
+      "ja": "承認",
+      "gloss": "",
+      "example": {
+        "en": "You need your manager's approval before you book a business trip.",
+        "ja": "出張を予約する前に上司の承認が必要だ。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "dependence",
+      "pos": "名",
+      "ja": "依存",
+      "gloss": "",
+      "example": {
+        "en": "The store wants to lower its dependence on a single supplier.",
+        "ja": "その店は1社の仕入れ先への依存を減らしたいと考えている。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "partnerships",
+      "pos": "名",
+      "ja": "提携、協力関係",
+      "gloss": "",
+      "example": {
+        "en": "The hotel has formed partnerships with several local tour companies.",
+        "ja": "そのホテルは地元のツアー会社数社と提携している。"
+      }
+    }
+  ],
+  "glossary": {
+    "signed": {
+      "lemma": "sign",
+      "pos": "動",
+      "ja": "署名した",
+      "note": ""
+    },
+    "agreement": {
+      "lemma": "agreement",
+      "pos": "名",
+      "ja": "協定、合意",
+      "note": ""
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "副",
+      "ja": "ほぼ、近く",
+      "note": ""
+    },
+    "talks": {
+      "lemma": "talk",
+      "pos": "名",
+      "ja": "交渉、協議",
+      "note": "複数形で「交渉」の意味になる"
+    },
+    "deal": {
+      "lemma": "deal",
+      "pos": "名",
+      "ja": "取引、協定",
+      "note": ""
+    },
+    "creates": {
+      "lemma": "create",
+      "pos": "動",
+      "ja": "生み出す",
+      "note": ""
+    },
+    "gradually": {
+      "lemma": "gradually",
+      "pos": "副",
+      "ja": "徐々に",
+      "note": ""
+    },
+    "reduce": {
+      "lemma": "reduce",
+      "pos": "動",
+      "ja": "減らす",
+      "note": ""
+    },
+    "tariffs": {
+      "lemma": "tariff",
+      "pos": "名",
+      "ja": "関税",
+      "note": ""
+    },
+    "imported": {
+      "lemma": "import",
+      "pos": "動",
+      "ja": "輸入された",
+      "note": ""
+    },
+    "duties": {
+      "lemma": "duty",
+      "pos": "名",
+      "ja": "関税、税",
+      "note": "「義務」の意味もあるが、貿易では「関税」"
+    },
+    "vehicles": {
+      "lemma": "vehicle",
+      "pos": "名",
+      "ja": "車両",
+      "note": ""
+    },
+    "drop": {
+      "lemma": "drop",
+      "pos": "動",
+      "ja": "下がる",
+      "note": ""
+    },
+    "sharply": {
+      "lemma": "sharply",
+      "pos": "副",
+      "ja": "大幅に、急に",
+      "note": ""
+    },
+    "in effect": {
+      "lemma": "in effect",
+      "pos": "熟",
+      "ja": "有効で、実施されて",
+      "note": ""
+    },
+    "approval": {
+      "lemma": "approval",
+      "pos": "名",
+      "ja": "承認",
+      "note": ""
+    },
+    "parliament": {
+      "lemma": "parliament",
+      "pos": "名",
+      "ja": "議会",
+      "note": ""
+    },
+    "officials": {
+      "lemma": "official",
+      "pos": "名",
+      "ja": "当局者、役人",
+      "note": ""
+    },
+    "expect": {
+      "lemma": "expect",
+      "pos": "動",
+      "ja": "見込む、予想する",
+      "note": ""
+    },
+    "sometime": {
+      "lemma": "sometime",
+      "pos": "副",
+      "ja": "いつか、〜中のある時に",
+      "note": ""
+    },
+    "dependence": {
+      "lemma": "dependence",
+      "pos": "名",
+      "ja": "依存",
+      "note": ""
+    },
+    "partnerships": {
+      "lemma": "partnership",
+      "pos": "名",
+      "ja": "提携、協力関係",
+      "note": ""
+    },
+    "exports": {
+      "lemma": "export",
+      "pos": "名",
+      "ja": "輸出品、輸出",
+      "note": ""
+    },
+    "enter": {
+      "lemma": "enter",
+      "pos": "動",
+      "ja": "入る、参入する",
+      "note": ""
+    },
+    "double": {
+      "lemma": "double",
+      "pos": "動",
+      "ja": "倍増する",
+      "note": ""
+    },
+    "over time": {
+      "lemma": "over time",
+      "pos": "熟",
+      "ja": "時間をかけて、いずれ",
+      "note": ""
+    },
+    "lower": {
+      "lemma": "lower",
+      "pos": "動",
+      "ja": "下げる、減らす",
+      "note": ""
+    },
+    "trade": {
+      "lemma": "trade",
+      "pos": "名",
+      "ja": "貿易",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "前置詞 by＋動名詞（by doing：〜することによって）",
+    "quote": "Both sides hope to lower their dependence on the US by building new trade partnerships.",
+    "quoteJa": "双方とも、新たな貿易の提携関係を築くことで、米国への依存を減らしたいと考えている。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "前置詞の後ろに動詞を置くときは、動詞を -ing 形（動名詞）にする。by building 〜 は「〜を築くことによって」と手段・方法を表す。文の骨組みは hope to lower 〜（〜を減らしたいと願う）で、by 以下が「どうやって減らすのか」を後ろから説明している。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "by building new partnerships は through new partnerships（新たな提携を通じて）とほぼ同じ意味。前置詞の後ろに to不定詞は置けないので、by to build は誤り。また by は「手段」、without doing は「〜せずに」、before / after doing は「〜する前に／後に」と、前置詞ごとに意味が変わる。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では by ------ the form のような空欄に、completing / complete / completed / to complete が並び、動名詞 completing を選ばせる問題が定番。Part 7 では「どうやって目標を達成するか」を問う設問の根拠が by doing の部分になることが多い。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "You can save time by booking your hotel online.（ホテルをオンラインで予約すれば時間を節約できる）／The team cut costs by sharing one delivery service.（チームは配送業者を1社にまとめることでコストを削減した）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "2026年12月16日、EUとインドがブリュッセルで自由貿易協定に署名した。1月に合意した内容を法的に点検したうえでの署名で、交渉は20年近くに及んだ。欧州議会の同意などを経て、2027年の発効(entry into force)を目指す。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "関税を一度にゼロにせず、輸入枠(import quota)を設けて段階的に開くのが特徴だ。欧州車の関税は110%から10%まで下がるが、対象は年25万台までに限られ、引き下げも数年かけて進む。インドの自動車メーカーが一度に激しい競争にさらされないよう、台数と期間を区切って市場を開く仕組みだ。"
+    },
+    {
+      "heading": "📌 3. 他の協定ではどうだったか",
+      "body": "英国は2025年7月24日、インドと自由貿易協定に署名した。スコッチウイスキーの関税は150%から75%へすぐに下げ、10年かけて40%まで引き下げる。英国政府は、協定で英国経済が年48億ポンド押し上げられると試算した。一方、2019年2月に発効した日本とEUの経済連携協定は、ワインの関税を発効と同時に撤廃した。欧州委員会の報告によると、EUから日本への農産品・食品の輸出は2019年以降で10億ユーロ（15%）増えた。英国とインドの協定が段階的に下げる方式なのに対し、日EUは即時撤廃で効果が早く出た。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "スズキはインドを最大の輸出拠点(export hub)と位置づけ、2030〜31年度までにインドへ約7000億ルピーを投資する計画だ。現地子会社マルチ・スズキの電気自動車の輸出は、2025年8月の開始から累計5万台を超え、最大の輸出先は欧州である。EUとの協定が発効すれば、インドで作って欧州へ送る同社の事業の条件が変わる。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "entry into force",
+      "pos": "名",
+      "ja": "発効",
+      "gloss": "（＝法律や協定が正式に効力を持ち始めること）",
+      "example": {
+        "en": "The new safety rules will apply from their entry into force next month.",
+        "ja": "新しい安全規則は、来月の発効から適用される。"
+      }
+    },
+    {
+      "term": "import quota",
+      "pos": "名",
+      "ja": "輸入枠",
+      "gloss": "（＝決まった量までだけ輸入を認める上限のこと）",
+      "example": {
+        "en": "The government set an import quota on rice to protect local farmers.",
+        "ja": "政府は地元の農家を守るため、コメに輸入枠を設けた。"
+      }
+    },
+    {
+      "term": "export hub",
+      "pos": "名",
+      "ja": "輸出拠点",
+      "gloss": "（＝製品を作って海外へ送り出す中心となる場所のこと）",
+      "example": {
+        "en": "The company plans to make its new factory an export hub for Asia.",
+        "ja": "その会社は新工場をアジア向けの輸出拠点にする計画だ。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "India and the EU Sign 'Mother of All Deals' as They Build Trade Partnerships Away From the US",
+      "publisher": "AP (U.S. News & World Report)",
+      "url": "https://www.usnews.com/news/business/articles/2026-12-16/india-and-the-eu-sign-mother-of-all-deals-as-they-build-trade-partnerships-away-from-the-us",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "EU and India sign landmark trade deal, creating a market of 2 billion people",
+      "publisher": "Euronews",
+      "url": "https://www.euronews.com/2026/12/16/eu-and-india-sign-landmark-trade-deal-creating-a-market-of-2-billion-people",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "UK and India sign free trade agreement during Modi visit",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2025/7/24/uk-and-india-sign-free-trade-agreement-during-modi-visit",
+      "date": "2025-07-24"
+    },
+    {
+      "title": "2025 Annual Report on the Implementation and Enforcement of EU Trade Policy",
+      "publisher": "EU-Japan Centre for Industrial Cooperation",
+      "url": "https://www.eu-japan.eu/news/2025-annual-report-implementation-and-enforcement-eu-trade-policy",
+      "date": "2025"
+    },
+    {
+      "title": "Maruti Suzuki strengthens global EV lead with 50,000 exports in just over a year",
+      "publisher": "Business Today",
+      "url": "https://www.businesstoday.in/auto/story/maruti-suzuki-strengthens-global-ev-lead-with-50000-exports-in-just-over-a-year-564471-2026-10-29",
+      "date": "2026-10-29"
+    }
+  ]
+}
