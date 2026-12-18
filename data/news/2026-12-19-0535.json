@@ -1,0 +1,518 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-19-0535",
+  "date": "2026-12-19",
+  "time": "05:35",
+  "createdAt": "2026-12-19T05:35:00+09:00",
+  "genre": "金融",
+  "genreEn": "Finance",
+  "sample": false,
+  "title": {
+    "en": "Bank of Japan Raises Interest Rate to 31-Year High",
+    "ja": "日銀、金利を31年ぶりの高水準に引き上げ"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "The Bank of Japan raised its key interest rate by 0.25 percentage points to 1.5% on Friday.",
+            "ja": "日本銀行は金曜日、政策金利を0.25ポイント引き上げ、1.5%とした。"
+          },
+          {
+            "en": "It was the third increase this year, following moves in June and September.",
+            "ja": "6月と9月に続き、今年3回目の利上げとなる。"
+          },
+          {
+            "en": "The board approved the decision by a vote of seven to two.",
+            "ja": "政策委員会は7対2の賛成多数でこの決定を承認した。"
+          },
+          {
+            "en": "The new rate is the highest since 1995 and will take effect on December 21.",
+            "ja": "新しい金利は1995年以来の高水準で、12月21日から適用される。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The central bank is trying to control rising prices.",
+            "ja": "日銀は物価の上昇を抑えようとしている。"
+          },
+          {
+            "en": "A weak yen and high oil costs have made imported goods more expensive for Japanese companies and households.",
+            "ja": "円安と原油高により、日本の企業や家計にとって輸入品が割高になっている。"
+          },
+          {
+            "en": "The bank's goal is to keep inflation, or the rate of price increases, at around 2%.",
+            "ja": "日銀の目標は、インフレ率、つまり物価の上昇率を2%前後に保つことだ。"
+          },
+          {
+            "en": "Governor Kazuo Ueda said the timing of future increases was not decided in advance.",
+            "ja": "植田和男総裁は、今後の利上げの時期は前もって決めていないと述べた。"
+          },
+          {
+            "en": "The board will review the economy at each meeting, and many analysts expect another hike in March.",
+            "ja": "政策委員会は会合ごとに景気を点検する方針で、多くのアナリストは3月の追加利上げを予想している。"
+          },
+          {
+            "en": "Higher rates will raise costs for borrowers, while savers may earn slightly more on their deposits.",
+            "ja": "金利の上昇は借り手の負担を増やす一方、預金者は預金で受け取る利息がわずかに増える可能性がある。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "What is the Bank of Japan's new key interest rate?",
+      "promptJa": "日本銀行の新しい政策金利は何%ですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "0.25%",
+          "ja": "0.25%"
+        },
+        {
+          "key": "B",
+          "text": "1.25%",
+          "ja": "1.25%"
+        },
+        {
+          "key": "C",
+          "text": "1.5%",
+          "ja": "1.5%"
+        },
+        {
+          "key": "D",
+          "text": "2%",
+          "ja": "2%"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第1段落の1文目に raised its key interest rate by 0.25 percentage points to 1.5% とある。前置詞 to は「〜まで（到達点）」、by は「〜だけ（差）」を表す。(A) 0.25% は引き上げ幅（by の後ろ）で、新しい金利ではない。(B) 1.25% は本文に出てこないが、1.5% から 0.25 を引いた「引き上げ前の金利」で、計算すると選びたくなる引っかけ。(D) 2% は日銀が目指す物価上昇率（インフレ率）の目標で、金利ではない。",
+      "evidence": {
+        "p": 0,
+        "s": 0
+      },
+      "tip": "数字を問う設問では、本文の数字の前にある前置詞（by＝差／to＝到達点）と、その数字が何を表すかを必ず確認する。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "According to the article, why did the central bank raise its rate?",
+      "promptJa": "記事によると、日銀はなぜ金利を引き上げたのですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "To make the yen weaker",
+          "ja": "円安にするため"
+        },
+        {
+          "key": "B",
+          "text": "To control rising prices",
+          "ja": "物価上昇を抑えるため"
+        },
+        {
+          "key": "C",
+          "text": "To reduce loan payments for households",
+          "ja": "家計のローン返済を減らすため"
+        },
+        {
+          "key": "D",
+          "text": "To lower the price of oil",
+          "ja": "原油価格を下げるため"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第2段落の1文目に The central bank is trying to control rising prices. とあり、利上げの目的が物価の抑制だと分かる。(A) 本文では円安は「輸入品を高くしている問題」として書かれており、円安にすることは目的ではない（むしろ逆）。(C) 最後の文に、金利上昇は借り手の負担を増やす（raise costs for borrowers）とあり、本文と逆の内容。(D) 原油高は物価上昇の原因として挙がっているだけで、原油価格を下げるとは書かれていない。",
+      "evidence": {
+        "p": 1,
+        "s": 0
+      },
+      "tip": "理由・目的を問う設問は、本文の is trying to / in order to / because などの表現を探す。本文に出てくる語（yen, oil, households）を含むだけの選択肢に飛びつかない。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "approved",
+      "pos": "動",
+      "ja": "承認した",
+      "gloss": "",
+      "example": {
+        "en": "The manager approved my request for a day off.",
+        "ja": "部長は私の休暇申請を承認した。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "take effect",
+      "pos": "熟",
+      "ja": "（規則などが）発効する、適用される",
+      "gloss": "",
+      "example": {
+        "en": "The new parking rules will take effect next Monday.",
+        "ja": "新しい駐車規則は来週月曜日から適用される。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "imported",
+      "pos": "形",
+      "ja": "輸入された",
+      "gloss": "",
+      "example": {
+        "en": "The store sells imported coffee beans from Brazil.",
+        "ja": "その店はブラジルからの輸入コーヒー豆を売っている。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "households",
+      "pos": "名",
+      "ja": "世帯、家計",
+      "gloss": "",
+      "example": {
+        "en": "The survey was sent to 2,000 households in the city.",
+        "ja": "その調査は市内の2,000世帯に送られた。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "in advance",
+      "pos": "熟",
+      "ja": "前もって、事前に",
+      "gloss": "",
+      "example": {
+        "en": "Please register for the seminar at least three days in advance.",
+        "ja": "セミナーには少なくとも3日前までに登録してください。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "review",
+      "pos": "動",
+      "ja": "見直す、点検する",
+      "gloss": "",
+      "example": {
+        "en": "The team will review the budget at the end of each quarter.",
+        "ja": "チームは四半期末ごとに予算を見直す。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "borrowers",
+      "pos": "名",
+      "ja": "借り手",
+      "gloss": "",
+      "example": {
+        "en": "The bank offers lower rates to borrowers with good credit.",
+        "ja": "その銀行は信用力の高い借り手に低い金利を提示している。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "deposits",
+      "pos": "名",
+      "ja": "預金",
+      "gloss": "",
+      "example": {
+        "en": "Customers can make deposits at any of our branches.",
+        "ja": "お客様はどの支店でも預金ができます。"
+      }
+    }
+  ],
+  "glossary": {
+    "raised": {
+      "lemma": "raise",
+      "pos": "動",
+      "ja": "引き上げた",
+      "note": ""
+    },
+    "key": {
+      "lemma": "key",
+      "pos": "形",
+      "ja": "主要な、基本となる",
+      "note": ""
+    },
+    "interest rate": {
+      "lemma": "interest rate",
+      "pos": "名",
+      "ja": "金利",
+      "note": ""
+    },
+    "percentage points": {
+      "lemma": "percentage point",
+      "pos": "名",
+      "ja": "（パーセント）ポイント",
+      "note": "%どうしの差を表す単位"
+    },
+    "increase": {
+      "lemma": "increase",
+      "pos": "名",
+      "ja": "増加、引き上げ",
+      "note": ""
+    },
+    "following": {
+      "lemma": "follow",
+      "pos": "前",
+      "ja": "〜に続いて",
+      "note": "ここでは前置詞的に「〜の後に」"
+    },
+    "board": {
+      "lemma": "board",
+      "pos": "名",
+      "ja": "委員会、役員会",
+      "note": ""
+    },
+    "approved": {
+      "lemma": "approve",
+      "pos": "動",
+      "ja": "承認した",
+      "note": ""
+    },
+    "decision": {
+      "lemma": "decision",
+      "pos": "名",
+      "ja": "決定",
+      "note": ""
+    },
+    "vote": {
+      "lemma": "vote",
+      "pos": "名",
+      "ja": "投票、票決",
+      "note": ""
+    },
+    "take effect": {
+      "lemma": "take effect",
+      "pos": "熟",
+      "ja": "発効する",
+      "note": ""
+    },
+    "central bank": {
+      "lemma": "central bank",
+      "pos": "名",
+      "ja": "中央銀行",
+      "note": ""
+    },
+    "control": {
+      "lemma": "control",
+      "pos": "動",
+      "ja": "抑える、管理する",
+      "note": ""
+    },
+    "rising": {
+      "lemma": "rise",
+      "pos": "形",
+      "ja": "上昇している",
+      "note": ""
+    },
+    "prices": {
+      "lemma": "price",
+      "pos": "名",
+      "ja": "物価、価格",
+      "note": ""
+    },
+    "weak": {
+      "lemma": "weak",
+      "pos": "形",
+      "ja": "弱い",
+      "note": ""
+    },
+    "imported": {
+      "lemma": "imported",
+      "pos": "形",
+      "ja": "輸入された",
+      "note": ""
+    },
+    "expensive": {
+      "lemma": "expensive",
+      "pos": "形",
+      "ja": "高価な",
+      "note": ""
+    },
+    "households": {
+      "lemma": "household",
+      "pos": "名",
+      "ja": "世帯、家計",
+      "note": ""
+    },
+    "inflation": {
+      "lemma": "inflation",
+      "pos": "名",
+      "ja": "インフレ、物価上昇",
+      "note": ""
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "名",
+      "ja": "目標",
+      "note": ""
+    },
+    "governor": {
+      "lemma": "governor",
+      "pos": "名",
+      "ja": "総裁",
+      "note": ""
+    },
+    "timing": {
+      "lemma": "timing",
+      "pos": "名",
+      "ja": "時期、タイミング",
+      "note": ""
+    },
+    "in advance": {
+      "lemma": "in advance",
+      "pos": "熟",
+      "ja": "前もって",
+      "note": ""
+    },
+    "review": {
+      "lemma": "review",
+      "pos": "動",
+      "ja": "見直す、点検する",
+      "note": ""
+    },
+    "analysts": {
+      "lemma": "analyst",
+      "pos": "名",
+      "ja": "アナリスト、分析者",
+      "note": ""
+    },
+    "hike": {
+      "lemma": "hike",
+      "pos": "名",
+      "ja": "引き上げ",
+      "note": "rate hike で「利上げ」"
+    },
+    "borrowers": {
+      "lemma": "borrower",
+      "pos": "名",
+      "ja": "借り手",
+      "note": ""
+    },
+    "savers": {
+      "lemma": "saver",
+      "pos": "名",
+      "ja": "預金者",
+      "note": ""
+    },
+    "deposits": {
+      "lemma": "deposit",
+      "pos": "名",
+      "ja": "預金",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "最上級＋since（the highest since 〜：〜以来最も高い）",
+    "quote": "The new rate is the highest since 1995 and will take effect on December 21.",
+    "quoteJa": "新しい金利は1995年以来の高水準で、12月21日から適用される。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "the＋最上級＋since＋過去の時点 で「〜以来最も…」という意味になる。the highest since 1995 は、直後の名詞 level や rate が省略された形で「1995年以来で最も高い（水準）」。「1995年以降の期間の中で一番高い」と期間を区切った最上級なので、「史上最高」ではない点に注意する。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "The rate has not been this high since 1995.（1995年以来これほど高くなったことはない）と、現在完了の否定で言い換えられる。期間の区切り方は since 以外にもあり、the highest level in a year（この1年で最も高い）、the highest in 31 years（31年ぶりの高さ）、the highest on record（記録上最高）などがある。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では「the＋最上級」の the や、最上級の形（highest / most expensive）が問われる。highest の前に the が無い選択肢、higher（比較級）を選ばせる引っかけに注意。Part 7 では the lowest since ... や the first time since ... が「どのくらい珍しい出来事か」を問う設問の根拠になる。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "Our sales in November were the highest since we opened the store.（11月の売上は開店以来最高だった。）／ Customer complaints fell to the lowest level since 2020.（顧客からの苦情は2020年以来の最低水準まで減った。）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "日銀は2026年12月18日の会合で、政策金利(policy rate)を1.25%から1.5%へ上げた。反対は2人。1年に3回の利上げは1989年以来37年ぶりで、背景には、円安と原油高で輸入品の値段が上がり、物価を押し上げていることがある。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "利上げ(rate hike)をすると、銀行どうしがお金を貸し借りする金利が上がる。銀行は、優良企業向けの短期の貸出金利である短期プライムレート(prime rate)を上げ、それに連動する住宅ローンの変動金利も上がる。借りるコストが増えるとお金の使いすぎが抑えられ、物価の上昇がゆるやかになる。円の金利が上がれば、円安の歯止めになることも期待される。"
+    },
+    {
+      "heading": "📌 3. 他の中央銀行ではどうだったか",
+      "body": "米連邦準備制度理事会（FRB）は2026年12月9日、政策金利を0.25ポイント上げ、4.00〜4.25%とした。9月に続く年2回目の利上げで、投票は12対0の全会一致だった。一方、イングランド銀行は12月17日、11月に利上げしたばかりの金利を4%に据え置いた。投票は5対4の僅差で、ベイリー総裁は「2か月続けて上げるほどの根拠はない」と述べた。英国では物価が3.6%と高いが、FRBが迷わず上げたのに対し、イングランド銀行は景気への影響を見極める道を選んだ。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "三菱UFJ・三井住友・みずほの3メガバンクは12月18日、普通預金の金利を0.5%から0.6%に上げると発表した。2027年2月から適用し、1992年以来約34年ぶりの水準になる。一方、借り手の負担も増えている。三菱UFJ銀行は9月の利上げを受け、12月1日に住宅ローン変動金利の基準金利を3.375%から3.625%へ上げた。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "policy rate",
+      "pos": "名",
+      "ja": "政策金利",
+      "gloss": "（＝中央銀行が景気や物価を調整するために決める基準の金利のこと）",
+      "example": {
+        "en": "Many companies delayed new loans until the policy rate was announced.",
+        "ja": "多くの企業は、政策金利が発表されるまで新たな借り入れを見送った。"
+      }
+    },
+    {
+      "term": "rate hike",
+      "pos": "名",
+      "ja": "利上げ",
+      "gloss": "（＝金利を引き上げること）",
+      "example": {
+        "en": "The store owner worried that a rate hike would increase her loan payments.",
+        "ja": "店主は、利上げでローンの返済額が増えることを心配した。"
+      }
+    },
+    {
+      "term": "prime rate",
+      "pos": "名",
+      "ja": "プライムレート、最優遇貸出金利",
+      "gloss": "（＝銀行が信用力の高い企業に貸すときの最も低い金利のこと）",
+      "example": {
+        "en": "Our business loan is linked to the bank's prime rate.",
+        "ja": "当社の事業ローンは、銀行のプライムレートに連動している。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Japan rate at 31-year high",
+      "publisher": "Taipei Times",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/19/2003869713",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "Bank of Japan hikes three times in a year for the first time since 1989",
+      "publisher": "FXStreet",
+      "url": "https://www.fxstreet.com/analysis/bank-of-japan-hikes-three-times-in-a-year-for-the-first-time-since-1989-202612181626",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "publisher": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Bank of England holds rates in surprise decision",
+      "publisher": "Capital Brief",
+      "url": "https://www.capitalbrief.com/briefing/bank-of-england-holds-rates-in-surprise-decision-6081fb22-9aff-44b6-8314-a52824fb6bab/",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "3メガ銀、普通預金の金利0.6%に 日銀利上げで34年ぶり水準",
+      "publisher": "日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUB186HF0Y6A211C2000000/",
+      "date": "2026-12-18"
+    }
+  ]
+}
