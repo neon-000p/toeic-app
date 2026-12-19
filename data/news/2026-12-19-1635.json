@@ -1,0 +1,518 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-19-1635",
+  "date": "2026-12-19",
+  "time": "16:35",
+  "createdAt": "2026-12-19T16:35:00+09:00",
+  "genre": "物流",
+  "genreEn": "Logistics",
+  "sample": false,
+  "title": {
+    "en": "Los Angeles Port Handles Record November Cargo",
+    "ja": "ロサンゼルス港、11月の貨物量が過去最高"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "The Port of Los Angeles, the busiest container port in the U.S., handled 25% more cargo in November than a year earlier.",
+            "ja": "米国で最も取扱量の多いコンテナ港であるロサンゼルス港は、11月に前年同月より25%多い貨物を取り扱った。"
+          },
+          {
+            "en": "It was the port's busiest November on record.",
+            "ja": "11月としては、同港の記録上で最も忙しい月となった。"
+          },
+          {
+            "en": "Officials said importers rushed to bring in goods before possible new tariffs and factory closures in Asia for the Lunar New Year.",
+            "ja": "港の担当者によると、新たな関税が課される可能性や、旧正月（春節）に伴うアジアの工場の休業を前に、輸入業者が商品の搬入を急いだという。"
+          },
+          {
+            "en": "In the first 11 months, the port moved more than 10 million TEUs, a standard unit for counting containers.",
+            "ja": "1〜11月の累計で、同港はコンテナを数える標準単位であるTEUで1,000万を超える貨物を扱った。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The port's director expects strong imports through at least February.",
+            "ja": "港の責任者は、少なくとも2月までは輸入の好調が続くと見ている。"
+          },
+          {
+            "en": "He is confident that the port will set an all-time annual record this year.",
+            "ja": "同氏は、今年の取扱量が年間の過去最高を更新すると確信している。"
+          },
+          {
+            "en": "However, the surge is putting pressure on the supply chain.",
+            "ja": "ただし、この急増はサプライチェーン（供給網）に負担をかけている。"
+          },
+          {
+            "en": "Many import containers are waiting longer at terminals because rail capacity to move them inland is limited.",
+            "ja": "内陸へ運ぶ鉄道の輸送能力が限られているため、多くの輸入コンテナがターミナルで長く待たされている。"
+          },
+          {
+            "en": "For retailers, this could delay getting merchandise to stores.",
+            "ja": "小売業者にとっては、商品が店舗に届くのが遅れるおそれがある。"
+          },
+          {
+            "en": "Last year, an earlier rush to beat tariffs was followed by a 12% fall in November cargo.",
+            "ja": "昨年は、関税発動前の駆け込みが先にあり、その後11月の貨物量が12%減少した。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "By how much did the port's cargo increase in November compared with a year earlier?",
+      "promptJa": "港の11月の貨物量は、前年同月と比べてどれだけ増えましたか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "11%",
+          "ja": "11%"
+        },
+        {
+          "key": "B",
+          "text": "12%",
+          "ja": "12%"
+        },
+        {
+          "key": "C",
+          "text": "25%",
+          "ja": "25%"
+        },
+        {
+          "key": "D",
+          "text": "10%",
+          "ja": "10%"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第1段落の1文目に handled 25% more cargo in November than a year earlier とあり、11月の貨物量は前年同月より25%多い。(A) 11% は本文の「11 months（1〜11月）」の11で、増加率ではない。(B) 12% は第2段落の最後の文にある「昨年11月の減少率（a 12% fall）」で、今年の増加率ではない。(D) 10% は「10 million TEUs（1,000万TEU）」の10を割合に見せかけた引っかけ。",
+      "evidence": {
+        "p": 0,
+        "s": 0
+      },
+      "tip": "Part 7 の数字問題では、本文に数字が複数出てくる。設問の主語（何の数字か）と時期（今年か昨年か）を本文の数字の前後と照らし合わせてから選ぶ。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "According to the article, why did importers rush to bring in goods?",
+      "promptJa": "記事によると、輸入業者はなぜ商品の搬入を急いだのですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Rail capacity to move goods inland increased.",
+          "ja": "内陸への鉄道輸送能力が増えた"
+        },
+        {
+          "key": "B",
+          "text": "They wanted to act before possible tariffs and factory closures.",
+          "ja": "関税と工場休業の前に動きたかった"
+        },
+        {
+          "key": "C",
+          "text": "The port offered lower fees for November.",
+          "ja": "港が11月の料金を下げた"
+        },
+        {
+          "key": "D",
+          "text": "They expected imports to fall after February.",
+          "ja": "2月以降に輸入が減ると予想した"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落の3文目に importers rushed to bring in goods before possible new tariffs and factory closures in Asia とあり、関税の可能性とアジアの工場休業の「前に」搬入を急いだことが分かる。(A) は本文と逆で、第2段落では鉄道の輸送能力が「限られている（limited）」と書かれている。(C) 港の料金の話は本文に無い。(D) 港の責任者は「少なくとも2月までは輸入が好調」と見ているだけで、2月以降に減るとは書かれておらず、それが急いだ理由でもない。",
+      "evidence": {
+        "p": 0,
+        "s": 2
+      },
+      "tip": "why を問う設問では、本文の before / because / to do（目的）などの理由・目的を示す語の直後を探す。言い換え（rushed to bring in → act before）にも注意する。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "importer",
+      "pos": "名",
+      "ja": "輸入業者",
+      "gloss": "",
+      "example": {
+        "en": "The importer ordered extra stock before the price increase.",
+        "ja": "その輸入業者は値上げの前に追加の在庫を注文した。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "tariff",
+      "pos": "名",
+      "ja": "関税",
+      "gloss": "（＝輸入品にかけられる税金のこと）",
+      "example": {
+        "en": "The new tariff will raise the cost of imported furniture.",
+        "ja": "新しい関税で輸入家具のコストが上がる。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "closure",
+      "pos": "名",
+      "ja": "閉鎖、休業",
+      "gloss": "",
+      "example": {
+        "en": "The road closure delayed our delivery by one day.",
+        "ja": "道路の閉鎖で配達が1日遅れた。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "on record",
+      "pos": "熟",
+      "ja": "記録上で、記録として残る中で",
+      "gloss": "",
+      "example": {
+        "en": "This was the hottest summer on record for the city.",
+        "ja": "今年はその市で記録上最も暑い夏だった。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "surge",
+      "pos": "名・動",
+      "ja": "急増、急に増える",
+      "gloss": "",
+      "example": {
+        "en": "The store hired more staff to handle the holiday surge in orders.",
+        "ja": "その店は年末の注文急増に対応するため、従業員を増やした。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "capacity",
+      "pos": "名",
+      "ja": "（生産・輸送の）能力、容量",
+      "gloss": "",
+      "example": {
+        "en": "The factory is running at full capacity this month.",
+        "ja": "その工場は今月、フル稼働している。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "inland",
+      "pos": "副・形",
+      "ja": "内陸へ、内陸の",
+      "gloss": "",
+      "example": {
+        "en": "The goods are unloaded at the port and then sent inland by truck.",
+        "ja": "商品は港で荷揚げされ、その後トラックで内陸へ送られる。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "merchandise",
+      "pos": "名",
+      "ja": "商品",
+      "gloss": "",
+      "example": {
+        "en": "All merchandise must be checked before it goes on the shelves.",
+        "ja": "すべての商品は棚に並べる前に検品しなければならない。"
+      }
+    }
+  ],
+  "glossary": {
+    "busiest": {
+      "lemma": "busy",
+      "pos": "形",
+      "ja": "最も忙しい・取扱量が最も多い",
+      "note": "busy の最上級"
+    },
+    "container": {
+      "lemma": "container",
+      "pos": "名",
+      "ja": "コンテナ",
+      "note": ""
+    },
+    "handled": {
+      "lemma": "handle",
+      "pos": "動",
+      "ja": "取り扱った",
+      "note": ""
+    },
+    "cargo": {
+      "lemma": "cargo",
+      "pos": "名",
+      "ja": "貨物、積み荷",
+      "note": ""
+    },
+    "than a year earlier": {
+      "lemma": "than a year earlier",
+      "pos": "熟",
+      "ja": "前年同期より",
+      "note": "前年比の比較に使う"
+    },
+    "on record": {
+      "lemma": "on record",
+      "pos": "熟",
+      "ja": "記録上で",
+      "note": ""
+    },
+    "officials": {
+      "lemma": "official",
+      "pos": "名",
+      "ja": "担当者、当局者",
+      "note": ""
+    },
+    "importers": {
+      "lemma": "importer",
+      "pos": "名",
+      "ja": "輸入業者",
+      "note": ""
+    },
+    "rushed": {
+      "lemma": "rush",
+      "pos": "動",
+      "ja": "急いだ",
+      "note": "rush to do：急いで〜する"
+    },
+    "bring in": {
+      "lemma": "bring in",
+      "pos": "熟",
+      "ja": "搬入する、持ち込む",
+      "note": ""
+    },
+    "goods": {
+      "lemma": "goods",
+      "pos": "名",
+      "ja": "商品、品物",
+      "note": "常に複数形"
+    },
+    "tariffs": {
+      "lemma": "tariff",
+      "pos": "名",
+      "ja": "関税",
+      "note": ""
+    },
+    "closures": {
+      "lemma": "closure",
+      "pos": "名",
+      "ja": "閉鎖、休業",
+      "note": ""
+    },
+    "standard": {
+      "lemma": "standard",
+      "pos": "形",
+      "ja": "標準の",
+      "note": ""
+    },
+    "unit": {
+      "lemma": "unit",
+      "pos": "名",
+      "ja": "単位",
+      "note": ""
+    },
+    "director": {
+      "lemma": "director",
+      "pos": "名",
+      "ja": "責任者、局長",
+      "note": ""
+    },
+    "imports": {
+      "lemma": "import",
+      "pos": "名",
+      "ja": "輸入（品）",
+      "note": ""
+    },
+    "confident": {
+      "lemma": "confident",
+      "pos": "形",
+      "ja": "確信している",
+      "note": "be confident that S V"
+    },
+    "all-time": {
+      "lemma": "all-time",
+      "pos": "形",
+      "ja": "史上の、空前の",
+      "note": "all-time record：過去最高記録"
+    },
+    "annual": {
+      "lemma": "annual",
+      "pos": "形",
+      "ja": "年間の",
+      "note": ""
+    },
+    "surge": {
+      "lemma": "surge",
+      "pos": "名",
+      "ja": "急増",
+      "note": ""
+    },
+    "pressure": {
+      "lemma": "pressure",
+      "pos": "名",
+      "ja": "圧力、負担",
+      "note": "put pressure on 〜：〜に負担をかける"
+    },
+    "supply chain": {
+      "lemma": "supply chain",
+      "pos": "名",
+      "ja": "供給網",
+      "note": ""
+    },
+    "terminals": {
+      "lemma": "terminal",
+      "pos": "名",
+      "ja": "ターミナル（荷役施設）",
+      "note": ""
+    },
+    "capacity": {
+      "lemma": "capacity",
+      "pos": "名",
+      "ja": "能力、容量",
+      "note": ""
+    },
+    "inland": {
+      "lemma": "inland",
+      "pos": "副",
+      "ja": "内陸へ",
+      "note": ""
+    },
+    "limited": {
+      "lemma": "limited",
+      "pos": "形",
+      "ja": "限られた",
+      "note": ""
+    },
+    "retailers": {
+      "lemma": "retailer",
+      "pos": "名",
+      "ja": "小売業者",
+      "note": ""
+    },
+    "merchandise": {
+      "lemma": "merchandise",
+      "pos": "名",
+      "ja": "商品",
+      "note": "不可算名詞"
+    },
+    "beat": {
+      "lemma": "beat",
+      "pos": "動",
+      "ja": "〜より先に動く",
+      "note": "beat the deadline：期限に間に合わせる"
+    }
+  },
+  "grammar": {
+    "topic": "数量＋比較級＋than（25% more A than 〜：〜より25%多いA）",
+    "quote": "The Port of Los Angeles, the busiest container port in the U.S., handled 25% more cargo in November than a year earlier.",
+    "quoteJa": "米国で最も取扱量の多いコンテナ港であるロサンゼルス港は、11月に前年同月より25%多い貨物を取り扱った。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "「差を表す数量＋比較級＋名詞＋than＋比較の対象」で「〜より（数量）だけ多い…」という意味になる。25% more cargo than a year earlier は「1年前より25%多い貨物」。比較級 more の直前に置いた 25% が「どれだけ差があるか」を示す。than a year earlier は than it handled a year earlier の省略形で、ニュースでは前年同期比を表す決まった言い方。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "Cargo rose (by) 25% from a year earlier.（貨物は前年から25%増えた）と動詞 rise で言い換えられる。比較級の前の数量は「差」なので、three times more（3倍）や twice as much as（2倍）といった倍数表現とは区別する。差を強めるだけなら much / far more（はるかに多い）、少しなら slightly more（わずかに多い）を使う。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では more / most / much の選択や、than の有無から比較級を選ばせる問題がよく出る。than があれば比較級（more, higher）を選ぶ。Part 7 では「前年と比べて何%増えたか」を問う設問の根拠になり、than の後ろが「いつと比べているか」を示すので必ず確認する。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "We received 30% more orders this month than last month.（今月は先月より30%多く注文を受けた。）／ The new warehouse can store 2,000 more boxes than the old one.（新しい倉庫は古い倉庫より2,000箱多く保管できる。）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "ロサンゼルス港は12月17日、11月のコンテナ取扱量が前年同月比25%増で、11月として過去最高だったと発表した。1〜11月の累計は1,000万TEUを超え、2021年の年間記録（約1,070万TEU）の更新が視野に入った。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "追加関税の発動前に輸入を急ぐ動きを駆け込み輸入(front-loading)と呼ぶ。今回は春節（旧正月）でアジアの工場が止まる前の手当ても重なった。ただ、荷揚げしたコンテナを内陸へ運ぶ鉄道が足りないと、コンテナはターミナルに置かれたままになる。この滞留日数(dwell time)が延びるほど、商品が店頭に届くまでの日数も延びる。"
+    },
+    {
+      "heading": "📌 3. ほかの港ではどうだったか",
+      "body": "隣のロングビーチ港も、11月は89万7,859TEU（前年同月比9.8%増）で11月として過去最高だった。1〜11月は約951万TEU（5.1%増）で、同港として初の年間1,000万TEU超えが見えている。東海岸のサバンナ港（ジョージア州）も、11月に50万3,499TEU（13.6%増）と11月の最高を更新したと12月7日に発表した。伸び率はロングビーチ港の約1割に対しサバンナ港は1割超で、駆け込みの荷が西海岸だけでなく東海岸の港にも広がっていることが分かる。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "荷物が増えても、船会社がもうかるとは限らない。日本郵船・商船三井・川崎汽船の2026年3月期の経常利益は、それぞれ57.0%減、58.1%減、64.6%減だった。3社が出資するコンテナ船会社ONEで、新造船が増えて運賃(freight rate)が下がったことが主因だ。3社は2027年3月期も、中東情勢による物流の混乱と燃料費の高騰で減益を見込む。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "front-loading",
+      "pos": "名",
+      "ja": "駆け込み輸入（前倒しの出荷・発注）",
+      "gloss": "（＝値上げや関税の前に、輸入や発注を前倒しすること）",
+      "example": {
+        "en": "Front-loading filled our warehouse before the end of the year.",
+        "ja": "前倒しの発注で、年末前に倉庫がいっぱいになった。"
+      }
+    },
+    {
+      "term": "dwell time",
+      "pos": "名",
+      "ja": "滞留時間・滞留日数",
+      "gloss": "（＝荷物が港や倉庫に置かれたままになっている時間のこと）",
+      "example": {
+        "en": "The new system cut the dwell time of our shipments to two days.",
+        "ja": "新しいシステムで、当社の貨物の滞留日数は2日に短縮された。"
+      }
+    },
+    {
+      "term": "freight rate",
+      "pos": "名",
+      "ja": "運賃（貨物の輸送料金）",
+      "gloss": "（＝荷物を運ぶために船会社などに払う料金のこと）",
+      "example": {
+        "en": "Higher freight rates forced the company to raise its prices.",
+        "ja": "運賃の上昇で、その会社は値上げせざるを得なかった。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Port of LA Container Volumes Rose 25% in Busiest Ever November",
+      "publisher": "Bloomberg Tax",
+      "url": "https://news.bloombergtax.com/daily-tax-report/port-of-la-container-volumes-rose-25-in-busiest-ever-november",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Los Angeles Container Port Set to Break Volume Record After US-China Trade Truce",
+      "publisher": "Reuters (U.S. News)",
+      "url": "https://money.usnews.com/investing/news/articles/2026-12-18/los-angeles-container-port-set-to-break-volume-record-after-us-china-trade-truce",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Record November puts Port of Long Beach on track for first 10 million TEU year",
+      "publisher": "gCaptain",
+      "url": "https://gcaptain.com/record-november-puts-port-of-long-beach-on-track-for-first-10-million-teu-year/",
+      "date": "2026-12"
+    },
+    {
+      "title": "Record November as Port of Savannah container throughput jumps 13.6%",
+      "publisher": "FreightWaves",
+      "url": "https://www.freightwaves.com/news/record-november-as-port-of-savannah-container-throughput-jumps-13-6",
+      "date": "2026-12"
+    },
+    {
+      "title": "海運大手3社の2026年3月期決算（見出しは未確認）",
+      "publisher": "東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/945962",
+      "date": "2026-05"
+    }
+  ]
+}
