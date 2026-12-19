@@ -1,0 +1,514 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-20-0535",
+  "date": "2026-12-20",
+  "time": "05:35",
+  "createdAt": "2026-12-20T05:35:00+09:00",
+  "genre": "企業決算",
+  "genreEn": "Corporate Earnings",
+  "sample": false,
+  "title": {
+    "en": "Micron's Sales Soar as AI Causes a Memory Shortage",
+    "ja": "マイクロン売上急増、AIでメモリ不足"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "Micron, a major U.S. maker of memory chips, reported record sales of $63.6 billion for the quarter that ended on December 3.",
+            "ja": "米国のメモリ半導体大手マイクロンは、12月3日に終わった四半期の売上高が過去最高の636億ドルだったと発表した。"
+          },
+          {
+            "en": "That was more than four and a half times the figure from a year earlier.",
+            "ja": "これは前年同期の4.5倍を超える数字だ。"
+          },
+          {
+            "en": "The company expects sales to rise again to about $68 billion in the current quarter.",
+            "ja": "同社は、今四半期の売上高がさらに伸びて約680億ドルになると見込んでいる。"
+          },
+          {
+            "en": "Its profit per share was also higher than analysts had predicted.",
+            "ja": "1株当たり利益も、アナリストの予想を上回った。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "Demand is coming mainly from data centers, which need huge amounts of memory to run artificial intelligence services.",
+            "ja": "需要の中心はデータセンターで、人工知能（AI）サービスを動かすために膨大な量のメモリを必要としている。"
+          },
+          {
+            "en": "Because supply cannot keep up, memory prices have risen sharply.",
+            "ja": "供給が追いつかないため、メモリの価格は急上昇している。"
+          },
+          {
+            "en": "Micron has already signed agreements for most of its AI memory for 2027, and it believes supply will remain tight through 2028.",
+            "ja": "マイクロンは2027年分のAI向けメモリの大半について、すでに契約を結んでおり、2028年まで需給の逼迫が続くと見ている。"
+          },
+          {
+            "en": "However, the shortage hurts makers of PCs and smartphones, who must pay more for the chips.",
+            "ja": "ただし、この不足はパソコンやスマートフォンのメーカーには痛手で、彼らは半導体により多くの代金を払わなければならない。"
+          },
+          {
+            "en": "The company's shares still fell in after-hours trading as investors worried about rising costs.",
+            "ja": "それでも、投資家がコストの増加を懸念したことから、同社の株価は時間外取引で下落した。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "How much were Micron's sales in the quarter that ended on December 3?",
+      "promptJa": "12月3日に終わった四半期のマイクロンの売上高はいくらでしたか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "$4.5 billion",
+          "ja": "45億ドル"
+        },
+        {
+          "key": "B",
+          "text": "$36.6 billion",
+          "ja": "366億ドル"
+        },
+        {
+          "key": "C",
+          "text": "$63.6 billion",
+          "ja": "636億ドル"
+        },
+        {
+          "key": "D",
+          "text": "$68 billion",
+          "ja": "680億ドル"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第1段落の1文目に reported record sales of $63.6 billion for the quarter that ended on December 3 とある。(A) は2文目の「four and a half times（4.5倍）」の数字を金額に見せかけた引っかけ。(B) は63.6の数字を入れ替えたもので、本文にない。(D) $68 billion は3文目にある「今四半期（the current quarter）の見通し」で、終わった四半期の実績ではない。",
+      "evidence": {
+        "p": 0,
+        "s": 0
+      },
+      "tip": "Part 7 では「実績」と「見通し」の数字が並んで出る。reported（発表した）なら実績、expects（見込む）なら予想なので、設問の時期（ended＝終わった期間）と動詞を照らし合わせる。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why did the company's shares fall in after-hours trading?",
+      "promptJa": "同社の株価が時間外取引で下落したのはなぜですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Its sales were lower than expected.",
+          "ja": "売上高が予想を下回った"
+        },
+        {
+          "key": "B",
+          "text": "It lowered its sales forecast.",
+          "ja": "売上見通しを引き下げた"
+        },
+        {
+          "key": "C",
+          "text": "Investors were concerned about rising costs.",
+          "ja": "投資家がコスト増を懸念した"
+        },
+        {
+          "key": "D",
+          "text": "Memory prices began to fall.",
+          "ja": "メモリ価格が下がり始めた"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第2段落の最後の文に fell in after-hours trading as investors worried about rising costs とあり、as（〜なので）の後ろが理由。本文の worried about を選択肢では were concerned about と言い換えている。(A) 売上高は過去最高で、利益も予想を上回ったので逆の内容。(B) 同社は今四半期の売上がさらに伸びると見込んでおり、引き下げてはいない。(D) 本文ではメモリ価格は急上昇している（have risen sharply）ので逆。",
+      "evidence": {
+        "p": 1,
+        "s": 4
+      },
+      "tip": "理由を問う設問では、本文の because / as / due to の後ろが根拠になる。正解の選択肢は本文の語を同じ意味の別の語（worried → concerned）で言い換えていることが多い。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "record",
+      "pos": "形",
+      "ja": "記録的な、過去最高の",
+      "gloss": "",
+      "example": {
+        "en": "The store had record sales during the holiday season.",
+        "ja": "その店は年末商戦で過去最高の売上を記録した。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "quarter",
+      "pos": "名",
+      "ja": "四半期",
+      "gloss": "（＝1年を4つに分けた3か月間のこと）",
+      "example": {
+        "en": "Our team will hire five new staff members next quarter.",
+        "ja": "私たちのチームは次の四半期に新しいスタッフを5人採用する。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "predict",
+      "pos": "動",
+      "ja": "予測する、予想する",
+      "gloss": "",
+      "example": {
+        "en": "Few people predicted that the project would finish early.",
+        "ja": "その計画が早く終わると予測した人はほとんどいなかった。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "demand",
+      "pos": "名",
+      "ja": "需要",
+      "gloss": "",
+      "example": {
+        "en": "Demand for the new model was stronger than we expected.",
+        "ja": "新型モデルの需要は予想より強かった。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "keep up",
+      "pos": "熟",
+      "ja": "（需要・ペースに）追いつく、遅れずについていく",
+      "gloss": "",
+      "example": {
+        "en": "The factory added a night shift to keep up with orders.",
+        "ja": "その工場は注文に追いつくため夜勤を加えた。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "agreement",
+      "pos": "名",
+      "ja": "契約、合意",
+      "gloss": "",
+      "example": {
+        "en": "The two companies signed a three-year supply agreement.",
+        "ja": "両社は3年間の供給契約を結んだ。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "tight",
+      "pos": "形",
+      "ja": "（需給が）逼迫した、余裕のない",
+      "gloss": "",
+      "example": {
+        "en": "The budget is tight this year, so please reduce travel costs.",
+        "ja": "今年は予算に余裕がないので、出張費を減らしてください。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "shortage",
+      "pos": "名",
+      "ja": "不足、品不足",
+      "gloss": "",
+      "example": {
+        "en": "A shortage of drivers has delayed some deliveries.",
+        "ja": "運転手の不足で一部の配送が遅れている。"
+      }
+    }
+  ],
+  "glossary": {
+    "major": {
+      "lemma": "major",
+      "pos": "形",
+      "ja": "大手の、主要な",
+      "note": ""
+    },
+    "maker": {
+      "lemma": "maker",
+      "pos": "名",
+      "ja": "メーカー",
+      "note": ""
+    },
+    "makers": {
+      "lemma": "maker",
+      "pos": "名",
+      "ja": "メーカー",
+      "note": "複数形"
+    },
+    "memory": {
+      "lemma": "memory",
+      "pos": "名",
+      "ja": "メモリ（記憶装置）",
+      "note": "半導体の文脈ではデータを記憶する部品"
+    },
+    "chips": {
+      "lemma": "chip",
+      "pos": "名",
+      "ja": "半導体チップ",
+      "note": ""
+    },
+    "reported": {
+      "lemma": "report",
+      "pos": "動",
+      "ja": "発表した、報告した",
+      "note": ""
+    },
+    "record": {
+      "lemma": "record",
+      "pos": "形",
+      "ja": "過去最高の",
+      "note": "名詞の前に置くと「記録的な」"
+    },
+    "quarter": {
+      "lemma": "quarter",
+      "pos": "名",
+      "ja": "四半期",
+      "note": ""
+    },
+    "ended": {
+      "lemma": "end",
+      "pos": "動",
+      "ja": "終わった",
+      "note": ""
+    },
+    "figure": {
+      "lemma": "figure",
+      "pos": "名",
+      "ja": "数字、数値",
+      "note": ""
+    },
+    "expects": {
+      "lemma": "expect",
+      "pos": "動",
+      "ja": "見込む",
+      "note": "expect O to do：Oが〜すると見込む"
+    },
+    "current": {
+      "lemma": "current",
+      "pos": "形",
+      "ja": "現在の",
+      "note": ""
+    },
+    "profit": {
+      "lemma": "profit",
+      "pos": "名",
+      "ja": "利益",
+      "note": "profit per share＝1株当たり利益"
+    },
+    "analysts": {
+      "lemma": "analyst",
+      "pos": "名",
+      "ja": "アナリスト",
+      "note": ""
+    },
+    "predicted": {
+      "lemma": "predict",
+      "pos": "動",
+      "ja": "予測した",
+      "note": ""
+    },
+    "demand": {
+      "lemma": "demand",
+      "pos": "名",
+      "ja": "需要",
+      "note": ""
+    },
+    "mainly": {
+      "lemma": "mainly",
+      "pos": "副",
+      "ja": "主に",
+      "note": ""
+    },
+    "huge": {
+      "lemma": "huge",
+      "pos": "形",
+      "ja": "巨大な、膨大な",
+      "note": ""
+    },
+    "amounts": {
+      "lemma": "amount",
+      "pos": "名",
+      "ja": "量",
+      "note": "huge amounts of＝膨大な量の"
+    },
+    "supply": {
+      "lemma": "supply",
+      "pos": "名",
+      "ja": "供給",
+      "note": ""
+    },
+    "keep up": {
+      "lemma": "keep up",
+      "pos": "熟",
+      "ja": "追いつく",
+      "note": ""
+    },
+    "sharply": {
+      "lemma": "sharply",
+      "pos": "副",
+      "ja": "急激に",
+      "note": ""
+    },
+    "signed": {
+      "lemma": "sign",
+      "pos": "動",
+      "ja": "署名した、結んだ",
+      "note": ""
+    },
+    "agreements": {
+      "lemma": "agreement",
+      "pos": "名",
+      "ja": "契約",
+      "note": ""
+    },
+    "remain": {
+      "lemma": "remain",
+      "pos": "動",
+      "ja": "〜のままである",
+      "note": "remain＋形容詞"
+    },
+    "tight": {
+      "lemma": "tight",
+      "pos": "形",
+      "ja": "逼迫した",
+      "note": ""
+    },
+    "shortage": {
+      "lemma": "shortage",
+      "pos": "名",
+      "ja": "不足",
+      "note": ""
+    },
+    "hurts": {
+      "lemma": "hurt",
+      "pos": "動",
+      "ja": "痛手を与える",
+      "note": ""
+    },
+    "shares": {
+      "lemma": "share",
+      "pos": "名",
+      "ja": "株式、株価",
+      "note": "per share は「1株当たり」"
+    },
+    "investors": {
+      "lemma": "investor",
+      "pos": "名",
+      "ja": "投資家",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "主格の関係代名詞 that（the quarter that ended on 〜：〜に終わった四半期）",
+    "quote": "Micron, a major U.S. maker of memory chips, reported record sales of $63.6 billion for the quarter that ended on December 3.",
+    "quoteJa": "米国のメモリ半導体大手マイクロンは、12月3日に終わった四半期の売上高が過去最高の636億ドルだったと発表した。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "the quarter that ended on December 3 の that は主格の関係代名詞。先行詞 the quarter（四半期）を、後ろの that ended on December 3（12月3日に終わった）が説明している。that の直後に動詞 ended が来ており、that 自体が節の主語の役割をしているのが「主格」の目印。人にも物にも使え、物なら which と言い換えられる。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "the quarter which ended on December 3 と which に替えても意味は同じ。主格の関係代名詞は省略できないので、the quarter ended on December 3 とすると「四半期は12月3日に終わった」という文に見えてしまう。一方、目的格の that（the report that she wrote）は省略できる。後ろに主語があるかどうかで区別する。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では空所の後ろに動詞が続くとき、that / which / who（主格）を選ばせる問題が多い。先行詞が人なら who、物なら which、どちらでも that。what は先行詞を含むので、名詞の直後には置けない点がよく狙われる。Part 7 では長い名詞句の切れ目をつかむ手がかりになる。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "Please send me the file that contains last month's sales data.（先月の売上データが入っているファイルを送ってください。）／ We are looking for a supplier that can deliver within a week.（1週間以内に納品できる仕入れ先を探しています。）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "マイクロンは12月17日、12月3日締めの四半期の売上高が前年同期比366%増の636億ドルで過去最高だったと発表した。次の四半期は680億ドル前後（上下15億ドル）を見込む。一方で費用の増加が意識され、株価は時間外取引で下げた。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "AI向けの計算用半導体のすぐ横には、データを高速でやり取りできる広帯域メモリ(high-bandwidth memory)を積む。この需要が急増し、メモリ各社が生産能力をAI向けに回したため、パソコンやスマホ向けのメモリまで品薄になって値上がりした。買い手は数年分の量と価格を先に決める長期契約(long-term contract)で供給枠を押さえようとしている。"
+    },
+    {
+      "heading": "📌 3. 他社ではどうだったか",
+      "body": "韓国のSKハイニックスは10月28日、7〜9月期の売上高が104兆6,155億ウォンと初めて100兆ウォンを超え、営業利益は約83兆3,000億ウォン、営業利益率(operating margin)は約80%だったと発表した。DRAMとHBMの供給は2029年分まで契約で埋まっているという。反対に、メモリを買う側は苦しい。米HPは2026年、ノートPCの材料費に占めるメモリの割合が約35%と、その1四半期前の15〜18%から跳ね上がったと説明した。売り手が記録的な利益を上げる一方、買い手は値上げか利益の圧縮かを迫られている。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "キオクシアは10月30日、7〜9月期の売上高が前年同期比453.2%増の2兆4,800億円で過去最高だったと発表した。4〜9月の累計は4兆2,471億円で、2027年の生産能力もすでに割り当て済みだという。ただ5月の決算では、中東情勢などのリスクを理由に2027年3月期の通期予想の公表を見送っていた。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "high-bandwidth memory",
+      "pos": "名",
+      "ja": "広帯域メモリ（HBM）",
+      "gloss": "（＝大量のデータを一度に速く送れる、AI向けの高性能メモリのこと）",
+      "example": {
+        "en": "The new server uses high-bandwidth memory to process data faster.",
+        "ja": "新しいサーバーはデータを速く処理するために広帯域メモリを使っている。"
+      }
+    },
+    {
+      "term": "long-term contract",
+      "pos": "名",
+      "ja": "長期契約",
+      "gloss": "（＝数年先までの量や価格をあらかじめ決めておく契約のこと）",
+      "example": {
+        "en": "The hotel signed a long-term contract with a local laundry company.",
+        "ja": "そのホテルは地元のクリーニング会社と長期契約を結んだ。"
+      }
+    },
+    {
+      "term": "operating margin",
+      "pos": "名",
+      "ja": "営業利益率",
+      "gloss": "（＝売上高のうち、本業でもうけた利益が占める割合のこと）",
+      "example": {
+        "en": "The new pricing plan improved our operating margin by two points.",
+        "ja": "新しい価格体系で当社の営業利益率は2ポイント改善した。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Micron (MU) Q1 2027 Revenue Jumps 366% to Record $63.6B",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-q1-2027-revenue-002026807.html",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Micron FQ1 2027 slides: record $63.6B revenue, AI demand drives outlook",
+      "publisher": "Investing.com",
+      "url": "https://www.investing.com/news/company-news/micron-fq1-2027-slides-record-636b-revenue-ai-demand-drives-outlook-93CH-5093856",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "SK hynix logs record Q3 operating profit",
+      "publisher": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261028/sk-hynix-logs-record-q3-operating-profit-of-628-bil",
+      "date": "2026-10-28"
+    },
+    {
+      "title": "キオクシア 2026年7〜9月期決算",
+      "publisher": "EE Times Japan",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/2611/02/news034.html",
+      "date": "2026-11-02"
+    },
+    {
+      "title": "How the AI boom is causing a memory chip shortage",
+      "publisher": "Bloomberg",
+      "url": "https://www.bloomberg.com/graphics/2026-ai-boom-memory-chip-shortage/",
+      "date": "2026"
+    }
+  ]
+}
