@@ -510,5 +510,23 @@
       "url": "https://www.bloomberg.com/graphics/2026-ai-boom-memory-chip-shortage/",
       "date": "2026"
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2026-12-20-0535/00.mp3",
+      "audio/2026-12-20-0535/01.mp3",
+      "audio/2026-12-20-0535/02.mp3",
+      "audio/2026-12-20-0535/03.mp3",
+      "audio/2026-12-20-0535/04.mp3",
+      "audio/2026-12-20-0535/05.mp3",
+      "audio/2026-12-20-0535/06.mp3",
+      "audio/2026-12-20-0535/07.mp3",
+      "audio/2026-12-20-0535/08.mp3"
+    ],
+    "voice": "Leda",
+    "bytes": 221484,
+    "model": "gemini-3.8-flash-tts",
+    "madeAt": "2026-12-19T20:40:41.646Z",
+    "trimmed": true
+  }
 }
