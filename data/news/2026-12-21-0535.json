@@ -1,0 +1,478 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-21-0535",
+  "date": "2026-12-21",
+  "time": "05:35",
+  "createdAt": "2026-12-21T05:35:00+09:00",
+  "genre": "生成AI",
+  "genreEn": "Generative AI",
+  "sample": false,
+  "title": {
+    "en": "CarMax Lets AI Answer Every Incoming Call",
+    "ja": "カーマックス、着信電話の全てをAIが対応"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "CarMax, the largest used-car retailer in the United States, said on December 17 that AI now handles all of its incoming calls.",
+            "ja": "米国最大の中古車販売店カーマックスは12月17日、同社にかかってくる電話をすべてAIが処理していると明らかにした。"
+          },
+          {
+            "en": "This includes calls to its stores and its customer service center.",
+            "ja": "店舗と顧客サービスセンターへの電話もこれに含まれる。"
+          },
+          {
+            "en": "As a result, the company's call center staff has fallen to 900 workers, down from a peak of more than 3,000.",
+            "ja": "その結果、同社のコールセンターの人員は、ピーク時の3000人超から900人に減った。"
+          },
+          {
+            "en": "AI also makes about 60% of the first calls to collect late loan payments.",
+            "ja": "また、延滞しているローンの返済金を回収するための最初の電話も、約60%をAIがかけている。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "These AI agents are programs that talk with customers and take simple actions.",
+            "ja": "これらのAIエージェントは、顧客と会話し、簡単な手続きを行うプログラムだ。"
+          },
+          {
+            "en": "They answer common questions, such as store hours and whether a car is available.",
+            "ja": "店舗の営業時間や、ある車が購入できる状態かどうかといった、よくある質問に答える。"
+          },
+          {
+            "en": "When a request is more difficult, the call is transferred to a human associate.",
+            "ja": "用件がもっと込み入っている場合は、電話は人間の従業員に転送される。"
+          },
+          {
+            "en": "Company leaders said the drop in staff came from investments in technology and better efficiency.",
+            "ja": "経営陣は、人員の減少は技術への投資と効率の向上によるものだと説明した。"
+          },
+          {
+            "en": "However, the company did not share how many calls the AI fully resolves on its own.",
+            "ja": "ただし、AIが単独で完全に解決している電話がどれだけあるかは公表しなかった。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "How many people now work in CarMax's call center?",
+      "promptJa": "カーマックスのコールセンターでは現在何人が働いていますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "About 60",
+          "ja": "約60人"
+        },
+        {
+          "key": "B",
+          "text": "About 300",
+          "ja": "約300人"
+        },
+        {
+          "key": "C",
+          "text": "About 900",
+          "ja": "約900人"
+        },
+        {
+          "key": "D",
+          "text": "More than 3,000",
+          "ja": "3000人超"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第1段落3文目に the company's call center staff has fallen to 900 workers とある。(A) の60は、ローン返済の最初の電話のうちAIが担う割合（60%）で、人数ではない。(B) の300は本文にない数字。(D) の3,000人超は down from a peak of more than 3,000 とあるように、過去のピーク時の人数であり現在の人数ではない。",
+      "evidence": {
+        "p": 0,
+        "s": 2
+      },
+      "tip": "Part 7 の数字問題では、本文に複数の数字が出てくる。now／down from／a peak of など、その数字が「いつの」「何の」数字かを示す語を確認してから選ぶ。"
+    },
+    {
+      "id": "q2",
+      "type": "not",
+      "prompt": "What is NOT true about CarMax's AI system?",
+      "promptJa": "カーマックスのAIシステムについて正しくないものはどれですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "It handles calls to the company's stores.",
+          "ja": "店舗への電話を処理する"
+        },
+        {
+          "key": "B",
+          "text": "It answers questions about store hours.",
+          "ja": "営業時間の質問に答える"
+        },
+        {
+          "key": "C",
+          "text": "It sends difficult requests to human workers.",
+          "ja": "難しい用件は人に回す"
+        },
+        {
+          "key": "D",
+          "text": "It fully resolves every call by itself.",
+          "ja": "全ての電話を単独で解決する"
+        }
+      ],
+      "answer": "D",
+      "explanation": "正解は (D)。第2段落5文目に the company did not share how many calls the AI fully resolves on its own とあり、AIが単独で解決した件数は公表されていない。さらに3文目で、込み入った用件は人間の従業員に転送されるとあるので「全ての電話を単独で解決する」は誤り。(A) は第1段落2文目 calls to its stores and its customer service center、(B) は第2段落2文目 such as store hours、(C) は第2段落3文目 the call is transferred to a human associate と、いずれも本文に書かれている。",
+      "evidence": {
+        "p": 1,
+        "s": 4
+      },
+      "tip": "NOT 問題は、選択肢を1つずつ本文と照合して「書かれているもの」を消していく。every や all のように範囲を言い切る選択肢は、本文の内容より強すぎて誤りになることが多い。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "retailer",
+      "pos": "名",
+      "ja": "小売業者、販売店",
+      "gloss": "",
+      "example": {
+        "en": "The retailer plans to open five new stores next year.",
+        "ja": "その小売業者は来年、新しい店舗を5つ開く予定だ。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "handle",
+      "pos": "動",
+      "ja": "扱う、処理する",
+      "gloss": "",
+      "example": {
+        "en": "Our team handles about 200 customer inquiries a day.",
+        "ja": "私たちのチームは1日に約200件の顧客の問い合わせを処理している。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "peak",
+      "pos": "名",
+      "ja": "ピーク、最高点",
+      "gloss": "",
+      "example": {
+        "en": "Sales reached their peak in December.",
+        "ja": "売上は12月にピークに達した。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "collect",
+      "pos": "動",
+      "ja": "（代金などを）回収する、集める",
+      "gloss": "",
+      "example": {
+        "en": "The accounting department collects payments at the end of each month.",
+        "ja": "経理部は毎月末に代金を回収している。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "transfer",
+      "pos": "動",
+      "ja": "（電話を）転送する、移す",
+      "gloss": "",
+      "example": {
+        "en": "Please hold while I transfer your call to the sales department.",
+        "ja": "お電話を営業部へおつなぎしますので、少々お待ちください。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "associate",
+      "pos": "名",
+      "ja": "従業員、店員、同僚",
+      "gloss": "",
+      "example": {
+        "en": "A sales associate helped me find the right size.",
+        "ja": "販売員が私に合うサイズを探すのを手伝ってくれた。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "efficiency",
+      "pos": "名",
+      "ja": "効率",
+      "gloss": "",
+      "example": {
+        "en": "The new software improved the efficiency of our shipping process.",
+        "ja": "新しいソフトウェアで出荷作業の効率が上がった。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "resolve",
+      "pos": "動",
+      "ja": "解決する",
+      "gloss": "",
+      "example": {
+        "en": "The technician resolved the problem within an hour.",
+        "ja": "その技術者は1時間以内に問題を解決した。"
+      }
+    }
+  ],
+  "glossary": {
+    "used-car": {
+      "lemma": "used-car",
+      "pos": "形",
+      "ja": "中古車の",
+      "note": ""
+    },
+    "retailer": {
+      "lemma": "retailer",
+      "pos": "名",
+      "ja": "小売業者",
+      "note": ""
+    },
+    "incoming": {
+      "lemma": "incoming",
+      "pos": "形",
+      "ja": "入ってくる",
+      "note": "incoming call＝かかってくる電話"
+    },
+    "handles": {
+      "lemma": "handle",
+      "pos": "動",
+      "ja": "処理する",
+      "note": ""
+    },
+    "staff": {
+      "lemma": "staff",
+      "pos": "名",
+      "ja": "職員、人員",
+      "note": "集合的に「スタッフ全体」を指す"
+    },
+    "fallen": {
+      "lemma": "fall",
+      "pos": "動",
+      "ja": "減る、下がる",
+      "note": "fall-fell-fallen"
+    },
+    "peak": {
+      "lemma": "peak",
+      "pos": "名",
+      "ja": "最高点",
+      "note": ""
+    },
+    "collect": {
+      "lemma": "collect",
+      "pos": "動",
+      "ja": "回収する",
+      "note": ""
+    },
+    "late": {
+      "lemma": "late",
+      "pos": "形",
+      "ja": "遅れた、延滞した",
+      "note": ""
+    },
+    "loan": {
+      "lemma": "loan",
+      "pos": "名",
+      "ja": "ローン、貸付金",
+      "note": ""
+    },
+    "payments": {
+      "lemma": "payment",
+      "pos": "名",
+      "ja": "支払い、返済金",
+      "note": ""
+    },
+    "agents": {
+      "lemma": "agent",
+      "pos": "名",
+      "ja": "代理（を務めるもの）",
+      "note": "AI agent＝人の代わりに作業するAI"
+    },
+    "actions": {
+      "lemma": "action",
+      "pos": "名",
+      "ja": "行動、手続き",
+      "note": ""
+    },
+    "common": {
+      "lemma": "common",
+      "pos": "形",
+      "ja": "よくある",
+      "note": ""
+    },
+    "available": {
+      "lemma": "available",
+      "pos": "形",
+      "ja": "入手できる、空いている",
+      "note": ""
+    },
+    "request": {
+      "lemma": "request",
+      "pos": "名",
+      "ja": "要望、依頼",
+      "note": ""
+    },
+    "transferred": {
+      "lemma": "transfer",
+      "pos": "動",
+      "ja": "転送する",
+      "note": ""
+    },
+    "associate": {
+      "lemma": "associate",
+      "pos": "名",
+      "ja": "従業員",
+      "note": "小売業では店員・社員を指すことが多い"
+    },
+    "drop": {
+      "lemma": "drop",
+      "pos": "名",
+      "ja": "減少",
+      "note": ""
+    },
+    "investments": {
+      "lemma": "investment",
+      "pos": "名",
+      "ja": "投資",
+      "note": ""
+    },
+    "efficiency": {
+      "lemma": "efficiency",
+      "pos": "名",
+      "ja": "効率",
+      "note": ""
+    },
+    "share": {
+      "lemma": "share",
+      "pos": "動",
+      "ja": "公表する、共有する",
+      "note": ""
+    },
+    "fully": {
+      "lemma": "fully",
+      "pos": "副",
+      "ja": "完全に",
+      "note": ""
+    },
+    "resolves": {
+      "lemma": "resolve",
+      "pos": "動",
+      "ja": "解決する",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "間接疑問文（how many＋名詞＋S＋V：いくつの〜が…するか）",
+    "quote": "However, the company did not share how many calls the AI fully resolves on its own.",
+    "quoteJa": "ただし、AIが単独で完全に解決している電話がどれだけあるかは公表しなかった。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "share の目的語に、how many calls the AI fully resolves という「疑問詞のかたまり」が入っている。これを間接疑問文という。直接の疑問文なら How many calls does the AI fully resolve? と does を使うが、文の一部に埋め込むと「疑問詞＋S＋V」の平叙文の語順になり、does は消えて動詞に3単現の -s が付く（resolves）。how many の後ろには必ず名詞（calls）が続き、「疑問詞＋名詞」でひとかたまりになる点に注意。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "直接疑問文：How many calls does the AI resolve?（AIは何件の電話を解決するのか）→ 間接疑問文：The company did not say how many calls the AI resolves.（AIが何件の電話を解決するかを言わなかった）。同じ形は how much＋名詞（how much money the project will cost）、what＋名詞（what time the meeting starts）、which＋名詞（which office you belong to）でも作れる。"
+      },
+      {
+        "heading": "TOEIC での出題",
+        "body": "Part 5 では語順の問題がよく出る。例：Please let us know how many guests ------- to the party.（(A) will come (B) will they come）では、間接疑問文の中は平叙文の語順なので疑問文の語順の (B) は誤り。how many の直後に名詞が来ない選択肢（how many come など）も誤りになりやすい。Part 7 では「〜かは明らかにしていない」という記述が NOT 問題・推測問題の根拠になることが多い。"
+      },
+      {
+        "heading": "ビジネス文書での応用",
+        "body": "Please tell us how many copies you need by Friday.（金曜までに必要な部数をお知らせください）／The report does not show how much time each employee spends on email.（その報告書は、各社員がメールにどれだけ時間を使っているかを示していない）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "米中古車販売最大手のカーマックスは2026年12月17日の決算説明会で、店舗と顧客窓口への着信をすべてAIが受けていると説明した。コールセンターの人員は3000人超のピークから900人まで減り、前年同期より約3割少ない。"
+    },
+    {
+      "heading": "📌 2. AIエージェントの仕組み",
+      "body": "音声で応対するAIエージェントは、営業時間や在庫の有無といった定型の質問に答え、込み入った用件は担当者に引き継ぐ。延滞ローンの初回の督促電話も約6割をAIがかける。ただし、AIが最後まで解決した通話の割合は開示しておらず、顧客満足度(customer satisfaction)への影響はまだ数字で示されていない。"
+    },
+    {
+      "heading": "📌 3. 他社のAI窓口はどうなったか",
+      "body": "後払い決済大手のクラーナは2024年2月、AIアシスタントが700人分の仕事をこなすと発表した。だが2025年5月にはCEOが「コストを重視しすぎて質が下がった」と認め、人間の担当者の採用を再開した。外部委託(outsourcing)していた窓口を自社雇用に切り替える方針も示した。大手銀行のコモンウェルス銀行は2025年7月、音声ボットの導入を理由に45人の職を余剰(redundant)と判断した。だが通話は減らず残業で対応する事態となり、労組の申し立てを受けて8月に撤回し謝罪した。前者はAIを残して人を足し、後者は削減そのものを取り消した。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "コールセンター大手のベルシステム24は2025年、AIによる応対の完全自動化で人手を従来の半分にする計画を示した。2026年11月には電話代行サービスにAIが自動応答するコースを加え、24時間の有人対応と比べて費用を約7分の1、月9000円からに抑えた。2028年2月末までに1000社への導入を目指している。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "customer satisfaction",
+      "pos": "名",
+      "ja": "顧客満足度",
+      "gloss": "（＝商品やサービスに客がどれだけ満足しているかの度合い）",
+      "example": {
+        "en": "The hotel sends a short survey to measure customer satisfaction.",
+        "ja": "そのホテルは顧客満足度を測るために短いアンケートを送っている。"
+      }
+    },
+    {
+      "term": "outsourcing",
+      "pos": "名",
+      "ja": "外部委託",
+      "gloss": "（＝社内の仕事を外部の会社に任せること）",
+      "example": {
+        "en": "The firm saved money by outsourcing its payroll work.",
+        "ja": "その会社は給与計算業務を外部委託して経費を節約した。"
+      }
+    },
+    {
+      "term": "redundant",
+      "pos": "形",
+      "ja": "余剰の、人員整理の対象の",
+      "gloss": "（＝仕事がなくなり不要とされた状態のこと。make A redundant＝Aを解雇する）",
+      "example": {
+        "en": "Twenty positions were made redundant after the merger.",
+        "ja": "合併後、20の職が人員整理の対象となった。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "CarMax (KMX) Q3 2027 Earnings Call Transcript",
+      "publisher": "StockAnalysis",
+      "url": "https://stockanalysis.com/stocks/kmx/transcripts/760057-q3-2027/",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "CarMax Teams with Sierra to Enhance Inbound Sales Call Experience",
+      "publisher": "CarMax",
+      "url": "https://media.carmax.com/press-releases/news-release/2026/CarMax-Teams-with-Sierra-to-Enhance-Inbound-Sales-Call-Experience/default.aspx",
+      "date": "2026-08-06"
+    },
+    {
+      "title": "Klarna Turns From AI to Real Person Customer Service",
+      "publisher": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2025-05-08/klarna-turns-from-ai-to-real-person-customer-service",
+      "date": "2025-05-08"
+    },
+    {
+      "title": "Bank reverses decision to replace 45 customer service staff with AI chatbot",
+      "publisher": "The Register",
+      "url": "https://www.theregister.com/2025/08/22/commonwealth_ban_chatbot_fail_rehiring/",
+      "date": "2025-08-22"
+    },
+    {
+      "title": "ベル24がAIで電話応答を完全自動化 有人の7分の1、月9000円から",
+      "publisher": "日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC2411R0U6A121C2000000/",
+      "date": "2026-11-25"
+    }
+  ]
+}
