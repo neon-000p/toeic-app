@@ -1,0 +1,518 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-20-1635",
+  "date": "2026-12-20",
+  "time": "16:35",
+  "createdAt": "2026-12-20T16:35:00+09:00",
+  "genre": "雇用・人事",
+  "genreEn": "Employment & HR",
+  "sample": false,
+  "title": {
+    "en": "Nike Limits Hiring as Sales Keep Falling",
+    "ja": "ナイキ、売上減で採用と出張を制限"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "Nike, the sportswear giant, will limit hiring until its fiscal year ends in May 2027.",
+            "ja": "スポーツ用品大手のナイキは、2027年5月に会計年度が終わるまで採用を制限する。"
+          },
+          {
+            "en": "Its chief financial officer explained the plan to employees at a company-wide meeting on December 17.",
+            "ja": "同社の最高財務責任者（CFO）が、12月17日の全社集会でこの計画を社員に説明した。"
+          },
+          {
+            "en": "New hiring will focus mainly on roles that are critical to the business.",
+            "ja": "新規採用は、主に事業に欠かせない職種に絞られる。"
+          },
+          {
+            "en": "The company is also reducing travel so that it can lower its costs.",
+            "ja": "同社はコストを下げられるよう、出張も減らしている。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The move comes after weak results for the quarter that ended in November.",
+            "ja": "この措置は、11月に終わった四半期の低調な業績を受けたものだ。"
+          },
+          {
+            "en": "Revenue fell 11% to $11.0 billion, and sales in China dropped especially sharply.",
+            "ja": "売上高は11%減の110億ドルで、中国での販売は特に大きく落ち込んだ。"
+          },
+          {
+            "en": "Nike also expects its sales for the full year to decline.",
+            "ja": "ナイキは通期の売上高も減少すると見込んでいる。"
+          },
+          {
+            "en": "In October, it had already announced layoffs and other cuts to save about $2.5 billion by 2031.",
+            "ja": "同社は10月にすでに、2031年までに約25億ドルを節約するため、人員削減などのコスト削減策を発表していた。"
+          },
+          {
+            "en": "After the news, its shares fell to their lowest level since 2013.",
+            "ja": "このニュースの後、同社の株価は2013年以来の安値に下がった。"
+          },
+          {
+            "en": "For job seekers, this means fewer openings at the company in the coming months.",
+            "ja": "求職者にとっては、今後数か月、同社の求人が少なくなることを意味する。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "By how much did Nike's revenue fall in the quarter that ended in November?",
+      "promptJa": "11月に終わった四半期に、ナイキの売上高はどれだけ減りましたか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "2.5%",
+          "ja": "2.5%"
+        },
+        {
+          "key": "B",
+          "text": "11%",
+          "ja": "11%"
+        },
+        {
+          "key": "C",
+          "text": "17%",
+          "ja": "17%"
+        },
+        {
+          "key": "D",
+          "text": "27%",
+          "ja": "27%"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第2段落の2文目に Revenue fell 11% to $11.0 billion とある。(A) 2.5 は本文の「約25億ドル（$2.5 billion）」の数字を使った引っかけで、節約の目標額であり減少率ではない。(C) 17 は全社集会の日付（December 17）の数字、(D) 27 は年度末の2027年から作った数字で、どちらも減少率とは関係ない。",
+      "evidence": {
+        "p": 1,
+        "s": 1
+      },
+      "tip": "Part 7 の数字問題では、本文に出てくる数字が選択肢に紛れ込む。設問の主語（revenue）と動詞（fall）が本文のどの文に対応するかを先に探し、その文の数字だけを選ぶ。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why is Nike reducing travel?",
+      "promptJa": "ナイキが出張を減らしているのはなぜですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "To open more stores in China",
+          "ja": "中国で店舗を増やすため"
+        },
+        {
+          "key": "B",
+          "text": "To lower its costs",
+          "ja": "コストを下げるため"
+        },
+        {
+          "key": "C",
+          "text": "To hire more workers",
+          "ja": "従業員を増やすため"
+        },
+        {
+          "key": "D",
+          "text": "To hold more company-wide meetings",
+          "ja": "全社集会を増やすため"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落の4文目に reducing travel so that it can lower its costs とあり、so that 以下が出張を減らす目的を示している。(A) 中国については売上が落ち込んだとあるだけで、店舗を増やす話は本文にない。(C) は採用を制限するという本文と逆の内容。(D) 全社集会は計画を説明した場として出てくるだけで、出張削減の目的ではない。",
+      "evidence": {
+        "p": 0,
+        "s": 3
+      },
+      "tip": "Why 問題では、本文の so that／to do／because など目的・理由を表す語を探すと根拠文が見つかりやすい。本文の lower its costs が選択肢でそのまま使われているか、言い換えられているかを確認する。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "fiscal year",
+      "pos": "熟",
+      "ja": "会計年度、事業年度",
+      "gloss": "",
+      "example": {
+        "en": "The company's fiscal year begins in April.",
+        "ja": "その会社の会計年度は4月に始まる。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "limit",
+      "pos": "動",
+      "ja": "制限する、限定する",
+      "gloss": "",
+      "example": {
+        "en": "We need to limit spending on office supplies this month.",
+        "ja": "今月は事務用品への支出を制限する必要がある。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "critical",
+      "pos": "形",
+      "ja": "欠かせない、極めて重要な",
+      "gloss": "",
+      "example": {
+        "en": "Good communication is critical to the project's success.",
+        "ja": "良好な意思疎通はプロジェクトの成功に欠かせない。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "expect",
+      "pos": "動",
+      "ja": "見込む、予想する",
+      "gloss": "",
+      "example": {
+        "en": "We expect the shipment to arrive by Monday.",
+        "ja": "その荷物は月曜までに届く見込みだ。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "revenue",
+      "pos": "名",
+      "ja": "収益、売上高",
+      "gloss": "",
+      "example": {
+        "en": "The hotel's revenue increased during the holiday season.",
+        "ja": "そのホテルの売上高は休暇シーズンに増えた。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "decline",
+      "pos": "動・名",
+      "ja": "減少する、減少",
+      "gloss": "",
+      "example": {
+        "en": "Sales of printed catalogs continued to decline last year.",
+        "ja": "印刷カタログの販売は昨年も減少し続けた。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "layoff",
+      "pos": "名",
+      "ja": "一時解雇、人員削減",
+      "gloss": "",
+      "example": {
+        "en": "The factory avoided layoffs by reducing overtime hours.",
+        "ja": "その工場は残業時間を減らすことで人員削減を避けた。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "opening",
+      "pos": "名",
+      "ja": "（職の）空き、求人",
+      "gloss": "",
+      "example": {
+        "en": "There are two openings in the accounting department.",
+        "ja": "経理部に2つの求人がある。"
+      }
+    }
+  ],
+  "glossary": {
+    "sportswear": {
+      "lemma": "sportswear",
+      "pos": "名",
+      "ja": "スポーツウェア",
+      "note": ""
+    },
+    "giant": {
+      "lemma": "giant",
+      "pos": "名",
+      "ja": "大手企業",
+      "note": "sportswear giant＝スポーツ用品大手"
+    },
+    "limit": {
+      "lemma": "limit",
+      "pos": "動",
+      "ja": "制限する",
+      "note": ""
+    },
+    "hiring": {
+      "lemma": "hiring",
+      "pos": "名",
+      "ja": "採用、雇用",
+      "note": ""
+    },
+    "fiscal": {
+      "lemma": "fiscal",
+      "pos": "形",
+      "ja": "会計の、財政の",
+      "note": "fiscal year＝会計年度"
+    },
+    "chief": {
+      "lemma": "chief",
+      "pos": "形",
+      "ja": "最高位の",
+      "note": "chief financial officer＝最高財務責任者"
+    },
+    "financial": {
+      "lemma": "financial",
+      "pos": "形",
+      "ja": "財務の",
+      "note": ""
+    },
+    "officer": {
+      "lemma": "officer",
+      "pos": "名",
+      "ja": "役員、担当者",
+      "note": ""
+    },
+    "employees": {
+      "lemma": "employee",
+      "pos": "名",
+      "ja": "従業員",
+      "note": ""
+    },
+    "company-wide": {
+      "lemma": "company-wide",
+      "pos": "形",
+      "ja": "全社的な",
+      "note": ""
+    },
+    "mainly": {
+      "lemma": "mainly",
+      "pos": "副",
+      "ja": "主に",
+      "note": ""
+    },
+    "roles": {
+      "lemma": "role",
+      "pos": "名",
+      "ja": "職務、役割",
+      "note": "求人の文脈では「職種・ポジション」"
+    },
+    "critical": {
+      "lemma": "critical",
+      "pos": "形",
+      "ja": "欠かせない",
+      "note": "critical to A＝Aに不可欠な"
+    },
+    "reducing": {
+      "lemma": "reduce",
+      "pos": "動",
+      "ja": "減らす",
+      "note": ""
+    },
+    "travel": {
+      "lemma": "travel",
+      "pos": "名",
+      "ja": "出張、移動",
+      "note": "ビジネス文脈では「出張」の意味が多い"
+    },
+    "costs": {
+      "lemma": "cost",
+      "pos": "名",
+      "ja": "費用、コスト",
+      "note": ""
+    },
+    "results": {
+      "lemma": "result",
+      "pos": "名",
+      "ja": "業績、結果",
+      "note": "決算の文脈では「業績」"
+    },
+    "quarter": {
+      "lemma": "quarter",
+      "pos": "名",
+      "ja": "四半期",
+      "note": "3か月単位の決算期間"
+    },
+    "revenue": {
+      "lemma": "revenue",
+      "pos": "名",
+      "ja": "売上高、収益",
+      "note": ""
+    },
+    "especially": {
+      "lemma": "especially",
+      "pos": "副",
+      "ja": "特に",
+      "note": ""
+    },
+    "sharply": {
+      "lemma": "sharply",
+      "pos": "副",
+      "ja": "急激に",
+      "note": ""
+    },
+    "expects": {
+      "lemma": "expect",
+      "pos": "動",
+      "ja": "見込む",
+      "note": "expect A to do＝Aが〜すると見込む"
+    },
+    "decline": {
+      "lemma": "decline",
+      "pos": "動",
+      "ja": "減少する",
+      "note": ""
+    },
+    "announced": {
+      "lemma": "announce",
+      "pos": "動",
+      "ja": "発表する",
+      "note": ""
+    },
+    "layoffs": {
+      "lemma": "layoff",
+      "pos": "名",
+      "ja": "人員削減",
+      "note": "一時解雇・解雇の意味"
+    },
+    "cuts": {
+      "lemma": "cut",
+      "pos": "名",
+      "ja": "削減",
+      "note": ""
+    },
+    "shares": {
+      "lemma": "share",
+      "pos": "名",
+      "ja": "株式",
+      "note": "複数形で「株価」の文脈"
+    },
+    "level": {
+      "lemma": "level",
+      "pos": "名",
+      "ja": "水準",
+      "note": ""
+    },
+    "seekers": {
+      "lemma": "seeker",
+      "pos": "名",
+      "ja": "探す人",
+      "note": "job seeker＝求職者"
+    },
+    "openings": {
+      "lemma": "opening",
+      "pos": "名",
+      "ja": "求人、空き",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "目的を表す so that（so that＋S＋can＋動詞：〜できるように）",
+    "quote": "The company is also reducing travel so that it can lower its costs.",
+    "quoteJa": "同社はコストを下げられるよう、出張も減らしている。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "so that it can lower its costs は「コストを下げられるように」という目的を表す副詞節。so that の後ろには主語（it＝the company）と動詞（can lower）がそろった文の形が来る。節の中では can／will／could などの助動詞を使うのが普通で、「〜できるように」「〜するように」と訳す。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "主語が文全体と同じなら to不定詞や in order to で言い換えられる：The company is reducing travel (in order) to lower its costs. 主語が違う場合は so that が必要：The manager changed the schedule so that the staff could leave early.（スタッフが早く帰れるよう、部長が予定を変えた）。また so＋形容詞＋that（とても〜なので…）とは別物で、so that がつながって出てくるのが目的の形。"
+      },
+      {
+        "heading": "TOEIC での出題",
+        "body": "Part 5 では空所に so that を選ばせる問題が定番。後ろが「主語＋動詞」なら so that／in order that、後ろが動詞の原形なら in order to、名詞なら for を選ぶ。似た形の so as to（後ろは動詞の原形）や such that との区別も問われる。Part 7 では so that 以下が「目的」を問う設問の根拠になりやすい。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "Please submit your report by Friday so that we can review it before the meeting.（会議の前に確認できるよう、金曜までに報告書を提出してください）／We moved the training online so that more employees could join.（より多くの社員が参加できるよう、研修をオンラインに移した）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "ナイキは12月17日の全社集会で、2027年5月までの下期に採用凍結(hiring freeze)を行い、出張も減らすと社員に伝えた。直前の9〜11月期は売上高が前年同期比11%減の110億ドルで、中国が特に落ち込んだ。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "人件費は一度人を雇うと何年も続く固定費だ。採用凍結は、退職者の穴を埋めないことで人数を自然に減らす方法で、解雇より退職金の負担や社内の動揺が小さい。出張費のような裁量的支出(discretionary spending)も、経営の判断ですぐ削れるため最初に絞られる。ナイキは10月に人員削減を含む構造改革(restructuring)を発表しており、今回の措置はその上乗せにあたる。"
+    },
+    {
+      "heading": "📌 3. 他社の採用・出張の絞り方",
+      "body": "独ソフトウェア大手のSAPは2026年7月、新規採用を主にAI関連の職種に限り、AIと関係のない社内出張を止めた。浮いたお金をAI開発に回すための「攻め」の凍結だ。米郵政公社(USPS)は2026年5月、欠員の補充以外の採用を制限し、必要でない出張や研修を止めた。資金が2027年に尽きるおそれがあったための「守り」の策で、6月には年金拠出の停止もあり、その時期は2031〜35年ごろに延びた。前者は成長分野へのお金の付け替え、後者は資金繰りの緊急策という違いがある。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "同じスポーツ用品市場で、アシックスは2026年8月、12月期の売上高予想を9500億円から1兆500億円に引き上げ、初めて1兆円を超える見通しを示した。営業利益の予想も1710億円から1950億円に上げ、過去最高を見込む。高級ブランドのオニツカタイガーの販売が想定以上に好調だったことが主な理由だ。ナイキが採用と出張を絞る一方、日本の同業は増収を続けている。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "hiring freeze",
+      "pos": "名",
+      "ja": "採用凍結",
+      "gloss": "（＝一定期間、新しく人を雇うのを止めること）",
+      "example": {
+        "en": "The city announced a hiring freeze for most departments.",
+        "ja": "市はほとんどの部署で採用凍結を発表した。"
+      }
+    },
+    {
+      "term": "discretionary spending",
+      "pos": "名",
+      "ja": "裁量的支出",
+      "gloss": "（＝出張費や接待費など、会社の判断で増減できる支出のこと）",
+      "example": {
+        "en": "The manager asked each team to cut discretionary spending by 10%.",
+        "ja": "部長は各チームに裁量的支出を10%削るよう求めた。"
+      }
+    },
+    {
+      "term": "restructuring",
+      "pos": "名",
+      "ja": "構造改革、事業再編",
+      "gloss": "（＝組織や事業の形を大きく作り直すこと）",
+      "example": {
+        "en": "The restructuring will combine the two sales offices into one.",
+        "ja": "その再編で2つの営業所が1つに統合される。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nike to limit hiring, travel in cost-cutting push as sales plunge",
+      "publisher": "Reuters (via Business Standard)",
+      "url": "https://www.business-standard.com/world-news/nike-to-limit-hiring-travel-in-cost-cutting-push-as-sales-plunge-126122000084_1.html",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "NIKE, Inc. Reports Fiscal 2027 Second Quarter Results",
+      "publisher": "NIKE, Inc.",
+      "url": "https://about.nike.com/newsroom/releases/nike-inc-reports-fiscal-2027-second-quarter-results",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "SAP cuts hiring and travel to fund AI",
+      "publisher": "CIO",
+      "url": "https://www.cio.com/article/4192663/sap-cuts-hiring-and-travel-to-fund-ai.html",
+      "date": "2026-07-02"
+    },
+    {
+      "title": "USPS restricts nonessential spending to delay running out of cash",
+      "publisher": "Federal News Network",
+      "url": "https://federalnewsnetwork.com/agency-oversight/2026/05/usps-restricts-nonessential-spending-to-delay-running-out-of-cash/",
+      "date": "2026-05-29"
+    },
+    {
+      "title": "アシックス、2026年12月期通期業績予想を上方修正、売上高1兆500億円と過去最高に",
+      "publisher": "業界ダイジェスト",
+      "url": "https://www.gyokaidigest.com/disclosures/7936-tdnet-20260814-140120260813520052",
+      "date": "2026-08-14"
+    }
+  ]
+}
