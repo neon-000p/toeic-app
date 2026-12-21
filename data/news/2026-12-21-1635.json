@@ -1,0 +1,514 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-21-1635",
+  "date": "2026-12-21",
+  "time": "16:35",
+  "createdAt": "2026-12-21T16:35:00+09:00",
+  "genre": "小売・消費",
+  "genreEn": "Retail & Consumer",
+  "sample": false,
+  "title": {
+    "en": "U.S. Consumer Mood Rises to a 10-Month High",
+    "ja": "米消費者心理、10か月ぶりの高水準に"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "American consumers felt better about the economy in December, according to a survey released on December 18.",
+            "ja": "アメリカの消費者は12月、経済に対する見方が明るくなった。12月18日に発表された調査で分かった。"
+          },
+          {
+            "en": "The University of Michigan's consumer sentiment index rose to 56.4, up from 51.5 in November.",
+            "ja": "ミシガン大学の消費者信頼感指数は56.4に上昇し、11月の51.5を上回った。"
+          },
+          {
+            "en": "It was the highest reading in ten months and beat economists' forecasts.",
+            "ja": "これは10か月ぶりの高い数値で、エコノミストの予想も上回った。"
+          },
+          {
+            "en": "Views on both current conditions and the future improved, and the gains were seen across income groups and regions.",
+            "ja": "現在の状況と先行きの両方に対する見方が改善し、その改善は所得層や地域を問わず見られた。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "Consumer mood matters to retailers because people spend more freely when they feel secure.",
+            "ja": "消費者の気分が小売業者にとって重要なのは、人は安心しているときほど気前よくお金を使うからだ。"
+          },
+          {
+            "en": "Analysts pointed to lower gasoline prices in recent weeks, which leave shoppers with more money for other purchases.",
+            "ja": "アナリストは、ここ数週間のガソリン価格の下落を要因に挙げた。これにより、買い物客はほかの買い物に回せるお金が増える。"
+          },
+          {
+            "en": "Consumers also expect prices to rise 3.5% over the next year, the lowest expectation since February.",
+            "ja": "消費者が予想する今後1年間の物価上昇率も3.5%と、2月以来の低い水準となった。"
+          },
+          {
+            "en": "However, the survey's director called the improvement \"tentative.\"",
+            "ja": "ただし、調査の責任者はこの改善を「暫定的なもの」と表現した。"
+          },
+          {
+            "en": "Many consumers still say that high prices, rather than job losses, will cause them the most trouble.",
+            "ja": "多くの消費者は今も、失業よりもむしろ物価高のほうが自分たちを最も苦しめると答えている。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "What was the final reading of the consumer sentiment index in December?",
+      "promptJa": "12月の消費者信頼感指数の最終的な数値はいくつでしたか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "3.5",
+          "ja": "3.5"
+        },
+        {
+          "key": "B",
+          "text": "51.5",
+          "ja": "51.5"
+        },
+        {
+          "key": "C",
+          "text": "55.7",
+          "ja": "55.7"
+        },
+        {
+          "key": "D",
+          "text": "56.4",
+          "ja": "56.4"
+        }
+      ],
+      "answer": "D",
+      "explanation": "正解は (D)。第1段落2文目に the consumer sentiment index rose to 56.4 とある。(A) の3.5は、消費者が予想する今後1年間の物価上昇率（3.5%）で、指数の値ではない。(B) の51.5は up from 51.5 in November とあるように11月の数値であり、12月の数値ではない。(C) の55.7は本文に出てこない数字（実際には2週間前の速報値だが、本文には書かれていない）。",
+      "evidence": {
+        "p": 0,
+        "s": 1
+      },
+      "tip": "Part 7 の数字問題では、本文の数字それぞれが「何の」「いつの」数字かを確かめる。up from（〜から上昇して）の後ろにあるのは比較の基準になる前の数字であり、答えではないことが多い。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "According to the article, why may shoppers have more money for other purchases?",
+      "promptJa": "記事によると、買い物客がほかの買い物に使えるお金が増えるのはなぜですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Their wages rose sharply.",
+          "ja": "賃金が大きく上がったから"
+        },
+        {
+          "key": "B",
+          "text": "Gasoline prices have fallen.",
+          "ja": "ガソリン価格が下がったから"
+        },
+        {
+          "key": "C",
+          "text": "Retailers cut prices for the holidays.",
+          "ja": "小売店が年末に値下げしたから"
+        },
+        {
+          "key": "D",
+          "text": "Job losses have increased.",
+          "ja": "失業が増えたから"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第2段落2文目に lower gasoline prices in recent weeks, which leave shoppers with more money for other purchases とあり、ガソリン価格の下落が理由である。(A) の賃金の上昇と (C) の小売店の値下げは本文に書かれていない。(D) の job losses は第2段落5文目に出てくるが、「失業よりも物価高のほうが心配だ」という文脈であり、失業が増えたとは書かれていない。",
+      "evidence": {
+        "p": 1,
+        "s": 1
+      },
+      "tip": "理由を問う設問では、設問のキーワード（more money for other purchases）を本文で探し、その前後にある原因を確認する。本文の語をそのまま使った選択肢（job losses）でも、意味が本文と違えば誤り。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "survey",
+      "pos": "名",
+      "ja": "調査、アンケート",
+      "gloss": "",
+      "example": {
+        "en": "We will send a short survey to all customers next week.",
+        "ja": "来週、すべての顧客に短いアンケートを送ります。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "release",
+      "pos": "動",
+      "ja": "発表する、公開する",
+      "gloss": "",
+      "example": {
+        "en": "The company will release its new catalog in March.",
+        "ja": "その会社は3月に新しいカタログを発表する。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "forecast",
+      "pos": "名・動",
+      "ja": "予想、予測（する）",
+      "gloss": "",
+      "example": {
+        "en": "Sales were higher than the forecast for the second quarter.",
+        "ja": "第2四半期の売上は予想を上回った。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "retailer",
+      "pos": "名",
+      "ja": "小売業者、小売店",
+      "gloss": "",
+      "example": {
+        "en": "The retailer will open a new outlet near the station.",
+        "ja": "その小売業者は駅の近くに新しい店舗を開く。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "secure",
+      "pos": "形",
+      "ja": "安心した、安定した",
+      "gloss": "",
+      "example": {
+        "en": "Employees feel more secure when they have a long-term contract.",
+        "ja": "長期契約があると、従業員はより安心できる。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "purchase",
+      "pos": "名・動",
+      "ja": "購入（する）、購入品",
+      "gloss": "",
+      "example": {
+        "en": "Please keep your receipt as proof of purchase.",
+        "ja": "購入の証明として領収書を保管してください。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "expectation",
+      "pos": "名",
+      "ja": "予想、期待",
+      "gloss": "",
+      "example": {
+        "en": "The new product did not meet our sales expectations.",
+        "ja": "新製品は私たちの売上の予想に届かなかった。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "tentative",
+      "pos": "形",
+      "ja": "暫定的な、仮の",
+      "gloss": "",
+      "example": {
+        "en": "We have a tentative date for the meeting, but it may change.",
+        "ja": "会議の日程は仮決めだが、変わるかもしれない。"
+      }
+    }
+  ],
+  "grammar": {
+    "topic": "rather than（A, rather than B：BではなくA・BよりむしろA）",
+    "quote": "Many consumers still say that high prices, rather than job losses, will cause them the most trouble.",
+    "quoteJa": "多くの消費者は今も、失業よりもむしろ物価高のほうが自分たちを最も苦しめると答えている。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "high prices, rather than job losses, は「失業ではなく物価高が」という意味。A rather than B で「BではなくA」「BよりむしろA」を表し、強調したいのは前に置いた A（high prices）のほう。カンマで挟まれた rather than job losses は挿入的な補足なので、文の主語は high prices であり、動詞 will cause はこれに合わせる。A と B には同じ形（名詞と名詞、動詞と動詞）をそろえるのが原則。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "not A but B を使うと High prices, not job losses, will cause ... ／ It is not job losses but high prices that will cause ... と言い換えられる。rather than の後ろに動詞を置く場合は原形が基本：We decided to repair the machine rather than buy a new one.（新しいものを買うのではなく機械を修理することにした）。would rather A than B（BするよりむしろAしたい）とは別の表現なので混同しない。"
+      },
+      {
+        "heading": "TOEIC での出題",
+        "body": "Part 5 では空所の前後の形をそろえる問題が出る。例：The team chose to meet online rather than ------- to the main office.（(A) travel (B) traveling (C) traveled）では、前の meet（原形）に合わせて (A) travel が正解。また、rather than ... が挿入された文で動詞の数（単数・複数）を問う問題では、rather than の後ろの名詞ではなく、前の主語に合わせる。"
+      },
+      {
+        "heading": "ビジネス文書での応用",
+        "body": "Please contact us by e-mail rather than by phone.（お電話ではなくメールでご連絡ください）／The company focused on online sales rather than new stores this year.（その会社は今年、新店舗よりもネット販売に力を入れた）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "ミシガン大学が2026年12月18日に発表した12月の消費者信頼感指数の確報値は56.4で、速報値の55.7から上方修正された。11月の51.5から2か月連続で上がり、10か月ぶりの高水準となった。1年先の予想インフレ率は3.7%から3.5%に下がった。"
+    },
+    {
+      "heading": "📌 2. 指数の仕組み",
+      "body": "この指数は、消費者に「今の暮らし向き」と「先行き」を聞いて数値化したもの。12月は現状が49.4から52.9、先行きが52.9から58.7に上がり、先行きの改善が大きかった。消費者の気分は小売売上の先行指標(leading indicator)とされ、まず外食や衣料など生活に欠かせない物以外への裁量的支出(discretionary spending)に表れやすい。"
+    },
+    {
+      "heading": "📌 3. 米小売の明暗",
+      "body": "ウォルマートは2026年11月19日の決算で、売上高が5.2%増の1888億ドルとなり、通期の見通しを今年3回目となる上方修正をした。米国のネット販売は23%伸び、高所得層の客も取り込んだ。一方、子供服チェーンのチルドレンズ・プレイスは11月上旬に連邦破産法11条の適用を申請し、12月3日には北米の全店（姉妹ブランドを含め約500店）を閉めると告知した。同じ年末商戦を前に、前者は見通しを引き上げ、後者は店舗網そのものを失った。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "イオンは物価高への対応として、2026年5月、自社で企画するプライベートブランド(private label)の食品3500品目の価格を8月末まで据え置くと発表した。さらに8月27日には、同ブランドの145品目を9月2日から期間限定で値下げすると発表し、全国約1万店で実施した。期間は商品ごとに最短3日から最長29日とし、9月に食品の値上げが集中することへの対応と説明した。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "leading indicator",
+      "pos": "名",
+      "ja": "先行指標",
+      "gloss": "（＝景気や売上の変化を、実際に起きる前に示す数字のこと）",
+      "example": {
+        "en": "New orders are a useful leading indicator for factory output.",
+        "ja": "新規受注は工場の生産量を見るうえで役に立つ先行指標だ。"
+      }
+    },
+    {
+      "term": "discretionary spending",
+      "pos": "名",
+      "ja": "裁量的支出",
+      "gloss": "（＝食費や家賃など必要な支出以外の、使うかどうかを選べる出費のこと）",
+      "example": {
+        "en": "Many families cut discretionary spending, such as travel and dining out.",
+        "ja": "多くの家庭が旅行や外食などの裁量的支出を減らした。"
+      }
+    },
+    {
+      "term": "private label",
+      "pos": "名",
+      "ja": "プライベートブランド、自社ブランド",
+      "gloss": "（＝小売店が自分で企画し、自社の名前で売る商品のこと）",
+      "example": {
+        "en": "The supermarket sells its private label coffee at a lower price.",
+        "ja": "そのスーパーは自社ブランドのコーヒーを安い価格で売っている。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Michigan consumer sentiment index rises from 51.5 to 56.4 in December's final reading",
+      "publisher": "StockAnalysis",
+      "url": "https://stockanalysis.com/news/michigan-consumer-sentiment-final-december-2026/",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Walmart raises full-year outlook after strong third-quarter sales, ecommerce growth",
+      "publisher": "Supermarket News",
+      "url": "https://www.supermarketnews.com/finance/walmart-raises-full-year-outlook-after-strong-third-quarter-sales-ecommerce-growth",
+      "date": "2026-11-19"
+    },
+    {
+      "title": "The Children's Place to close all stores amid bankruptcy",
+      "publisher": "FOX 5 New York",
+      "url": "https://www.fox5ny.com/news/childrens-place-close-all-stores-amid-bankruptcy",
+      "date": "2026-12"
+    },
+    {
+      "title": "イオン、物価高対策でトップバリュ145品目を期間限定値下げ! 100円以上値下げになる商品も",
+      "publisher": "All About ニュース",
+      "url": "https://news.allabout.co.jp/articles/o/128083/",
+      "date": "2026-08"
+    },
+    {
+      "title": "イオン/トップバリュ食品3500品目の価格据え置き、8月31日まで",
+      "publisher": "流通ニュース",
+      "url": "https://www.ryutsuu.biz/commodity/s051111.html",
+      "date": "2026-05"
+    }
+  ],
+  "glossary": {
+    "consumers": {
+      "lemma": "consumer",
+      "pos": "名",
+      "ja": "消費者",
+      "note": ""
+    },
+    "economy": {
+      "lemma": "economy",
+      "pos": "名",
+      "ja": "経済",
+      "note": ""
+    },
+    "survey": {
+      "lemma": "survey",
+      "pos": "名",
+      "ja": "調査",
+      "note": ""
+    },
+    "released": {
+      "lemma": "release",
+      "pos": "動",
+      "ja": "発表する",
+      "note": ""
+    },
+    "sentiment": {
+      "lemma": "sentiment",
+      "pos": "名",
+      "ja": "心理、感情",
+      "note": "consumer sentiment＝消費者心理"
+    },
+    "index": {
+      "lemma": "index",
+      "pos": "名",
+      "ja": "指数",
+      "note": ""
+    },
+    "rose": {
+      "lemma": "rise",
+      "pos": "動",
+      "ja": "上がる",
+      "note": "rise-rose-risen"
+    },
+    "reading": {
+      "lemma": "reading",
+      "pos": "名",
+      "ja": "（計器・指標の）数値",
+      "note": ""
+    },
+    "beat": {
+      "lemma": "beat",
+      "pos": "動",
+      "ja": "上回る",
+      "note": "beat a forecast＝予想を上回る"
+    },
+    "forecasts": {
+      "lemma": "forecast",
+      "pos": "名",
+      "ja": "予想、予測",
+      "note": ""
+    },
+    "current": {
+      "lemma": "current",
+      "pos": "形",
+      "ja": "現在の",
+      "note": ""
+    },
+    "conditions": {
+      "lemma": "condition",
+      "pos": "名",
+      "ja": "状況",
+      "note": "複数形で「状況・情勢」"
+    },
+    "improved": {
+      "lemma": "improve",
+      "pos": "動",
+      "ja": "改善する",
+      "note": ""
+    },
+    "gains": {
+      "lemma": "gain",
+      "pos": "名",
+      "ja": "増加、改善",
+      "note": ""
+    },
+    "income": {
+      "lemma": "income",
+      "pos": "名",
+      "ja": "所得、収入",
+      "note": "income group＝所得層"
+    },
+    "regions": {
+      "lemma": "region",
+      "pos": "名",
+      "ja": "地域",
+      "note": ""
+    },
+    "mood": {
+      "lemma": "mood",
+      "pos": "名",
+      "ja": "気分",
+      "note": ""
+    },
+    "retailers": {
+      "lemma": "retailer",
+      "pos": "名",
+      "ja": "小売業者",
+      "note": ""
+    },
+    "freely": {
+      "lemma": "freely",
+      "pos": "副",
+      "ja": "気前よく、自由に",
+      "note": ""
+    },
+    "secure": {
+      "lemma": "secure",
+      "pos": "形",
+      "ja": "安心した",
+      "note": ""
+    },
+    "analysts": {
+      "lemma": "analyst",
+      "pos": "名",
+      "ja": "アナリスト、分析家",
+      "note": ""
+    },
+    "pointed": {
+      "lemma": "point",
+      "pos": "動",
+      "ja": "指摘する",
+      "note": "point to A＝Aを要因として挙げる"
+    },
+    "gasoline": {
+      "lemma": "gasoline",
+      "pos": "名",
+      "ja": "ガソリン",
+      "note": ""
+    },
+    "purchases": {
+      "lemma": "purchase",
+      "pos": "名",
+      "ja": "購入、買い物",
+      "note": ""
+    },
+    "expect": {
+      "lemma": "expect",
+      "pos": "動",
+      "ja": "予想する",
+      "note": ""
+    },
+    "expectation": {
+      "lemma": "expectation",
+      "pos": "名",
+      "ja": "予想",
+      "note": ""
+    },
+    "tentative": {
+      "lemma": "tentative",
+      "pos": "形",
+      "ja": "暫定的な",
+      "note": ""
+    },
+    "improvement": {
+      "lemma": "improvement",
+      "pos": "名",
+      "ja": "改善",
+      "note": ""
+    },
+    "losses": {
+      "lemma": "loss",
+      "pos": "名",
+      "ja": "喪失",
+      "note": "job loss＝失業"
+    },
+    "cause": {
+      "lemma": "cause",
+      "pos": "動",
+      "ja": "引き起こす",
+      "note": ""
+    }
+  }
+}
