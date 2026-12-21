@@ -1,0 +1,506 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-22-0535",
+  "date": "2026-12-22",
+  "time": "05:35",
+  "createdAt": "2026-12-22T05:35:00+09:00",
+  "genre": "テクノロジー",
+  "genreEn": "Technology",
+  "sample": false,
+  "title": {
+    "en": "U.S. Senate Votes to Tighten Chip Export Rules",
+    "ja": "米上院、先端半導体の輸出規制強化法案を可決"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "The U.S. Senate passed a bill on December 20 to tighten controls on exports of advanced computer chips.",
+            "ja": "米上院は12月20日、先端半導体チップの輸出管理を強化する法案を可決した。"
+          },
+          {
+            "en": "No senator objected to the measure, which mainly targets shipments to China.",
+            "ja": "主に中国向けの出荷を対象とするこの法案に、反対した上院議員はいなかった。"
+          },
+          {
+            "en": "Under the bill, exporters would need a government license to send certain chips to countries of concern.",
+            "ja": "法案が成立すれば、輸出業者が特定のチップを懸念国に送るには、政府の許可が必要になる。"
+          },
+          {
+            "en": "The maximum civil fine would rise from $300,000 to $1.2 million for each violation.",
+            "ja": "民事上の制裁金の上限は、違反1件につき30万ドルから120万ドルに引き上げられる。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The bill is designed to stop smuggling, or moving goods across borders illegally.",
+            "ja": "この法案は密輸、つまり違法に国境を越えて品物を運ぶ行為を防ぐためのものだ。"
+          },
+          {
+            "en": "Exported chips would require security measures, such as a way to verify their location.",
+            "ja": "輸出されるチップには、所在地を確認する手段などの安全対策が求められる。"
+          },
+          {
+            "en": "This would help officials check whether the products reached the approved customer.",
+            "ja": "これは、製品が承認された顧客に届いたかどうかを当局者が確かめるのに役立つ。"
+          },
+          {
+            "en": "The bill also pushes allies to adopt similar limits on chipmaking equipment.",
+            "ja": "法案はさらに、半導体製造装置についても同様の制限を導入するよう同盟国に迫っている。"
+          },
+          {
+            "en": "However, the measure is not yet law.",
+            "ja": "ただし、この法案はまだ法律になっていない。"
+          },
+          {
+            "en": "The House of Representatives scheduled its own vote for December 21, and the president would then need to sign it.",
+            "ja": "下院は12月21日に採決を予定しており、その後、大統領の署名が必要となる。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "What would be the maximum civil fine for each violation under the bill?",
+      "promptJa": "法案では、違反1件あたりの民事上の制裁金の上限はいくらになりますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "$20,000",
+          "ja": "2万ドル"
+        },
+        {
+          "key": "B",
+          "text": "$300,000",
+          "ja": "30万ドル"
+        },
+        {
+          "key": "C",
+          "text": "$1.2 million",
+          "ja": "120万ドル"
+        },
+        {
+          "key": "D",
+          "text": "$12 million",
+          "ja": "1200万ドル"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第1段落4文目に The maximum civil fine would rise from $300,000 to $1.2 million とあり、to の後ろの120万ドルが引き上げ後の上限である。(B) の30万ドルは from の後ろにある現在の上限なので誤り。(A) の20は可決日の December 20 に出てくる数字で、金額ではない。(D) の1200万ドルは本文になく、1.2 million の桁を読み違えると選んでしまう。",
+      "evidence": {
+        "p": 0,
+        "s": 3
+      },
+      "tip": "rise from A to B は「AからBに上がる」。設問が変更前と変更後のどちらを聞いているかを確かめ、from と to の後ろの数字を取り違えないようにする。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "According to the article, why would exported chips need a way to verify their location?",
+      "promptJa": "記事によると、輸出されるチップに所在地を確認する手段が必要とされるのはなぜですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "To make deliveries faster",
+          "ja": "配送を速くするため"
+        },
+        {
+          "key": "B",
+          "text": "To confirm that they reached the right customer",
+          "ja": "正しい顧客に届いたか確かめるため"
+        },
+        {
+          "key": "C",
+          "text": "To lower the cost of equipment",
+          "ja": "装置の費用を下げるため"
+        },
+        {
+          "key": "D",
+          "text": "To help allies sell more chips",
+          "ja": "同盟国の販売を増やすため"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第2段落2文目で所在地の確認手段に触れ、続く3文目で This would help officials check whether the products reached the approved customer と目的を述べている。approved customer が選択肢では the right customer に言い換えられている。(A) の配送の速さと (C) の費用については本文に記述がない。(D) は allies という語は出てくるが、同盟国に求めているのは装置の輸出制限であり、販売の拡大ではないので誤り。",
+      "evidence": {
+        "p": 1,
+        "s": 2
+      },
+      "tip": "理由を問う設問では、該当する文の次の文も読む。This で始まる文は、直前の内容の目的や結果を説明していることが多い。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "tighten",
+      "pos": "動",
+      "ja": "（規則などを）厳しくする、強化する",
+      "gloss": "",
+      "example": {
+        "en": "The company plans to tighten its rules on travel expenses.",
+        "ja": "その会社は出張費の規則を厳しくする予定だ。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "license",
+      "pos": "名",
+      "ja": "許可（証）、免許",
+      "gloss": "",
+      "example": {
+        "en": "The restaurant needs a license to sell alcohol.",
+        "ja": "そのレストランが酒類を販売するには許可が必要だ。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "fine",
+      "pos": "名",
+      "ja": "罰金、制裁金",
+      "gloss": "",
+      "example": {
+        "en": "The driver paid a fine for parking in front of the building.",
+        "ja": "その運転手は建物の前に駐車したため罰金を払った。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "violation",
+      "pos": "名",
+      "ja": "違反",
+      "gloss": "",
+      "example": {
+        "en": "Sharing your password is a violation of company policy.",
+        "ja": "パスワードを共有することは会社の規定への違反だ。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "verify",
+      "pos": "動",
+      "ja": "（正しいかどうかを）確認する、検証する",
+      "gloss": "",
+      "example": {
+        "en": "Please verify your e-mail address before you place an order.",
+        "ja": "ご注文の前にメールアドレスをご確認ください。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "approved",
+      "pos": "形",
+      "ja": "承認された、認可された",
+      "gloss": "",
+      "example": {
+        "en": "Employees must buy office supplies from an approved supplier.",
+        "ja": "従業員は承認された業者から事務用品を購入しなければならない。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "adopt",
+      "pos": "動",
+      "ja": "採用する、導入する",
+      "gloss": "",
+      "example": {
+        "en": "Our department will adopt a new scheduling system in April.",
+        "ja": "私たちの部署は4月に新しい日程管理システムを導入する。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "equipment",
+      "pos": "名",
+      "ja": "装置、設備、機器",
+      "gloss": "",
+      "example": {
+        "en": "All safety equipment is checked once a month.",
+        "ja": "すべての安全設備は月に1回点検される。"
+      }
+    }
+  ],
+  "glossary": {
+    "tighten": {
+      "lemma": "tighten",
+      "pos": "動",
+      "ja": "強化する、厳しくする",
+      "note": ""
+    },
+    "controls": {
+      "lemma": "control",
+      "pos": "名",
+      "ja": "管理、規制",
+      "note": "export controls＝輸出管理"
+    },
+    "exports": {
+      "lemma": "export",
+      "pos": "名",
+      "ja": "輸出",
+      "note": ""
+    },
+    "advanced": {
+      "lemma": "advanced",
+      "pos": "形",
+      "ja": "先端の、高度な",
+      "note": ""
+    },
+    "objected": {
+      "lemma": "object",
+      "pos": "動",
+      "ja": "反対する",
+      "note": "object to 〜＝〜に反対する"
+    },
+    "measure": {
+      "lemma": "measure",
+      "pos": "名",
+      "ja": "法案、措置",
+      "note": ""
+    },
+    "targets": {
+      "lemma": "target",
+      "pos": "動",
+      "ja": "対象とする",
+      "note": ""
+    },
+    "shipments": {
+      "lemma": "shipment",
+      "pos": "名",
+      "ja": "出荷、発送",
+      "note": ""
+    },
+    "license": {
+      "lemma": "license",
+      "pos": "名",
+      "ja": "許可、免許",
+      "note": ""
+    },
+    "certain": {
+      "lemma": "certain",
+      "pos": "形",
+      "ja": "特定の",
+      "note": ""
+    },
+    "concern": {
+      "lemma": "concern",
+      "pos": "名",
+      "ja": "懸念",
+      "note": "countries of concern＝懸念国"
+    },
+    "maximum": {
+      "lemma": "maximum",
+      "pos": "形",
+      "ja": "最大の、上限の",
+      "note": ""
+    },
+    "civil": {
+      "lemma": "civil",
+      "pos": "形",
+      "ja": "民事の",
+      "note": ""
+    },
+    "fine": {
+      "lemma": "fine",
+      "pos": "名",
+      "ja": "罰金、制裁金",
+      "note": ""
+    },
+    "violation": {
+      "lemma": "violation",
+      "pos": "名",
+      "ja": "違反",
+      "note": ""
+    },
+    "smuggling": {
+      "lemma": "smuggling",
+      "pos": "名",
+      "ja": "密輸",
+      "note": ""
+    },
+    "illegally": {
+      "lemma": "illegally",
+      "pos": "副",
+      "ja": "違法に",
+      "note": ""
+    },
+    "require": {
+      "lemma": "require",
+      "pos": "動",
+      "ja": "必要とする",
+      "note": ""
+    },
+    "security": {
+      "lemma": "security",
+      "pos": "名",
+      "ja": "安全、保安",
+      "note": ""
+    },
+    "verify": {
+      "lemma": "verify",
+      "pos": "動",
+      "ja": "確認する",
+      "note": ""
+    },
+    "officials": {
+      "lemma": "official",
+      "pos": "名",
+      "ja": "当局者、職員",
+      "note": ""
+    },
+    "approved": {
+      "lemma": "approved",
+      "pos": "形",
+      "ja": "承認された",
+      "note": ""
+    },
+    "allies": {
+      "lemma": "ally",
+      "pos": "名",
+      "ja": "同盟国",
+      "note": ""
+    },
+    "adopt": {
+      "lemma": "adopt",
+      "pos": "動",
+      "ja": "採用する、導入する",
+      "note": ""
+    },
+    "limits": {
+      "lemma": "limit",
+      "pos": "名",
+      "ja": "制限",
+      "note": ""
+    },
+    "equipment": {
+      "lemma": "equipment",
+      "pos": "名",
+      "ja": "装置、設備",
+      "note": "数えられない名詞"
+    },
+    "scheduled": {
+      "lemma": "schedule",
+      "pos": "動",
+      "ja": "予定する",
+      "note": ""
+    },
+    "sign": {
+      "lemma": "sign",
+      "pos": "動",
+      "ja": "署名する",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "help＋目的語＋動詞の原形（help A do：Aが〜するのを助ける）",
+    "quote": "This would help officials check whether the products reached the approved customer.",
+    "quoteJa": "これは、製品が承認された顧客に届いたかどうかを当局者が確かめるのに役立つ。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "help の後ろに「人（officials）＋動詞の原形（check）」が続き、「当局者が確かめるのを助ける」という意味になる。確かめるのは主語の This ではなく、目的語の officials である。主語には人だけでなく、仕組みや制度などの「物・事」も置ける。日本語では「〜のおかげで、Aは…しやすくなる」と訳すと自然なことが多い。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "help は to を付けて help officials to check としてもよく、意味は変わらない。一方、allow や enable は to が必要で、This would allow officials to check 〜 となる。let は反対に原形だけを取り、This would let officials check 〜 となる。目的語を省いた help check（確かめるのに役立つ）という形もある。"
+      },
+      {
+        "heading": "TOEIC での出題",
+        "body": "Part 5 では動詞の形を選ぶ問題で問われる。例：The new software helps employees ------- their schedules.（(A) manage (B) managing (C) managed (D) manages）では、help＋目的語の後ろなので原形の (A) が正解。employees の直後だからと (A) と (D) で主語・動詞の一致を考え始めると時間を失う。前にある helps に気付けるかが決め手になる。"
+      },
+      {
+        "heading": "ビジネス文書での応用",
+        "body": "This guide will help you set up your new computer.（この手引きは、新しいパソコンの設定に役立ちます。）／ Your feedback helps us improve our service.（お客様のご意見は、当社のサービス改善に役立ちます。）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "2026年12月20日、米上院が先端半導体の輸出を厳しくする法案を全会一致で可決した。年次の国防権限法案が行き詰まったため、関連する3つの法案の内容を1本にまとめ直した。制裁金の上限は4倍になる。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "輸出管理(export controls)は、軍事に使われうる製品や技術を、国の許可なしに特定の国や企業へ売れないようにする制度で、米国では商務省が担当する。弱点は出荷した後だ。第三国の会社を経由して転売されると、行き先を追いにくい。そこで法案は、許可制に加えてチップの所在地の確認を求め、制裁金も取引額の最大4倍（現在は2倍）まで科せるようにする。"
+    },
+    {
+      "heading": "📌 3. 違反した企業はどうなったか",
+      "body": "米装置大手アプライド マテリアルズは2026年2月、約2億5200万ドルの制裁金を払うことで商務省と合意した。2021〜22年に、韓国の子会社(subsidiary)を経由して、許可なく中国企業へ装置を送っていた。金額は出荷額の2倍で、法律上の上限だった。半導体設計ソフトのケイデンスは2025年7月、中国の国防科技大学への違法な販売について罪を認めることで司法省と合意した。支払いは計1億4000万ドル超で、2回の内部監査(internal audit)も求められた。前者は司法省の調査が処分なしで終わり、後者は刑事責任まで問われた点が異なる。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "法案が同盟国に求める製造装置の制限は、東京エレクトロンの事業に関わる。同社の2026年7〜9月期の中国向け売上高は3399億円で、全体の36.4%を占めた。比率は4〜6月期の30.4%から上がっている。この期に増えた売上高の約6割が中国向けで、日本が米国並みの制限を導入した場合、影響を受けうる売上は大きい。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "export controls",
+      "pos": "名",
+      "ja": "輸出管理",
+      "gloss": "（＝特定の製品や技術を国外へ売ることを国が制限する制度のこと）",
+      "example": {
+        "en": "The legal team explained the new export controls to the sales staff.",
+        "ja": "法務チームは新しい輸出管理について営業担当者に説明した。"
+      }
+    },
+    {
+      "term": "subsidiary",
+      "pos": "名",
+      "ja": "子会社",
+      "gloss": "（＝別の会社に株式の過半数を持たれ、経営を支配されている会社のこと）",
+      "example": {
+        "en": "The firm opened a subsidiary in Singapore last spring.",
+        "ja": "その会社は昨年の春、シンガポールに子会社を設立した。"
+      }
+    },
+    {
+      "term": "internal audit",
+      "pos": "名",
+      "ja": "内部監査",
+      "gloss": "（＝会社の業務や会計が規則どおりかを社内で点検すること）",
+      "example": {
+        "en": "The internal audit found several errors in the expense reports.",
+        "ja": "内部監査で、経費報告書にいくつかの誤りが見つかった。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "House to vote on Senate-passed chip export control package",
+      "publisher": "ABC News",
+      "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Cotton's Export Controls Bill Clears Senate with $1.2M Penalties",
+      "publisher": "Chip Dispatch",
+      "url": "https://chipdispatch.com/articles/cotton-s-chip-bill-clears-senate-penalties-jump-to-1-2-million",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "Applied Materials to Pay $252 Million Penalty to BIS for Illegally Exporting Semiconductor Manufacturing Equipment",
+      "publisher": "米商務省 産業安全保障局（BIS）",
+      "url": "https://www.bis.gov/press-release/applied-materials-pay-252-million-penalty-bis-illegally-exporting-semiconductor-manufacturing-equipment",
+      "date": "2026-02-11"
+    },
+    {
+      "title": "Cadence Design Systems Agrees to Plead Guilty and Pay Over $140 Million for Unlawfully Exporting",
+      "publisher": "米司法省",
+      "url": "https://www.justice.gov/opa/pr/cadence-design-systems-agrees-plead-guilty-and-pay-over-140-million-unlawfully-exporting",
+      "date": "2025-07-28"
+    },
+    {
+      "title": "東京エレクトロンが通期予想を初公表、「営業利益87％増」の強気計画の裏付けは？",
+      "publisher": "マネーポストWEB（Yahoo!ニュース）",
+      "url": "https://news.yahoo.co.jp/articles/908f022cd40b5c9a4daf4cf23e9ed8a28ea6de06",
+      "date": ""
+    }
+  ]
+}
