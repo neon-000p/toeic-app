@@ -510,5 +510,26 @@
       "url": "https://japan.co.jp/reports/jera-chiba-ai-data-center-power-station-2026.html",
       "date": ""
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2026-12-22-1635/00.mp3",
+      "audio/2026-12-22-1635/01.mp3",
+      "audio/2026-12-22-1635/02.mp3",
+      "audio/2026-12-22-1635/03.mp3",
+      "audio/2026-12-22-1635/04.mp3",
+      "audio/2026-12-22-1635/05.mp3",
+      "audio/2026-12-22-1635/06.mp3",
+      "audio/2026-12-22-1635/07.mp3",
+      "audio/2026-12-22-1635/08.mp3",
+      "audio/2026-12-22-1635/09.mp3",
+      "audio/2026-12-22-1635/10.mp3",
+      "audio/2026-12-22-1635/11.mp3"
+    ],
+    "voice": "Leda",
+    "bytes": 241680,
+    "model": "gemini-3.8-flash-tts",
+    "madeAt": "2026-12-22T07:39:18.245Z",
+    "trimmed": true
+  }
 }
