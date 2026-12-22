@@ -1,0 +1,518 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-23-0535",
+  "date": "2026-12-23",
+  "time": "05:35",
+  "createdAt": "2026-12-23T05:35:00+09:00",
+  "genre": "地政学",
+  "genreEn": "Geopolitics",
+  "sample": false,
+  "title": {
+    "en": "US May Double Tariff on Canadian Cars",
+    "ja": "米国、カナダ車への関税を50%に倍増か"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "The US may double its tariff, or import tax, on Canadian cars and trucks from 25% to 50% on January 1.",
+            "ja": "米国は1月1日、カナダ製の乗用車とトラックにかける関税（輸入税）を25%から50%へ倍増させる可能性がある。"
+          },
+          {
+            "en": "President Trump announced the plan in August, and it also covers auto parts.",
+            "ja": "トランプ大統領がこの計画を8月に発表したもので、自動車部品も対象に含まれる。"
+          },
+          {
+            "en": "The higher rate could take effect unless the two countries reach a deal or the deadline is extended.",
+            "ja": "両国が合意に達するか期限が延長されない限り、引き上げ後の税率が発効する可能性がある。"
+          },
+          {
+            "en": "Prime Minister Carney says Canada will not sign a bad deal just to protect the auto industry.",
+            "ja": "カーニー首相は、自動車産業を守るためだけに不利な協定に署名することはないと述べている。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "Automakers say they still do not know whether the increase will happen.",
+            "ja": "自動車メーカー各社は、引き上げが実際に行われるのかどうか、まだ分からないとしている。"
+          },
+          {
+            "en": "They have received no official details about how it would work.",
+            "ja": "どのような形で実施されるのか、正式な詳細は何も届いていない。"
+          },
+          {
+            "en": "At present, vehicles that meet the requirements of a regional trade agreement are charged only on their non-US content.",
+            "ja": "現在、地域の貿易協定の要件を満たす車は、米国製以外の部分にだけ課税されている。"
+          },
+          {
+            "en": "Automakers warn that a 50% tariff could raise prices and disrupt supply chains.",
+            "ja": "メーカー各社は、50%の関税は価格を押し上げ、供給網を混乱させかねないと警告している。"
+          },
+          {
+            "en": "However, the US ambassador says the deadline could be postponed if the talks make progress.",
+            "ja": "ただし駐カナダ米国大使は、交渉が進展すれば期限が延期される可能性もあると述べている。"
+          },
+          {
+            "en": "Issues involving autos, steel and aluminum must still be settled.",
+            "ja": "自動車、鉄鋼、アルミニウムをめぐる問題は、なお決着が必要だ。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "What may happen on January 1?",
+      "promptJa": "1月1日に何が起こる可能性がありますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "A tariff on Canadian cars may fall to 25%.",
+          "ja": "カナダ車の関税が25%に下がる"
+        },
+        {
+          "key": "B",
+          "text": "A tariff on Canadian cars may rise to 50%.",
+          "ja": "カナダ車の関税が50%に上がる"
+        },
+        {
+          "key": "C",
+          "text": "A new trade agreement may start.",
+          "ja": "新しい貿易協定が始まる"
+        },
+        {
+          "key": "D",
+          "text": "Canada may stop making trucks.",
+          "ja": "カナダがトラック生産をやめる"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落1文目に The US may double its tariff ... from 25% to 50% on January 1 とあり、25%から50%への引き上げの可能性が示されている。(A) の25%は現在の税率で、上げ下げの向きが本文と逆。(C) 両国はまだ合意に達しておらず、新協定が1月1日に始まるとは書かれていない。(D) トラックは関税の対象として出てくるだけで、生産をやめるという情報は本文にない。",
+      "evidence": {
+        "p": 0,
+        "s": 0
+      },
+      "tip": "数字が2つ出る文では from（元の値）と to（変化後の値）の向きを確認する。本文の double が選択肢では rise to 50% と言い換えられている点にも注目する。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "According to the ambassador, what could cause the deadline to be postponed?",
+      "promptJa": "大使によると、何があれば期限が延期される可能性がありますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "A request from automakers",
+          "ja": "自動車メーカーからの要請"
+        },
+        {
+          "key": "B",
+          "text": "A rise in car prices",
+          "ja": "車の価格の上昇"
+        },
+        {
+          "key": "C",
+          "text": "A shortage of steel",
+          "ja": "鉄鋼の不足"
+        },
+        {
+          "key": "D",
+          "text": "Progress in the trade talks",
+          "ja": "貿易交渉の進展"
+        }
+      ],
+      "answer": "D",
+      "explanation": "正解は (D)。第2段落5文目に the deadline could be postponed if the talks make progress とあり、if 以下が延期の条件になっている。(A) メーカーは警告しているが、延期を要請したとは本文に書かれていない。(B) 価格の上昇は関税を上げた場合の影響であり、延期の条件ではない。(C) 鉄鋼は未解決の議題として出てくるだけで、不足しているという情報は本文にない。",
+      "evidence": {
+        "p": 1,
+        "s": 4
+      },
+      "tip": "According to ~ で始まる設問は、その人物の発言が書かれた文を先に探す。条件を問う設問では if や unless の後ろが根拠になりやすい。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "take effect",
+      "pos": "熟",
+      "ja": "発効する、効力を持つ",
+      "gloss": "",
+      "example": {
+        "en": "The new parking rules will take effect next Monday.",
+        "ja": "新しい駐車規則は来週の月曜日に発効する。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "extended",
+      "pos": "動",
+      "ja": "延長した、延長された（原形 extend）",
+      "gloss": "",
+      "example": {
+        "en": "The store extended its business hours for the holiday season.",
+        "ja": "その店は年末商戦に向けて営業時間を延長した。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "requirements",
+      "pos": "名",
+      "ja": "要件、必要条件",
+      "gloss": "",
+      "example": {
+        "en": "Applicants must meet all the requirements listed in the job posting.",
+        "ja": "応募者は求人票に記載された要件をすべて満たさなければならない。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "charged",
+      "pos": "動",
+      "ja": "請求した、課された（原形 charge）",
+      "gloss": "",
+      "example": {
+        "en": "Guests are charged an extra fee for late checkout.",
+        "ja": "チェックアウトが遅れた宿泊客には追加料金が請求される。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "disrupt",
+      "pos": "動",
+      "ja": "混乱させる、中断させる",
+      "gloss": "",
+      "example": {
+        "en": "The road work may disrupt deliveries this week.",
+        "ja": "道路工事により今週の配送が乱れる可能性がある。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "supply chains",
+      "pos": "名",
+      "ja": "供給網、サプライチェーン",
+      "gloss": "（＝部品の調達から製品の販売までのつながりのこと）",
+      "example": {
+        "en": "Many retailers are using software to manage their supply chains.",
+        "ja": "多くの小売業者が供給網の管理にソフトウェアを使っている。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "postponed",
+      "pos": "動",
+      "ja": "延期した、延期された（原形 postpone）",
+      "gloss": "",
+      "example": {
+        "en": "The meeting was postponed until Thursday afternoon.",
+        "ja": "会議は木曜の午後に延期された。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "settled",
+      "pos": "動",
+      "ja": "解決した、決着した（原形 settle）",
+      "gloss": "",
+      "example": {
+        "en": "The two companies settled their contract dispute last month.",
+        "ja": "両社は先月、契約をめぐる争いを解決した。"
+      }
+    }
+  ],
+  "glossary": {
+    "double": {
+      "lemma": "double",
+      "pos": "動",
+      "ja": "倍増させる",
+      "note": ""
+    },
+    "tariff": {
+      "lemma": "tariff",
+      "pos": "名",
+      "ja": "関税",
+      "note": ""
+    },
+    "import": {
+      "lemma": "import",
+      "pos": "名",
+      "ja": "輸入",
+      "note": ""
+    },
+    "announced": {
+      "lemma": "announce",
+      "pos": "動",
+      "ja": "発表した",
+      "note": ""
+    },
+    "covers": {
+      "lemma": "cover",
+      "pos": "動",
+      "ja": "対象に含む",
+      "note": "「覆う」だけでなく「対象とする」の意味でよく使う"
+    },
+    "rate": {
+      "lemma": "rate",
+      "pos": "名",
+      "ja": "税率、割合",
+      "note": ""
+    },
+    "take effect": {
+      "lemma": "take effect",
+      "pos": "熟",
+      "ja": "発効する",
+      "note": ""
+    },
+    "unless": {
+      "lemma": "unless",
+      "pos": "接",
+      "ja": "〜しない限り",
+      "note": ""
+    },
+    "reach": {
+      "lemma": "reach",
+      "pos": "動",
+      "ja": "（合意に）達する",
+      "note": "reach a deal で「合意に達する」"
+    },
+    "deal": {
+      "lemma": "deal",
+      "pos": "名",
+      "ja": "協定、合意",
+      "note": ""
+    },
+    "deadline": {
+      "lemma": "deadline",
+      "pos": "名",
+      "ja": "期限",
+      "note": ""
+    },
+    "extended": {
+      "lemma": "extend",
+      "pos": "動",
+      "ja": "延長される",
+      "note": ""
+    },
+    "protect": {
+      "lemma": "protect",
+      "pos": "動",
+      "ja": "守る",
+      "note": ""
+    },
+    "industry": {
+      "lemma": "industry",
+      "pos": "名",
+      "ja": "産業、業界",
+      "note": ""
+    },
+    "automakers": {
+      "lemma": "automaker",
+      "pos": "名",
+      "ja": "自動車メーカー",
+      "note": ""
+    },
+    "whether": {
+      "lemma": "whether",
+      "pos": "接",
+      "ja": "〜かどうか",
+      "note": ""
+    },
+    "increase": {
+      "lemma": "increase",
+      "pos": "名",
+      "ja": "引き上げ、増加",
+      "note": ""
+    },
+    "official": {
+      "lemma": "official",
+      "pos": "形",
+      "ja": "正式な、公式の",
+      "note": ""
+    },
+    "details": {
+      "lemma": "detail",
+      "pos": "名",
+      "ja": "詳細",
+      "note": ""
+    },
+    "at present": {
+      "lemma": "at present",
+      "pos": "熟",
+      "ja": "現在は",
+      "note": ""
+    },
+    "requirements": {
+      "lemma": "requirement",
+      "pos": "名",
+      "ja": "要件、条件",
+      "note": "meet the requirements で「要件を満たす」"
+    },
+    "regional": {
+      "lemma": "regional",
+      "pos": "形",
+      "ja": "地域の",
+      "note": ""
+    },
+    "charged": {
+      "lemma": "charge",
+      "pos": "動",
+      "ja": "課される、請求される",
+      "note": ""
+    },
+    "content": {
+      "lemma": "content",
+      "pos": "名",
+      "ja": "中身、含まれる部品",
+      "note": "ここでは車を構成する部品・価値のこと"
+    },
+    "disrupt": {
+      "lemma": "disrupt",
+      "pos": "動",
+      "ja": "混乱させる",
+      "note": ""
+    },
+    "supply chains": {
+      "lemma": "supply chain",
+      "pos": "名",
+      "ja": "供給網",
+      "note": ""
+    },
+    "ambassador": {
+      "lemma": "ambassador",
+      "pos": "名",
+      "ja": "大使",
+      "note": ""
+    },
+    "postponed": {
+      "lemma": "postpone",
+      "pos": "動",
+      "ja": "延期される",
+      "note": ""
+    },
+    "progress": {
+      "lemma": "progress",
+      "pos": "名",
+      "ja": "進展",
+      "note": "make progress で「進展する」"
+    },
+    "settled": {
+      "lemma": "settle",
+      "pos": "動",
+      "ja": "決着する、解決する",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "接続詞 unless（S＋V unless＋S＋V：〜しない限り）",
+    "quote": "The higher rate could take effect unless the two countries reach a deal or the deadline is extended.",
+    "quoteJa": "両国が合意に達するか期限が延長されない限り、引き上げ後の税率が発効する可能性がある。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "unless は「〜しない限り」「〜でなければ」という例外の条件を表す接続詞。後ろには主語＋動詞の文が続く。この文では「合意に達する」「期限が延長される」という2つの例外が or で並び、どちらも起きなければ高い税率が発効しうる、という意味になる。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "unless the two countries reach a deal は if the two countries do not reach a deal とほぼ同じ意味。unless 自体に否定の意味が含まれるので、同じ意味のつもりで unless they do not reach と not を重ねるのは誤り。また、条件を表す節では未来のことも現在形で書くため、unless they will reach とはしない。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では空欄の後ろが「主語＋動詞」かどうかをまず見る。unless は接続詞なので文が続くが、似た意味の without は前置詞なので名詞が続く。Part 7 では Unless otherwise noted（特に記載がない限り）のような注意書きが、例外条件を問う設問の根拠になることがある。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "We cannot ship your order unless we receive payment by Friday.（金曜までに入金を確認できない限り、ご注文品を発送できません）／Unless you hear from us, please come to the office at 10 A.M.（こちらから連絡がない限り、午前10時に事務所へお越しください）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "トランプ大統領は2026年8月、カナダ製の車と部品の関税を2027年1月1日に50%へ上げると表明した。現行の25%は2025年4月に始まった。実施に必要な大統領令(executive order)は、12月下旬の報道時点で出ていない。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "北米の貿易協定の条件を満たす車は、車の価格全体ではなく、米国製以外の部分にだけ課税される。たとえば4万ドルの車で米国製部品が半分なら、課税対象は2万ドル。税額は25%で5000ドル、同じ計算方法のまま50%になれば1万ドルだ。米国製部品が少ない車ほど、引き上げの負担は重くなる。"
+    },
+    {
+      "heading": "📌 3. 他社ではどうだったか",
+      "body": "ステランティスは2025年10月、4年間で130億ドルを米国に投じる計画を発表し、「ジープ・コンパス」の生産予定地をカナダのオンタリオ州から米イリノイ州へ変えた。カナダの工場は約3000人が働いていたが、停止したままとなった。一方、英ジャガー・ランドローバーは2025年4月、25%の関税を受けて米国への出荷を約1か月止め、5月に再開した。その後、英米の合意で英国車には関税割当(tariff quota)が設けられ、年10万台まで税率が10%に下がった。前者は生産地を移し、後者は出荷を一時止めて政府間の合意で負担を減らした。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "ホンダは2026年11月、オンタリオ州アリストン工場の設備更新(retooling)に8億6700万カナダドルを投じると発表した。ハイブリッド車とガソリン車を造れるようにする計画で、カナダ政府が3億1300万カナダドル、州が最大1億5600万カナダドルを支援する。4000人超の雇用を保ち、関税下でもカナダでの生産を続ける。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "executive order",
+      "pos": "名",
+      "ja": "大統領令",
+      "gloss": "（＝大統領が政府機関に出す正式な命令のこと）",
+      "example": {
+        "en": "The president signed an executive order on food safety.",
+        "ja": "大統領は食品の安全に関する大統領令に署名した。"
+      }
+    },
+    {
+      "term": "tariff quota",
+      "pos": "名",
+      "ja": "関税割当",
+      "gloss": "（＝決まった数量までは低い関税で輸入できる仕組みのこと）",
+      "example": {
+        "en": "Cheese imports above the tariff quota face a higher tax.",
+        "ja": "関税割当を超えるチーズの輸入には、より高い税がかかる。"
+      }
+    },
+    {
+      "term": "retooling",
+      "pos": "名",
+      "ja": "設備更新、設備の入れ替え",
+      "gloss": "（＝新しい製品を造るために工場の機械を替えること）",
+      "example": {
+        "en": "The factory will close for two weeks for retooling.",
+        "ja": "その工場は設備の入れ替えのため2週間休業する。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "U.S.-Canada talks stall as 50% auto tariff deadline nears",
+      "publisher": "Quartz",
+      "url": "https://qz.com/us-canada-auto-tariff-talks-stall-deadline-122126",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Autos in the Dark on Potential 50% Tariffs on Canada, Hoping for Delay",
+      "publisher": "CPA Practice Advisor",
+      "url": "https://www.cpapracticeadvisor.com/2026/12/22/autos-in-the-dark-on-potential-50-tariffs-on-canada-hoping-for-delay/196601/",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Canadian Jeep plant at risk in Stellantis' $13 billion US plan",
+      "publisher": "Gulf News",
+      "url": "https://gulfnews.com/auto/canadian-jeep-plant-at-risk-in-stellantis-13-billion-us-plan-1.500307777",
+      "date": "2025-10"
+    },
+    {
+      "title": "Jaguar Land Rover Resumes All US Vehicle Exports After Tariff Freeze",
+      "publisher": "Carscoops",
+      "url": "https://www.carscoops.com/2025/05/jaguar-land-rover-resumes-all-us-vehicle-exports-after-tariff-freeze/",
+      "date": "2025-05"
+    },
+    {
+      "title": "Canada invests $313 million in Honda North America to advance next-generation vehicle manufacturing in Ontario",
+      "publisher": "Government of Canada",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/canada-invests-313-million-in-honda-north-america-to-advance-next-generation-vehicle-manufacturing-in-ontario.html",
+      "date": "2026-11"
+    }
+  ]
+}
