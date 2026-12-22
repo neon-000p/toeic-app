@@ -1,0 +1,514 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-22-1635",
+  "date": "2026-12-22",
+  "time": "16:35",
+  "createdAt": "2026-12-22T16:35:00+09:00",
+  "genre": "エネルギー",
+  "genreEn": "Energy",
+  "sample": false,
+  "title": {
+    "en": "Amazon Signs 20-Year Deal for Nuclear Power",
+    "ja": "アマゾン、原発の電力を20年間購入する契約"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "Amazon has agreed to buy electricity from a nuclear power plant in Pennsylvania for 20 years.",
+            "ja": "アマゾンは、ペンシルベニア州の原子力発電所から20年間にわたり電力を購入することで合意した。"
+          },
+          {
+            "en": "The plant's owner, Vistra, announced the contract on December 21.",
+            "ja": "発電所を所有するビストラが、12月21日にこの契約を発表した。"
+          },
+          {
+            "en": "The supplier will provide 1,872 megawatts, which is the full output of the plant.",
+            "ja": "同社が供給するのは1,872メガワットで、これは発電所の出力の全量にあたる。"
+          },
+          {
+            "en": "Deliveries will begin on January 1, 2027, and reach the full amount by January 2029.",
+            "ja": "供給は2027年1月1日に始まり、2029年1月までに全量に達する。"
+          },
+          {
+            "en": "The price was not disclosed.",
+            "ja": "価格は公表されなかった。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "Technology companies need reliable power to run their data centers.",
+            "ja": "テクノロジー企業は、データセンターを動かすために安定した電力を必要としている。"
+          },
+          {
+            "en": "A long-term contract gives the buyer a stable supply and the seller a steady income.",
+            "ja": "長期契約によって、買い手は安定した供給を、売り手は安定した収入を得られる。"
+          },
+          {
+            "en": "Vistra is also studying a plan to build 12 small reactors, or units that produce nuclear power, at the same site.",
+            "ja": "ビストラは、同じ敷地に小型の原子炉、つまり原子力で発電する設備を12基建設する計画も検討している。"
+          },
+          {
+            "en": "Amazon will fund the study.",
+            "ja": "この検討の資金はアマゾンが出す。"
+          },
+          {
+            "en": "If the results are positive, it would also purchase power from the new facility.",
+            "ja": "結果が良好であれば、同社は新しい施設からも電力を購入することになる。"
+          },
+          {
+            "en": "The project could add up to 960 megawatts of capacity and create more than 100 permanent jobs.",
+            "ja": "この計画により、最大960メガワットの発電能力が加わり、100人を超える常勤の雇用が生まれる可能性がある。"
+          },
+          {
+            "en": "However, no final investment decision has been made.",
+            "ja": "ただし、最終的な投資決定はまだ下されていない。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "When will Vistra begin supplying power under the contract?",
+      "promptJa": "ビストラは契約に基づく電力供給をいつ始めますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "On December 21, 2026",
+          "ja": "2026年12月21日"
+        },
+        {
+          "key": "B",
+          "text": "On January 1, 2027",
+          "ja": "2027年1月1日"
+        },
+        {
+          "key": "C",
+          "text": "In January 2029",
+          "ja": "2029年1月"
+        },
+        {
+          "key": "D",
+          "text": "In January 2047",
+          "ja": "2047年1月"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落4文目に Deliveries will begin on January 1, 2027 とあり、設問の begin supplying power は本文の Deliveries will begin の言い換えである。(A) の12月21日は契約が発表された日で、供給の開始日ではない。(C) の2029年1月は by January 2029 とあるとおり、供給が全量に達する期限なので誤り。(D) の2047年は本文になく、開始年に契約期間の20年を足すと出てくる数字である。",
+      "evidence": {
+        "p": 0,
+        "s": 3
+      },
+      "tip": "日付が複数出る記事では、発表日・開始日・完了日を区別しながら読む。設問の動詞（begin / announce / reach など）と同じ意味の動詞を本文で探すと、正しい日付を選べる。"
+    },
+    {
+      "id": "q2",
+      "type": "not",
+      "prompt": "What is NOT true about the plan for new reactors?",
+      "promptJa": "新しい原子炉の計画について、正しくないものはどれですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Amazon will pay for the study.",
+          "ja": "アマゾンが検討費用を払う"
+        },
+        {
+          "key": "B",
+          "text": "The reactors would be built at the same site.",
+          "ja": "同じ敷地に建設される"
+        },
+        {
+          "key": "C",
+          "text": "It could create over 100 permanent jobs.",
+          "ja": "100人超の常勤雇用を生みうる"
+        },
+        {
+          "key": "D",
+          "text": "A final investment decision has already been made.",
+          "ja": "最終投資決定は既に下された"
+        }
+      ],
+      "answer": "D",
+      "explanation": "正解は (D)。第2段落の最後の文に no final investment decision has been made とあり、最終的な投資決定はまだ下されていないので、(D) は本文と逆の内容である。(A) は4文目の Amazon will fund the study の言い換えで、fund が pay for になっている。(B) は3文目の at the same site と一致する。(C) は6文目の create more than 100 permanent jobs と一致し、more than が over に言い換えられている。",
+      "evidence": {
+        "p": 1,
+        "s": 6
+      },
+      "tip": "NOT 問題は、本文と一致する選択肢を1つずつ消していく。already や all のような言い切りの語を含む選択肢は、本文の no や not yet と食い違っていないかを確かめる。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "supplier",
+      "pos": "名",
+      "ja": "供給業者、仕入れ先",
+      "gloss": "",
+      "example": {
+        "en": "We changed our paper supplier to reduce costs.",
+        "ja": "当社は費用を減らすため、用紙の仕入れ先を変えた。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "output",
+      "pos": "名",
+      "ja": "生産量、出力",
+      "gloss": "",
+      "example": {
+        "en": "The factory increased its output by 15% this year.",
+        "ja": "その工場は今年、生産量を15%増やした。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "stable",
+      "pos": "形",
+      "ja": "安定した",
+      "gloss": "",
+      "example": {
+        "en": "Our sales have been stable since last spring.",
+        "ja": "当社の売上は昨年の春から安定している。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "fund",
+      "pos": "動",
+      "ja": "資金を出す",
+      "gloss": "",
+      "example": {
+        "en": "The city will fund the repair of the old library.",
+        "ja": "市は古い図書館の修繕に資金を出す。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "purchase",
+      "pos": "動",
+      "ja": "購入する",
+      "gloss": "",
+      "example": {
+        "en": "You can purchase tickets online or at the front desk.",
+        "ja": "チケットはオンラインまたは受付で購入できます。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "facility",
+      "pos": "名",
+      "ja": "施設、設備",
+      "gloss": "",
+      "example": {
+        "en": "Visitors must sign in before entering the facility.",
+        "ja": "来訪者は施設に入る前に署名しなければならない。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "capacity",
+      "pos": "名",
+      "ja": "（生産・収容などの）能力、定員",
+      "gloss": "",
+      "example": {
+        "en": "The meeting room has a capacity of 40 people.",
+        "ja": "その会議室の定員は40人だ。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "permanent",
+      "pos": "形",
+      "ja": "常勤の、恒久的な",
+      "gloss": "",
+      "example": {
+        "en": "She was offered a permanent position after six months.",
+        "ja": "その従業員は6か月後に常勤の職を提示された。"
+      }
+    }
+  ],
+  "glossary": {
+    "agreed": {
+      "lemma": "agree",
+      "pos": "動",
+      "ja": "合意する",
+      "note": "agree to do＝〜することに合意する"
+    },
+    "electricity": {
+      "lemma": "electricity",
+      "pos": "名",
+      "ja": "電力、電気",
+      "note": ""
+    },
+    "nuclear": {
+      "lemma": "nuclear",
+      "pos": "形",
+      "ja": "原子力の",
+      "note": ""
+    },
+    "plant": {
+      "lemma": "plant",
+      "pos": "名",
+      "ja": "発電所、工場",
+      "note": "power plant＝発電所"
+    },
+    "owner": {
+      "lemma": "owner",
+      "pos": "名",
+      "ja": "所有者",
+      "note": ""
+    },
+    "announced": {
+      "lemma": "announce",
+      "pos": "動",
+      "ja": "発表する",
+      "note": ""
+    },
+    "contract": {
+      "lemma": "contract",
+      "pos": "名",
+      "ja": "契約",
+      "note": ""
+    },
+    "supplier": {
+      "lemma": "supplier",
+      "pos": "名",
+      "ja": "供給業者",
+      "note": ""
+    },
+    "provide": {
+      "lemma": "provide",
+      "pos": "動",
+      "ja": "供給する",
+      "note": ""
+    },
+    "megawatts": {
+      "lemma": "megawatt",
+      "pos": "名",
+      "ja": "メガワット",
+      "note": "電力の単位。1メガワット＝1,000キロワット"
+    },
+    "output": {
+      "lemma": "output",
+      "pos": "名",
+      "ja": "生産量、出力",
+      "note": ""
+    },
+    "deliveries": {
+      "lemma": "delivery",
+      "pos": "名",
+      "ja": "供給、配達",
+      "note": ""
+    },
+    "reach": {
+      "lemma": "reach",
+      "pos": "動",
+      "ja": "達する",
+      "note": ""
+    },
+    "amount": {
+      "lemma": "amount",
+      "pos": "名",
+      "ja": "量",
+      "note": ""
+    },
+    "disclosed": {
+      "lemma": "disclose",
+      "pos": "動",
+      "ja": "公表する",
+      "note": ""
+    },
+    "reliable": {
+      "lemma": "reliable",
+      "pos": "形",
+      "ja": "安定した、頼れる",
+      "note": ""
+    },
+    "stable": {
+      "lemma": "stable",
+      "pos": "形",
+      "ja": "安定した",
+      "note": ""
+    },
+    "supply": {
+      "lemma": "supply",
+      "pos": "名",
+      "ja": "供給",
+      "note": ""
+    },
+    "income": {
+      "lemma": "income",
+      "pos": "名",
+      "ja": "収入",
+      "note": ""
+    },
+    "reactors": {
+      "lemma": "reactor",
+      "pos": "名",
+      "ja": "原子炉",
+      "note": "核分裂の熱を取り出す装置"
+    },
+    "site": {
+      "lemma": "site",
+      "pos": "名",
+      "ja": "敷地、用地",
+      "note": ""
+    },
+    "fund": {
+      "lemma": "fund",
+      "pos": "動",
+      "ja": "資金を出す",
+      "note": ""
+    },
+    "purchase": {
+      "lemma": "purchase",
+      "pos": "動",
+      "ja": "購入する",
+      "note": ""
+    },
+    "facility": {
+      "lemma": "facility",
+      "pos": "名",
+      "ja": "施設",
+      "note": ""
+    },
+    "capacity": {
+      "lemma": "capacity",
+      "pos": "名",
+      "ja": "（発電）能力",
+      "note": ""
+    },
+    "permanent": {
+      "lemma": "permanent",
+      "pos": "形",
+      "ja": "常勤の、恒久的な",
+      "note": ""
+    },
+    "investment": {
+      "lemma": "investment",
+      "pos": "名",
+      "ja": "投資",
+      "note": ""
+    },
+    "decision": {
+      "lemma": "decision",
+      "pos": "名",
+      "ja": "決定",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "期限を表す前置詞 by（by＋時点：〜までに）",
+    "quote": "Deliveries will begin on January 1, 2027, and reach the full amount by January 2029.",
+    "quoteJa": "供給は2027年1月1日に始まり、2029年1月までに全量に達する。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "by の後ろに時点（January 2029）を置くと、「その時点までに動作が完了する」という期限を表す。2029年1月より前に全量に達してもかまわない。同じ文の on January 1, 2027 は「その日に」という特定の日を表しており、開始日には on、期限には by と使い分けている。reach は begin と and で並んでいて、どちらも前の will につながる。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "日本語で「〜まで」となる until は、同じ状態や動作がその時点まで続くことを表す。Deliveries will continue until 2046.（供給は2046年まで続く）では until、Deliveries will reach the full amount by 2029.（2029年までに全量に達する）では by を使う。「続く」なら until、「終える・達する」なら by と考えるとよい。by の後ろに主語と動詞を続けたいときは by the time を使う。"
+      },
+      {
+        "heading": "TOEIC での出題",
+        "body": "Part 5 では by と until の区別がよく問われる。例：All expense reports must be submitted ------- Friday.（(A) by (B) until (C) since (D) during）では、submit（提出する）は1回で完了する動作なので (A) が正解。空所の後ろの曜日だけでは決まらないため、動詞が「完了」か「継続」かを確かめる。Part 7 では by の後ろの日付が、締め切りを問う設問の根拠になりやすい。"
+      },
+      {
+        "heading": "ビジネス文書での応用",
+        "body": "Please reply to this e-mail by noon tomorrow.（明日の正午までにこのメールにご返信ください。）／ The renovation will be completed by the end of March.（改装は3月末までに完了する予定です。）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "2026年12月21日、米電力大手ビストラが、ビーバーバレー原発の2基が生む1,872メガワットを20年間アマゾンに売る契約を発表した。同じ敷地では、X-energy製の小型炉12基の建設も検討する。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "電力購入契約(power purchase agreement)は、発電会社と買い手が、量や期間を決めて電力を直接売買する約束である。発電会社は売り先が長期で決まり、設備への投資を判断しやすい。ただし、既存の原発の電力を買うだけでは、送電網(power grid)に流れる電力の総量は増えない。最大960メガワットの新しい炉を検討するのは、供給力そのものを足すためだ。"
+    },
+    {
+      "heading": "📌 3. 他社はどう電力を確保したか",
+      "body": "グーグルは2026年10月6日、米コンステレーションと20年契約を結んだ。稼働中の原子炉11基を改修し、増える890メガワット分を買い取る。コンステレーションは43億ドル超を投じ、最初の増強は2028年までに見込む。マイクロソフトは2024年9月、同じコンステレーションと20年契約を結び、停止していたスリーマイル島原発1号機の再稼働を支えた。出力は835メガワットで、2027年の再稼働を目指して当局の審査が続く。前者は動いている炉の出力を上げ、後者は止まった炉を動かす点が異なる。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "JERAは2026年10月1日、米デル、英RHAELMとの覚書(memorandum of understanding)を発表した。千葉火力発電所の隣に最大400メガワットのAIデータセンターを建て、送電網を通さずに発電所から直接電力を送る計画だ。2028年に稼働を始め、2029年に最大規模とする。想定投資額は150億ドル超だが、電力供給の本契約はこれから詰める。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "power purchase agreement",
+      "pos": "熟",
+      "ja": "電力購入契約",
+      "gloss": "（＝発電会社から電力を長期間買う約束のこと）",
+      "example": {
+        "en": "The hotel signed a power purchase agreement with a local solar company.",
+        "ja": "そのホテルは地元の太陽光発電会社と電力購入契約を結んだ。"
+      }
+    },
+    {
+      "term": "power grid",
+      "pos": "熟",
+      "ja": "送電網",
+      "gloss": "（＝発電所から家庭や企業へ電気を送る設備のつながりのこと）",
+      "example": {
+        "en": "The storm damaged the power grid in three towns.",
+        "ja": "嵐で3つの町の送電網が被害を受けた。"
+      }
+    },
+    {
+      "term": "memorandum of understanding",
+      "pos": "熟",
+      "ja": "覚書",
+      "gloss": "（＝正式な契約の前に、基本的な合意内容をまとめた文書のこと）",
+      "example": {
+        "en": "The two universities signed a memorandum of understanding on student exchanges.",
+        "ja": "両大学は学生交流に関する覚書に署名した。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vistra Corp. - Form 8-K（Exhibit 99.1）",
+      "publisher": "米証券取引委員会（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001692819/000114036126048913/ef20088225_ex99-1.htm",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Amazon, Vistra sign Pennsylvania nuclear deal to study new reactors",
+      "publisher": "Quartz",
+      "url": "https://qz.com/amazon-vistra-pennsylvania-nuclear-deal-study-reactors-122126",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Google signs $4.3 billion nuclear power deal with Constellation",
+      "publisher": "Quartz",
+      "url": "https://qz.com/google-constellation-nuclear-power-deal-100626",
+      "date": "2026-10-06"
+    },
+    {
+      "title": "Crane Clean Energy Center set for 2027 restart",
+      "publisher": "NS Energy",
+      "url": "https://www.nsenergybusiness.com/industry-news/crane-clean-energy-center-2027-restart/",
+      "date": ""
+    },
+    {
+      "title": "発電所の隣に「AI工場」――JERA・Dell・RHAELMが千葉で挑む400MW、150億ドル超の計画",
+      "publisher": "japan.co.jp",
+      "url": "https://japan.co.jp/reports/jera-chiba-ai-data-center-power-station-2026.html",
+      "date": ""
+    }
+  ]
+}
