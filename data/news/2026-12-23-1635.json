@@ -1,0 +1,508 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-23-1635",
+  "date": "2026-12-23",
+  "time": "16:35",
+  "createdAt": "2026-12-23T16:35:00+09:00",
+  "genre": "医療",
+  "genreEn": "Healthcare",
+  "sample": false,
+  "title": {
+    "en": "Novo Nordisk Prices New Weight-Loss Drug Below Its Rival",
+    "ja": "ノボの新肥満症薬、競合より安い価格で発売へ"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "The FDA, the US drug regulator, approved Glemway, a new weight-loss shot from Novo Nordisk, on December 17.",
+            "ja": "米国の医薬品規制当局であるFDAは12月17日、ノボノルディスクの新しい肥満症注射薬「グレムウェイ」を承認した。"
+          },
+          {
+            "en": "It is the first drug of its kind to win approval in the country.",
+            "ja": "この種の薬が同国で承認を得るのは初めてだ。"
+          },
+          {
+            "en": "The company plans a wide launch in early January.",
+            "ja": "同社は1月初めに本格的な発売を予定している。"
+          },
+          {
+            "en": "Patients who pay without insurance will be offered a first order of a low dose for $149.",
+            "ja": "保険を使わずに支払う患者には、低用量の初回分が149ドルで提供される。"
+          },
+          {
+            "en": "After that, each order will cost $299 for any dose.",
+            "ja": "その後は、どの用量でも1回の注文につき299ドルとなる。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The price is lower than the $349 that the company charges such patients for its older drug.",
+            "ja": "この価格は、同社が既存薬についてこうした患者に請求している349ドルよりも安い。"
+          },
+          {
+            "en": "It also undercuts rival Eli Lilly, whose leading weight-loss drug costs $449 at higher doses.",
+            "ja": "競合イーライリリーの価格も下回る。同社の主力の肥満症薬は、高用量で449ドルかかる。"
+          },
+          {
+            "en": "However, analysts are divided over this strategy.",
+            "ja": "しかし、この戦略をめぐってアナリストの見方は分かれている。"
+          },
+          {
+            "en": "One described the low price as a practical way to win sales.",
+            "ja": "あるアナリストは、低価格を売上獲得のための現実的な方法だと評した。"
+          },
+          {
+            "en": "Another questioned it because the rival drug worked better in a direct comparison.",
+            "ja": "別のアナリストは、直接比較で競合薬のほうが効果が高かったことを理由に、疑問を呈した。"
+          },
+          {
+            "en": "Details of insurance coverage are expected in early January.",
+            "ja": "保険適用の詳細は1月初めに明らかになる見込みだ。"
+          },
+          {
+            "en": "The company plans to seek government coverage later.",
+            "ja": "同社は将来、公的医療保険の適用も求める計画だ。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "How much will a patient without insurance pay for a second order of Glemway?",
+      "promptJa": "保険を使わない患者は、グレムウェイの2回目の注文にいくら支払いますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "$149",
+          "ja": "149ドル"
+        },
+        {
+          "key": "B",
+          "text": "$299",
+          "ja": "299ドル"
+        },
+        {
+          "key": "C",
+          "text": "$349",
+          "ja": "349ドル"
+        },
+        {
+          "key": "D",
+          "text": "$449",
+          "ja": "449ドル"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落5文目に After that, each order will cost $299 for any dose とあり、初回より後の注文は用量にかかわらず299ドルである。(A) の149ドルは低用量の初回分だけの価格。(C) の349ドルは同社の既存薬の価格。(D) の449ドルは競合イーライリリーの薬の高用量の価格で、いずれも別の対象の数字である。",
+      "evidence": {
+        "p": 0,
+        "s": 4
+      },
+      "tip": "金額が複数出る文章では「誰の・何の・いつの価格か」を整理する。設問の a second order が、本文では After that, each order と表されている点に気づけるかが鍵になる。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why did one analyst question the company's strategy?",
+      "promptJa": "あるアナリストが同社の戦略に疑問を呈したのはなぜですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "The new drug costs more than the older one.",
+          "ja": "新薬が既存薬より高い"
+        },
+        {
+          "key": "B",
+          "text": "The launch was delayed until February.",
+          "ja": "発売が2月に延期された"
+        },
+        {
+          "key": "C",
+          "text": "The rival drug showed better results.",
+          "ja": "競合薬のほうが結果が良かった"
+        },
+        {
+          "key": "D",
+          "text": "The regulator refused to approve the drug.",
+          "ja": "当局が承認を拒んだ"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第2段落5文目に because the rival drug worked better in a direct comparison とあり、because 以下が疑問の理由である。(A) 新薬は299ドル、既存薬は349ドルなので本文と逆。(B) 発売は1月初めの予定で、延期の情報は本文にない。(D) FDAは12月17日に承認しており、本文と逆である。",
+      "evidence": {
+        "p": 1,
+        "s": 4
+      },
+      "tip": "理由を問う設問では because の後ろを探す。本文の worked better が選択肢では showed better results に言い換えられている。One ... Another ... で並ぶ2人の意見を取り違えないことも大切。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "approval",
+      "pos": "名",
+      "ja": "承認、許可",
+      "gloss": "",
+      "example": {
+        "en": "You need your manager's approval before booking a flight.",
+        "ja": "航空券を予約する前に上司の承認が必要です。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "launch",
+      "pos": "名",
+      "ja": "発売、開始",
+      "gloss": "",
+      "example": {
+        "en": "The product launch has been moved to next month.",
+        "ja": "その製品の発売は来月に変更された。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "dose",
+      "pos": "名",
+      "ja": "（薬の）1回分の量、用量",
+      "gloss": "（＝1回に使う薬の量のこと）",
+      "example": {
+        "en": "Do not take more than one dose in the morning.",
+        "ja": "朝に1回分を超えて服用しないでください。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "undercuts",
+      "pos": "動",
+      "ja": "〜より安い値段で売る（原形 undercut）",
+      "gloss": "",
+      "example": {
+        "en": "The new store undercuts its competitors on office supplies.",
+        "ja": "その新しい店は、事務用品を競合店より安く売っている。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "strategy",
+      "pos": "名",
+      "ja": "戦略、方針",
+      "gloss": "",
+      "example": {
+        "en": "The sales team will present its new strategy on Monday.",
+        "ja": "営業チームは月曜日に新しい戦略を発表する。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "practical",
+      "pos": "形",
+      "ja": "現実的な、実用的な",
+      "gloss": "",
+      "example": {
+        "en": "We need a practical solution to the parking problem.",
+        "ja": "駐車場の問題には現実的な解決策が必要だ。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "questioned",
+      "pos": "動",
+      "ja": "疑問を呈した、質問した（原形 question）",
+      "gloss": "",
+      "example": {
+        "en": "Several members questioned the cost of the office move.",
+        "ja": "数人のメンバーが、オフィス移転の費用に疑問を呈した。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "coverage",
+      "pos": "名",
+      "ja": "（保険の）適用範囲、補償",
+      "gloss": "",
+      "example": {
+        "en": "The policy provides coverage for damage during delivery.",
+        "ja": "その保険は配送中の破損を補償する。"
+      }
+    }
+  ],
+  "glossary": {
+    "regulator": {
+      "lemma": "regulator",
+      "pos": "名",
+      "ja": "規制当局",
+      "note": ""
+    },
+    "approved": {
+      "lemma": "approve",
+      "pos": "動",
+      "ja": "承認した",
+      "note": ""
+    },
+    "approval": {
+      "lemma": "approval",
+      "pos": "名",
+      "ja": "承認",
+      "note": "win approval で「承認を得る」"
+    },
+    "launch": {
+      "lemma": "launch",
+      "pos": "名",
+      "ja": "発売、開始",
+      "note": ""
+    },
+    "patients": {
+      "lemma": "patient",
+      "pos": "名",
+      "ja": "患者",
+      "note": ""
+    },
+    "insurance": {
+      "lemma": "insurance",
+      "pos": "名",
+      "ja": "保険",
+      "note": ""
+    },
+    "offered": {
+      "lemma": "offer",
+      "pos": "動",
+      "ja": "提供される",
+      "note": ""
+    },
+    "order": {
+      "lemma": "order",
+      "pos": "名",
+      "ja": "注文、注文分",
+      "note": ""
+    },
+    "dose": {
+      "lemma": "dose",
+      "pos": "名",
+      "ja": "1回分の量、用量",
+      "note": ""
+    },
+    "doses": {
+      "lemma": "dose",
+      "pos": "名",
+      "ja": "用量（複数形）",
+      "note": ""
+    },
+    "charges": {
+      "lemma": "charge",
+      "pos": "動",
+      "ja": "請求する",
+      "note": ""
+    },
+    "undercuts": {
+      "lemma": "undercut",
+      "pos": "動",
+      "ja": "〜より安く売る",
+      "note": ""
+    },
+    "rival": {
+      "lemma": "rival",
+      "pos": "名",
+      "ja": "競合相手",
+      "note": "2回目の rival drug では「競合の」と形容詞的に使われている"
+    },
+    "leading": {
+      "lemma": "leading",
+      "pos": "形",
+      "ja": "主力の",
+      "note": ""
+    },
+    "analysts": {
+      "lemma": "analyst",
+      "pos": "名",
+      "ja": "アナリスト",
+      "note": ""
+    },
+    "divided": {
+      "lemma": "divided",
+      "pos": "形",
+      "ja": "意見が分かれた",
+      "note": "be divided over 〜で「〜をめぐり意見が割れる」"
+    },
+    "strategy": {
+      "lemma": "strategy",
+      "pos": "名",
+      "ja": "戦略",
+      "note": ""
+    },
+    "described": {
+      "lemma": "describe",
+      "pos": "動",
+      "ja": "〜と評した",
+      "note": "describe A as B で「AをBと評する」"
+    },
+    "practical": {
+      "lemma": "practical",
+      "pos": "形",
+      "ja": "現実的な",
+      "note": ""
+    },
+    "questioned": {
+      "lemma": "question",
+      "pos": "動",
+      "ja": "疑問を呈した",
+      "note": ""
+    },
+    "direct": {
+      "lemma": "direct",
+      "pos": "形",
+      "ja": "直接の",
+      "note": ""
+    },
+    "comparison": {
+      "lemma": "comparison",
+      "pos": "名",
+      "ja": "比較",
+      "note": ""
+    },
+    "details": {
+      "lemma": "detail",
+      "pos": "名",
+      "ja": "詳細",
+      "note": ""
+    },
+    "coverage": {
+      "lemma": "coverage",
+      "pos": "名",
+      "ja": "保険の適用",
+      "note": ""
+    },
+    "expected": {
+      "lemma": "expect",
+      "pos": "動",
+      "ja": "見込まれる",
+      "note": ""
+    },
+    "seek": {
+      "lemma": "seek",
+      "pos": "動",
+      "ja": "求める",
+      "note": ""
+    },
+    "government": {
+      "lemma": "government",
+      "pos": "名",
+      "ja": "政府",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "the first＋名詞＋to不定詞（the first A to do：〜する最初のA）",
+    "quote": "It is the first drug of its kind to win approval in the country.",
+    "quoteJa": "この種の薬が同国で承認を得るのは初めてだ。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "the first＋名詞の後ろに to不定詞を置くと、「〜する（した）最初の…」という意味になる。この文では to win approval が the first drug of its kind を後ろから説明している。of its kind は「その種類の中で」という意味で、first の範囲をしぼっている。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "関係代名詞を使うと It is the first drug of its kind that has won approval. とほぼ同じ意味になる。to不定詞なら時制や主語に合わせて動詞の形を変える必要がなく、短く書ける。the second、the last、the only の後ろでも同じ形が使える（the only person to reply：返信した唯一の人）。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では the first / the last / the only＋名詞の後ろが空欄になり、動詞の形を選ばせることがある。文にすでに述語動詞（ここでは is）があれば、wins や won のような形は入らず、to win が正解になる。Part 7 では「初めて行った人・会社」を問う設問の根拠になりやすい。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "Ms. Lee was the first employee to complete the training.（リーさんは研修を修了した最初の社員だった）／Please be sure that the last person to leave turns off the lights.（最後に退出する人が必ず照明を消すようにしてください）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "ノボは新薬の価格を2回目以降299ドルとし、自社の既存薬より50ドル、リリーの主力薬の高用量より150ドル安くした。12月下旬に一部のオンライン診療で注文が始まり、1月初めに薬局などへ広げる。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "米国の薬には、製薬会社が決める定価(list price)と、保険を使わない人向けの自費価格がある。299ドルは後者で、患者の自己負担(out-of-pocket)がそのまま売値になる。ノボは既存薬の自費価格も2025年11月に499ドルから349ドルへ下げた。値下げで1回分の収入は減るため、販売数量(sales volume)をどれだけ伸ばせるかが勝負になる。"
+    },
+    {
+      "heading": "📌 3. 他社の値下げ",
+      "body": "イーライリリーは2025年12月、肥満症薬の自費価格を下げ、高用量を499ドルから449ドルにした。2026年7〜9月期は実質の販売価格が下がったが、需要が伸び、この薬の売上は前年同期比49%増の約53億5000万ドルになった。ブリストル・マイヤーズスクイブは2025年9月、血栓を防ぐ薬を定価の606ドルより43%安い346ドルで患者に直接売り始めた。2026年4月には外部のネット薬局でも345ドルで扱い、1〜3月期の売上は16%増の41億ドルだった。リリーは自社の直販価格を下げ、ブリストルは直販に加えて外部の薬局にも売り場を広げた。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "日本では保険で使う薬の価格を国が決める。第一三共の血栓を防ぐ薬は、年間販売額が1000億円を超える薬などを対象にした特例で、2026年度の改定時に約20%引き下げられた。2026年4〜9月期の国内売上は643億円と、前年同期の732億円から12.2%減った。一方、全社の売上収益は海外のがん治療薬が伸び、19.7%増えた。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "list price",
+      "pos": "名",
+      "ja": "定価",
+      "gloss": "（＝割引をする前の、会社が決めた正式な価格のこと）",
+      "example": {
+        "en": "Members can buy the software at 20% off the list price.",
+        "ja": "会員はそのソフトウェアを定価の20%引きで購入できる。"
+      }
+    },
+    {
+      "term": "out-of-pocket",
+      "pos": "形",
+      "ja": "自己負担の",
+      "gloss": "（＝保険や会社ではなく自分で払うこと）",
+      "example": {
+        "en": "Please report any out-of-pocket expenses from your business trip.",
+        "ja": "出張中に自己負担した費用があれば報告してください。"
+      }
+    },
+    {
+      "term": "sales volume",
+      "pos": "名",
+      "ja": "販売数量",
+      "gloss": "（＝金額ではなく、売れた個数のこと）",
+      "example": {
+        "en": "Sales volume rose after the store extended its hours.",
+        "ja": "店が営業時間を延ばした後、販売数量が増えた。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "FDA approves Novo's next-generation obesity injection, Glemway",
+      "publisher": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Novo to undercut Lilly on price with new obesity drug",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/healthcare/articles/novo-undercut-lilly-price-obesity-165300066.html",
+      "date": "2026-12"
+    },
+    {
+      "title": "Eli Lilly (LLY) earnings Q3 2026",
+      "publisher": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/29/eli-lilly-lly-earnings-q3-2026.html",
+      "date": "2026-10-29"
+    },
+    {
+      "title": "Eliquis resilience drives first-quarter sales beat for BMS",
+      "publisher": "FirstWord Pharma",
+      "url": "https://firstwordpharma.com/story/7252625",
+      "date": "2026-04"
+    },
+    {
+      "title": "2026年度第2四半期 決算説明会",
+      "publisher": "第一三共",
+      "url": "https://www.release.tdnet.info/inbs/140120261028558612.pdf",
+      "date": "2026-10-30"
+    }
+  ]
+}
