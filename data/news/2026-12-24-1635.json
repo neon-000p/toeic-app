@@ -1,0 +1,526 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-24-1635",
+  "date": "2026-12-24",
+  "time": "16:35",
+  "createdAt": "2026-12-24T16:35:00+09:00",
+  "genre": "金融",
+  "genreEn": "Finance",
+  "sample": false,
+  "title": {
+    "en": "Thailand Holds Interest Rate at 1%",
+    "ja": "タイ中銀、金利を5会合連続で1%に据え置き"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "The Bank of Thailand kept its key interest rate at 1% on December 23.",
+            "ja": "タイ中央銀行は12月23日、主要な金利を1%に据え置いた。"
+          },
+          {
+            "en": "The decision was unanimous, meaning that every voting member of the committee agreed.",
+            "ja": "決定は全会一致、つまり委員会で投票したメンバー全員が賛成した。"
+          },
+          {
+            "en": "It was the fifth meeting in a row without a change.",
+            "ja": "金利を変更しなかったのは5会合連続となる。"
+          },
+          {
+            "en": "Before that, the central bank had cut the rate six times between October 2024 and February 2026.",
+            "ja": "それ以前に、同中銀は2024年10月から2026年2月までの間に金利を6回引き下げていた。"
+          },
+          {
+            "en": "It also raised its economic growth forecast for 2027 from 2.1% to 2.4%.",
+            "ja": "また、2027年の経済成長率の予測を2.1%から2.4%へ引き上げた。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "Officials say investment in technology has supported the economy, but they expect this boost to ease.",
+            "ja": "当局者は、技術分野への投資が経済を支えてきたとしつつ、この押し上げ効果は弱まると見ている。"
+          },
+          {
+            "en": "The recovery is also uneven.",
+            "ja": "景気の回復にはばらつきもある。"
+          },
+          {
+            "en": "While large corporations are borrowing more, lending to smaller firms continues to shrink.",
+            "ja": "大企業が借り入れを増やしている一方で、中小企業への融資は減り続けている。"
+          },
+          {
+            "en": "Banks remain cautious about customers who may not be able to repay their loans.",
+            "ja": "銀行は、融資を返済できないおそれのある顧客に対して慎重な姿勢を崩していない。"
+          },
+          {
+            "en": "The committee plans to monitor this problem closely.",
+            "ja": "委員会はこの問題を注意深く監視する方針だ。"
+          },
+          {
+            "en": "It will also watch for risks that could build up if rates stay low for long.",
+            "ja": "金利の低い状態が長く続いた場合に積み上がりかねないリスクにも目を配る。"
+          },
+          {
+            "en": "The next policy review is scheduled for March 3.",
+            "ja": "次回の政策の見直しは3月3日に予定されている。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "What is the central bank's new growth forecast for 2027?",
+      "promptJa": "中央銀行の2027年の新しい成長率予測はどれですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "1%",
+          "ja": "1%"
+        },
+        {
+          "key": "B",
+          "text": "2.1%",
+          "ja": "2.1%"
+        },
+        {
+          "key": "C",
+          "text": "2.4%",
+          "ja": "2.4%"
+        },
+        {
+          "key": "D",
+          "text": "6%",
+          "ja": "6%"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第1段落5文目に raised its economic growth forecast for 2027 from 2.1% to 2.4% とあり、to の後ろの2.4%が新しい予測である。(A) の1%は据え置かれた金利で、成長率ではない。(B) の2.1%は引き上げ前の予測。(D) の6%は本文になく、six は利下げの回数として出てくる数字である。",
+      "evidence": {
+        "p": 0,
+        "s": 4
+      },
+      "tip": "設問の new に注目する。from A to B の形では、A が変更前、B が変更後の値になる。数字だけでなく、何の数字かまで確かめて選ぶ。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why are banks being careful about some customers?",
+      "promptJa": "銀行が一部の顧客に慎重なのはなぜですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "They might fail to pay back their loans.",
+          "ja": "融資を返済できないかもしれない"
+        },
+        {
+          "key": "B",
+          "text": "They are borrowing too much for technology.",
+          "ja": "技術のために借りすぎている"
+        },
+        {
+          "key": "C",
+          "text": "They disagree with the committee's decision.",
+          "ja": "委員会の決定に反対している"
+        },
+        {
+          "key": "D",
+          "text": "They want to move their money to larger banks.",
+          "ja": "資金を大手銀行へ移したがっている"
+        }
+      ],
+      "answer": "A",
+      "explanation": "正解は (A)。第2段落4文目に Banks remain cautious about customers who may not be able to repay their loans とあり、返済できないおそれが理由である。(B) 技術は投資が経済を支えた分野として出てくるだけで、借りすぎとは書かれていない。(C) 委員会の決定に顧客が反対したという記述はなく、決定自体は全会一致だった。(D) 資金を大手銀行へ移すという情報は本文にない。",
+      "evidence": {
+        "p": 1,
+        "s": 3
+      },
+      "tip": "本文の cautious が設問では careful に、repay が選択肢では pay back に言い換えられている。Part 7 では、本文と同じ単語よりも同じ意味の表現を探す。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "unanimous",
+      "pos": "形",
+      "ja": "全会一致の、満場一致の",
+      "gloss": "",
+      "example": {
+        "en": "The board reached a unanimous decision to hire the new manager.",
+        "ja": "取締役会は全会一致で新しい部長の採用を決めた。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "forecast",
+      "pos": "名・動",
+      "ja": "予測、見通し／予測する",
+      "gloss": "",
+      "example": {
+        "en": "The sales forecast for next quarter looks positive.",
+        "ja": "来四半期の売上予測は明るい。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "boost",
+      "pos": "名・動",
+      "ja": "押し上げ、後押し／高める",
+      "gloss": "",
+      "example": {
+        "en": "The advertising campaign gave a boost to our online sales.",
+        "ja": "その広告キャンペーンは当社のネット販売を後押しした。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "uneven",
+      "pos": "形",
+      "ja": "ばらつきのある、一様でない",
+      "gloss": "",
+      "example": {
+        "en": "Product quality was uneven, so we changed suppliers.",
+        "ja": "製品の品質にばらつきがあったため、仕入先を変更した。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "lending",
+      "pos": "名",
+      "ja": "融資、貸し出し",
+      "gloss": "（＝銀行などがお金を貸すこと）",
+      "example": {
+        "en": "The bank has increased its lending to local restaurants.",
+        "ja": "その銀行は地元の飲食店への融資を増やした。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "cautious",
+      "pos": "形",
+      "ja": "慎重な、用心深い",
+      "gloss": "",
+      "example": {
+        "en": "The company is cautious about opening more stores this year.",
+        "ja": "その会社は今年の店舗拡大に慎重だ。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "repay",
+      "pos": "動",
+      "ja": "返済する",
+      "gloss": "",
+      "example": {
+        "en": "We must repay the loan within five years.",
+        "ja": "当社はその融資を5年以内に返済しなければならない。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "monitor",
+      "pos": "動",
+      "ja": "監視する、注意して見守る",
+      "gloss": "",
+      "example": {
+        "en": "Managers monitor the inventory level every week.",
+        "ja": "管理者は毎週、在庫の水準を確認している。"
+      }
+    }
+  ],
+  "glossary": {
+    "interest": {
+      "lemma": "interest",
+      "pos": "名",
+      "ja": "金利、利息",
+      "note": "interest rate で「金利」"
+    },
+    "rate": {
+      "lemma": "rate",
+      "pos": "名",
+      "ja": "金利、割合",
+      "note": ""
+    },
+    "decision": {
+      "lemma": "decision",
+      "pos": "名",
+      "ja": "決定",
+      "note": ""
+    },
+    "unanimous": {
+      "lemma": "unanimous",
+      "pos": "形",
+      "ja": "全会一致の",
+      "note": ""
+    },
+    "committee": {
+      "lemma": "committee",
+      "pos": "名",
+      "ja": "委員会",
+      "note": ""
+    },
+    "in a row": {
+      "lemma": "in a row",
+      "pos": "熟",
+      "ja": "連続で",
+      "note": ""
+    },
+    "central bank": {
+      "lemma": "central bank",
+      "pos": "名",
+      "ja": "中央銀行",
+      "note": "国の金融政策を担う銀行"
+    },
+    "cut": {
+      "lemma": "cut",
+      "pos": "動",
+      "ja": "引き下げた",
+      "note": "ここでは had cut の形で過去分詞"
+    },
+    "raised": {
+      "lemma": "raise",
+      "pos": "動",
+      "ja": "引き上げた",
+      "note": ""
+    },
+    "economic": {
+      "lemma": "economic",
+      "pos": "形",
+      "ja": "経済の",
+      "note": ""
+    },
+    "growth": {
+      "lemma": "growth",
+      "pos": "名",
+      "ja": "成長",
+      "note": ""
+    },
+    "forecast": {
+      "lemma": "forecast",
+      "pos": "名",
+      "ja": "予測、見通し",
+      "note": ""
+    },
+    "officials": {
+      "lemma": "official",
+      "pos": "名",
+      "ja": "当局者",
+      "note": ""
+    },
+    "investment": {
+      "lemma": "investment",
+      "pos": "名",
+      "ja": "投資",
+      "note": ""
+    },
+    "supported": {
+      "lemma": "support",
+      "pos": "動",
+      "ja": "支えた",
+      "note": ""
+    },
+    "boost": {
+      "lemma": "boost",
+      "pos": "名",
+      "ja": "押し上げ、後押し",
+      "note": ""
+    },
+    "ease": {
+      "lemma": "ease",
+      "pos": "動",
+      "ja": "弱まる、和らぐ",
+      "note": ""
+    },
+    "recovery": {
+      "lemma": "recovery",
+      "pos": "名",
+      "ja": "回復",
+      "note": ""
+    },
+    "uneven": {
+      "lemma": "uneven",
+      "pos": "形",
+      "ja": "ばらつきのある",
+      "note": ""
+    },
+    "corporations": {
+      "lemma": "corporation",
+      "pos": "名",
+      "ja": "大企業、法人",
+      "note": ""
+    },
+    "borrowing": {
+      "lemma": "borrow",
+      "pos": "動",
+      "ja": "借りている",
+      "note": ""
+    },
+    "lending": {
+      "lemma": "lending",
+      "pos": "名",
+      "ja": "融資、貸し出し",
+      "note": ""
+    },
+    "firms": {
+      "lemma": "firm",
+      "pos": "名",
+      "ja": "会社、企業",
+      "note": ""
+    },
+    "shrink": {
+      "lemma": "shrink",
+      "pos": "動",
+      "ja": "縮小する",
+      "note": ""
+    },
+    "cautious": {
+      "lemma": "cautious",
+      "pos": "形",
+      "ja": "慎重な",
+      "note": ""
+    },
+    "repay": {
+      "lemma": "repay",
+      "pos": "動",
+      "ja": "返済する",
+      "note": ""
+    },
+    "loans": {
+      "lemma": "loan",
+      "pos": "名",
+      "ja": "融資、借入金",
+      "note": ""
+    },
+    "monitor": {
+      "lemma": "monitor",
+      "pos": "動",
+      "ja": "監視する",
+      "note": ""
+    },
+    "build up": {
+      "lemma": "build up",
+      "pos": "熟",
+      "ja": "積み上がる",
+      "note": ""
+    },
+    "scheduled": {
+      "lemma": "schedule",
+      "pos": "動",
+      "ja": "予定されている",
+      "note": "be scheduled for で「〜に予定されている」"
+    }
+  },
+  "grammar": {
+    "topic": "対比を表す接続詞 while（While＋S＋V, S＋V：〜する一方で）",
+    "quote": "While large corporations are borrowing more, lending to smaller firms continues to shrink.",
+    "quoteJa": "大企業が借り入れを増やしている一方で、中小企業への融資は減り続けている。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "while は2つの文をつなぐ接続詞で、ここでは「〜する一方で」という対比を表す。大企業の借り入れは増え（borrowing more）、中小企業への融資は減っている（continues to shrink）という、反対向きの2つの動きを1文で並べている。while の節が文頭に来るときは、節の終わりにコンマを置く。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "Large corporations are borrowing more, but lending to smaller firms continues to shrink. としても内容はほぼ同じ。whereas を使うと対比がより硬い文体ではっきりする。while には「〜する間に」という時の意味もあり、Please wait here while I check your reservation. では時を表す。2つの内容が反対なら対比、同時に起きているなら時と判断する。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では while と during の区別に注意する。while は接続詞なので主語＋動詞が続き、during は前置詞なので during the meeting のように名詞が続く。対比の意味では despite も候補に並ぶが、これも前置詞なので後ろに文は置けない。Part 7 では while の文が、2つのものの違いを問う設問の根拠になりやすい。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "While sales increased in Asia, they fell in Europe.（アジアで売上が増えた一方、欧州では減少しました）／While we appreciate your offer, we cannot accept it at this time.（ご提案には感謝しますが、今回はお受けできません）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "タイ中銀は2024年10月から2026年2月までに金利を計1.5ポイント下げ、その後は1%のまま動かしていない。12月23日の会合の議事要旨は、2027年1月6日に公表される予定だ。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "中央銀行が政策金利(policy rate)を下げると、銀行が資金を集める費用が減り、企業や家計が借りるときの金利も下がりやすい。ただし、貸したお金が返ってこない信用リスク(credit risk)が高いと見れば、銀行は低金利でも融資を絞る。タイで融資全体は伸びているのに中小企業向けが減っているのは、銀行がこのリスクを警戒しているためだ。"
+    },
+    {
+      "heading": "📌 3. 他国の中銀ではどうだったか",
+      "body": "インドネシア中銀は2026年12月16日、金利を0.25ポイント上げて6.25%にした。前日に通貨ルピアが1ドル＝1万8440ルピアの最安値をつけており、通貨安(currency depreciation)に歯止めをかける狙いがある。5月以降の利上げは計1.5ポイントに達した。フィリピン中銀も12月17日、0.25ポイント上げて5.75%とした。4月から5会合連続の利上げで、上げ幅は同じく計1.5ポイント。こちらは物価上昇が広がるのを防ぐためだ。前者は通貨を守るため、後者は物価を抑えるために金利を上げており、1%を保つタイとは逆の方向に動いた。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "いすゞ自動車の車を売るタイの販売会社は2026年10月、ピックアップトラックの購入者への税優遇を急ぐようタイ政府に求めた。買い替え支援か、約10万バーツの税控除を提案している。家計の借金の多さと厳しいローン審査が販売の重荷で、2026年のタイ国内のピックアップ販売は約14万台にとどまると同社は予測する。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "policy rate",
+      "pos": "名",
+      "ja": "政策金利",
+      "gloss": "（＝中央銀行が景気や物価を調整するために決める金利のこと）",
+      "example": {
+        "en": "The central bank will announce its policy rate at 2 P.M.",
+        "ja": "中央銀行は午後2時に政策金利を発表する。"
+      }
+    },
+    {
+      "term": "credit risk",
+      "pos": "名",
+      "ja": "信用リスク",
+      "gloss": "（＝貸したお金や代金が返ってこないおそれのこと）",
+      "example": {
+        "en": "We check each new client's credit risk before signing a contract.",
+        "ja": "当社は契約を結ぶ前に、新規顧客ごとの信用リスクを確認する。"
+      }
+    },
+    {
+      "term": "currency depreciation",
+      "pos": "名",
+      "ja": "通貨安、通貨の下落",
+      "gloss": "（＝ある国のお金の価値が他国のお金に対して下がること）",
+      "example": {
+        "en": "Currency depreciation made imported parts more expensive.",
+        "ja": "通貨安により輸入部品の価格が上がった。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bank of Thailand Holds Rate at 1% as Growth Outlook Improves, SME Credit Remains Weak",
+      "publisher": "Thailand Business News",
+      "url": "https://www.thailand-business-news.com/news/347633-bank-of-thailand-holds-rate-at-1-as-growth-outlook-improves-sme-credit-remains-weak",
+      "date": "2026-12"
+    },
+    {
+      "title": "Bank of Thailand holds rate at 1%, raises 2027 growth forecast to 2.4%",
+      "publisher": "The Thaiger",
+      "url": "https://thethaiger.com/hot-news/economy/bank-of-thailand-holds-rate-1-percent-raises-2027-growth-forecast",
+      "date": "2026-12"
+    },
+    {
+      "title": "BI-Rate Raised 25 bps to 6.25%: Strengthening Stability, Supporting Economic Growth",
+      "publisher": "Bank Indonesia",
+      "url": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2827126.aspx",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "BSP caps 2026 with fifth straight rate hike",
+      "publisher": "BusinessWorld",
+      "url": "https://bworldonline.com/top-stories/2026/12/17/801912/bsp-caps-2026-with-fifth-straight-rate-hike/",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Isuzu seeks urgent tax incentives to support Thailand's pickup market",
+      "publisher": "The Nation",
+      "url": "https://www.nationthailand.com/business/automobile/40072846",
+      "date": "2026-10"
+    }
+  ]
+}
