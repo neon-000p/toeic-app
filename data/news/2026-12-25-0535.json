@@ -1,0 +1,512 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-25-0535",
+  "date": "2026-12-25",
+  "time": "05:35",
+  "createdAt": "2026-12-25T05:35:00+09:00",
+  "genre": "物流",
+  "genreEn": "Logistics",
+  "sample": false,
+  "title": {
+    "en": "Parcel Carrier UniUni Halts U.S. Shipments Before Christmas",
+    "ja": "宅配のUniUni、クリスマス前に米国で受付停止"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "UniUni, a Canadian parcel carrier, stopped accepting new packages in the United States on December 16.",
+            "ja": "カナダの宅配会社UniUniは12月16日、米国で新しい荷物の受け付けを停止した。"
+          },
+          {
+            "en": "The company said that strong demand had strained its driver capacity.",
+            "ja": "同社は、需要の強さから運転手の確保が追いつかなくなったと説明した。"
+          },
+          {
+            "en": "The sudden halt came during the busiest shipping season, leaving a large number of parcels stuck in warehouses.",
+            "ja": "突然の停止は配送の最繁忙期に起こり、大量の荷物が倉庫に留め置かれたままになった。"
+          },
+          {
+            "en": "Two days later, a court placed the company in receivership, which means that an outside manager took control of its assets.",
+            "ja": "その2日後、裁判所は同社を管財人の管理下に置いた。つまり、外部の管理者が同社の資産を管理することになった。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The request came from the company's bank.",
+            "ja": "これを申し立てたのは同社の取引銀行である。"
+          },
+          {
+            "en": "According to the bank, UniUni failed to repay a loan that was due on October 9.",
+            "ja": "銀行によると、UniUniは10月9日が期限の融資を返済しなかった。"
+          },
+          {
+            "en": "Meanwhile, a rival carrier called Gofo has offered to retrieve the stranded parcels and deliver them.",
+            "ja": "一方、競合する宅配会社のGofoは、取り残された荷物を回収して配達すると申し出ている。"
+          },
+          {
+            "en": "Retailers must submit a signed authorization, and they will receive an invoice once the items are delivered.",
+            "ja": "小売業者は署名済みの委任書を提出する必要があり、商品が配達された時点で請求書を受け取る。"
+          },
+          {
+            "en": "However, Gofo has not guaranteed any delivery dates.",
+            "ja": "ただし、Gofoは配達日を一切保証していない。"
+          },
+          {
+            "en": "At least one clothing brand has offered refunds to its customers.",
+            "ja": "少なくとも1つの衣料品ブランドが、顧客に返金を申し出ている。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "When did UniUni stop accepting new packages in the United States?",
+      "promptJa": "UniUniが米国で新しい荷物の受け付けを停止したのはいつですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "On October 9",
+          "ja": "10月9日"
+        },
+        {
+          "key": "B",
+          "text": "On December 16",
+          "ja": "12月16日"
+        },
+        {
+          "key": "C",
+          "text": "On December 18",
+          "ja": "12月18日"
+        },
+        {
+          "key": "D",
+          "text": "On December 25",
+          "ja": "12月25日"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落1文目に stopped accepting new packages in the United States on December 16 とある。(A) の10月9日は融資の返済期限で、受付停止の日ではない。(C) の12月18日は、第1段落4文目の Two days later から分かる、裁判所が同社を管財人の管理下に置いた日である。(D) の12月25日は本文に出てこない。",
+      "evidence": {
+        "p": 0,
+        "s": 0
+      },
+      "tip": "日付を問う設問では、本文の日付ごとに「何が起きた日か」を対応させる。Two days later のように、計算して求める日付が誤答に使われることもある。"
+    },
+    {
+      "id": "q2",
+      "type": "not",
+      "prompt": "What is NOT true about Gofo's offer?",
+      "promptJa": "Gofoの申し出について、正しくないものはどれですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "It requires a signed document.",
+          "ja": "署名済みの書類が必要"
+        },
+        {
+          "key": "B",
+          "text": "It covers parcels left behind by a competitor.",
+          "ja": "競合が残した荷物が対象"
+        },
+        {
+          "key": "C",
+          "text": "Retailers are billed after delivery.",
+          "ja": "小売業者への請求は配達後"
+        },
+        {
+          "key": "D",
+          "text": "Delivery dates are guaranteed.",
+          "ja": "配達日が保証されている"
+        }
+      ],
+      "answer": "D",
+      "explanation": "正解は (D)。第2段落5文目に Gofo has not guaranteed any delivery dates とあり、選択肢は本文と逆の内容である。(A) は第2段落4文目の submit a signed authorization と一致する。(B) は3文目の retrieve the stranded parcels と一致し、Gofoは rival carrier なので、競合が残した荷物を扱うことになる。(C) は4文目の receive an invoice once the items are delivered と一致する。",
+      "evidence": {
+        "p": 1,
+        "s": 4
+      },
+      "tip": "NOT問題は、本文と一致する選択肢を1つずつ消していく。authorization が document に、receive an invoice が are billed に言い換えられている点にも注意する。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "halt",
+      "pos": "名・動",
+      "ja": "停止／停止させる",
+      "gloss": "",
+      "example": {
+        "en": "The factory ordered a halt to production after the accident.",
+        "ja": "工場は事故の後、生産の停止を命じた。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "capacity",
+      "pos": "名",
+      "ja": "（処理・輸送などの）能力、容量",
+      "gloss": "",
+      "example": {
+        "en": "The new warehouse will double our storage capacity.",
+        "ja": "新しい倉庫により、当社の保管能力は2倍になる。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "receivership",
+      "pos": "名",
+      "ja": "管財人による財産管理",
+      "gloss": "（＝裁判所が選んだ第三者が、返済に行き詰まった会社の財産を管理すること）",
+      "example": {
+        "en": "The hotel remained open while it was in receivership.",
+        "ja": "そのホテルは管財人の管理下にある間も営業を続けた。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "retrieve",
+      "pos": "動",
+      "ja": "回収する、取り戻す",
+      "gloss": "",
+      "example": {
+        "en": "You can retrieve your luggage at the front desk.",
+        "ja": "お荷物はフロントでお受け取りいただけます。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "authorization",
+      "pos": "名",
+      "ja": "許可、委任（書）",
+      "gloss": "",
+      "example": {
+        "en": "Employees need written authorization to work overtime.",
+        "ja": "従業員が残業するには書面による許可が必要だ。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "invoice",
+      "pos": "名・動",
+      "ja": "請求書／請求書を送る",
+      "gloss": "",
+      "example": {
+        "en": "Please pay the invoice within 30 days.",
+        "ja": "請求書のお支払いは30日以内にお願いします。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "guarantee",
+      "pos": "動・名",
+      "ja": "保証する／保証",
+      "gloss": "",
+      "example": {
+        "en": "We cannot guarantee next-day delivery on weekends.",
+        "ja": "週末は翌日配達を保証できません。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "refund",
+      "pos": "名・動",
+      "ja": "返金／返金する",
+      "gloss": "",
+      "example": {
+        "en": "Customers can request a full refund within two weeks.",
+        "ja": "お客様は2週間以内であれば全額の返金を請求できます。"
+      }
+    }
+  ],
+  "glossary": {
+    "parcel": {
+      "lemma": "parcel",
+      "pos": "名",
+      "ja": "小包、荷物",
+      "note": ""
+    },
+    "carrier": {
+      "lemma": "carrier",
+      "pos": "名",
+      "ja": "運送会社",
+      "note": ""
+    },
+    "accepting": {
+      "lemma": "accept",
+      "pos": "動",
+      "ja": "受け付けること",
+      "note": "stop doing で「〜するのをやめる」"
+    },
+    "demand": {
+      "lemma": "demand",
+      "pos": "名",
+      "ja": "需要",
+      "note": ""
+    },
+    "strained": {
+      "lemma": "strain",
+      "pos": "動",
+      "ja": "負担をかけた",
+      "note": ""
+    },
+    "capacity": {
+      "lemma": "capacity",
+      "pos": "名",
+      "ja": "能力、容量",
+      "note": "driver capacity で「運転手の確保数」"
+    },
+    "sudden": {
+      "lemma": "sudden",
+      "pos": "形",
+      "ja": "突然の",
+      "note": ""
+    },
+    "halt": {
+      "lemma": "halt",
+      "pos": "名",
+      "ja": "停止",
+      "note": ""
+    },
+    "shipping": {
+      "lemma": "shipping",
+      "pos": "名",
+      "ja": "配送、発送",
+      "note": ""
+    },
+    "leaving": {
+      "lemma": "leave",
+      "pos": "動",
+      "ja": "〜の状態にして",
+      "note": "leave A stuck で「Aを動けないままにする」"
+    },
+    "stuck": {
+      "lemma": "stuck",
+      "pos": "形",
+      "ja": "動けない、滞った",
+      "note": ""
+    },
+    "warehouses": {
+      "lemma": "warehouse",
+      "pos": "名",
+      "ja": "倉庫",
+      "note": ""
+    },
+    "court": {
+      "lemma": "court",
+      "pos": "名",
+      "ja": "裁判所",
+      "note": ""
+    },
+    "receivership": {
+      "lemma": "receivership",
+      "pos": "名",
+      "ja": "管財人による管理",
+      "note": ""
+    },
+    "assets": {
+      "lemma": "asset",
+      "pos": "名",
+      "ja": "資産",
+      "note": ""
+    },
+    "request": {
+      "lemma": "request",
+      "pos": "名",
+      "ja": "申し立て、要請",
+      "note": ""
+    },
+    "repay": {
+      "lemma": "repay",
+      "pos": "動",
+      "ja": "返済する",
+      "note": ""
+    },
+    "loan": {
+      "lemma": "loan",
+      "pos": "名",
+      "ja": "融資、借入金",
+      "note": ""
+    },
+    "due": {
+      "lemma": "due",
+      "pos": "形",
+      "ja": "支払期限の来た",
+      "note": "be due on で「〜が期限である」"
+    },
+    "rival": {
+      "lemma": "rival",
+      "pos": "形",
+      "ja": "競合する",
+      "note": ""
+    },
+    "retrieve": {
+      "lemma": "retrieve",
+      "pos": "動",
+      "ja": "回収する",
+      "note": ""
+    },
+    "stranded": {
+      "lemma": "stranded",
+      "pos": "形",
+      "ja": "取り残された",
+      "note": ""
+    },
+    "retailers": {
+      "lemma": "retailer",
+      "pos": "名",
+      "ja": "小売業者",
+      "note": ""
+    },
+    "submit": {
+      "lemma": "submit",
+      "pos": "動",
+      "ja": "提出する",
+      "note": ""
+    },
+    "authorization": {
+      "lemma": "authorization",
+      "pos": "名",
+      "ja": "許可、委任（書）",
+      "note": ""
+    },
+    "invoice": {
+      "lemma": "invoice",
+      "pos": "名",
+      "ja": "請求書",
+      "note": ""
+    },
+    "once": {
+      "lemma": "once",
+      "pos": "接",
+      "ja": "〜したらすぐ",
+      "note": ""
+    },
+    "guaranteed": {
+      "lemma": "guarantee",
+      "pos": "動",
+      "ja": "保証した",
+      "note": ""
+    },
+    "refunds": {
+      "lemma": "refund",
+      "pos": "名",
+      "ja": "返金",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "結果を表す分詞構文（S＋V, leaving O＋C：その結果OをCの状態にする）",
+    "quote": "The sudden halt came during the busiest shipping season, leaving a large number of parcels stuck in warehouses.",
+    "quoteJa": "突然の停止は配送の最繁忙期に起こり、大量の荷物が倉庫に留め置かれたままになった。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "コンマの後ろの leaving 以下は分詞構文で、前の文の出来事が招いた結果を付け加えている。leaving の意味上の主語は文の主語 The sudden halt。さらに leave は leave O C（OをCの状態のままにする）の形をとり、O が a large number of parcels、C が stuck in warehouses に当たる。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "..., and it left a large number of parcels stuck in warehouses. と2つの動詞を and でつないでも内容は同じ。分詞構文なら接続詞と主語を省いて短く書ける。文頭に置く Leaving the office, she called a client.（会社を出るとき、彼女は顧客に電話した）は結果ではなく時を表すので、位置と文脈で判断する。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では、完成した文＋コンマの後ろの空所に left / leaves / leaving などが並ぶ。接続詞がなければ動詞の形をもう1つ置くことはできず、後ろに目的語があって能動の意味なら -ing 形を選ぶ。Part 7 では、この部分が出来事の結果や影響を問う設問の根拠になりやすい。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "The flight was canceled, leaving our team unable to attend the meeting.（便が欠航となり、当チームは会議に出席できなくなりました）／Two employees resigned last week, leaving the department short of staff.（先週2名が退職し、その部署は人手不足になっています）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "UniUniはTemuやSHEINなどの荷物を運ぶ会社。12月18日、カナダのブリティッシュコロンビア州の裁判所が、ロイヤル・バンク・オブ・カナダの申し立てを受けて管財人を選んだ。カナダ国内の配送は続けている。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "倉庫から玄関先までの最後の区間を運ぶのがラストマイル配送(last-mile delivery)だ。1軒ずつ回るため費用がかさみ、資金が細ると運転手を集めにくくなる。配れない荷物は倉庫にたまり、滞留分(backlog)が増えるほど新しい荷物を受けられない。銀行は申立書で、追加の融資がなければUniUniの手元資金はないと述べた。"
+    },
+    {
+      "heading": "📌 3. 他の宅配会社ではどうだったか",
+      "body": "米国のPandionは2025年1月10日、突然の廃業を発表した。5年間で約1億2500万ドルを集めたが、資金調達が難しくなり、身売りの交渉もまとまらなかった。集荷は即日打ち切られ、従業員に退職金は出なかった。カリフォルニア州のDeliver Itは2025年2月、約120万ドルの未払いを訴える債権者に破産を申し立てられた。これを受けて銀行が2000万ドルの融資枠(credit line)を凍結し、裁判所の承認で4月に解除へ進んだものの、7月に営業を終えた。前者は新たな出資者が見つからずに、後者は債権者と銀行の動きをきっかけに行き詰まった。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "日本でも2026年12月、航空貨物の停止で宅配便が遅れた。ANAカーゴは13日、不正アクセスの試みを確認し、国内貨物のシステムと全空港での受け付けを停止した。航空便を使うヤマト運輸では、11日以降に発送された荷物の一部が遅れ、17日時点で全国と沖縄の間などに数日程度の遅れを見込んだ。22日時点でも、北海道と中国・四国の間で遅れが残った。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "last-mile delivery",
+      "pos": "名",
+      "ja": "ラストマイル配送",
+      "gloss": "（＝倉庫などの拠点から届け先までの最後の区間の配送のこと）",
+      "example": {
+        "en": "The supermarket uses electric bikes for last-mile delivery.",
+        "ja": "そのスーパーはラストマイル配送に電動自転車を使っている。"
+      }
+    },
+    {
+      "term": "backlog",
+      "pos": "名",
+      "ja": "滞留分、未処理の仕事",
+      "gloss": "（＝処理しきれずにたまった注文や仕事のこと）",
+      "example": {
+        "en": "We hired temporary staff to clear the backlog of orders.",
+        "ja": "当社はたまった注文を片づけるために臨時スタッフを雇った。"
+      }
+    },
+    {
+      "term": "credit line",
+      "pos": "名",
+      "ja": "融資枠",
+      "gloss": "（＝銀行があらかじめ決めた、借りられる金額の上限のこと）",
+      "example": {
+        "en": "The bank agreed to extend our credit line by one year.",
+        "ja": "銀行は当社の融資枠を1年延長することに同意した。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "UniUni placed in receivership as brands, 3PLs navigate US pickup halt",
+      "publisher": "Supply Chain Dive",
+      "url": "https://www.supplychaindive.com/news/uniuni-placed-in-receivership-as-brands-3pls-navigate-us-pickup-halt/886561/",
+      "date": "2026-12"
+    },
+    {
+      "title": "Gofo steps in to rescue stranded UniUni parcels",
+      "publisher": "FreightWaves",
+      "url": "https://www.freightwaves.com/news/gofo-steps-in-to-rescue-stranded-uniuni-parcels",
+      "date": "2026-12"
+    },
+    {
+      "title": "Heavily funded Pandion delivery startup closes abruptly in latest logistics industry fallout",
+      "publisher": "GeekWire",
+      "url": "https://www.geekwire.com/2025/heavily-funded-pandion-delivery-startup-closes-abruptly-in-latest-logistics-industry-fallout/",
+      "date": "2025-01"
+    },
+    {
+      "title": "Parcel carrier Deliver It closes, preps for bankruptcy process",
+      "publisher": "Supply Chain Dive",
+      "url": "https://www.supplychaindive.com/news/deliver-it-shuts-down-bankruptcy/752857/",
+      "date": "2025-07"
+    },
+    {
+      "title": "【続報】物流各社／ANAカーゴのシステム停止で配送遅延、解消区間も広がる",
+      "publisher": "LNEWS",
+      "url": "https://www.lnews.jp/2026/12/s1217703.html",
+      "date": "2026-12-17"
+    }
+  ]
+}
