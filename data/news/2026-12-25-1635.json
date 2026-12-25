@@ -512,5 +512,25 @@
       "url": "https://www.bloomberg.com/jp/news/articles/2026-02-27/TB3LEVT9NJLV00",
       "date": "2026-02-27"
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2026-12-25-1635/00.mp3",
+      "audio/2026-12-25-1635/01.mp3",
+      "audio/2026-12-25-1635/02.mp3",
+      "audio/2026-12-25-1635/03.mp3",
+      "audio/2026-12-25-1635/04.mp3",
+      "audio/2026-12-25-1635/05.mp3",
+      "audio/2026-12-25-1635/06.mp3",
+      "audio/2026-12-25-1635/07.mp3",
+      "audio/2026-12-25-1635/08.mp3",
+      "audio/2026-12-25-1635/09.mp3",
+      "audio/2026-12-25-1635/10.mp3"
+    ],
+    "voice": "Leda",
+    "bytes": 235876,
+    "model": "gemini-3.8-flash-tts",
+    "madeAt": "2026-12-25T07:40:03.029Z",
+    "trimmed": true
+  }
 }
