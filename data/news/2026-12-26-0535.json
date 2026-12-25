@@ -518,5 +518,25 @@
       "url": "https://www.nipponpapergroup.com/news/2026/news261105092930.html",
       "date": "2026-11-05"
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2026-12-26-0535/00.mp3",
+      "audio/2026-12-26-0535/01.mp3",
+      "audio/2026-12-26-0535/02.mp3",
+      "audio/2026-12-26-0535/03.mp3",
+      "audio/2026-12-26-0535/04.mp3",
+      "audio/2026-12-26-0535/05.mp3",
+      "audio/2026-12-26-0535/06.mp3",
+      "audio/2026-12-26-0535/07.mp3",
+      "audio/2026-12-26-0535/08.mp3",
+      "audio/2026-12-26-0535/09.mp3",
+      "audio/2026-12-26-0535/10.mp3"
+    ],
+    "voice": "Leda",
+    "bytes": 226948,
+    "model": "gemini-3.8-flash-tts",
+    "madeAt": "2026-12-25T20:40:10.152Z",
+    "trimmed": true
+  }
 }
