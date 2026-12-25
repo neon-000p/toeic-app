@@ -1,0 +1,522 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-26-0535",
+  "date": "2026-12-26",
+  "time": "05:35",
+  "createdAt": "2026-12-26T05:35:00+09:00",
+  "genre": "生成AI",
+  "genreEn": "Generative AI",
+  "sample": false,
+  "title": {
+    "en": "New Era Signs 15-Year Data Center Lease with AI Company",
+    "ja": "米ニューエラ、AI企業とデータセンター15年契約"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "New Era Energy & Digital, a US data center developer, has signed a 15-year lease with a company in the artificial intelligence (AI) industry.",
+            "ja": "米国のデータセンター開発会社ニューエラ・エナジー＆デジタルが、人工知能（AI）業界の企業と15年間の賃貸借契約を結んだ。"
+          },
+          {
+            "en": "The deal was announced on December 23.",
+            "ja": "この契約は12月23日に発表された。"
+          },
+          {
+            "en": "It covers all 180 megawatts of power capacity in the first phase of a campus in Texas.",
+            "ja": "対象は、テキサス州にある施設群の第1期分の電力容量180メガワットすべてである。"
+          },
+          {
+            "en": "New Era expects about $5.2 billion in rent over the initial term.",
+            "ja": "ニューエラは、当初の契約期間全体で約52億ドルの賃料を見込んでいる。"
+          },
+          {
+            "en": "It has not released the tenant's name.",
+            "ja": "借り手の社名は公表していない。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The tenant must pay rent for the full capacity regardless of how much it uses.",
+            "ja": "借り手は、実際の使用量にかかわらず、全容量分の賃料を支払わなければならない。"
+          },
+          {
+            "en": "It will also cover nearly all of the operating costs.",
+            "ja": "運営費のほぼすべても借り手が負担する。"
+          },
+          {
+            "en": "In addition, it can extend the lease twice, for five years each time.",
+            "ja": "さらに借り手は、契約を5年ずつ2回延長することができる。"
+          },
+          {
+            "en": "New Era plans to hand over the prepared land in September 2027, and rent will begin within 60 days.",
+            "ja": "ニューエラは整備した土地を2027年9月に引き渡す計画で、賃料はその後60日以内に発生する。"
+          },
+          {
+            "en": "However, the developer must reimburse the tenant for up to $720 million in equipment costs.",
+            "ja": "ただし、開発会社は借り手の設備費用を、最大7億2000万ドルまで払い戻さなければならない。"
+          },
+          {
+            "en": "It expects to fund these payments with loans.",
+            "ja": "同社は、この支払いの資金を融資でまかなう見込みだ。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "How much rent does New Era expect to receive over the initial term?",
+      "promptJa": "ニューエラは、当初の契約期間全体でいくらの賃料を受け取ると見込んでいますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "About $60 million",
+          "ja": "約6000万ドル"
+        },
+        {
+          "key": "B",
+          "text": "About $180 million",
+          "ja": "約1億8000万ドル"
+        },
+        {
+          "key": "C",
+          "text": "About $720 million",
+          "ja": "約7億2000万ドル"
+        },
+        {
+          "key": "D",
+          "text": "About $5.2 billion",
+          "ja": "約52億ドル"
+        }
+      ],
+      "answer": "D",
+      "explanation": "正解は (D)。第1段落4文目に expects about $5.2 billion in rent over the initial term とある。(A) の60は、引き渡しから賃料が発生するまでの日数（within 60 days）の数字。(B) の180は電力容量のメガワット数で、金額ではない。(C) の7億2000万ドルは、開発会社が借り手に払い戻す設備費用の上限で、受け取る賃料ではない。",
+      "evidence": {
+        "p": 0,
+        "s": 3
+      },
+      "tip": "金額が複数出る文章では、「誰が誰に払うお金か」を確かめる。rent（賃料）と reimburse（払い戻す）では、お金の流れる向きが逆になる。"
+    },
+    {
+      "id": "q2",
+      "type": "not",
+      "prompt": "What is NOT true about the tenant?",
+      "promptJa": "借り手について、正しくないものはどれですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "It can extend the lease two times.",
+          "ja": "契約を2回延長できる"
+        },
+        {
+          "key": "B",
+          "text": "Its name has been made public.",
+          "ja": "社名が公表されている"
+        },
+        {
+          "key": "C",
+          "text": "It will pay most of the operating costs.",
+          "ja": "運営費の大半を支払う"
+        },
+        {
+          "key": "D",
+          "text": "It must pay for capacity that it does not use.",
+          "ja": "使わない容量の分も支払う"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落5文目に It has not released the tenant's name とあり、社名は公表されていないので、(B) は本文と逆の内容である。(A) は第2段落3文目の extend the lease twice、(C) は2文目の cover nearly all of the operating costs、(D) は1文目の pay rent for the full capacity regardless of how much it uses と一致する。",
+      "evidence": {
+        "p": 0,
+        "s": 4
+      },
+      "tip": "NOT問題は、本文と合う選択肢を1つずつ消していく。twice が two times に、nearly all が most に言い換えられている点にも注意する。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "lease",
+      "pos": "名・動",
+      "ja": "賃貸借契約／賃貸しする、賃借りする",
+      "gloss": "",
+      "example": {
+        "en": "The company signed a three-year lease for its new office.",
+        "ja": "その会社は新しいオフィスの3年間の賃貸借契約を結んだ。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "capacity",
+      "pos": "名",
+      "ja": "容量、収容能力、生産能力",
+      "gloss": "",
+      "example": {
+        "en": "The new factory will double our production capacity.",
+        "ja": "新工場により、当社の生産能力は2倍になる。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "tenant",
+      "pos": "名",
+      "ja": "借り手、入居者、テナント",
+      "gloss": "",
+      "example": {
+        "en": "The tenant must give two months' notice before moving out.",
+        "ja": "入居者は退去の2か月前までに通知しなければならない。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "regardless of",
+      "pos": "熟",
+      "ja": "〜にかかわらず",
+      "gloss": "",
+      "example": {
+        "en": "All employees receive the same training regardless of their position.",
+        "ja": "全従業員が、役職にかかわらず同じ研修を受ける。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "operating cost",
+      "pos": "名",
+      "ja": "運営費、営業費用",
+      "gloss": "",
+      "example": {
+        "en": "We moved to a smaller office to cut operating costs.",
+        "ja": "当社は運営費を減らすため、より小さなオフィスに移った。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "extend",
+      "pos": "動",
+      "ja": "延長する、広げる",
+      "gloss": "",
+      "example": {
+        "en": "The store will extend its business hours in December.",
+        "ja": "その店は12月に営業時間を延長する。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "hand over",
+      "pos": "熟",
+      "ja": "引き渡す、引き継ぐ",
+      "gloss": "",
+      "example": {
+        "en": "Please hand over your files to Ms. Sato before you leave.",
+        "ja": "退職する前に、ファイルを佐藤さんに引き継いでください。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "reimburse",
+      "pos": "動",
+      "ja": "（費用を）払い戻す、弁済する",
+      "gloss": "",
+      "example": {
+        "en": "The company will reimburse you for your travel expenses.",
+        "ja": "会社が出張費を払い戻します。"
+      }
+    }
+  ],
+  "glossary": {
+    "developer": {
+      "lemma": "developer",
+      "pos": "名",
+      "ja": "開発会社",
+      "note": ""
+    },
+    "signed": {
+      "lemma": "sign",
+      "pos": "動",
+      "ja": "署名した、結んだ",
+      "note": "sign a lease で「賃貸借契約を結ぶ」"
+    },
+    "lease": {
+      "lemma": "lease",
+      "pos": "名",
+      "ja": "賃貸借契約",
+      "note": ""
+    },
+    "artificial": {
+      "lemma": "artificial",
+      "pos": "形",
+      "ja": "人工の",
+      "note": ""
+    },
+    "industry": {
+      "lemma": "industry",
+      "pos": "名",
+      "ja": "業界、産業",
+      "note": ""
+    },
+    "deal": {
+      "lemma": "deal",
+      "pos": "名",
+      "ja": "契約、取引",
+      "note": ""
+    },
+    "announced": {
+      "lemma": "announce",
+      "pos": "動",
+      "ja": "発表した",
+      "note": "ここでは was announced で「発表された」"
+    },
+    "covers": {
+      "lemma": "cover",
+      "pos": "動",
+      "ja": "対象とする",
+      "note": ""
+    },
+    "cover": {
+      "lemma": "cover",
+      "pos": "動",
+      "ja": "（費用を）負担する",
+      "note": "第1段落の covers（対象とする）とは意味が違う"
+    },
+    "megawatts": {
+      "lemma": "megawatt",
+      "pos": "名",
+      "ja": "メガワット",
+      "note": "電力の単位。1メガワットは1000キロワット"
+    },
+    "capacity": {
+      "lemma": "capacity",
+      "pos": "名",
+      "ja": "容量",
+      "note": ""
+    },
+    "phase": {
+      "lemma": "phase",
+      "pos": "名",
+      "ja": "段階、期",
+      "note": "the first phase で「第1期」"
+    },
+    "campus": {
+      "lemma": "campus",
+      "pos": "名",
+      "ja": "施設群、敷地",
+      "note": "大学に限らず、同じ敷地に集まる施設全体を指す"
+    },
+    "expects": {
+      "lemma": "expect",
+      "pos": "動",
+      "ja": "見込む",
+      "note": ""
+    },
+    "rent": {
+      "lemma": "rent",
+      "pos": "名",
+      "ja": "賃料",
+      "note": ""
+    },
+    "initial": {
+      "lemma": "initial",
+      "pos": "形",
+      "ja": "当初の、最初の",
+      "note": ""
+    },
+    "term": {
+      "lemma": "term",
+      "pos": "名",
+      "ja": "期間",
+      "note": ""
+    },
+    "released": {
+      "lemma": "release",
+      "pos": "動",
+      "ja": "公表した",
+      "note": ""
+    },
+    "tenant": {
+      "lemma": "tenant",
+      "pos": "名",
+      "ja": "借り手",
+      "note": ""
+    },
+    "regardless": {
+      "lemma": "regardless",
+      "pos": "副",
+      "ja": "かかわらず",
+      "note": "regardless of で「〜にかかわらず」"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "副",
+      "ja": "ほぼ",
+      "note": ""
+    },
+    "operating": {
+      "lemma": "operating",
+      "pos": "形",
+      "ja": "運営の、営業の",
+      "note": "operating costs で「運営費」"
+    },
+    "extend": {
+      "lemma": "extend",
+      "pos": "動",
+      "ja": "延長する",
+      "note": ""
+    },
+    "hand": {
+      "lemma": "hand",
+      "pos": "動",
+      "ja": "手渡す",
+      "note": "hand over で「引き渡す」"
+    },
+    "prepared": {
+      "lemma": "prepared",
+      "pos": "形",
+      "ja": "整備された",
+      "note": ""
+    },
+    "within": {
+      "lemma": "within",
+      "pos": "前",
+      "ja": "〜以内に",
+      "note": ""
+    },
+    "reimburse": {
+      "lemma": "reimburse",
+      "pos": "動",
+      "ja": "払い戻す",
+      "note": "reimburse A for B で「AにBの費用を払い戻す」"
+    },
+    "equipment": {
+      "lemma": "equipment",
+      "pos": "名",
+      "ja": "設備、機器",
+      "note": "数えられない名詞"
+    },
+    "fund": {
+      "lemma": "fund",
+      "pos": "動",
+      "ja": "資金を出す",
+      "note": ""
+    },
+    "loans": {
+      "lemma": "loan",
+      "pos": "名",
+      "ja": "融資、借入金",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "regardless of（regardless of＋名詞／疑問詞節：〜にかかわらず）",
+    "quote": "The tenant must pay rent for the full capacity regardless of how much it uses.",
+    "quoteJa": "借り手は、実際の使用量にかかわらず、全容量分の賃料を支払わなければならない。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "regardless of は2語以上で1つの前置詞のように働き、「〜にかかわらず、〜に関係なく」を表す。前置詞なので後ろには名詞のかたまりが来る。この文では how much it uses（それがどれだけ使うか）という疑問詞の節が、全体で1つの名詞の役割をしている。it は借り手（the tenant）を指す。疑問詞の後ろは it uses と、主語＋動詞の順になる。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "The tenant must pay rent for the full capacity no matter how much it uses. としても、ほぼ同じ意味になる。名詞を置けば regardless of the amount（量にかかわらず）と短くできる。形の似た in spite of / despite は「〜にもかかわらず」で、実際に起きた事実を受けて予想外の結果を述べる。regardless of は「どんな場合でも結果は同じ」という意味なので、使い分ける。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では、空所の後ろが名詞か、主語＋動詞の文かをまず見る。regardless of の後ろに名詞は置けるが、普通の文（S＋V）は直接置けない。although や because などの接続詞と並ぶ選択肢では、この違いで絞れる。of を落とした regardless だけでは、名詞を続けられない点にも注意する。Part 7 では、契約書や規定で「条件に関係なく適用される」内容を示す目印になる。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "The shipping fee is the same regardless of the order size.（送料は注文の量にかかわらず同じです）／Please submit the form regardless of whether you plan to attend.（出席の予定があるかどうかにかかわらず、用紙を提出してください）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "契約は12月22日に結ばれ、翌日に発表された。5年の延長を2回とも使った場合、賃料の総額は約102億ドルになると会社は見込む。一方、開発資金の一部は、金融機関の承認などの条件が残っている。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "賃料に加えて、税金や保険料、維持費まで借り手が負担する契約をトリプルネットリース(triple-net lease)と呼ぶ。今回もこの形で、貸主は費用が増えても影響を受けにくい。ただし、15年分の収入は借り手1社の支払いにかかっている。そのため、融資する側は借り手の信用力(creditworthiness)を重視する。"
+    },
+    {
+      "heading": "📌 3. 他社の契約で起きたこと",
+      "body": "米オラクルは2026年9月、ニューメキシコ州で借りる予定のデータセンターについて、不可抗力(force majeure)の通知を開発側に出した。電力の準備が遅れて2028年の稼働目標に間に合わない場合、賃料の支払いを遅らせるためと報じられた。同社は、計画は予定通りだと説明している。シンガポールのデイワンは2026年12月、マレーシアで18メガワットを貸していた企業との契約を打ち切ると報じられた。借り手が11月に米国の輸出規制の対象に加えられた後のことだ。前者は借り手が契約を続けながら支払いの遅れに備え、後者は貸主が借り手を手放した。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "日本製紙は2026年11月5日、北海道釧路市の工場跡地をデータセンター用に提供し、電力も供給する契約を結んだと発表した。相手はゲットワークスと東京ガスの子会社。日本製紙は土地と既存の受電・発電設備を生かし、設計や運営はゲットワークスが担う。2026年度内に6メガワットで始め、2027年9月に40メガワット規模へ広げる計画だ。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "triple-net lease",
+      "pos": "名",
+      "ja": "トリプルネットリース",
+      "gloss": "（＝税金・保険料・維持費も借り手が払う賃貸借契約のこと）",
+      "example": {
+        "en": "Under a triple-net lease, the store pays the property taxes.",
+        "ja": "トリプルネットリースでは、店舗側が固定資産税を支払う。"
+      }
+    },
+    {
+      "term": "creditworthiness",
+      "pos": "名",
+      "ja": "信用力",
+      "gloss": "（＝借りたお金や代金をきちんと払える力のこと）",
+      "example": {
+        "en": "The bank checked the creditworthiness of the new client.",
+        "ja": "銀行は新規顧客の信用力を調べた。"
+      }
+    },
+    {
+      "term": "force majeure",
+      "pos": "名",
+      "ja": "不可抗力",
+      "gloss": "（＝災害など、契約の当事者には防げない出来事のこと）",
+      "example": {
+        "en": "The contract has a force majeure clause for natural disasters.",
+        "ja": "その契約には、自然災害に備えた不可抗力条項がある。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "New Era Energy & Digital Signs 15-Year Triple-Net Powered Land Lease with a Leading AI Company",
+      "publisher": "GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3426717/0/en/new-era-energy-digital-signs-15-year-triple-net-powered-land-lease-with-a-leading-ai-company.html",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "New Era Signs AI Data Center Lease, Commits Up to $720M for Tenant Modules",
+      "publisher": "Tech Times",
+      "url": "https://www.techtimes.com/articles/332965/20261224/new-era-signs-ai-data-center-lease-commits-720m-tenant-modules.htm",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Oracle sends 'force majeure' notice about data center project — stock drops 3%",
+      "publisher": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/24/oracle-data-center-force-majeure.html",
+      "date": "2026-09-24"
+    },
+    {
+      "title": "DayOne Data Centers is cutting ties with Megaspeed's Malaysian unit",
+      "publisher": "Quartz",
+      "url": "https://qz.com/dayone-megaspeed-speedmatrix-malaysia-chip-curbs-120326",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "日本製紙の既存電力インフラを活用し、釧路市でデータセンター事業を始動",
+      "publisher": "日本製紙グループ",
+      "url": "https://www.nipponpapergroup.com/news/2026/news261105092930.html",
+      "date": "2026-11-05"
+    }
+  ]
+}
