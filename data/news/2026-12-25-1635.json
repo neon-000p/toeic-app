@@ -1,0 +1,516 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-25-1635",
+  "date": "2026-12-25",
+  "time": "16:35",
+  "createdAt": "2026-12-25T16:35:00+09:00",
+  "genre": "雇用・人事",
+  "genreEn": "Employment & HR",
+  "sample": false,
+  "title": {
+    "en": "Nurses Strike over AI Rules at Kaiser Permanente",
+    "ja": "米カイザーの看護師、AIの制限求めスト"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "A union that represents about 25,000 nurses at Kaiser Permanente, a large health care provider, held a two-day strike in California.",
+            "ja": "医療大手カイザー・パーマネンテの看護師約2万5000人を代表する労働組合が、カリフォルニア州で2日間のストライキを行った。"
+          },
+          {
+            "en": "The walkout began on December 21 and covered 22 facilities.",
+            "ja": "ストは12月21日に始まり、22の施設が対象となった。"
+          },
+          {
+            "en": "The nurses want written limits on how the company uses artificial intelligence (AI) at work.",
+            "ja": "看護師側は、同社が職場で人工知能（AI）をどう使うかについて、書面による制限を求めている。"
+          },
+          {
+            "en": "For example, they are asking for the right to refuse AI tools that they consider unsafe.",
+            "ja": "たとえば、安全でないと考えるAIツールの使用を拒否する権利を要求している。"
+          },
+          {
+            "en": "They also want stronger safeguards for patient data.",
+            "ja": "患者データの保護策の強化も求めている。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "Kaiser called the strike unnecessary and said that it is not replacing nurses with AI.",
+            "ja": "カイザーはストを不必要だとし、看護師をAIに置き換えてはいないと述べた。"
+          },
+          {
+            "en": "According to the company, the current contract already prevents it from using technology to replace them.",
+            "ja": "同社によると、現行の労働契約がすでに、技術を使って看護師を置き換えることを禁じているという。"
+          },
+          {
+            "en": "Its hospitals remained open during the strike.",
+            "ja": "スト期間中も、同社の病院は開いていた。"
+          },
+          {
+            "en": "However, the strike ended on December 23 without an agreement.",
+            "ja": "しかし、ストは合意に至らないまま12月23日に終了した。"
+          },
+          {
+            "en": "The union then accused Kaiser of turning away some nurses who reported for work.",
+            "ja": "その後、組合は、出勤した看護師の一部をカイザーが追い返したと非難した。"
+          },
+          {
+            "en": "The company responded that staff were returning in phases, based on patient care and operational needs.",
+            "ja": "同社は、患者のケアと業務上の必要に応じて、職員は段階的に復帰していると反論した。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "How many facilities did the strike cover?",
+      "promptJa": "ストライキの対象となった施設はいくつですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "2",
+          "ja": "2施設"
+        },
+        {
+          "key": "B",
+          "text": "21",
+          "ja": "21施設"
+        },
+        {
+          "key": "C",
+          "text": "22",
+          "ja": "22施設"
+        },
+        {
+          "key": "D",
+          "text": "25,000",
+          "ja": "2万5000施設"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第1段落2文目に covered 22 facilities とある。(A) の2は two-day strike の日数、(B) の21は始まった日付 December 21 の数字、(D) の25,000は組合が代表する看護師の人数で、いずれも施設の数ではない。",
+      "evidence": {
+        "p": 0,
+        "s": 1
+      },
+      "tip": "数を問う設問では、本文中の別の数字が誤答に並ぶ。数字だけを探さず、直後の名詞（facilities、nurses、day）まで確かめる。"
+    },
+    {
+      "id": "q2",
+      "type": "contrast",
+      "prompt": "How do the union and Kaiser differ about the nurses' return to work?",
+      "promptJa": "看護師の職場復帰について、組合とカイザーの主張はどう違いますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "The union says some nurses were sent away, while Kaiser says the return is gradual.",
+          "ja": "組合は追い返し、会社は段階的復帰と主張"
+        },
+        {
+          "key": "B",
+          "text": "The union says all nurses returned at once, while Kaiser says none did.",
+          "ja": "組合は一斉復帰、会社は復帰ゼロと主張"
+        },
+        {
+          "key": "C",
+          "text": "The union says the hospitals were closed, while Kaiser says they were open.",
+          "ja": "組合は病院閉鎖、会社は開院と主張"
+        },
+        {
+          "key": "D",
+          "text": "The union says nurses quit their jobs, while Kaiser says they were replaced by AI.",
+          "ja": "組合は退職、会社はAIへの置換と主張"
+        }
+      ],
+      "answer": "A",
+      "explanation": "正解は (A)。第2段落5文目で組合は turning away some nurses（一部の看護師を追い返した）と非難し、6文目で会社は returning in phases（段階的に復帰している）と説明している。(B) の全員が一斉に復帰したという主張は本文にない。(C) は、病院が開いていたとは書かれているが、組合が閉鎖を主張したとは書かれていない。(D) の退職は本文になく、AIへの置き換えは会社が否定しているので逆の内容である。",
+      "evidence": {
+        "p": 1,
+        "s": 5
+      },
+      "tip": "両者の主張を比べる設問では、accused や responded など発言を表す動詞に注目し、誰の主張かを整理する。turn away が send away に、in phases が gradual に言い換えられている。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "represent",
+      "pos": "動",
+      "ja": "代表する",
+      "gloss": "",
+      "example": {
+        "en": "Ms. Lee will represent our company at the trade fair.",
+        "ja": "リーさんが見本市で当社を代表します。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "walkout",
+      "pos": "名",
+      "ja": "ストライキ、職場放棄",
+      "gloss": "（＝要求を通すために、働く人が一斉に職場を離れること）",
+      "example": {
+        "en": "The walkout delayed production at the factory for three days.",
+        "ja": "そのストライキで工場の生産は3日遅れた。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "refuse",
+      "pos": "動",
+      "ja": "断る、拒否する",
+      "gloss": "",
+      "example": {
+        "en": "The store may refuse a return without a receipt.",
+        "ja": "レシートがない場合、店は返品を断ることがある。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "safeguard",
+      "pos": "名・動",
+      "ja": "保護策／保護する",
+      "gloss": "",
+      "example": {
+        "en": "The new system has safeguards against data loss.",
+        "ja": "新システムにはデータ消失を防ぐ対策がある。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "prevent",
+      "pos": "動",
+      "ja": "防ぐ、妨げる",
+      "gloss": "",
+      "example": {
+        "en": "Regular inspections help prevent equipment failure.",
+        "ja": "定期点検は機器の故障を防ぐのに役立つ。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "agreement",
+      "pos": "名",
+      "ja": "合意、契約（書）",
+      "gloss": "",
+      "example": {
+        "en": "Both companies signed the agreement on Monday.",
+        "ja": "両社は月曜日に契約書に署名した。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "operational",
+      "pos": "形",
+      "ja": "業務上の、運営上の",
+      "gloss": "",
+      "example": {
+        "en": "We need to reduce operational costs this year.",
+        "ja": "今年は運営費を減らす必要がある。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "in phases",
+      "pos": "熟",
+      "ja": "段階的に",
+      "gloss": "",
+      "example": {
+        "en": "The office renovation will be completed in phases.",
+        "ja": "オフィスの改装は段階的に完了する予定だ。"
+      }
+    }
+  ],
+  "glossary": {
+    "union": {
+      "lemma": "union",
+      "pos": "名",
+      "ja": "労働組合",
+      "note": ""
+    },
+    "represents": {
+      "lemma": "represent",
+      "pos": "動",
+      "ja": "代表する",
+      "note": ""
+    },
+    "provider": {
+      "lemma": "provider",
+      "pos": "名",
+      "ja": "提供者、事業者",
+      "note": "health care provider で「医療機関」"
+    },
+    "held": {
+      "lemma": "hold",
+      "pos": "動",
+      "ja": "行った",
+      "note": "hold a strike で「ストを行う」"
+    },
+    "strike": {
+      "lemma": "strike",
+      "pos": "名",
+      "ja": "ストライキ",
+      "note": ""
+    },
+    "walkout": {
+      "lemma": "walkout",
+      "pos": "名",
+      "ja": "ストライキ",
+      "note": ""
+    },
+    "covered": {
+      "lemma": "cover",
+      "pos": "動",
+      "ja": "対象とした",
+      "note": ""
+    },
+    "facilities": {
+      "lemma": "facility",
+      "pos": "名",
+      "ja": "施設",
+      "note": ""
+    },
+    "written": {
+      "lemma": "written",
+      "pos": "形",
+      "ja": "書面による",
+      "note": ""
+    },
+    "limits": {
+      "lemma": "limit",
+      "pos": "名",
+      "ja": "制限",
+      "note": "limits on で「〜に対する制限」"
+    },
+    "artificial": {
+      "lemma": "artificial",
+      "pos": "形",
+      "ja": "人工の",
+      "note": ""
+    },
+    "refuse": {
+      "lemma": "refuse",
+      "pos": "動",
+      "ja": "拒否する",
+      "note": ""
+    },
+    "consider": {
+      "lemma": "consider",
+      "pos": "動",
+      "ja": "〜と考える",
+      "note": "consider A unsafe で「Aを安全でないと考える」"
+    },
+    "unsafe": {
+      "lemma": "unsafe",
+      "pos": "形",
+      "ja": "安全でない",
+      "note": ""
+    },
+    "safeguards": {
+      "lemma": "safeguard",
+      "pos": "名",
+      "ja": "保護策",
+      "note": ""
+    },
+    "patient": {
+      "lemma": "patient",
+      "pos": "名",
+      "ja": "患者",
+      "note": ""
+    },
+    "unnecessary": {
+      "lemma": "unnecessary",
+      "pos": "形",
+      "ja": "不必要な",
+      "note": ""
+    },
+    "replacing": {
+      "lemma": "replace",
+      "pos": "動",
+      "ja": "置き換えて",
+      "note": "replace A with B で「AをBに置き換える」"
+    },
+    "current": {
+      "lemma": "current",
+      "pos": "形",
+      "ja": "現在の",
+      "note": ""
+    },
+    "contract": {
+      "lemma": "contract",
+      "pos": "名",
+      "ja": "契約",
+      "note": "ここでは労使間の労働契約"
+    },
+    "prevents": {
+      "lemma": "prevent",
+      "pos": "動",
+      "ja": "妨げる",
+      "note": "prevent A from doing の形"
+    },
+    "remained": {
+      "lemma": "remain",
+      "pos": "動",
+      "ja": "〜のままだった",
+      "note": ""
+    },
+    "agreement": {
+      "lemma": "agreement",
+      "pos": "名",
+      "ja": "合意",
+      "note": ""
+    },
+    "accused": {
+      "lemma": "accuse",
+      "pos": "動",
+      "ja": "非難した",
+      "note": "accuse A of doing で「Aが〜したと非難する」"
+    },
+    "reported": {
+      "lemma": "report",
+      "pos": "動",
+      "ja": "出勤した",
+      "note": "report for work で「出勤する」"
+    },
+    "responded": {
+      "lemma": "respond",
+      "pos": "動",
+      "ja": "返答した",
+      "note": ""
+    },
+    "staff": {
+      "lemma": "staff",
+      "pos": "名",
+      "ja": "職員",
+      "note": ""
+    },
+    "phases": {
+      "lemma": "phase",
+      "pos": "名",
+      "ja": "段階",
+      "note": "in phases で「段階的に」"
+    },
+    "operational": {
+      "lemma": "operational",
+      "pos": "形",
+      "ja": "業務上の",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "prevent A from doing（prevent＋目的語＋from＋動名詞：Aが〜するのを妨げる・防ぐ）",
+    "quote": "According to the company, the current contract already prevents it from using technology to replace them.",
+    "quoteJa": "同社によると、現行の労働契約がすでに、技術を使って看護師を置き換えることを禁じているという。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "prevent A from doing で「Aが〜するのを妨げる」。A に当たる it は会社（Kaiser）、from の後ろは動名詞 using。主語は the current contract という「物」なので、直訳の「契約が会社を妨げる」より「契約により、会社は〜できない」と訳すと自然になる。文末の to replace them は目的を表す不定詞で、them は看護師を指す。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "Under the current contract, the company cannot use technology to replace them. としても、ほぼ同じ内容になる。keep A from doing、stop A from doing も同じ形で使える。一方、allow A to do（Aが〜するのを許す）は意味が逆で、後ろが to不定詞になる。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では from の後ろを空所にして use / using / used などから選ばせる問題や、前置詞 from 自体を問う問題が考えられる。prevent を見たら from doing を探すとよい。prohibit A from doing（Aが〜するのを禁じる）も同じ形で、Part 7 の規則や契約の文書で役立つ。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "The new password policy prevents outsiders from accessing our files.（新しいパスワード規定により、部外者は当社のファイルにアクセスできません）／Heavy snow prevented the team from visiting the client.（大雪のため、チームは顧客を訪問できませんでした）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "ストは12月21日から23日午前7時まで続いた。争点は、AIの使い方を労働契約にどこまで書き込むか。会社は、最新の提案で現行の規定を維持し、それがAIにも及ぶと明記したと説明するが、組合とは折り合っていない。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "米国の労働組合は、会社との団体交渉(collective bargaining)で賃金や働き方を決め、契約書に残す。契約に書かれた約束を会社が破ったと考えれば、組合は苦情申し立て(grievance)で争える。口頭の「AIで置き換えない」という説明では足りず、書面での制限を求めるのはこのためだ。"
+    },
+    {
+      "heading": "📌 3. 他ではどうだったか",
+      "body": "ニューヨークの病院モンテフィオーレでは、2026年1月に始まった看護師のストを経て、AIの制限を含む契約が結ばれた。ところが病院は5月28日、診療内容の審査を担う看護師12人に解雇を通知したとされる。組合は事前の協議がなく契約違反だと6月1日に申し立て、病院側は組合の主張を不正確だと反論した。米俳優組合SAG-AFTRAは2024年7月、ゲーム会社に対するストに入り、2025年7月に約95%の賛成で新契約を承認した。俳優の声や姿をAIで複製するには、本人の同意と事前の開示が必要になった。前者は契約後も解釈で争いが続き、後者は同意という明確な条件を得て決着した。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "みずほフィナンシャルグループは2026年2月、AIの活用で、約1万5000人いる事務職員の業務を今後10年で最大5000人分減らす方針が報じられた。解雇はせず、営業などへの配置転換(reassignment)と、採用抑制や退職による自然減で対応する。2026〜28年度にAIの開発・導入へ最大1000億円を投じ、社員の学び直しも支援する。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "collective bargaining",
+      "pos": "名",
+      "ja": "団体交渉",
+      "gloss": "（＝労働組合が働く人を代表して、会社と条件を話し合うこと）",
+      "example": {
+        "en": "Wages are decided through collective bargaining every spring.",
+        "ja": "賃金は毎年春の団体交渉で決まる。"
+      }
+    },
+    {
+      "term": "grievance",
+      "pos": "名",
+      "ja": "苦情（の申し立て）",
+      "gloss": "（＝職場での不当な扱いについて、正式に訴え出ること）",
+      "example": {
+        "en": "The employee filed a grievance about unpaid overtime.",
+        "ja": "その従業員は残業代の未払いについて苦情を申し立てた。"
+      }
+    },
+    {
+      "term": "reassignment",
+      "pos": "名",
+      "ja": "配置転換",
+      "gloss": "（＝別の部署や仕事に移すこと）",
+      "example": {
+        "en": "She requested reassignment to the Osaka office.",
+        "ja": "彼女は大阪事務所への配置転換を希望した。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Thousands of Kaiser Nurses Across California Begin 48-Hour Strike Over AI Concerns",
+      "publisher": "U.S. News & World Report",
+      "url": "https://www.usnews.com/news/business/articles/2026-12-21/thousands-of-kaiser-nurses-across-california-begin-48-hour-strike-over-ai-concerns",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Redwood City Kaiser nurses end two-day strike over AI without a deal",
+      "publisher": "Redwood City Pulse",
+      "url": "https://www.rwcpulse.com/health/2026/12/23/redwood-city-kaiser-nurses-end-two-day-strike-over-ai-without-a-deal/",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "A dozen Montefiore nurses in the Bronx are being pushed out by AI, union says",
+      "publisher": "Gothamist",
+      "url": "https://gothamist.com/news/a-dozen-montefiore-nurses-in-the-bronx-are-being-pushed-out-by-ai-union-says",
+      "date": "2026"
+    },
+    {
+      "title": "‘We put our bodies on the line’: Video game actors win AI protections and pay raises after year-long Hollywood standoff",
+      "publisher": "Malay Mail",
+      "url": "https://www.malaymail.com/news/showbiz/2025/07/10/we-put-our-bodies-on-the-line-video-game-actors-win-ai-protections-and-pay-raises-after-year-long-hollywood-standoff/183454",
+      "date": "2025-07-10"
+    },
+    {
+      "title": "みずほFGが事務職員最大5000人を10年で配置転換へ－AIで業務効率化",
+      "publisher": "Bloomberg",
+      "url": "https://www.bloomberg.com/jp/news/articles/2026-02-27/TB3LEVT9NJLV00",
+      "date": "2026-02-27"
+    }
+  ]
+}
