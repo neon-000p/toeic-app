@@ -2,14 +2,14 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="app-build" content="2026-12-13 0c4c26a">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQZky+k1gQh6QMJGIRzx/w8aKR/sToE7dS39Y4ZJdsc=' 'sha256-AGJEA4v5y07qPIapM5GG8gVq4RfDNCQ3oEYrpkpZLj4=' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://generativelanguage.googleapis.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com; frame-src https://neon-000p.github.io https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'">
+<meta name="app-build" content="2026-12-26 019c85b">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQZky+k1gQh6QMJGIRzx/w8aKR/sToE7dS39Y4ZJdsc=' 'sha256-Uo3iKnUxgE81YnV69Ii+8XoMYQrM4yIEx5pFyxnDdA8=' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://generativelanguage.googleapis.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com; frame-src https://neon-000p.github.io https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>AkariEN</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="manifest" href="site.webmanifest">
-<link rel="stylesheet" href="style.css?v=85adecae">
+<link rel="stylesheet" href="style.css?v=23ddb6a4">
 <script>/* 保存した配色と明るさを、描く前に当てる（読み込み後に切り替わってちらつかないように） */
 (function(){try{var s=JSON.parse(localStorage.getItem('toeic.settings')||'{}'),d=document.documentElement;var p=/^(teal|indigo|violet|sepia|graphite)$/.test(s.palette)?s.palette:'indigo';if(p!=='teal')d.setAttribute('data-palette',p);if(s.mode==='light'||s.mode==='dark')d.setAttribute('data-theme',s.mode)}catch(e){}})();</script>
 <style>
@@ -37,6 +37,16 @@ a.stat .l{color:var(--accent)}
   border-bottom:2px solid transparent;margin-bottom:-1px;
 }
 .tabs button.on{color:var(--accent);border-bottom-color:var(--accent)}
+
+/* 今日の復習。復習する語があるときだけ出す */
+.review{
+  display:flex;align-items:center;gap:10px;margin-top:10px;padding:11px 14px;
+  background:var(--accent-soft);color:var(--accent-ink);border-radius:var(--r);
+  text-decoration:none;font-size:14px;font-weight:700;
+}
+.review[hidden]{display:none}
+.review b{font-size:18px;font-weight:800;margin:0 2px 0 6px}
+.review .go{margin-left:auto;font-size:13px}
 
 main{padding-top:14px}
 
@@ -91,6 +101,9 @@ a.row .w{color:var(--accent)}
       <a class="stat" href="vocab.html"><div class="n" id="stVocab">0</div><div class="l">語彙帳 →</div></a>
       <div><div class="n" id="stDone">0</div><div class="l">学習した教材</div></div>
     </div>
+    <a class="review" id="review" href="vocab.html?start=1" hidden>
+      <span>今日の復習<b id="stDue">0</b>語</span><span class="go">はじめる →</span>
+    </a>
     <div class="tabs">
       <button data-tab="news" class="on">News</button>
       <button data-tab="drill">TOEIC</button>
@@ -104,7 +117,7 @@ a.row .w{color:var(--accent)}
   <div class="ver" id="ver"></div>
 </div>
 
-<script src="core.js?v=911aab36"></script>
+<script src="core.js?v=b8f187fb"></script>
 <script>
 (function () {
   'use strict';
@@ -124,8 +137,16 @@ a.row .w{color:var(--accent)}
 
   document.getElementById('ver').textContent = 'ver ' + T.build();
 
-  document.getElementById('stStreak').textContent = T.Log.streak();
-  document.getElementById('stVocab').textContent = T.Vocab.count();
+  function counts() {
+    var due = T.Vocab.due().length;
+    document.getElementById('stStreak').textContent = T.Log.streak();
+    document.getElementById('stVocab').textContent = T.Vocab.count();
+    document.getElementById('stDue').textContent = due;
+    document.getElementById('review').hidden = !due;
+  }
+  counts();
+  /* 復習から「戻る」で帰ってきたとき、前の数字のまま出さない */
+  window.addEventListener('pageshow', function (e) { if (e.persisted) counts(); });
 
   var newsAll = false;   /* 時事英語の一覧を全部出すか */
 
@@ -294,8 +315,7 @@ a.row .w{color:var(--accent)}
 
   /* 別の端末の記録が届いたら、数字と一覧を描き直す */
   window.addEventListener('toeic:synced', function () {
-    document.getElementById('stStreak').textContent = T.Log.streak();
-    document.getElementById('stVocab').textContent = T.Vocab.count();
+    counts();
     render();
   });
 

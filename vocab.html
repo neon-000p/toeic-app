@@ -2,14 +2,14 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="app-build" content="2026-12-13 0c4c26a">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQZky+k1gQh6QMJGIRzx/w8aKR/sToE7dS39Y4ZJdsc=' 'sha256-T9R4Rd+fnj1fjZ7RUN00T0pdR+JZydtUrBrE5MX9fyY=' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://generativelanguage.googleapis.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com; frame-src https://neon-000p.github.io https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'">
+<meta name="app-build" content="2026-12-26 019c85b">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQZky+k1gQh6QMJGIRzx/w8aKR/sToE7dS39Y4ZJdsc=' 'sha256-eTMeb4UOMaRPP0GNqPp17OittsNs27Ww0ENNblKhWWU=' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://generativelanguage.googleapis.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com; frame-src https://neon-000p.github.io https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>語彙帳 | AkariEN</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="manifest" href="site.webmanifest">
-<link rel="stylesheet" href="style.css?v=85adecae">
+<link rel="stylesheet" href="style.css?v=23ddb6a4">
 <script>/* 保存した配色と明るさを、描く前に当てる（読み込み後に切り替わってちらつかないように） */
 (function(){try{var s=JSON.parse(localStorage.getItem('toeic.settings')||'{}'),d=document.documentElement;var p=/^(teal|indigo|violet|sepia|graphite)$/.test(s.palette)?s.palette:'indigo';if(p!=='teal')d.setAttribute('data-palette',p);if(s.mode==='light'||s.mode==='dark')d.setAttribute('data-theme',s.mode)}catch(e){}})();</script>
 <style>
@@ -27,7 +27,7 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
 .tabs button.on{background:var(--accent-soft);color:var(--accent-ink)}
 
 .stats{display:flex;gap:10px;margin:16px 0}
-.stats div{flex:1;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:11px 8px;text-align:center}
+.stats>div{flex:1;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:11px 8px;text-align:center}
 .stats .n{font-size:20px;font-weight:800;line-height:1.1}
 .stats .l{font-size:11px;color:var(--muted);margin-top:3px}
 
@@ -45,11 +45,28 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
 }
 .flash .ex .j{font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:2px}
 .flash .from{font-size:11px;color:var(--muted);margin-top:10px}
-.judge{display:flex;gap:10px;margin-top:12px}
-.judge .btn{flex:1;min-height:50px;font-size:15px}
+.flash.tap{cursor:pointer}
+.flash .say{
+  flex:none;border:1px solid var(--line);background:var(--surface-2);color:var(--ink-2);
+  border-radius:8px;font:inherit;font-family:var(--sans);font-size:13px;line-height:1;
+  padding:8px 11px;margin-top:8px;cursor:pointer;
+}
+.judge{display:flex;gap:8px;margin-top:12px}
+.judge .btn{flex:1;flex-direction:column;gap:0;min-height:54px;font-size:15px;padding-left:4px;padding-right:4px}
+.judge .btn .in{display:block;font-size:11px;font-weight:600;opacity:.85;margin-top:2px}
+.btn-soso{border-color:var(--accent);color:var(--accent)}
 .btn-ng{border-color:var(--ng);color:var(--ng)}
 .btn-ok{background:var(--ok);border-color:var(--ok);color:#fff}
-.progress{font-size:12px;color:var(--muted);text-align:center;margin-top:12px}
+.progress{
+  display:flex;align-items:center;justify-content:space-between;min-height:34px;
+  font-size:12px;color:var(--muted);margin-top:12px;
+}
+.size{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:18px;font-size:12px;color:var(--muted)}
+.size button{
+  border:1px solid var(--line-2);background:var(--surface);color:var(--ink-2);border-radius:999px;
+  font:inherit;font-size:12px;font-weight:700;padding:7px 11px;cursor:pointer;
+}
+.size button.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent-ink)}
 
 /* 一覧 */
 .search{width:100%;font:inherit;padding:10px 12px;border-radius:10px;
@@ -103,34 +120,32 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
 
 <main class="wrap" id="main"></main>
 
-<script src="core.js?v=911aab36"></script>
+<script src="core.js?v=b8f187fb"></script>
 <script>
 (function () {
   'use strict';
   var T = window.TOEIC, esc = T.esc;
   var main = document.getElementById('main');
 
-  /* 間隔反復。できた回数が増えるほど次に会うまでを延ばす */
-  var DAYS = [1, 2, 4, 8, 16, 32];
-  var MAX_BOX = DAYS.length;
+  var MAX_BOX = T.Vocab.MAX_BOX;
+  var SIZES = [10, 20, 30, 0];   // 1回の語数。0 は「すべて」
 
   var tab = 'review';
-  var queue = [];     // 復習する語（term の配列）
-  var shown = false;  // いま表の面を見せているか
+  var queue = [];     // この回で復習する語（term の配列）
+  var past = [];      // 「1つ前に戻る」ための控え
+  var shown = false;  // いま答えの面を見せているか
   var doneCount = 0;
 
-  function today() { return T.Log.todayKey(); }
-  function addDays(n) {
-    var d = new Date();
-    d.setDate(d.getDate() + n);
-    return T.Log.todayKey(d);
-  }
-  function isDue(e) {
-    if (!e.due) return true;              // 一度も復習していない語はすぐ対象
-    return e.due <= today();
-  }
-  function dueList() { return T.Vocab.all().filter(isDue); }
   function mastered() { return T.Vocab.all().filter(function (e) { return (e.box || 0) >= MAX_BOX; }).length; }
+
+  function start() {
+    var n = T.Settings.get('reviewSize');
+    var due = T.Vocab.due();
+    queue = (n ? due.slice(0, n) : due).map(function (e) { return e.term; });
+    past = [];
+    shown = false;
+    doneCount = 0;
+  }
 
   /* ---------- 描画 ---------- */
 
@@ -138,7 +153,7 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
     var all = T.Vocab.all();
     return '<div class="stats">' +
       '<div><div class="n">' + all.length + '</div><div class="l">登録</div></div>' +
-      '<div><div class="n">' + dueList().length + '</div><div class="l">今日の復習</div></div>' +
+      '<div><div class="n">' + T.Vocab.due().length + '</div><div class="l">今日の復習</div></div>' +
       '<div><div class="n">' + mastered() + '</div><div class="l">習得</div></div>' +
       '</div>';
   }
@@ -165,29 +180,46 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
         'まだ語がありません。教材の語彙ステップや、本文の語をタップして ☆ を押すと貯まります。</p></div>';
       return;
     }
+    var backBtn = past.length ? '<button class="btn btn-sm" id="back">↩ 1つ前に戻る</button>' : '<span></span>';
+
     if (!queue.length) {
-      var left = dueList().length;
+      var left = T.Vocab.due().length, size = T.Settings.get('reviewSize');
+      var n = size ? Math.min(size, left) : left;
       main.innerHTML = renderStats() +
         '<div class="card" style="text-align:center;padding:28px 16px">' +
         (left
-          ? '<p style="margin:0 0 14px">今日の復習が <b>' + left + '</b> 語あります。</p>' +
-            '<button class="btn btn-primary" id="start">はじめる</button>'
+          ? '<p style="margin:0 0 14px">' +
+              (doneCount ? '<b>' + doneCount + '</b> 語を復習しました。<br>今日の復習はあと <b>' + left + '</b> 語あります。'
+                         : '今日の復習が <b>' + left + '</b> 語あります。') + '</p>' +
+            '<button class="btn btn-primary" id="start">' + n + ' 語を' + (doneCount ? '続ける' : 'はじめる') + '</button>' +
+            '<div class="size"><span>1回の語数</span>' + SIZES.map(function (x) {
+              return '<button data-size="' + x + '"' + (x === size ? ' class="on"' : '') + '>' + (x || 'すべて') + '</button>';
+            }).join('') + '</div>'
           : '<p style="margin:0 0 6px;font-size:18px;font-weight:700">今日の復習は終わりです</p>' +
             '<p class="small muted" style="margin:0">' +
             (doneCount ? doneCount + ' 語を復習しました。' : '') +
             '次に出てくるのは ' + esc(nextDue() || '—') + ' 以降です。</p>') +
-        '</div>';
+        '</div>' +
+        (past.length ? '<div class="progress">' + backBtn + '</div>' : '');
       return;
     }
 
     var e = byTerm(queue[0]);
     if (!e) { queue.shift(); return render(); }
 
+    /* 判定のボタン。押すと次にいつ出るかを添える */
+    function judgeBtn(how, cls, label) {
+      var d = T.Vocab.grade(e, how).days;
+      return '<button class="btn ' + cls + '" data-judge="' + how + '">' + label +
+        '<span class="in">' + (d ? d + '日後' : 'もう一度') + '</span></button>';
+    }
+
     main.innerHTML = renderStats() +
-      '<div class="card card-wrap flash">' +
+      '<div class="card card-wrap flash' + (shown ? '' : ' tap') + '">' +
         '<div>' +
           '<div class="term">' + esc(e.term) + '</div>' +
           (e.pos ? '<div class="pos">（' + esc(T.posJa(e.pos)) + '）</div>' : '') +
+          '<button class="say" data-say="term">🔊 発音</button>' +
         '</div>' +
         (shown
           ? '<div class="reveal">' +
@@ -195,7 +227,8 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
               (e.gloss ? '<div class="tip">' + esc(e.gloss) + '</div>' : '') +
               (e.example && e.example.en
                 ? '<div class="ex">' + esc(e.example.en) +
-                  (e.example.ja ? '<div class="j">' + esc(e.example.ja) + '</div>' : '') + '</div>'
+                  (e.example.ja ? '<div class="j">' + esc(e.example.ja) + '</div>' : '') +
+                  '<button class="say" data-say="ex">🔊 例文</button></div>'
                 : '') +
               '<div class="from">' + boxDots(e.box || 0) +
                 (e.srcTitle ? '　' + esc(e.srcTitle) : '') + '</div>' +
@@ -204,12 +237,12 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
       '</div>' +
       (shown
         ? '<div class="judge">' +
-            '<button class="btn btn-ng" data-judge="ng">あやしい</button>' +
-            '<button class="btn btn-ok" data-judge="ok">できた</button>' +
+            judgeBtn('ng', 'btn-ng', '忘れた') +
+            judgeBtn('soso', 'btn-soso', 'あやしい') +
+            judgeBtn('ok', 'btn-ok', 'できた') +
           '</div>'
         : '<div class="judge"><button class="btn btn-primary" id="show">意味を見る</button></div>') +
-      '<div class="progress">残り ' + queue.length + ' 語　　' +
-        '<button class="btn btn-sm" id="say">🔊 発音</button></div>';
+      '<div class="progress">' + backBtn + '<span>残り ' + queue.length + ' 語</span></div>';
   }
 
   function nextDue() {
@@ -221,23 +254,33 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
     return T.Vocab.all().filter(function (e) { return T.Vocab.key(e.term) === k; })[0] || null;
   }
 
-  function judge(ok) {
+  function judge(how) {
     var term = queue[0];
     var e = byTerm(term);
+    past.push({ queue: queue.slice(), done: doneCount, term: term,
+                was: e && { box: e.box || 0, due: e.due || '', reviewedAt: e.reviewedAt || '' } });
     if (e) {
-      var box = ok ? Math.min((e.box || 0) + 1, MAX_BOX) : 0;
-      var days = ok ? DAYS[Math.min(box, DAYS.length) - 1] : 0;
-      T.Vocab.update(term, {
-        box: box,
-        due: ok ? addDays(days) : today(),
-        reviewedAt: new Date().toISOString()
-      });
+      var g = T.Vocab.grade(e, how);
+      T.Vocab.update(term, { box: g.box, due: g.due, reviewedAt: new Date().toISOString() });
       T.Log.touchToday();   // 単語の復習だけの日も学習日に数える
     }
     queue.shift();
-    if (!ok) queue.push(term);   // あやしい語はこの回のうちにもう一度出す
+    if (how === 'ng') queue.push(term);   // 忘れた語はこの回のうちにもう一度出す
     else doneCount++;
     shown = false;
+    T.TTS.cancel();
+    render();
+  }
+
+  /* 押し間違いの取り消し。段階と期日を判定の前に戻し、答えを開いた状態で出し直す */
+  function back() {
+    var p = past.pop();
+    if (!p) return;
+    if (p.was) T.Vocab.update(p.term, p.was);
+    queue = p.queue;
+    doneCount = p.done;
+    shown = true;
+    T.TTS.cancel();
     render();
   }
 
@@ -350,17 +393,25 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
   main.addEventListener('click', function (ev) {
     var t = ev.target;
 
-    if (t.id === 'start') { queue = dueList().map(function (e) { return e.term; }); shown = false; doneCount = 0; render(); return; }
-    if (t.id === 'show') { shown = true; render(); return; }
+    if (t.id === 'start') { start(); render(); return; }
+    if (t.id === 'back') { back(); return; }
+
+    var sz = t.closest('[data-size]');
+    if (sz) { T.Settings.set('reviewSize', +sz.dataset.size); render(); return; }
 
     var j = t.closest('[data-judge]');
-    if (j) { judge(j.dataset.judge === 'ok'); return; }
+    if (j) { judge(j.dataset.judge); return; }
 
-    if (t.id === 'say') {
+    var say = t.closest('.flash [data-say]');
+    if (say) {
       var e = byTerm(queue[0]);
-      if (e) T.TTS.speak(e.term, { rate: T.Settings.get('rate') });
+      var text = e && (say.dataset.say === 'ex' ? e.example && e.example.en : e.term);
+      if (text) { T.TTS.cancel(); T.TTS.speak(text, { rate: T.Settings.get('rate') }); }
       return;
     }
+
+    /* 「意味を見る」のほか、カードのどこを押しても答えが開く */
+    if (t.id === 'show' || t.closest('.flash.tap')) { shown = true; render(); return; }
 
     if (t.closest('#toggleJa')) {
       T.Settings.set('vocabJa', T.Settings.get('vocabJa') === false);
@@ -370,9 +421,8 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
 
     var d = t.closest('[data-del]');
     if (d) {
-      T.Vocab.remove(d.dataset.del);
-      queue = queue.filter(function (x) { return T.Vocab.key(x) !== T.Vocab.key(d.dataset.del); });
-      T.toast('削除しました');
+      /* 復習の途中の語でも queue からは抜かない。無い語は出すときに飛ばすので、元に戻せばまた出る */
+      T.dropWord(d.dataset.del, render);
       render();
       return;
     }
@@ -441,6 +491,11 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
     render();
   });
 
+  /* ホームの「今日の復習」から来たら、すぐ始める。再読み込みで始まり直さないよう印は消す */
+  if (new URLSearchParams(location.search).get('start')) {
+    start();
+    try { history.replaceState(null, '', 'vocab.html'); } catch (e) {}
+  }
   render();
 })();
 </script>

@@ -2,14 +2,14 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="app-build" content="2026-12-13 0c4c26a">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQZky+k1gQh6QMJGIRzx/w8aKR/sToE7dS39Y4ZJdsc=' 'sha256-VL7AjSUqL2cOZriiEwfHXhBHWGn/POFxn8tiwHt1ess=' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://generativelanguage.googleapis.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com; frame-src https://neon-000p.github.io https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'">
+<meta name="app-build" content="2026-12-26 019c85b">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQZky+k1gQh6QMJGIRzx/w8aKR/sToE7dS39Y4ZJdsc=' 'sha256-yGdhcYEAIMWm0HuwYeKP4GdRpxPH+7MQEzI3YH+MMG8=' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://generativelanguage.googleapis.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com; frame-src https://neon-000p.github.io https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Part 3 | AkariEN</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="manifest" href="site.webmanifest">
-<link rel="stylesheet" href="style.css?v=85adecae">
+<link rel="stylesheet" href="style.css?v=23ddb6a4">
 <script>/* 保存した配色と明るさを、描く前に当てる（読み込み後に切り替わってちらつかないように） */
 (function(){try{var s=JSON.parse(localStorage.getItem('toeic.settings')||'{}'),d=document.documentElement;var p=/^(teal|indigo|violet|sepia|graphite)$/.test(s.palette)?s.palette:'indigo';if(p!=='teal')d.setAttribute('data-palette',p);if(s.mode==='light'||s.mode==='dark')d.setAttribute('data-theme',s.mode)}catch(e){}})();</script>
 <style>
@@ -201,7 +201,7 @@ body{padding-bottom:calc(58px + env(safe-area-inset-bottom))}
   </div>
 </nav>
 
-<script src="core.js?v=911aab36"></script>
+<script src="core.js?v=b8f187fb"></script>
 <script>
 (function () {
   'use strict';
@@ -755,7 +755,7 @@ body{padding-bottom:calc(58px + env(safe-area-inset-bottom))}
       var g = SET.glossary || {};
       var hit = null, hitKey = '';
       Object.keys(g).forEach(function (k) { if (!hit && (g[k].lemma || k) === term) { hit = g[k]; hitKey = k; } });
-      if (T.Vocab.has(term)) { T.Vocab.remove(term); T.toast('語彙帳から外しました'); }
+      if (T.Vocab.has(term)) T.dropWord(term, render);
       else {
         T.Vocab.add({ term: term, pos: (hit && hit.pos) || '', ja: (hit && hit.ja) || '',
                       gloss: (hit && hit.note) || '', example: hit ? vocabExample(hitKey, hit) : null,
@@ -988,7 +988,7 @@ body{padding-bottom:calc(58px + env(safe-area-inset-bottom))}
     ctx: '.line, .evid-line, .qprompt, .choice',
     onPick: function (text, ctx, rect) {
       var g = SET && SET.glossary && SET.glossary[text.toLowerCase()];
-      T.phrasePop({ text: text, ctx: ctx, rect: rect, gloss: g,
+      T.phrasePop({ text: text, ctx: ctx, rect: rect, gloss: g, sents: SET ? vocabSents() : [],
         scope: (SET && SET.id) || '', srcTitle: 'Part 3 ' + ((SET && SET.scene) || '') });
     }
   });

@@ -26,7 +26,7 @@
   }
 
   /* ---------- 設定 ---------- */
-  var SETTINGS_DEFAULT = { voiceURI: '', rate: 1, showJa: false, vocabJa: true };
+  var SETTINGS_DEFAULT = { voiceURI: '', rate: 1, showJa: false, vocabJa: true, reviewSize: 20 };
   var Settings = {
     all: function () {
       var s = read('settings', {}) || {};
@@ -118,14 +118,47 @@
     return null;
   }
 
+  /* ---------- タップした語の例文 ----------
+     語をタップして登録するときは、その語があった文を例文にする。
+     1. ctx（タップした場所の文面）に入っている教材の文。和訳も付く
+     2. 教材の文に無ければ、ctx から1文を切り出す（設問文や英訳した背景など。和訳は無い）
+     3. どちらも使えなければ（選択肢の語句だけ・空所のある文など）、教材で最初に出てくる文
+     keys は照合に使う語（本文の形と原形）。 */
+  function contextExample(keys, ctx, sents) {
+    function flat(x) { return String(x || '').replace(/[‘’]/g, "'").replace(/\s+/g, ' ').trim(); }
+    var c = flat(ctx);
+    return exampleFor(keys, (sents || []).filter(function (s) { return s && s.en && c.indexOf(flat(s.en)) >= 0; })) ||
+      exampleFor(keys, sentencesIn(ctx)) ||
+      exampleFor(keys, sents);
+  }
+  /* 文面を英文ごとに分ける。例文に向かないもの（日本語混じり・空所・語句だけ）は落とす */
+  function sentencesIn(text) {
+    var parts = String(text || '').replace(/[▶🔊☆★]/gu, ' ').replace(/\s+/g, ' ').trim()
+      .replace(/([.!?]["”’)]?) (?=["“‘(]?[A-Z])/g, '$1\n').split('\n');
+    var out = [], buf = '';
+    parts.forEach(function (x) {
+      buf = buf ? buf + ' ' + x : x;
+      if (/(^|[ (])(Mr|Mrs|Ms|Dr|St|No|vs|Inc|Co|Corp|Ltd|([A-Z]\.)*[A-Z])\.$/.test(buf)) return;   // 略語の点では切らない
+      out.push(buf); buf = '';
+    });
+    if (buf) out.push(buf);
+    return out.filter(function (x) {
+      return /[.!?]["”’)]?$/.test(x) && x.split(' ').length >= 4 &&
+        !/[\u3040-\u30ff\u4e00-\u9fff]|_{2,}|[([]\d+[)\]]/.test(x);
+    }).map(function (x) { return { en: x, ja: '' }; });
+  }
+
   /* ---------- 語彙帳 ---------- */
   /* 1件 = { term, pos, ja, gloss, example, src, srcTitle, addedAt, updatedAt, box }
-     box は間隔反復の段階（0=未学習）。
+     box は間隔反復の段階（0=未学習）。due は次に復習する日（一度も復習していなければ空）。
      消した語は配列から抜かず { term, deleted: true, updatedAt } を残す（墓標）。
      抜いてしまうと、別の端末と同期したときに消した語が戻ってくるため。
      all() などの外向きの窓口は墓標を見せない。 */
   function nowIso() { return new Date().toISOString(); }
+  /* 間隔反復。できた回数が増えるほど次に会うまでを延ばす（段階1〜6の日数） */
+  var REVIEW_DAYS = [1, 2, 4, 8, 16, 32];
   var Vocab = {
+    MAX_BOX: REVIEW_DAYS.length,
     /* 墓標を含む生の配列。同期と内部の書き換えだけが使う */
     raw: function () { var v = read('vocab', []); return Array.isArray(v) ? v : []; },
     all: function () { return Vocab.raw().filter(function (e) { return e && !e.deleted; }); },
@@ -149,14 +182,49 @@
       write('vocab', list);
       return true;
     },
+    /* 消した1件を返す（restore に渡すと、復習の記録ごと元に戻る）。無ければ null */
     remove: function (term) {
-      var k = Vocab.key(term), t = nowIso(), hit = false;
+      var k = Vocab.key(term), t = nowIso(), hit = null;
       var list = Vocab.raw().map(function (e) {
         if (Vocab.key(e.term) !== k || e.deleted) return e;
-        hit = true;
+        hit = e;
         return { term: e.term, deleted: true, addedAt: e.addedAt || '', updatedAt: t };
       });
       if (hit) write('vocab', list);
+      return hit;
+    },
+    /* remove の取り消し。更新時刻を進めるので、消したことが先に同期されていても勝つ */
+    restore: function (entry) {
+      var k = Vocab.key(entry && entry.term);
+      if (!k) return false;
+      var e = {};
+      for (var p in entry) e[p] = entry[p];
+      e.updatedAt = nowIso();
+      write('vocab', Vocab.raw().filter(function (x) { return Vocab.key(x.term) !== k; }).concat([e]));
+      return true;
+    },
+    /* 今日復習する語。期限を過ぎているものから順に、一度も復習していない語はそのあと（登録順） */
+    due: function () {
+      var today = todayKey();
+      return Vocab.all().filter(function (e) { return !e.due || e.due <= today; }).sort(function (a, b) {
+        var x = a.due || '9999', y = b.due || '9999';
+        if (x === y) { x = String(a.addedAt || ''); y = String(b.addedAt || ''); }
+        return x < y ? -1 : x > y ? 1 : 0;
+      });
+    },
+    /* 復習の結果から、次の段階と日数を決める。
+         ok   できた   … 1段階進める
+         soso あやしい … 1段階だけ戻す
+         ng   忘れた   … 最初から。days が 0 なので、この回のうちにもう一度出す */
+    grade: function (entry, how) {
+      var box = Math.max(0, Math.min((entry && entry.box) || 0, REVIEW_DAYS.length));
+      if (how === 'ok') box = Math.min(box + 1, REVIEW_DAYS.length);
+      else if (how === 'soso') box = Math.max(box - 1, 0);
+      else return { box: 0, days: 0, due: todayKey() };
+      var days = box ? REVIEW_DAYS[box - 1] : 1;
+      var d = new Date();
+      d.setDate(d.getDate() + days);
+      return { box: box, days: days, due: todayKey(d) };
     },
     /* 1件を部分更新する。復習結果（box と次回の期日）を書き戻すのに使う */
     update: function (term, patch) {
@@ -1383,6 +1451,8 @@
         '英文: ' + sentence + '\n\n' +
         '出力は下記のキーを持つ JSON だけにしてください。\n' +
         '- pos: 品詞。名/動/形/副/前/接/熟 のいずれか\n' +
+        '- base: 辞書の見出しになる形。動詞は原形、名詞は単数形。例 announced → announce。' +
+        '元から見出しの形ならそのまま書く\n' +
         '- ja: この英文での意味。多義語ならこの文に当てはまる意味だけを書く。20字以内\n' +
         '- tip: TOEIC で再会したときに効くことを1つだけ。45字以内。' +
         '次の優先順で、最も価値の高いものを選ぶ。\n' +
@@ -1395,7 +1465,7 @@
 
       return generate(prompt, 2048, function (o) { return o.ja || o.tip; })
         .then(function (o) {
-          var out = { pos: o.pos || '', ja: o.ja || '', tip: o.tip || '', at: Date.now() };
+          var out = { pos: o.pos || '', base: typeof o.base === 'string' ? o.base.trim() : '', ja: o.ja || '', tip: o.tip || '', at: Date.now() };
           cachePut(key, out);
           return out;
         });
@@ -1962,9 +2032,16 @@
     return { text: text, range: sel.getRangeAt(0) };
   }
 
+  /* 空所は下線の絵だけで文字を持たないので、_____ に置き換える。
+     そのままだと、語が抜けた文を Gemini に渡したり例文にしたりしてしまう */
+  function fillBlanks(c) {
+    Array.prototype.forEach.call(c.querySelectorAll('.blank'), function (x) { x.textContent = ' _____ '; });
+  }
+
   /* 語義を文脈つきで引くために渡す1文。和訳や小さな注は落とす */
   function textOf(host) {
     var c = host.cloneNode(true);
+    fillBlanks(c);
     Array.prototype.forEach.call(c.querySelectorAll('.j, .tag, .small, .muted, .hint'),
       function (x) { x.remove(); });
     return (c.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 400);
@@ -1977,6 +2054,7 @@
     var host = n.closest ? n.closest(selector) : null;
     if (!host) return String(range).replace(/\s+/g, ' ').trim();
     var c = host.cloneNode(true);
+    fillBlanks(c);
     Array.prototype.forEach.call(c.querySelectorAll('.j, .small, .muted, .hint'), function (x) { x.remove(); });
     return (c.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 400);
   }
@@ -2146,12 +2224,22 @@
   }
 
   /* 選んだ語句の意味をポップで出す。語注にあればそれも使う。
-     opts: { text, ctx, rect, scope, gloss } */
+     opts: { text, ctx, rect, scope, gloss, sents }
+     sents は教材の文 [{ en, ja }]。登録するときの例文を選ぶのに使う。 */
   function phrasePop(opts) {
     var text = opts.text;
     var g = opts.gloss || null;
-    var inBook = Vocab.has(text);
     var ok = AI.enabled();
+    /* 語彙帳には原形で入れる（語彙ステップの ☆ と同じ見出しになり、二重に登録されない）。
+       語注に原形が無ければ Gemini の答えを使い、それも無ければ本文の形のまま */
+    var base = (g && g.lemma) || text;
+    /* 語彙帳にある見出し。以前に本文の形で登録した語も拾う。無ければ空 */
+    function booked() { return Vocab.has(base) ? base : Vocab.has(text) ? text : ''; }
+    function starHTML() {
+      var on = booked();
+      return '<button class="btn btn-sm icon' + (on ? ' on' : '') + '" data-add title="' +
+        (on ? '語彙帳から外す' : '語彙帳に追加') + '">' + (on ? '★' : '☆') + '</button>';
+    }
 
     var pop = document.createElement('div');
     pop.className = 'pop';
@@ -2172,8 +2260,7 @@
       (ok ? '<div class="pop-ai-b muted small">照会中…</div>'
           : glossHTML + '<div class="pop-hint">⚙ で Gemini のキーを設定すると、この文での使われ方も出ます。</div>') +
       '<div class="row">' +
-        '<button class="btn btn-sm icon' + (inBook ? ' on' : '') + '" data-add="' + esc(text) + '" title="' +
-          (inBook ? '語彙帳から外す' : '語彙帳に追加') + '">' + (inBook ? '★' : '☆') + '</button>' +
+        starHTML() +
         '<button class="btn btn-sm icon" data-sayw="' + esc(text) + '" title="発音を聞く">🔊</button>' +
       '</div>';
     document.body.appendChild(pop);
@@ -2197,6 +2284,10 @@
         pop.dataset.ja = res.ja || '';
         pop.dataset.pos = res.pos || '';
         pop.dataset.tip = res.tip || '';
+        if (!(g && g.lemma) && /^[A-Za-z][A-Za-z' -]{0,59}$/.test(res.base || '')) {
+          base = res.base;
+          pop.querySelector('[data-add]').outerHTML = starHTML();
+        }
       }).catch(function (e) {
         var b = pop.querySelector('.pop-ai-b');
         pop.querySelector('.term .vpos').innerHTML = posHTML(g && g.pos);
@@ -2218,13 +2309,14 @@
     pop.addEventListener('click', function (e) {
       var add = e.target.closest('[data-add]');
       if (add) {
-        var term = add.dataset.add;
-        if (Vocab.has(term)) { Vocab.remove(term); toast('語彙帳から外しました'); }
+        var on = booked();
+        if (on) dropWord(on);
         else {
-          Vocab.add({ term: term, pos: pop.dataset.pos || (g && g.pos) || '', ja: pop.dataset.ja || (g && g.ja) || '',
+          Vocab.add({ term: base, pos: pop.dataset.pos || (g && g.pos) || '', ja: pop.dataset.ja || (g && g.ja) || '',
                       gloss: pop.dataset.tip || (g && g.note) || '',
+                      example: contextExample([text, base], opts.ctx, opts.sents),
                       src: opts.scope || '', srcTitle: opts.srcTitle || '' });
-          toast('語彙帳に追加しました');
+          toast('語彙帳に追加しました' + (Vocab.key(base) !== Vocab.key(text) ? '（' + base + '）' : ''));
         }
         close();
         return;
@@ -2236,13 +2328,35 @@
     return pop;
   }
 
-  function toast(msg, ms) {
+  /* act を渡すと右にボタンを出す: { label, fn } */
+  function toast(msg, ms, act) {
     var el = document.getElementById('toast');
     if (!el) { el = document.createElement('div'); el.id = 'toast'; el.className = 'toast'; document.body.appendChild(el); }
     el.textContent = msg;
+    if (!act) el.classList.remove('act');
+    else {
+      el.classList.add('act');
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = act.label;
+      b.addEventListener('click', function () { el.classList.remove('show'); act.fn(); });
+      el.appendChild(b);
+    }
     el.classList.add('show');
     clearTimeout(el._t);
-    el._t = setTimeout(function () { el.classList.remove('show'); }, ms || 1600);
+    el._t = setTimeout(function () { el.classList.remove('show'); }, ms || (act ? 6000 : 1600));
+  }
+
+  /* 語彙帳から外す。復習の記録も一緒に消えるので、しばらく「元に戻す」を出す。
+     after は元に戻したあとに呼ぶ（画面の描き直し用） */
+  function dropWord(term, after) {
+    var old = Vocab.remove(term);
+    if (!old) return;
+    toast('「' + old.term + '」を外しました', 0, { label: '元に戻す', fn: function () {
+      Vocab.restore(old);
+      toast('元に戻しました');
+      if (after) after();
+    } });
   }
 
   /* ページをまたいで一度だけ出す短い知らせ。
@@ -2261,7 +2375,7 @@
 
   global.TOEIC = {
     read: read, write: write,
-    Settings: Settings, Vocab: Vocab, Log: Log, Backup: Backup, TTS: TTS, AI: AI, posJa: posJa, exampleFor: exampleFor,
+    Settings: Settings, Vocab: Vocab, Log: Log, Backup: Backup, TTS: TTS, AI: AI, posJa: posJa, exampleFor: exampleFor, contextExample: contextExample, dropWord: dropWord,
     modal: modal, openSettings: openSettings,
     flash: flash, takeFlash: takeFlash, numberSets: numberSets, build: build,
     watchSelection: watchSelection, phrasePop: phrasePop,
