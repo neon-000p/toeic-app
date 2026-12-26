@@ -121,8 +121,12 @@ function speechText(text) {
   return String(text == null ? '' : text).replace(TITLE, '$1').replace(PLACE, '$1');
 }
 
-/* 1人で読ませる。時事英語の本文や、Part 3 の1行ぶんに使う */
-function oneVoice(voiceName) {
+/* 1人で読ませる。時事英語の本文や、Part 3 の1行ぶんに使う。
+   lang（en-GB など）を渡すと、その国の声（en-gb-podcaster-3 など）で読ませる。
+   国ごとの声は prebuiltVoiceConfig ではなく voice に ID で渡す決まり。
+   lang を省くと米国英語の読み方に寄るので、国ごとの声では必ず付ける。 */
+function oneVoice(voiceName, lang) {
+  if (lang) return { languageCode: lang, voiceConfig: { voice: voiceName } };
   return { voiceConfig: { prebuiltVoiceConfig: { voiceName: voiceName || 'Kore' } } };
 }
 
