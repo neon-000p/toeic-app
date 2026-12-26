@@ -2,14 +2,14 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="app-build" content="2026-12-13 0c4c26a">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQZky+k1gQh6QMJGIRzx/w8aKR/sToE7dS39Y4ZJdsc=' 'sha256-T9R4Rd+fnj1fjZ7RUN00T0pdR+JZydtUrBrE5MX9fyY=' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://generativelanguage.googleapis.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com; frame-src https://neon-000p.github.io https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'">
+<meta name="app-build" content="2026-12-26 9753219">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQZky+k1gQh6QMJGIRzx/w8aKR/sToE7dS39Y4ZJdsc=' 'sha256-j14QG3N72FkTe7Z8fM4l1D4XT+KJBl041IlKjJqxwsM=' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://generativelanguage.googleapis.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com; frame-src https://neon-000p.github.io https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>語彙帳 | AkariEN</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="manifest" href="site.webmanifest">
-<link rel="stylesheet" href="style.css?v=85adecae">
+<link rel="stylesheet" href="style.css?v=62f85a43">
 <script>/* 保存した配色と明るさを、描く前に当てる（読み込み後に切り替わってちらつかないように） */
 (function(){try{var s=JSON.parse(localStorage.getItem('toeic.settings')||'{}'),d=document.documentElement;var p=/^(teal|indigo|violet|sepia|graphite)$/.test(s.palette)?s.palette:'indigo';if(p!=='teal')d.setAttribute('data-palette',p);if(s.mode==='light'||s.mode==='dark')d.setAttribute('data-theme',s.mode)}catch(e){}})();</script>
 <style>
@@ -27,7 +27,7 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
 .tabs button.on{background:var(--accent-soft);color:var(--accent-ink)}
 
 .stats{display:flex;gap:10px;margin:16px 0}
-.stats div{flex:1;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:11px 8px;text-align:center}
+.stats>div{flex:1;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:11px 8px;text-align:center}
 .stats .n{font-size:20px;font-weight:800;line-height:1.1}
 .stats .l{font-size:11px;color:var(--muted);margin-top:3px}
 
@@ -45,11 +45,54 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
 }
 .flash .ex .j{font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:2px}
 .flash .from{font-size:11px;color:var(--muted);margin-top:10px}
-.judge{display:flex;gap:10px;margin-top:12px}
-.judge .btn{flex:1;min-height:50px;font-size:15px}
+.modes{display:flex;gap:6px;margin:16px 0 0}
+.modes button{
+  flex:1;min-height:36px;padding:6px 2px;border:1px solid var(--line-2);border-radius:9px;
+  background:var(--surface);color:var(--ink-2);font:inherit;font-size:12.5px;font-weight:700;white-space:nowrap;cursor:pointer;
+}
+.modes button.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent-ink)}
+.modes+.card{margin-top:10px}
+.flash .ask{font-size:23px;font-weight:700;line-height:1.5}
+.flash .cloze{font-family:var(--serif);font-size:19px;line-height:1.8;text-align:left}
+.flash .cloze .gap{display:inline-block;min-width:4.5em;border-bottom:2px solid var(--accent)}
+.flash .cloze .hit{color:var(--ok);font-weight:700}
+.flash .cloze-ja{font-size:13px;color:var(--muted);text-align:left;margin-top:8px;line-height:1.7}
+.flash .say.listen{font-size:17px;padding:16px 24px;border-radius:999px;margin:0}
+.flash .note{font-size:12px;color:var(--muted);margin-top:12px}
+.flash .answer{text-align:center;margin-bottom:12px}
+.flash .answer .term{font-size:27px}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opts button{
+  text-align:left;min-height:50px;padding:10px 14px;border:1px solid var(--line-2);border-radius:var(--r);
+  background:var(--surface);color:var(--ink);font:inherit;font-size:14.5px;font-weight:600;line-height:1.5;cursor:pointer;
+}
+.opts button:disabled{cursor:default;color:var(--muted);opacity:1}
+.opts button.right{border-color:var(--ok);color:var(--ok)}
+.opts button.wrong{border-color:var(--ng);color:var(--ng)}
+.opts .dunno{text-align:center;color:var(--muted);background:transparent}
+.flash.short{min-height:150px}
+.flash.tap{cursor:pointer}
+.flash .say{
+  flex:none;border:1px solid var(--line);background:var(--surface-2);color:var(--ink-2);
+  border-radius:8px;font:inherit;font-family:var(--sans);font-size:13px;line-height:1;
+  padding:8px 11px;margin-top:8px;cursor:pointer;
+}
+.judge{display:flex;gap:8px;margin-top:12px}
+.judge .btn{flex:1;flex-direction:column;gap:0;min-height:54px;font-size:15px;padding-left:4px;padding-right:4px}
+.judge .btn .in{display:block;font-size:11px;font-weight:600;opacity:.85;margin-top:2px}
+.btn-soso{border-color:var(--accent);color:var(--accent)}
 .btn-ng{border-color:var(--ng);color:var(--ng)}
 .btn-ok{background:var(--ok);border-color:var(--ok);color:#fff}
-.progress{font-size:12px;color:var(--muted);text-align:center;margin-top:12px}
+.progress{
+  display:flex;align-items:center;justify-content:space-between;min-height:34px;
+  font-size:12px;color:var(--muted);margin-top:12px;
+}
+.size{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:18px;font-size:12px;color:var(--muted)}
+.size button{
+  border:1px solid var(--line-2);background:var(--surface);color:var(--ink-2);border-radius:999px;
+  font:inherit;font-size:12px;font-weight:700;padding:7px 11px;cursor:pointer;
+}
+.size button.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent-ink)}
 
 /* 一覧 */
 .search{width:100%;font:inherit;padding:10px 12px;border-radius:10px;
@@ -67,6 +110,19 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
 }
 .vrow .ex .exj{display:block;font-family:var(--sans);font-size:11.5px;color:var(--muted);margin-top:2px}
 .vrow .meta{font-size:11px;color:var(--muted);margin-top:4px}
+
+.modes.states{margin:0 0 8px}
+.filters{display:flex;gap:6px;margin-bottom:12px}
+.filters select{
+  flex:1;min-width:0;min-height:36px;padding:6px 4px;border:1px solid var(--line-2);border-radius:9px;
+  background:var(--surface);color:var(--ink-2);font:inherit;font-size:12.5px;font-weight:700;
+}
+.src{color:var(--accent);text-decoration:none}
+.weak{color:var(--ng);font-weight:700}
+.warn{
+  background:var(--surface);border:1px solid var(--ng);border-radius:var(--r);
+  padding:10px 13px;margin:0 0 14px;font-size:12.5px;line-height:1.7;
+}
 
 .sec-row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px}
 .sec-row .cnt{font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--muted)}
@@ -103,34 +159,75 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
 
 <main class="wrap" id="main"></main>
 
-<script src="core.js?v=911aab36"></script>
+<script src="core.js?v=ae335217"></script>
 <script>
 (function () {
   'use strict';
   var T = window.TOEIC, esc = T.esc;
   var main = document.getElementById('main');
 
-  /* 間隔反復。できた回数が増えるほど次に会うまでを延ばす */
-  var DAYS = [1, 2, 4, 8, 16, 32];
-  var MAX_BOX = DAYS.length;
+  var MAX_BOX = T.Vocab.MAX_BOX;
+  var SIZES = [10, 20, 30, 0];   // 1回の語数。0 は「すべて」
+
+  /* 出題のしかた。どれで解いても、復習の段階は同じものを使う */
+  var MODES = [
+    { id: 'en', name: '英→日', hint: '英単語を見て、意味を思い出します。' },
+    { id: 'ja', name: '日→英', hint: '意味を見て、英単語を思い出します。' },
+    { id: 'cloze', name: '穴埋め', hint: '例文の空所に入る語を思い出します。' },
+    { id: 'listen', name: '音声', hint: '発音だけを聞いて、意味を思い出します。' },
+    { id: 'choice', name: '4択', hint: '英単語の意味を4つから選びます。' }
+  ];
 
   var tab = 'review';
-  var queue = [];     // 復習する語（term の配列）
-  var shown = false;  // いま表の面を見せているか
+  var queue = [];     // この回で復習する語（term の配列）
+  var past = [];      // 「1つ前に戻る」ための控え
+  var shown = false;  // いま答えの面を見せているか
   var doneCount = 0;
+  var card = null;    // いま出している1枚。{ term, want, mode, note, gaps, opts, picked }
 
-  function today() { return T.Log.todayKey(); }
-  function addDays(n) {
-    var d = new Date();
-    d.setDate(d.getDate() + n);
-    return T.Log.todayKey(d);
+  function modeId() {
+    var m = T.Settings.get('reviewMode');
+    return MODES.some(function (x) { return x.id === m; }) ? m : 'en';
   }
-  function isDue(e) {
-    if (!e.due) return true;              // 一度も復習していない語はすぐ対象
-    return e.due <= today();
+
+  /* 1枚を用意する。選んだ形式で出せない語は、近い形式に替えて理由を添える */
+  function deal(e) {
+    var want = modeId();
+    card = { term: e.term, want: want, mode: want, note: '', gaps: null, opts: null, picked: null };
+    if (want === 'cloze') {
+      card.gaps = e.example ? T.Quiz.locate(e.term, e.example.en) : null;
+      if (!card.gaps) { card.mode = 'ja'; card.note = '穴埋めにできる例文がないので、意味から思い出します。'; }
+    }
+    if (want === 'choice') {
+      card.opts = T.Quiz.choices(e, T.Vocab.all());
+      if (!card.opts) { card.mode = 'en'; card.note = '選択肢にできる語が足りないので、そのまま思い出します。'; }
+    }
+    if (card.mode === 'ja' && !e.ja) { card.mode = 'en'; card.note = '意味が未登録なので、英単語から思い出します。'; }
+    /* 開いた直後でまだ画面に触れていないときは、ブラウザが音を止めるので鳴らさない */
+    var ua = navigator.userActivation;
+    if (card.mode === 'listen' && !shown && (!ua || ua.hasBeenActive)) speak(e.term);
   }
-  function dueList() { return T.Vocab.all().filter(isDue); }
+  function speak(text) { T.TTS.speak(text, { rate: T.Settings.get('rate') }); }
+
+  function modesHTML() {
+    var now = modeId();
+    return '<div class="modes">' + MODES.map(function (m) {
+      return '<button data-mode="' + m.id + '"' + (m.id === now ? ' class="on"' : '') + '>' + m.name + '</button>';
+    }).join('') + '</div>';
+  }
+
   function mastered() { return T.Vocab.all().filter(function (e) { return (e.box || 0) >= MAX_BOX; }).length; }
+
+  /* weak なら、期日に関係なく苦手な語だけを出す */
+  function start(weak) {
+    var n = T.Settings.get('reviewSize');
+    var list = weak ? T.Vocab.weak() : T.Vocab.due();
+    queue = (n ? list.slice(0, n) : list).map(function (e) { return e.term; });
+    past = [];
+    shown = false;
+    card = null;
+    doneCount = 0;
+  }
 
   /* ---------- 描画 ---------- */
 
@@ -138,9 +235,24 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
     var all = T.Vocab.all();
     return '<div class="stats">' +
       '<div><div class="n">' + all.length + '</div><div class="l">登録</div></div>' +
-      '<div><div class="n">' + dueList().length + '</div><div class="l">今日の復習</div></div>' +
+      '<div><div class="n">' + T.Vocab.due().length + '</div><div class="l">今日の復習</div></div>' +
       '<div><div class="n">' + mastered() + '</div><div class="l">習得</div></div>' +
-      '</div>';
+      '</div>' +
+      (T.Sync.status().account && T.Vocab.fill() > 0.85
+        ? '<p class="warn">語彙帳が、端末間で同期できる量の ' + Math.floor(T.Vocab.fill() * 100) +
+          '% まで増えています。100% を超えると、語彙帳がほかの端末に届かなくなります。' +
+          '一覧の「習得」で絞り込み、覚えた語を外すと空きます。</p>'
+        : '');
+  }
+
+  /* 出典。教材が分かるものは、押すとその教材を開く */
+  function srcHTML(e) {
+    var s = T.sourceOf(e);
+    if (!s.title) return '';
+    return '　' + (s.href ? '<a class="src" href="' + esc(s.href) + '">' + esc(s.title) + ' →</a>' : esc(s.title));
+  }
+  function missHTML(e) {
+    return e.miss ? '　<span' + (T.Vocab.isWeak(e) ? ' class="weak"' : '') + '>忘れた ' + (+e.miss) + ' 回</span>' : '';
   }
 
   function boxDots(box) {
@@ -165,51 +277,118 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
         'まだ語がありません。教材の語彙ステップや、本文の語をタップして ☆ を押すと貯まります。</p></div>';
       return;
     }
+    var backBtn = past.length ? '<button class="btn btn-sm" id="back">↩ 1つ前に戻る</button>' : '<span></span>';
+
     if (!queue.length) {
-      var left = dueList().length;
-      main.innerHTML = renderStats() +
+      var left = T.Vocab.due().length, size = T.Settings.get('reviewSize');
+      var n = size ? Math.min(size, left) : left;
+      var weak = T.Vocab.weak().length;
+      if (size) weak = Math.min(size, weak);
+      main.innerHTML = renderStats() + (left ? modesHTML() : '') +
         '<div class="card" style="text-align:center;padding:28px 16px">' +
         (left
-          ? '<p style="margin:0 0 14px">今日の復習が <b>' + left + '</b> 語あります。</p>' +
-            '<button class="btn btn-primary" id="start">はじめる</button>'
+          ? '<p style="margin:0 0 14px">' +
+              (doneCount ? '<b>' + doneCount + '</b> 語を復習しました。<br>今日の復習はあと <b>' + left + '</b> 語あります。'
+                         : '今日の復習が <b>' + left + '</b> 語あります。') + '</p>' +
+            '<button class="btn btn-primary" id="start">' + n + ' 語を' + (doneCount ? '続ける' : 'はじめる') + '</button>' +
+            '<div class="size"><span>1回の語数</span>' + SIZES.map(function (x) {
+              return '<button data-size="' + x + '"' + (x === size ? ' class="on"' : '') + '>' + (x || 'すべて') + '</button>';
+            }).join('') + '</div>' +
+            '<p class="hint" style="margin-top:14px">' +
+              MODES.filter(function (m) { return m.id === modeId(); })[0].hint + '</p>'
           : '<p style="margin:0 0 6px;font-size:18px;font-weight:700">今日の復習は終わりです</p>' +
             '<p class="small muted" style="margin:0">' +
             (doneCount ? doneCount + ' 語を復習しました。' : '') +
             '次に出てくるのは ' + esc(nextDue() || '—') + ' 以降です。</p>') +
-        '</div>';
+        (weak ? '<button class="btn" id="startWeak" style="margin-top:16px">苦手な ' + weak + ' 語だけ復習</button>' : '') +
+        '</div>' +
+        (past.length ? '<div class="progress">' + backBtn + '</div>' : '');
       return;
     }
 
     var e = byTerm(queue[0]);
     if (!e) { queue.shift(); return render(); }
+    if (!card || card.term !== e.term || card.want !== modeId()) deal(e);
+    var mode = card.mode;
 
-    main.innerHTML = renderStats() +
-      '<div class="card card-wrap flash">' +
-        '<div>' +
-          '<div class="term">' + esc(e.term) + '</div>' +
-          (e.pos ? '<div class="pos">（' + esc(T.posJa(e.pos)) + '）</div>' : '') +
-        '</div>' +
-        (shown
-          ? '<div class="reveal">' +
-              '<div class="ja">' + esc(e.ja || '（意味が未登録）') + '</div>' +
-              (e.gloss ? '<div class="tip">' + esc(e.gloss) + '</div>' : '') +
-              (e.example && e.example.en
-                ? '<div class="ex">' + esc(e.example.en) +
-                  (e.example.ja ? '<div class="j">' + esc(e.example.ja) + '</div>' : '') + '</div>'
-                : '') +
-              '<div class="from">' + boxDots(e.box || 0) +
-                (e.srcTitle ? '　' + esc(e.srcTitle) : '') + '</div>' +
-            '</div>'
-          : '') +
+    main.innerHTML = renderStats() + modesHTML() +
+      '<div class="card card-wrap flash' + (mode === 'choice' ? ' short' : shown ? '' : ' tap') + '">' +
+        '<div>' + frontHTML(e) + (card.note && !shown ? '<div class="note">' + card.note + '</div>' : '') + '</div>' +
+        (shown ? '<div class="reveal">' + revealHTML(e) + '</div>' : '') +
       '</div>' +
-      (shown
-        ? '<div class="judge">' +
-            '<button class="btn btn-ng" data-judge="ng">あやしい</button>' +
-            '<button class="btn btn-ok" data-judge="ok">できた</button>' +
-          '</div>'
-        : '<div class="judge"><button class="btn btn-primary" id="show">意味を見る</button></div>') +
-      '<div class="progress">残り ' + queue.length + ' 語　　' +
-        '<button class="btn btn-sm" id="say">🔊 発音</button></div>';
+      (mode === 'choice' && (!shown || card.picked !== null) ? optsHTML() : '') +
+      '<div class="judge">' + (shown ? judgeHTML(e)
+        : mode === 'choice' ? ''
+        : '<button class="btn btn-primary" id="show">' +
+            (mode === 'ja' || mode === 'cloze' ? '答えを見る' : '意味を見る') + '</button>') + '</div>' +
+      '<div class="progress">' + backBtn + '<span>残り ' + queue.length + ' 語</span></div>';
+  }
+
+  /* 見出し・品詞・発音ボタン */
+  function wordHTML(e) {
+    return '<div class="term">' + esc(e.term) + '</div>' + posHTML(e) +
+      '<button class="say" data-say="term">🔊 発音</button>';
+  }
+  function posHTML(e) { return e.pos ? '<div class="pos">（' + esc(T.posJa(e.pos)) + '）</div>' : ''; }
+
+  /* 表の面。答えになるもの（日→英・穴埋めの見出しと発音、音声のつづり）は出さない */
+  function frontHTML(e) {
+    if (card.mode === 'ja') return '<div class="ask">' + esc(T.Quiz.plainJa(e.ja)) + '</div>' + posHTML(e);
+    if (card.mode === 'listen') {
+      return '<button class="say listen" data-say="term">🔊 ' + (shown ? '発音' : 'もう一度聞く') + '</button>';
+    }
+    if (card.mode === 'cloze') {
+      var en = e.example.en, html = '', at = 0;
+      card.gaps.forEach(function (g) {
+        html += esc(en.slice(at, g[0])) +
+          (shown ? '<span class="hit">' + esc(en.slice(g[0], g[1])) + '</span>' : '<span class="gap"></span>');
+        at = g[1];
+      });
+      return '<div class="cloze">' + html + esc(en.slice(at)) + '</div>' +
+        '<div class="cloze-ja">' + esc(e.example.ja || T.Quiz.plainJa(e.ja)) + '</div>' +
+        (shown ? '<button class="say" data-say="ex">🔊 例文</button>' : '');
+    }
+    return wordHTML(e);
+  }
+
+  function revealHTML(e) {
+    var mode = card.mode;
+    return (mode === 'en' || mode === 'choice' ? '' : '<div class="answer">' + wordHTML(e) + '</div>') +
+      (mode === 'choice' && card.picked !== null ? ''   // 訳は、すぐ下に残る正解の選択肢で分かる
+        : '<div class="ja">' + esc(e.ja || '（意味が未登録）') + '</div>') +
+      (e.gloss ? '<div class="tip">' + esc(e.gloss) + '</div>' : '') +
+      (mode !== 'cloze' && e.example && e.example.en
+        ? '<div class="ex">' + esc(e.example.en) +
+          (e.example.ja ? '<div class="j">' + esc(e.example.ja) + '</div>' : '') +
+          '<button class="say" data-say="ex">🔊 例文</button></div>'
+        : '') +
+      '<div class="from">' + boxDots(e.box || 0) + T.Freq.html(e.term) + missHTML(e) + srcHTML(e) + '</div>';
+  }
+
+  /* 4択。選んだあとは、正解と選んだものだけを残す（判定のボタンが画面の下に隠れないように） */
+  function optsHTML() {
+    var done = card.picked !== null;
+    return '<div class="opts">' + card.opts.map(function (o, i) {
+      var cls = !done ? '' : o.ok ? 'right' : i === card.picked ? 'wrong' : '';
+      if (done && !cls) return '';
+      return '<button data-opt="' + i + '"' + (cls ? ' class="' + cls + '"' : '') + (done ? ' disabled' : '') + '>' +
+        (cls === 'right' ? '○ ' : cls === 'wrong' ? '✕ ' : '') + esc(done ? o.ja : T.Quiz.plainJa(o.ja)) + '</button>';
+    }).join('') + (done ? '' : '<button class="dunno" data-opt="-1">わからない</button>') + '</div>';
+  }
+
+  /* 判定のボタン。押すと次にいつ出るかを添える。
+     4択は、外したら「忘れた」だけ、当たったら「あやしい」（まぐれ）か「できた」を選ぶ */
+  function judgeHTML(e) {
+    function btn(how, cls, label) {
+      var d = T.Vocab.grade(e, how).days;
+      return '<button class="btn ' + cls + '" data-judge="' + how + '">' + label +
+        '<span class="in">' + (d ? d + '日後' : 'もう一度') + '</span></button>';
+    }
+    var picked = card.mode === 'choice' && card.picked !== null;
+    var hit = picked && card.picked >= 0 && card.opts[card.picked].ok;
+    if (picked && !hit) return btn('ng', 'btn-ng', '次へ');
+    return (picked ? '' : btn('ng', 'btn-ng', '忘れた')) +
+      btn('soso', 'btn-soso', 'あやしい') + btn('ok', 'btn-ok', 'できた');
   }
 
   function nextDue() {
@@ -221,72 +400,153 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
     return T.Vocab.all().filter(function (e) { return T.Vocab.key(e.term) === k; })[0] || null;
   }
 
-  function judge(ok) {
+  function judge(how) {
     var term = queue[0];
     var e = byTerm(term);
+    past.push({ queue: queue.slice(), done: doneCount, term: term,
+                was: e && { box: e.box || 0, due: e.due || '', reviewedAt: e.reviewedAt || '', miss: e.miss || 0 } });
     if (e) {
-      var box = ok ? Math.min((e.box || 0) + 1, MAX_BOX) : 0;
-      var days = ok ? DAYS[Math.min(box, DAYS.length) - 1] : 0;
-      T.Vocab.update(term, {
-        box: box,
-        due: ok ? addDays(days) : today(),
-        reviewedAt: new Date().toISOString()
-      });
+      var g = T.Vocab.grade(e, how);
+      T.Vocab.update(term, { box: g.box, due: g.due, reviewedAt: new Date().toISOString(),
+                             miss: (e.miss || 0) + (how === 'ng' ? 1 : 0) });
       T.Log.touchToday();   // 単語の復習だけの日も学習日に数える
     }
     queue.shift();
-    if (!ok) queue.push(term);   // あやしい語はこの回のうちにもう一度出す
+    if (how === 'ng') queue.push(term);   // 忘れた語はこの回のうちにもう一度出す
     else doneCount++;
     shown = false;
+    card = null;
+    T.TTS.cancel();
+    render();
+    window.scrollTo(0, 0);
+  }
+
+  /* 押し間違いの取り消し。段階と期日を判定の前に戻し、答えを開いた状態で出し直す */
+  function back() {
+    var p = past.pop();
+    if (!p) return;
+    if (p.was) T.Vocab.update(p.term, p.was);
+    queue = p.queue;
+    doneCount = p.done;
+    shown = true;
+    card = null;
+    T.TTS.cancel();
     render();
   }
 
   /* ---------- 一覧 ---------- */
 
-  var filter = '';
+  var PAGE = 100;     // 一度に出す件数。語が増えても重くならないように
+  var STATES = [
+    { id: 'all', name: 'すべて', test: function () { return true; } },
+    { id: 'weak', name: '苦手', test: T.Vocab.isWeak, none: '「忘れた」を2回以上押した語が、ここに集まります。' },
+    { id: 'new', name: '未復習', test: function (e) { return !e.reviewedAt && !e.due; } },
+    { id: 'now', name: '学習中', test: function (e) { return (e.reviewedAt || e.due) && (e.box || 0) < MAX_BOX; } },
+    { id: 'done', name: '習得', test: function (e) { return (e.box || 0) >= MAX_BOX; } }
+  ];
+  function latest(a, b) { return String(b.addedAt || '').localeCompare(String(a.addedAt || '')); }
+  var SORTS = [
+    { id: 'new', name: '新しい順', by: latest },
+    { id: 'freq', name: 'よく出る順', by: function (a, b) { return T.Freq.get(b.term) - T.Freq.get(a.term) || latest(a, b); } },
+    { id: 'miss', name: '忘れた順', by: function (a, b) { return (b.miss || 0) - (a.miss || 0) || latest(a, b); } },
+    { id: 'due', name: '次回が近い順', by: function (a, b) { return (a.due || '').localeCompare(b.due || '') || latest(a, b); } },
+    { id: 'abc', name: 'ABC順', by: function (a, b) { return T.Vocab.key(a.term).localeCompare(T.Vocab.key(b.term)); } }
+  ];
+  var POS_ORDER = ['名', '動', '形', '副', '熟'];
 
+  var filter = '';
+  var view = { state: 'all', pos: '', src: '' };
+  var limit = PAGE;
+
+  function byId(list, id) { return list.filter(function (x) { return x.id === id; })[0] || list[0]; }
+  function posOf(e) { return T.posJa(e.pos).split('・').filter(Boolean); }
+
+  function select(name, first, values, now) {
+    return '<select data-filter="' + name + '" title="' + first + '"><option value="">' + first + '</option>' +
+      values.map(function (v) {
+        return '<option value="' + esc(v) + '"' + (v === now ? ' selected' : '') + '>' + esc(v) + '</option>';
+      }).join('') + '</select>';
+  }
+
+  /* 枠（数字・検索・絞り込み）。中の行は renderRows が描く */
   function renderList() {
-    var all = T.Vocab.all().slice().sort(function (a, b) {
-      return String(b.addedAt || '').localeCompare(String(a.addedAt || ''));
+    var all = T.Vocab.all(), pos = {}, src = {};
+    all.forEach(function (e) {
+      posOf(e).forEach(function (p) { pos[p] = 1; });
+      src[T.sourceOf(e).label] = 1;
     });
+    var rank = function (p) { var i = POS_ORDER.indexOf(p); return i < 0 ? 99 : i; };
+    /* 最後の1語を外すなどで選べなくなった条件は、外しておく */
+    if (!pos[view.pos]) view.pos = '';
+    if (!src[view.src]) view.src = '';
+    var sort = byId(SORTS, T.Settings.get('vocabSort')).id;
+
+    main.innerHTML = renderStats() +
+      '<input class="search" id="q" placeholder="語・意味で絞り込む" value="' + esc(filter) + '">' +
+      '<div class="modes states">' + STATES.map(function (s) {
+        return '<button data-view="' + s.id + '"' + (s.id === view.state ? ' class="on"' : '') + '>' + s.name + '</button>';
+      }).join('') + '</div>' +
+      '<div class="filters">' +
+        select('pos', '品詞', Object.keys(pos).sort(function (a, b) { return rank(a) - rank(b); }), view.pos) +
+        select('src', '出典', Object.keys(src).sort(), view.src) +
+        '<select data-filter="sort" title="並べ替え">' + SORTS.map(function (s) {
+          return '<option value="' + s.id + '"' + (s.id === sort ? ' selected' : '') + '>' + s.name + '</option>';
+        }).join('') + '</select>' +
+      '</div>' +
+      '<div id="rows"></div>';
+    renderRows();
+  }
+
+  function renderRows() {
+    var rows = document.getElementById('rows');
+    if (!rows) return;
+    var state = byId(STATES, view.state), sort = byId(SORTS, T.Settings.get('vocabSort'));
+    /* 登場回数がまだ届いていなければ、届いてから並べ直す */
+    if (sort.id === 'freq' && !T.Freq.ready()) T.Freq.load().then(renderRows);
+
     var q = filter.trim().toLowerCase();
-    var list = q
-      ? all.filter(function (e) {
-          return (e.term || '').toLowerCase().indexOf(q) >= 0 ||
-                 (e.ja || '').indexOf(filter.trim()) >= 0;
-        })
-      : all;
+    var list = T.Vocab.all().filter(function (e) {
+      return state.test(e) &&
+        (!view.pos || posOf(e).indexOf(view.pos) >= 0) &&
+        (!view.src || T.sourceOf(e).label === view.src) &&
+        (!q || (e.term || '').toLowerCase().indexOf(q) >= 0 || (e.ja || '').toLowerCase().indexOf(q) >= 0);
+    }).sort(sort.by);
 
     /* 教材の語彙ステップと同じで、訳を隠して思い出す練習ができるようにする。
        隠しているときは行をタップするとその1件だけ開く。 */
     var showMean = T.Settings.get('vocabJa') !== false;
 
-    main.innerHTML = renderStats() +
-      '<input class="search" id="q" placeholder="語・意味で絞り込む" value="' + esc(filter) + '">' +
+    rows.innerHTML =
       '<div class="card' + (showMean ? '' : ' terms-only') + '">' +
         '<div class="sec-row"><span class="cnt">' + list.length + ' 語</span>' +
           '<button class="btn btn-sm icon' + (showMean ? ' on' : '') + '" id="toggleJa" title="' +
             (showMean ? '英単語だけにする' : '意味を出す') + '">訳</button></div>' +
         (list.length
-          ? list.map(function (e) {
-              var ex = e.example || null;
-              return '<div class="vrow">' +
-                '<div class="body">' +
-                  '<div class="t">' + esc(e.term) + (e.pos ? '<span class="pos">（' + esc(T.posJa(e.pos)) + '）</span>' : '') + '</div>' +
-                  '<div class="j">' + esc(e.ja || '') + '</div>' +
-                  (e.gloss ? '<div class="g">' + esc(e.gloss) + '</div>' : '') +
-                  (ex && ex.en ? '<div class="ex">' + esc(ex.en) +
-                    (ex.ja ? '<span class="exj">' + esc(ex.ja) + '</span>' : '') + '</div>' : '') +
-                  '<div class="meta">' + boxDots(e.box || 0) +
-                    (e.due ? '　次回 ' + esc(e.due.slice(5).replace('-', '/')) : '　未復習') +
-                    (e.srcTitle ? '　' + esc(e.srcTitle) : '') + '</div>' +
-                '</div>' +
-                '<button class="del" data-del="' + esc(e.term) + '" title="削除">✕</button>' +
-              '</div>';
-            }).join('')
-          : '<p class="small muted" style="margin:0">該当する語がありません。</p>') +
+          ? list.slice(0, limit).map(rowHTML).join('')
+          : '<p class="small muted" style="margin:0">' + (state.none || '該当する語がありません。') + '</p>') +
+        (list.length > limit
+          ? '<button class="btn" id="more" style="width:100%;margin-top:12px">さらに表示（残り ' + (list.length - limit) + ' 語）</button>'
+          : '') +
       '</div>' +
       (showMean ? '' : '<p class="hint">英単語だけを出しています。意味を思い出してから、行をタップして答え合わせ。</p>');
+  }
+
+  function rowHTML(e) {
+    var ex = e.example || null;
+    return '<div class="vrow">' +
+      '<div class="body">' +
+        '<div class="t">' + esc(e.term) + (e.pos ? '<span class="pos">（' + esc(T.posJa(e.pos)) + '）</span>' : '') +
+          T.Freq.html(e.term) + '</div>' +
+        '<div class="j">' + esc(e.ja || '') + '</div>' +
+        (e.gloss ? '<div class="g">' + esc(e.gloss) + '</div>' : '') +
+        (ex && ex.en ? '<div class="ex">' + esc(ex.en) +
+          (ex.ja ? '<span class="exj">' + esc(ex.ja) + '</span>' : '') + '</div>' : '') +
+        '<div class="meta">' + boxDots(e.box || 0) +
+          (e.due ? '　次回 ' + esc(e.due.slice(5).replace('-', '/')) : '　未復習') +
+          missHTML(e) + srcHTML(e) + '</div>' +
+      '</div>' +
+      '<button class="del" data-del="' + esc(e.term) + '" title="削除">✕</button>' +
+    '</div>';
   }
 
   /* ---------- 書き出し・読み込み ---------- */
@@ -350,17 +610,49 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
   main.addEventListener('click', function (ev) {
     var t = ev.target;
 
-    if (t.id === 'start') { queue = dueList().map(function (e) { return e.term; }); shown = false; doneCount = 0; render(); return; }
-    if (t.id === 'show') { shown = true; render(); return; }
+    if (t.id === 'start') { start(); render(); return; }
+    if (t.id === 'startWeak') { start(true); render(); return; }
+    if (t.id === 'back') { back(); return; }
 
-    var j = t.closest('[data-judge]');
-    if (j) { judge(j.dataset.judge === 'ok'); return; }
+    var sz = t.closest('[data-size]');
+    if (sz) { T.Settings.set('reviewSize', +sz.dataset.size); render(); return; }
 
-    if (t.id === 'say') {
-      var e = byTerm(queue[0]);
-      if (e) T.TTS.speak(e.term, { rate: T.Settings.get('rate') });
+    var vs = t.closest('[data-view]');
+    if (vs) { view.state = vs.dataset.view; limit = PAGE; renderList(); return; }
+    if (t.id === 'more') { limit += PAGE; renderRows(); return; }
+    if (t.closest('a')) return;   // 出典のリンク。行の開閉はしない
+
+    /* 途中で形式を変えたら、いまの語から新しい形式で出し直す */
+    var md = t.closest('[data-mode]');
+    if (md) {
+      if (md.dataset.mode === modeId()) return;
+      T.Settings.set('reviewMode', md.dataset.mode);
+      T.TTS.cancel();
+      shown = false;
+      card = null;
+      render();
       return;
     }
+
+    var op = t.closest('[data-opt]');
+    if (op) {
+      if (card && card.picked === null) { card.picked = +op.dataset.opt; shown = true; render(); }
+      return;
+    }
+
+    var j = t.closest('[data-judge]');
+    if (j) { judge(j.dataset.judge); return; }
+
+    var say = t.closest('.flash [data-say]');
+    if (say) {
+      var e = byTerm(queue[0]);
+      var text = e && (say.dataset.say === 'ex' ? e.example && e.example.en : e.term);
+      if (text) speak(text);
+      return;
+    }
+
+    /* 「意味を見る」のほか、カードのどこを押しても答えが開く */
+    if (t.id === 'show' || t.closest('.flash.tap')) { shown = true; render(); return; }
 
     if (t.closest('#toggleJa')) {
       T.Settings.set('vocabJa', T.Settings.get('vocabJa') === false);
@@ -370,9 +662,8 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
 
     var d = t.closest('[data-del]');
     if (d) {
-      T.Vocab.remove(d.dataset.del);
-      queue = queue.filter(function (x) { return T.Vocab.key(x) !== T.Vocab.key(d.dataset.del); });
-      T.toast('削除しました');
+      /* 復習の途中の語でも queue からは抜かない。無い語は出すときに飛ばすので、元に戻せばまた出る */
+      T.dropWord(d.dataset.del, render);
       render();
       return;
     }
@@ -418,6 +709,14 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
   });
 
   main.addEventListener('change', function (ev) {
+    var f = ev.target.dataset.filter;
+    if (f) {
+      if (f === 'sort') T.Settings.set('vocabSort', ev.target.value);
+      else view[f] = ev.target.value;
+      limit = PAGE;
+      renderRows();
+      return;
+    }
     if (ev.target.id !== 'file' || !ev.target.files[0]) return;
     var fr = new FileReader();
     fr.onload = function () { restoreText(String(fr.result || '')); };
@@ -427,11 +726,10 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
 
   main.addEventListener('input', function (ev) {
     if (ev.target.id === 'q') {
+      /* 入力欄は作り直さない。日本語の変換の途中で作り直すと、変換が切れてしまう */
       filter = ev.target.value;
-      var pos = ev.target.selectionStart;
-      renderList();
-      var q = document.getElementById('q');
-      if (q) { q.focus(); q.setSelectionRange(pos, pos); }
+      limit = PAGE;
+      renderRows();
     }
   });
 
@@ -441,6 +739,11 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
     render();
   });
 
+  /* ホームの「今日の復習」から来たら、すぐ始める。再読み込みで始まり直さないよう印は消す */
+  if (new URLSearchParams(location.search).get('start')) {
+    start();
+    try { history.replaceState(null, '', 'vocab.html'); } catch (e) {}
+  }
   render();
 })();
 </script>

@@ -94,6 +94,11 @@ jobs:
         if: always()
         run: node tools/trim-existing.js
 
+      # 語彙の「25本に登場」の印に使う数を、いまの教材で数え直す
+      - name: 語の登場回数を数える
+        if: always()
+        run: node tools/word-freq.js
+
       - name: main に足す
         if: always()
         run: |

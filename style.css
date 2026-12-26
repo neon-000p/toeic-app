@@ -475,6 +475,21 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:16px 0}
 }
 .toast.show{opacity:.95}
 
+/* 「25本に登場」の印 */
+.freq{
+  display:inline-block;margin-left:8px;padding:2px 7px;border-radius:999px;vertical-align:middle;
+  background:var(--accent-soft);color:var(--accent-ink);
+  font-family:var(--sans);font-size:10.5px;font-weight:700;line-height:1.4;white-space:nowrap;
+}
+.freq:empty{display:none}
+.sec-tools .btn:disabled{opacity:.55;cursor:default}
+.toast.act{padding:5px 6px 5px 16px;display:flex;align-items:center;gap:10px;width:max-content;max-width:calc(100vw - 24px)}
+.toast.act.show{pointer-events:auto}
+.toast button{
+  flex:none;border:0;border-radius:999px;padding:8px 13px;background:var(--bg);color:var(--ink);
+  font:inherit;font-weight:800;cursor:pointer;
+}
+
 /* 文中をなぞって選んだときに浮く「意味」のボタン。
    端末の選択メニューと重ならないよう、選択の上に出す。 */
 /* 語をタップするか、なぞって選ぶと出る「意味」。
