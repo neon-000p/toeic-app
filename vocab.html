@@ -2,8 +2,8 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="app-build" content="2026-12-26 019c85b">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQZky+k1gQh6QMJGIRzx/w8aKR/sToE7dS39Y4ZJdsc=' 'sha256-eTMeb4UOMaRPP0GNqPp17OittsNs27Ww0ENNblKhWWU=' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://generativelanguage.googleapis.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com; frame-src https://neon-000p.github.io https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'">
+<meta name="app-build" content="2026-12-26 cb24a34">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQZky+k1gQh6QMJGIRzx/w8aKR/sToE7dS39Y4ZJdsc=' 'sha256-cLX5p4i8MKrK47/+TcQIYYgyYNMYf0Wk1wVNjqE1pEI=' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://generativelanguage.googleapis.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com; frame-src https://neon-000p.github.io https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>語彙帳 | AkariEN</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -45,6 +45,32 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
 }
 .flash .ex .j{font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:2px}
 .flash .from{font-size:11px;color:var(--muted);margin-top:10px}
+.modes{display:flex;gap:6px;margin:16px 0 0}
+.modes button{
+  flex:1;min-height:36px;padding:6px 2px;border:1px solid var(--line-2);border-radius:9px;
+  background:var(--surface);color:var(--ink-2);font:inherit;font-size:12.5px;font-weight:700;white-space:nowrap;cursor:pointer;
+}
+.modes button.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent-ink)}
+.modes+.card{margin-top:10px}
+.flash .ask{font-size:23px;font-weight:700;line-height:1.5}
+.flash .cloze{font-family:var(--serif);font-size:19px;line-height:1.8;text-align:left}
+.flash .cloze .gap{display:inline-block;min-width:4.5em;border-bottom:2px solid var(--accent)}
+.flash .cloze .hit{color:var(--ok);font-weight:700}
+.flash .cloze-ja{font-size:13px;color:var(--muted);text-align:left;margin-top:8px;line-height:1.7}
+.flash .say.listen{font-size:17px;padding:16px 24px;border-radius:999px;margin:0}
+.flash .note{font-size:12px;color:var(--muted);margin-top:12px}
+.flash .answer{text-align:center;margin-bottom:12px}
+.flash .answer .term{font-size:27px}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opts button{
+  text-align:left;min-height:50px;padding:10px 14px;border:1px solid var(--line-2);border-radius:var(--r);
+  background:var(--surface);color:var(--ink);font:inherit;font-size:14.5px;font-weight:600;line-height:1.5;cursor:pointer;
+}
+.opts button:disabled{cursor:default;color:var(--muted);opacity:1}
+.opts button.right{border-color:var(--ok);color:var(--ok)}
+.opts button.wrong{border-color:var(--ng);color:var(--ng)}
+.opts .dunno{text-align:center;color:var(--muted);background:transparent}
+.flash.short{min-height:150px}
 .flash.tap{cursor:pointer}
 .flash .say{
   flex:none;border:1px solid var(--line);background:var(--surface-2);color:var(--ink-2);
@@ -120,7 +146,7 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
 
 <main class="wrap" id="main"></main>
 
-<script src="core.js?v=b8f187fb"></script>
+<script src="core.js?v=996a1aa6"></script>
 <script>
 (function () {
   'use strict';
@@ -130,11 +156,52 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
   var MAX_BOX = T.Vocab.MAX_BOX;
   var SIZES = [10, 20, 30, 0];   // 1回の語数。0 は「すべて」
 
+  /* 出題のしかた。どれで解いても、復習の段階は同じものを使う */
+  var MODES = [
+    { id: 'en', name: '英→日', hint: '英単語を見て、意味を思い出します。' },
+    { id: 'ja', name: '日→英', hint: '意味を見て、英単語を思い出します。' },
+    { id: 'cloze', name: '穴埋め', hint: '例文の空所に入る語を思い出します。' },
+    { id: 'listen', name: '音声', hint: '発音だけを聞いて、意味を思い出します。' },
+    { id: 'choice', name: '4択', hint: '英単語の意味を4つから選びます。' }
+  ];
+
   var tab = 'review';
   var queue = [];     // この回で復習する語（term の配列）
   var past = [];      // 「1つ前に戻る」ための控え
   var shown = false;  // いま答えの面を見せているか
   var doneCount = 0;
+  var card = null;    // いま出している1枚。{ term, want, mode, note, gaps, opts, picked }
+
+  function modeId() {
+    var m = T.Settings.get('reviewMode');
+    return MODES.some(function (x) { return x.id === m; }) ? m : 'en';
+  }
+
+  /* 1枚を用意する。選んだ形式で出せない語は、近い形式に替えて理由を添える */
+  function deal(e) {
+    var want = modeId();
+    card = { term: e.term, want: want, mode: want, note: '', gaps: null, opts: null, picked: null };
+    if (want === 'cloze') {
+      card.gaps = e.example ? T.Quiz.locate(e.term, e.example.en) : null;
+      if (!card.gaps) { card.mode = 'ja'; card.note = '穴埋めにできる例文がないので、意味から思い出します。'; }
+    }
+    if (want === 'choice') {
+      card.opts = T.Quiz.choices(e, T.Vocab.all());
+      if (!card.opts) { card.mode = 'en'; card.note = '選択肢にできる語が足りないので、そのまま思い出します。'; }
+    }
+    if (card.mode === 'ja' && !e.ja) { card.mode = 'en'; card.note = '意味が未登録なので、英単語から思い出します。'; }
+    /* 開いた直後でまだ画面に触れていないときは、ブラウザが音を止めるので鳴らさない */
+    var ua = navigator.userActivation;
+    if (card.mode === 'listen' && !shown && (!ua || ua.hasBeenActive)) speak(e.term);
+  }
+  function speak(text) { T.TTS.speak(text, { rate: T.Settings.get('rate') }); }
+
+  function modesHTML() {
+    var now = modeId();
+    return '<div class="modes">' + MODES.map(function (m) {
+      return '<button data-mode="' + m.id + '"' + (m.id === now ? ' class="on"' : '') + '>' + m.name + '</button>';
+    }).join('') + '</div>';
+  }
 
   function mastered() { return T.Vocab.all().filter(function (e) { return (e.box || 0) >= MAX_BOX; }).length; }
 
@@ -144,6 +211,7 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
     queue = (n ? due.slice(0, n) : due).map(function (e) { return e.term; });
     past = [];
     shown = false;
+    card = null;
     doneCount = 0;
   }
 
@@ -185,7 +253,7 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
     if (!queue.length) {
       var left = T.Vocab.due().length, size = T.Settings.get('reviewSize');
       var n = size ? Math.min(size, left) : left;
-      main.innerHTML = renderStats() +
+      main.innerHTML = renderStats() + (left ? modesHTML() : '') +
         '<div class="card" style="text-align:center;padding:28px 16px">' +
         (left
           ? '<p style="margin:0 0 14px">' +
@@ -194,7 +262,9 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
             '<button class="btn btn-primary" id="start">' + n + ' 語を' + (doneCount ? '続ける' : 'はじめる') + '</button>' +
             '<div class="size"><span>1回の語数</span>' + SIZES.map(function (x) {
               return '<button data-size="' + x + '"' + (x === size ? ' class="on"' : '') + '>' + (x || 'すべて') + '</button>';
-            }).join('') + '</div>'
+            }).join('') + '</div>' +
+            '<p class="hint" style="margin-top:14px">' +
+              MODES.filter(function (m) { return m.id === modeId(); })[0].hint + '</p>'
           : '<p style="margin:0 0 6px;font-size:18px;font-weight:700">今日の復習は終わりです</p>' +
             '<p class="small muted" style="margin:0">' +
             (doneCount ? doneCount + ' 語を復習しました。' : '') +
@@ -206,43 +276,87 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
 
     var e = byTerm(queue[0]);
     if (!e) { queue.shift(); return render(); }
+    if (!card || card.term !== e.term || card.want !== modeId()) deal(e);
+    var mode = card.mode;
 
-    /* 判定のボタン。押すと次にいつ出るかを添える */
-    function judgeBtn(how, cls, label) {
+    main.innerHTML = renderStats() + modesHTML() +
+      '<div class="card card-wrap flash' + (mode === 'choice' ? ' short' : shown ? '' : ' tap') + '">' +
+        '<div>' + frontHTML(e) + (card.note && !shown ? '<div class="note">' + card.note + '</div>' : '') + '</div>' +
+        (shown ? '<div class="reveal">' + revealHTML(e) + '</div>' : '') +
+      '</div>' +
+      (mode === 'choice' && (!shown || card.picked !== null) ? optsHTML() : '') +
+      '<div class="judge">' + (shown ? judgeHTML(e)
+        : mode === 'choice' ? ''
+        : '<button class="btn btn-primary" id="show">' +
+            (mode === 'ja' || mode === 'cloze' ? '答えを見る' : '意味を見る') + '</button>') + '</div>' +
+      '<div class="progress">' + backBtn + '<span>残り ' + queue.length + ' 語</span></div>';
+  }
+
+  /* 見出し・品詞・発音ボタン */
+  function wordHTML(e) {
+    return '<div class="term">' + esc(e.term) + '</div>' + posHTML(e) +
+      '<button class="say" data-say="term">🔊 発音</button>';
+  }
+  function posHTML(e) { return e.pos ? '<div class="pos">（' + esc(T.posJa(e.pos)) + '）</div>' : ''; }
+
+  /* 表の面。答えになるもの（日→英・穴埋めの見出しと発音、音声のつづり）は出さない */
+  function frontHTML(e) {
+    if (card.mode === 'ja') return '<div class="ask">' + esc(T.Quiz.plainJa(e.ja)) + '</div>' + posHTML(e);
+    if (card.mode === 'listen') {
+      return '<button class="say listen" data-say="term">🔊 ' + (shown ? '発音' : 'もう一度聞く') + '</button>';
+    }
+    if (card.mode === 'cloze') {
+      var en = e.example.en, html = '', at = 0;
+      card.gaps.forEach(function (g) {
+        html += esc(en.slice(at, g[0])) +
+          (shown ? '<span class="hit">' + esc(en.slice(g[0], g[1])) + '</span>' : '<span class="gap"></span>');
+        at = g[1];
+      });
+      return '<div class="cloze">' + html + esc(en.slice(at)) + '</div>' +
+        '<div class="cloze-ja">' + esc(e.example.ja || T.Quiz.plainJa(e.ja)) + '</div>' +
+        (shown ? '<button class="say" data-say="ex">🔊 例文</button>' : '');
+    }
+    return wordHTML(e);
+  }
+
+  function revealHTML(e) {
+    var mode = card.mode;
+    return (mode === 'en' || mode === 'choice' ? '' : '<div class="answer">' + wordHTML(e) + '</div>') +
+      (mode === 'choice' && card.picked !== null ? ''   // 訳は、すぐ下に残る正解の選択肢で分かる
+        : '<div class="ja">' + esc(e.ja || '（意味が未登録）') + '</div>') +
+      (e.gloss ? '<div class="tip">' + esc(e.gloss) + '</div>' : '') +
+      (mode !== 'cloze' && e.example && e.example.en
+        ? '<div class="ex">' + esc(e.example.en) +
+          (e.example.ja ? '<div class="j">' + esc(e.example.ja) + '</div>' : '') +
+          '<button class="say" data-say="ex">🔊 例文</button></div>'
+        : '') +
+      '<div class="from">' + boxDots(e.box || 0) + (e.srcTitle ? '　' + esc(e.srcTitle) : '') + '</div>';
+  }
+
+  /* 4択。選んだあとは、正解と選んだものだけを残す（判定のボタンが画面の下に隠れないように） */
+  function optsHTML() {
+    var done = card.picked !== null;
+    return '<div class="opts">' + card.opts.map(function (o, i) {
+      var cls = !done ? '' : o.ok ? 'right' : i === card.picked ? 'wrong' : '';
+      if (done && !cls) return '';
+      return '<button data-opt="' + i + '"' + (cls ? ' class="' + cls + '"' : '') + (done ? ' disabled' : '') + '>' +
+        (cls === 'right' ? '○ ' : cls === 'wrong' ? '✕ ' : '') + esc(done ? o.ja : T.Quiz.plainJa(o.ja)) + '</button>';
+    }).join('') + (done ? '' : '<button class="dunno" data-opt="-1">わからない</button>') + '</div>';
+  }
+
+  /* 判定のボタン。押すと次にいつ出るかを添える。
+     4択は、外したら「忘れた」だけ、当たったら「あやしい」（まぐれ）か「できた」を選ぶ */
+  function judgeHTML(e) {
+    function btn(how, cls, label) {
       var d = T.Vocab.grade(e, how).days;
       return '<button class="btn ' + cls + '" data-judge="' + how + '">' + label +
         '<span class="in">' + (d ? d + '日後' : 'もう一度') + '</span></button>';
     }
-
-    main.innerHTML = renderStats() +
-      '<div class="card card-wrap flash' + (shown ? '' : ' tap') + '">' +
-        '<div>' +
-          '<div class="term">' + esc(e.term) + '</div>' +
-          (e.pos ? '<div class="pos">（' + esc(T.posJa(e.pos)) + '）</div>' : '') +
-          '<button class="say" data-say="term">🔊 発音</button>' +
-        '</div>' +
-        (shown
-          ? '<div class="reveal">' +
-              '<div class="ja">' + esc(e.ja || '（意味が未登録）') + '</div>' +
-              (e.gloss ? '<div class="tip">' + esc(e.gloss) + '</div>' : '') +
-              (e.example && e.example.en
-                ? '<div class="ex">' + esc(e.example.en) +
-                  (e.example.ja ? '<div class="j">' + esc(e.example.ja) + '</div>' : '') +
-                  '<button class="say" data-say="ex">🔊 例文</button></div>'
-                : '') +
-              '<div class="from">' + boxDots(e.box || 0) +
-                (e.srcTitle ? '　' + esc(e.srcTitle) : '') + '</div>' +
-            '</div>'
-          : '') +
-      '</div>' +
-      (shown
-        ? '<div class="judge">' +
-            judgeBtn('ng', 'btn-ng', '忘れた') +
-            judgeBtn('soso', 'btn-soso', 'あやしい') +
-            judgeBtn('ok', 'btn-ok', 'できた') +
-          '</div>'
-        : '<div class="judge"><button class="btn btn-primary" id="show">意味を見る</button></div>') +
-      '<div class="progress">' + backBtn + '<span>残り ' + queue.length + ' 語</span></div>';
+    var picked = card.mode === 'choice' && card.picked !== null;
+    var hit = picked && card.picked >= 0 && card.opts[card.picked].ok;
+    if (picked && !hit) return btn('ng', 'btn-ng', '次へ');
+    return (picked ? '' : btn('ng', 'btn-ng', '忘れた')) +
+      btn('soso', 'btn-soso', 'あやしい') + btn('ok', 'btn-ok', 'できた');
   }
 
   function nextDue() {
@@ -268,8 +382,10 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
     if (how === 'ng') queue.push(term);   // 忘れた語はこの回のうちにもう一度出す
     else doneCount++;
     shown = false;
+    card = null;
     T.TTS.cancel();
     render();
+    window.scrollTo(0, 0);
   }
 
   /* 押し間違いの取り消し。段階と期日を判定の前に戻し、答えを開いた状態で出し直す */
@@ -280,6 +396,7 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
     queue = p.queue;
     doneCount = p.done;
     shown = true;
+    card = null;
     T.TTS.cancel();
     render();
   }
@@ -399,6 +516,24 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
     var sz = t.closest('[data-size]');
     if (sz) { T.Settings.set('reviewSize', +sz.dataset.size); render(); return; }
 
+    /* 途中で形式を変えたら、いまの語から新しい形式で出し直す */
+    var md = t.closest('[data-mode]');
+    if (md) {
+      if (md.dataset.mode === modeId()) return;
+      T.Settings.set('reviewMode', md.dataset.mode);
+      T.TTS.cancel();
+      shown = false;
+      card = null;
+      render();
+      return;
+    }
+
+    var op = t.closest('[data-opt]');
+    if (op) {
+      if (card && card.picked === null) { card.picked = +op.dataset.opt; shown = true; render(); }
+      return;
+    }
+
     var j = t.closest('[data-judge]');
     if (j) { judge(j.dataset.judge); return; }
 
@@ -406,7 +541,7 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
     if (say) {
       var e = byTerm(queue[0]);
       var text = e && (say.dataset.say === 'ex' ? e.example && e.example.en : e.term);
-      if (text) { T.TTS.cancel(); T.TTS.speak(text, { rate: T.Settings.get('rate') }); }
+      if (text) speak(text);
       return;
     }
 

@@ -1,4 +1,4 @@
-/* 語彙帳（core.js の Vocab・例文の選び方）を確かめる。
+/* 語彙帳（core.js の Vocab・例文の選び方・出題の作り方）を確かめる。
    ブラウザは使わない。core.js をそのまま読み、localStorage だけを差し替える。
 
    使い方: リポジトリのルートで
@@ -72,5 +72,55 @@ assert.deepStrictEqual(ex(['announced'], 'announced'), ['The firm announced a pl
 assert.deepStrictEqual(ex(['plan'], 'They will _____ the plan by Friday.'), ['The firm announced a plan.', '発表した。'], '空所のある文は使わない');
 assert.strictEqual(ex(['merger'], 'merger は「合併」。', []), null);
 ok('例文はタップした文を優先し、使えないときは教材の文で補う');
+
+/* 穴埋め */
+const hits = (t, en) => { const r = T.Quiz.locate(t, en); return r && Array.from(r, x => en.slice(x[0], x[1])); };
+[
+  ['extend', 'The store extended its hours.', ['extended']],
+  ['operating cost', 'We cut operating costs.', ['operating costs']],
+  ['rise', 'Prices rose, and may be rising again.', ['rose', 'rising']],
+  ['supply', 'It supplies parts.', ['supplies']], ['ship', 'It shipped late.', ['shipped']],
+  ['rate', 'The rater was operating.', null],
+  ['pick up', 'Please pick the parcel up today.', ['pick', 'up']],
+  ['be equipped with', 'Rooms are equipped with fans.', ['equipped with']],
+  ['let someone know', 'Let the client know soon.', ['Let', 'know']],
+  ["one's way", 'He made his way home.', ['way']],
+  ['go ahead and do', 'Go ahead and start.', ['Go ahead and']],
+  ['merger', '', null], ['', 'Text.', null], ['~', 'Text.', null]
+].forEach(([t, en, want]) => assert.deepStrictEqual(hits(t, en), want, t + ' / ' + en));
+let total = 0, miss = 0;
+const words = [];
+const dir = path.join(__dirname, '..', 'data', 'news');
+fs.readdirSync(dir).filter(f => /^20.*\.json$/.test(f)).forEach(f => {
+  JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')).vocabulary.forEach(v => {
+    total++;
+    words.push(v);
+    if (!T.Quiz.locate(v.term, v.example.en)) miss++;
+  });
+});
+assert(miss / total < 0.02, '時事の例文で空所を作れない語が多い: ' + miss + '/' + total);
+ok('例文の中の変化形や離れた語句も空所にできる（時事 ' + total + ' 語のうち、できないのは ' + miss + ' 語）');
+
+/* 4択 */
+const E = (term, pos, ja) => ({ term, pos, ja });
+const book = [E('steady', '形', '安定した'), E('forecast', '名・動', '予測、見通し／予測する'), E('outlook', '名', '見通し'),
+  E('tenant', '名', '借り手'), E('lease', '名', '賃貸借契約'), E('delay', '名', '遅れ（遅延）'), E('projection', '名', '予測値')];
+for (let i = 0; i < 50; i++) {
+  const c = T.Quiz.choices(book[1], book);
+  assert.strictEqual(c.length, 4);
+  assert.deepStrictEqual(Array.from(c).filter(x => x.ok).map(x => x.ja), [book[1].ja]);
+  assert.deepStrictEqual(Array.from(c, x => x.ja).sort(), [book[1].ja, '借り手', '賃貸借契約', '遅れ（遅延）'].sort(),
+    '意味の重なる語は避け、同じ品詞を優先する');
+}
+assert.strictEqual(T.Quiz.choices(book[0], book.slice(0, 3)), null, '3つそろわない');
+assert.strictEqual(T.Quiz.choices(E('x', '名', ''), book), null, '訳が無い');
+words.slice(0, 200).forEach(w => {
+  const c = T.Quiz.choices(w, words);
+  assert(c && c.length === 4 && new Set(Array.from(c, x => x.ja)).size === 4, w.term);
+});
+assert.strictEqual(T.Quiz.plainJa('（契約などを）与えた、発注した（原形 award）'), '（契約などを）与えた、発注した');
+assert.strictEqual(T.Quiz.plainJa('〜する予定で（be due to do）'), '〜する予定で');
+assert.strictEqual(T.Quiz.plainJa('（make up）'), '（make up）', '何も残らなければそのまま');
+ok('4択は、意味の重ならない同じ品詞の語から選択肢を作る');
 
 console.log('\nすべて通りました');

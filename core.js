@@ -26,7 +26,7 @@
   }
 
   /* ---------- 設定 ---------- */
-  var SETTINGS_DEFAULT = { voiceURI: '', rate: 1, showJa: false, vocabJa: true, reviewSize: 20 };
+  var SETTINGS_DEFAULT = { voiceURI: '', rate: 1, showJa: false, vocabJa: true, reviewSize: 20, reviewMode: 'en' };
   var Settings = {
     all: function () {
       var s = read('settings', {}) || {};
@@ -267,6 +267,132 @@
     },
     count: function () { return Vocab.all().length; }
   };
+
+  /* ---------- 語彙帳の出題（穴埋め・4択） ---------- */
+  var Quiz = (function () {
+    /* 不規則に変わる語。先頭が原形。規則どおりの形（-s -ed -ing など）は forms が作る */
+    var IRREGULAR = {};
+    ('arise arose arisen|be am is are was were been being|bear bore borne|become became|begin began begun|' +
+     'break broke broken|bring brought|build built|buy bought|catch caught|choose chose chosen|come came|' +
+     'deal dealt|do does did done|draw drew drawn|drive drove driven|fall fell fallen|feel felt|find found|' +
+     'forbid forbade forbidden|get got gotten|give gave given|go went gone|grow grew grown|have has had|' +
+     'hold held|keep kept|know knew known|lay laid|lead led|leave left|lend lent|lose lost|make made|' +
+     'mean meant|meet met|overcome overcame|oversee oversaw overseen|pay paid|rise rose risen|run ran|' +
+     'say said|see saw seen|seek sought|sell sold|send sent|shrink shrank shrunk|speak spoke spoken|' +
+     'spend spent|stand stood|strike struck|take took taken|teach taught|tell told|think thought|' +
+     'throw threw thrown|undergo underwent undergone|undertake undertook undertaken|wear wore worn|win won|' +
+     'withdraw withdrew withdrawn|write wrote written|wind wound|man men|woman women|person people|foot feet|' +
+     'criterion criteria|half halves|shelf shelves').split('|').forEach(function (l) {
+      var a = l.split(' ');
+      IRREGULAR[a[0]] = a;
+    });
+
+    /* 1語の、文中でとりうる形を並べた正規表現 */
+    function forms(word) {
+      var w = word.toLowerCase(), out = [w].concat(IRREGULAR[w] || []);
+      if (/^[a-z-]*[a-z]{2}$/.test(w)) {
+        var cut = w.slice(0, -1), last = w.slice(-1);
+        out.push(w + 's', w + 'es', w + 'd', w + 'ed', w + 'ing');
+        if (last === 'e') out.push(cut + 'ing');
+        if (/[^aeiou]y$/.test(w)) out.push(cut + 'ies', cut + 'ied');
+        if (/[aeiou][bdglmnprt]$/.test(w)) out.push(w + last + 'ed', w + last + 'ing');
+      }
+      return '(?:' + out.sort(function (a, b) { return b.length - a.length; })
+        .map(function (x) { return x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }).join('|') + ')';
+    }
+
+    /* 目的語などが入る場所を表す語。語そのものは文に出ない */
+    var SLOT = /^(~|[AB]|sb|sth|someone|something|oneself|one's|someone's)$/;
+
+    /* 例文 en の中で、見出し term が（変化した形も含めて）出てくる範囲 [[始め, 終わり], …]。
+       pick up のような語句は、間に3語まで挟まっていても拾う（pick the parcel up なら2か所）。
+       見つからなければ null */
+    function locate(term, en) {
+      var text = String(en || '').replace(/[‘’]/g, "'");
+      var ws = String(term || '').replace(/[‘’]/g, "'").replace(/\([^)]*\)/g, ' ')
+        .replace(/[~〜…]|\.{3}/g, ' ~ ').trim().split(/\s+/).filter(Boolean);
+      if (ws.length > 1 && /^(be|to)$/i.test(ws[0])) ws.shift();
+      while (ws.length > 1 && /^(do|doing|-ing)$/i.test(ws[ws.length - 1])) ws.pop();
+
+      var parts = [[]];
+      ws.forEach(function (w) {
+        if (SLOT.test(w)) parts.push([]); else parts[parts.length - 1].push(w);
+      });
+      parts = parts.filter(function (x) { return x.length; });
+      if (!parts.length || !text) return null;
+
+      /* 戻り読み（lookbehind）は古い Safari で構文エラーになるので、前の1字も一緒に取る */
+      function search(ps) {
+        var re = new RegExp('(^|[^A-Za-z])' + ps.map(function (x) {
+          return '(' + x.map(forms).join('[ -]+') + ')';
+        }).join("((?: [A-Za-z0-9$%,'-]+){0,3} )") + '(?![A-Za-z])', 'gi');
+        var out = [], m;
+        while ((m = re.exec(text))) {
+          var at = m.index + m[1].length;
+          for (var i = 2; i < m.length; i++) {
+            if (i % 2 === 0) out.push([at, at + m[i].length]);
+            at += m[i].length;
+          }
+        }
+        return out.length ? out : null;
+      }
+      return search(parts) ||
+        (parts.length === 1 && ws.length > 1 ? search([ws.slice(0, 1), ws.slice(1)]) : null);
+    }
+
+    /* 訳を意味ごとに分ける。（ ）の補足と 〜 は比べるときに邪魔なので落とす */
+    function senses(ja) {
+      return String(ja || '').replace(/[（(][^）)]*[）)]/g, '').split(/[、。，,；;／\/・]/)
+        .map(function (x) { return x.replace(/[〜～~\s]/g, ''); }).filter(Boolean);
+    }
+    /* 問題として見せる訳。「（原形 award）」のように英語の入った補足は答えが分かるので落とす */
+    function plainJa(ja) {
+      var s = String(ja || '');
+      return s.replace(/[（(][^）)]*[A-Za-z]{2}[^）)]*[）)]/g, '').trim() || s;
+    }
+    function kanjiPairs(ja) {
+      var out = [], s = senses(ja).join(' ');
+      for (var i = 0; i + 1 < s.length; i++) if (/^[\u4e00-\u9fff\u30a0-\u30ff]{2}$/.test(s.substr(i, 2))) out.push(s.substr(i, 2));
+      return out;
+    }
+
+    function shuffle(a, rnd) {
+      for (var i = a.length - 1; i > 0; i--) {
+        var j = Math.floor(rnd() * (i + 1)), t = a[i];
+        a[i] = a[j]; a[j] = t;
+      }
+      return a;
+    }
+
+    /* 4択の選択肢 [{ ja, ok }]。間違いの3つは語彙帳のほかの語の訳から取る。
+       意味が重なる語は正解が2つになるので使わない。同じ品詞で、似た漢字を含まないものを優先する。
+       3つそろわなければ null */
+    function choices(entry, all, rnd) {
+      rnd = rnd || Math.random;
+      var mine = senses(entry && entry.ja);
+      if (!mine.length) return null;
+      var pos = posJa(entry.pos).split('・').filter(Boolean), pairs = kanjiPairs(entry.ja);
+
+      function clash(a, b) {
+        return a.some(function (x) { return b.some(function (y) { return x.indexOf(y) >= 0 || y.indexOf(x) >= 0; }); });
+      }
+      var pool = shuffle((all || []).filter(function (e) {
+        return e && Vocab.key(e.term) !== Vocab.key(entry.term) && senses(e.ja).length && !clash(mine, senses(e.ja));
+      }), rnd).map(function (e, i) {
+        var same = posJa(e.pos).split('・').some(function (p) { return pos.indexOf(p) >= 0; });
+        var near = kanjiPairs(e.ja).some(function (p) { return pairs.indexOf(p) >= 0; });
+        return { ja: e.ja, rank: (near ? 2 : 0) + (same ? 0 : 1), i: i };
+      }).sort(function (a, b) { return a.rank - b.rank || a.i - b.i; });
+
+      var out = [];
+      pool.forEach(function (x) {
+        if (out.length < 3 && !out.some(function (y) { return clash(senses(y.ja), senses(x.ja)); })) out.push({ ja: x.ja, ok: false });
+      });
+      return out.length < 3 ? null : shuffle(out.concat([{ ja: entry.ja, ok: true }]), rnd);
+    }
+
+    return { locate: locate, choices: choices, plainJa: plainJa };
+  })();
 
   /* ---------- 学習ログ ---------- */
   function todayKey(d) {
@@ -2375,7 +2501,7 @@
 
   global.TOEIC = {
     read: read, write: write,
-    Settings: Settings, Vocab: Vocab, Log: Log, Backup: Backup, TTS: TTS, AI: AI, posJa: posJa, exampleFor: exampleFor, contextExample: contextExample, dropWord: dropWord,
+    Settings: Settings, Vocab: Vocab, Quiz: Quiz, Log: Log, Backup: Backup, TTS: TTS, AI: AI, posJa: posJa, exampleFor: exampleFor, contextExample: contextExample, dropWord: dropWord,
     modal: modal, openSettings: openSettings,
     flash: flash, takeFlash: takeFlash, numberSets: numberSets, build: build,
     watchSelection: watchSelection, phrasePop: phrasePop,
