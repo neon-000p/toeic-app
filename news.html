@@ -2,14 +2,14 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="app-build" content="2026-12-26 cb24a34">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQZky+k1gQh6QMJGIRzx/w8aKR/sToE7dS39Y4ZJdsc=' 'sha256-huGrE5Dw7d/r15CQt87w0bLutrjtWUImwzqRufM5UDU=' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://generativelanguage.googleapis.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com; frame-src https://neon-000p.github.io https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'">
+<meta name="app-build" content="2026-12-26 9753219">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQZky+k1gQh6QMJGIRzx/w8aKR/sToE7dS39Y4ZJdsc=' 'sha256-5MpuIhHAFtGKixknjVddE9obcplwXQLXoZBX1ODqUpk=' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://generativelanguage.googleapis.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com; frame-src https://neon-000p.github.io https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>News | AkariEN</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="manifest" href="site.webmanifest">
-<link rel="stylesheet" href="style.css?v=23ddb6a4">
+<link rel="stylesheet" href="style.css?v=62f85a43">
 <script>/* 保存した配色と明るさを、描く前に当てる（読み込み後に切り替わってちらつかないように） */
 (function(){try{var s=JSON.parse(localStorage.getItem('toeic.settings')||'{}'),d=document.documentElement;var p=/^(teal|indigo|violet|sepia|graphite)$/.test(s.palette)?s.palette:'indigo';if(p!=='teal')d.setAttribute('data-palette',p);if(s.mode==='light'||s.mode==='dark')d.setAttribute('data-theme',s.mode)}catch(e){}})();</script>
 <style>
@@ -679,7 +679,7 @@ details.src[open]>summary::before{content:"▾ ";}
   "sources": []
 }
 </script>
-<script src="core.js?v=996a1aa6"></script>
+<script src="core.js?v=ae335217"></script>
 <script>
 (function () {
   'use strict';
@@ -729,6 +729,10 @@ details.src[open]>summary::before{content:"▾ ";}
       INDEX = [];
     }).then(function () {
       INDEX.sort(function (a, b) { return (b.id || '').localeCompare(a.id || ''); });
+      if (want && INDEX.length && !INDEX.some(function (it) { return it.id === want; })) {
+        T.toast('その教材はもう片づけられています。最新のものを開きました', 4000);
+        want = null;
+      }
       var id = want || (INDEX[0] && INDEX[0].id) || null;
       return load(id);
     }).catch(function (e) { fail(e); });
@@ -1138,6 +1142,12 @@ details.src[open]>summary::before{content:"▾ ";}
 
   /* ---- 語彙 ---- */
 
+  /* 語彙・キーワードの1件を、語彙帳に入れる形にする */
+  function bookEntry(v) {
+    return { term: v.term, pos: v.pos, ja: v.ja, gloss: v.gloss, example: v.example,
+             src: DATA.id, srcTitle: (DATA.title && DATA.title.ja) || '' };
+  }
+
   /* 語彙カード1枚 */
   function termCard(v) {
     var on = T.Vocab.has(v.term);
@@ -1146,7 +1156,7 @@ details.src[open]>summary::before{content:"▾ ";}
       '<div class="body">' +
         '<div class="vterm">' + esc(v.term) +
           '<button class="say-btn" data-say="' + esc(v.term) + '" title="単語を再生">▶</button>' +
-          (v.pos ? '<span class="vpos">（' + esc(T.posJa(v.pos)) + '）</span>' : '') + '</div>' +
+          (v.pos ? '<span class="vpos">（' + esc(T.posJa(v.pos)) + '）</span>' : '') + T.Freq.html(v.term) + '</div>' +
         '<div class="vja">' + esc(v.ja) + '</div>' +
         (v.gloss ? '<div class="vgloss">' + esc(v.gloss) + '</div>' : '') +
         (v.example ? '<div class="vex">' + esc(v.example.en) +
@@ -1191,6 +1201,7 @@ details.src[open]>summary::before{content:"▾ ";}
     return '<div class="card' + (showMean ? '' : ' terms-only') + '" id="vocabCard">' +
       '<div class="sec-head"><span class="sec-label">Vocabulary</span>' +
         '<span class="sec-tools">' +
+          T.bulkButton((DATA.vocabulary || []).map(function (v) { return v.term; })) +
           '<button class="btn btn-sm icon' + (showMean ? ' on' : '') + '" id="toggleVocabJa" title="' +
             (showMean ? '英単語だけにする' : '意味を出す') + '">訳</button>' +
         '</span></div>' +
@@ -1418,10 +1429,7 @@ details.src[open]>summary::before{content:"▾ ";}
         .filter(function (x) { return x && x.term === term; })[0] || { term: term };
       if (T.Vocab.has(term)) T.dropWord(term, render);
       else {
-        T.Vocab.add({
-          term: v.term, pos: v.pos, ja: v.ja, gloss: v.gloss, example: v.example,
-          src: DATA.id, srcTitle: (DATA.title && DATA.title.ja) || ''
-        });
+        T.Vocab.add(bookEntry(v));
         T.toast('語彙帳に追加しました');
       }
       render(); return;
@@ -1460,6 +1468,12 @@ details.src[open]>summary::before{content:"▾ ";}
           return;
         }
       }
+      render();
+      return;
+    }
+
+    if (t.id === 'addAll') {
+      T.addWords((DATA.vocabulary || []).map(bookEntry), render);
       render();
       return;
     }

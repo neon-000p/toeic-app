@@ -123,4 +123,36 @@ assert.strictEqual(T.Quiz.plainJa('〜する予定で（be due to do）'), '〜�
 assert.strictEqual(T.Quiz.plainJa('（make up）'), '（make up）', '何も残らなければそのまま');
 ok('4択は、意味の重ならない同じ品詞の語から選択肢を作る');
 
+/* 苦手・期日前の復習 */
+let g = V.grade({ box: 3, due: day(3) }, 'ok');
+assert.deepStrictEqual([g.box, g.days, g.due], [3, 3, day(3)], '期日前の「できた」では進めない');
+g = V.grade({ box: 5, due: day(3) }, 'soso');
+assert.deepStrictEqual([g.box, g.days, g.due], [4, 3, day(3)], '期日前の「あやしい」で先へ延ばさない');
+g = V.grade({ box: 5, due: day(12) }, 'soso');
+assert.deepStrictEqual([g.box, g.days, g.due], [4, 8, day(8)]);
+assert.strictEqual(V.grade({ box: 3, due: day(3) }, 'ng').box, 0);
+assert.strictEqual(V.grade({ box: 3, due: day(0) }, 'ok').box, 4, '期日の当日は進む');
+put([{ term: 'a', miss: 2, box: 3 }, { term: 'b', miss: 5, box: 0 }, { term: 'c', miss: 1 }, { term: 'd', miss: 9, box: 4 }, { term: 'e' }]);
+assert.deepStrictEqual(Array.from(V.weak(), e => e.term), ['b', 'a']);
+ok('苦手な語を、忘れた回数の多い順に選ぶ。期日前の語は「できた」でも進めない');
+
+/* まとめて登録 */
+put([{ term: 'Lease', box: 3 }, { term: 'gone', deleted: true }]);
+assert.deepStrictEqual(Array.from(V.addAll([{ term: 'lease' }, { term: 'gone', ja: '復活' }, { term: 'x', pos: 'n' }, { term: 'X' }, { term: ' ' }, null])), ['gone', 'x']);
+assert.deepStrictEqual(Array.from(V.raw(), e => e.term).sort(), ['Lease', 'gone', 'x']);
+assert.deepStrictEqual([get('Lease').box, get('gone').ja, get('x').pos], [3, '復活', '名']);
+assert.strictEqual(V.add({ term: 'x' }), false);
+V.merge([{ term: 'y', miss: 4 }]);
+assert.strictEqual(get('y').miss, 4, '持ち出しで忘れた回数も運ぶ');
+ok('まとめて登録は、もうある語の記録に触れない');
+
+/* 出典 */
+const from = (src, srcTitle) => { const s = T.sourceOf({ src, srcTitle }); return [s.label, s.href]; };
+assert.deepStrictEqual(from('2026-12-26-0535', '米ニューエラ'), ['News', 'news.html?id=2026-12-26-0535']);
+assert.deepStrictEqual(from('2026-12-13-0408-2', 'Part 3 会議室'), ['Part 3', 'part3.html?id=2026-12-13-0408-2']);
+assert.deepStrictEqual(from('2026-12-13-0408', 'Part 5 '), ['Part 5', 'part5.html?id=2026-12-13-0408']);
+assert.deepStrictEqual(from('', ''), ['その他', '']);
+assert.deepStrictEqual(from('javascript:x', 'y'), ['その他', '']);
+ok('出典から、元の教材のページが決まる');
+
 console.log('\nすべて通りました');

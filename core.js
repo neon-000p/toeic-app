@@ -151,14 +151,23 @@
   /* ---------- 語彙帳 ---------- */
   /* 1件 = { term, pos, ja, gloss, example, src, srcTitle, addedAt, updatedAt, box }
      box は間隔反復の段階（0=未学習）。due は次に復習する日（一度も復習していなければ空）。
+     miss は「忘れた」を押した回数。
      消した語は配列から抜かず { term, deleted: true, updatedAt } を残す（墓標）。
      抜いてしまうと、別の端末と同期したときに消した語が戻ってくるため。
      all() などの外向きの窓口は墓標を見せない。 */
   function nowIso() { return new Date().toISOString(); }
+  /* 今日から、日付（YYYY-MM-DD）までの日数 */
+  function daysUntil(day) {
+    var a = day.split('-'), n = new Date();
+    return Math.round((Date.UTC(+a[0], a[1] - 1, +a[2]) - Date.UTC(n.getFullYear(), n.getMonth(), n.getDate())) / 86400000);
+  }
+
   /* 間隔反復。できた回数が増えるほど次に会うまでを延ばす（段階1〜6の日数） */
   var REVIEW_DAYS = [1, 2, 4, 8, 16, 32];
   var Vocab = {
     MAX_BOX: REVIEW_DAYS.length,
+    /* 同期で置ける大きさ（Firestore のルールの 800,000 字）に対する割合。1語はおよそ370字 */
+    fill: function () { return JSON.stringify(Vocab.raw()).length / 800000; },
     /* 墓標を含む生の配列。同期と内部の書き換えだけが使う */
     raw: function () { var v = read('vocab', []); return Array.isArray(v) ? v : []; },
     all: function () { return Vocab.raw().filter(function (e) { return e && !e.deleted; }); },
@@ -167,20 +176,26 @@
       var k = Vocab.key(term);
       return Vocab.all().some(function (e) { return Vocab.key(e.term) === k; });
     },
-    add: function (entry) {
-      var k = Vocab.key(entry.term);
-      if (!k) return false;
-      if (Vocab.has(entry.term)) return false;
-      var t = nowIso();
-      var list = Vocab.raw().filter(function (e) { return Vocab.key(e.term) !== k; });  // 墓標は置き換える
-      list.push({
-        term: entry.term, pos: posJa(entry.pos), ja: entry.ja || '',
-        gloss: entry.gloss || '', example: entry.example || null,
-        src: entry.src || '', srcTitle: entry.srcTitle || '',
-        addedAt: t, updatedAt: t, box: 0
+    add: function (entry) { return Vocab.addAll([entry]).length > 0; },
+    /* まとめて登録する。もうある語は飛ばし、足した見出しを返す */
+    addAll: function (entries) {
+      var have = {}, fresh = {}, added = [], t = nowIso();
+      Vocab.all().forEach(function (e) { have[Vocab.key(e.term)] = 1; });
+      (entries || []).forEach(function (entry) {
+        var k = Vocab.key(entry && entry.term);
+        if (!k || have[k]) return;
+        have[k] = fresh[k] = 1;
+        added.push({
+          term: entry.term, pos: posJa(entry.pos), ja: entry.ja || '',
+          gloss: entry.gloss || '', example: entry.example || null,
+          src: entry.src || '', srcTitle: entry.srcTitle || '',
+          addedAt: t, updatedAt: t, box: 0
+        });
       });
-      write('vocab', list);
-      return true;
+      if (added.length) {
+        write('vocab', Vocab.raw().filter(function (e) { return !fresh[Vocab.key(e.term)]; }).concat(added));  // 墓標は置き換える
+      }
+      return added.map(function (e) { return e.term; });
     },
     /* 消した1件を返す（restore に渡すと、復習の記録ごと元に戻る）。無ければ null */
     remove: function (term) {
@@ -215,16 +230,28 @@
     /* 復習の結果から、次の段階と日数を決める。
          ok   できた   … 1段階進める
          soso あやしい … 1段階だけ戻す
-         ng   忘れた   … 最初から。days が 0 なので、この回のうちにもう一度出す */
+         ng   忘れた   … 最初から。days が 0 なので、この回のうちにもう一度出す
+       まだ期日が来ていない語（苦手な語だけの復習で出る）は、「できた」でも段階と期日を変えない。
+       間をあけずに解けても、覚えた証拠にはならないため */
     grade: function (entry, how) {
       var box = Math.max(0, Math.min((entry && entry.box) || 0, REVIEW_DAYS.length));
+      var early = entry && entry.due && entry.due > todayKey() ? entry.due : '';
+      if (early && how === 'ok') return { box: box, days: daysUntil(early), due: early };
       if (how === 'ok') box = Math.min(box + 1, REVIEW_DAYS.length);
       else if (how === 'soso') box = Math.max(box - 1, 0);
       else return { box: 0, days: 0, due: todayKey() };
       var days = box ? REVIEW_DAYS[box - 1] : 1;
       var d = new Date();
       d.setDate(d.getDate() + days);
+      /* 期日前に「あやしい」としたのに、元の期日より先へ延びることがないように */
+      if (early && early < todayKey(d)) return { box: box, days: daysUntil(early), due: early };
       return { box: box, days: days, due: todayKey(d) };
+    },
+    /* 苦手な語：「忘れた」が2回以上あり、まだ間隔が8日に届いていない。
+       8日あけても思い出せるようになったら、苦手から外れる */
+    isWeak: function (e) { return (e.miss || 0) >= 2 && (e.box || 0) < 4; },
+    weak: function () {
+      return Vocab.all().filter(Vocab.isWeak).sort(function (a, b) { return (b.miss || 0) - (a.miss || 0); });
     },
     /* 1件を部分更新する。復習結果（box と次回の期日）を書き戻すのに使う */
     update: function (term, patch) {
@@ -258,7 +285,7 @@
           term: e.term, pos: posJa(e.pos), ja: e.ja || '', gloss: e.gloss || '',
           example: e.example || null, src: e.src || '', srcTitle: e.srcTitle || '',
           addedAt: e.addedAt || nowIso(), updatedAt: nowIso(),
-          box: e.box || 0, due: e.due || '', reviewedAt: e.reviewedAt || ''
+          box: e.box || 0, due: e.due || '', reviewedAt: e.reviewedAt || '', miss: e.miss || 0
         });
       });
       tombs.forEach(function (e) { if (!have[Vocab.key(e.term)]) list.push(e); });
@@ -267,6 +294,53 @@
     },
     count: function () { return Vocab.all().length; }
   };
+
+  /* ---------- 出典 ----------
+     語彙帳の1件がどの教材から来たか。Part 3〜7 は id の形が時事と同じなので、
+     srcTitle の頭の「Part 3 」で見分ける。{ kind, label, title, href }。教材が分からなければ href は空 */
+  function sourceOf(entry) {
+    var title = (entry && entry.srcTitle) || '', id = (entry && entry.src) || '';
+    var m = title.match(/^Part ([3-7])(?: |$)/);
+    var known = /^\d{4}-\d{2}-\d{2}/.test(id);
+    var kind = m ? 'part' + m[1] : known ? 'news' : '';
+    return {
+      kind: kind,
+      label: m ? 'Part ' + m[1] : kind ? 'News' : 'その他',
+      title: title,
+      href: kind && known ? kind + '.html?id=' + encodeURIComponent(id) : ''
+    };
+  }
+
+  /* ---------- 何本の教材に出てくる語か ----------
+     data/words.json（tools/word-freq.js が作る）を初めて使うときに1度だけ読む。
+     読めるまでは空の印を置いておき、届いたら埋める。読めなくてもほかには影響しない */
+  var Freq = (function () {
+    var words = null, loading = null;
+    function text(term) {
+      var n = get(term);
+      return n ? n + '本に登場' : '';
+    }
+    function get(term) {
+      var k = Vocab.key(term);
+      return words && Object.prototype.hasOwnProperty.call(words, k) ? words[k] : 0;
+    }
+    function load() {
+      if (!loading) {
+        loading = fetch('data/words.json').then(function (r) { return r.ok ? r.json() : {}; }).then(function (j) {
+          words = (j && j.words) || {};
+          Array.prototype.forEach.call(document.querySelectorAll('.freq[data-freq]'), function (x) {
+            x.textContent = text(x.dataset.freq);
+          });
+        }).catch(function () { words = {}; });
+      }
+      return loading;
+    }
+    function html(term) {
+      load();
+      return '<span class="freq" data-freq="' + esc(term) + '" title="この語が出てくる教材の数">' + text(term) + '</span>';
+    }
+    return { get: get, load: load, html: html, ready: function () { return !!words; } };
+  })();
 
   /* ---------- 語彙帳の出題（穴埋め・4択） ---------- */
   var Quiz = (function () {
@@ -2485,6 +2559,24 @@
     } });
   }
 
+  /* 語彙ステップの「全部☆」。もう全部入っていれば押せなくする
+     （一度に外すと復習の記録がまとめて消えるので、外すのは1語ずつ） */
+  function bulkButton(terms) {
+    if (!terms.length) return '';
+    var left = terms.filter(function (t) { return !Vocab.has(t); }).length;
+    return '<button class="btn btn-sm" id="addAll"' + (left ? '' : ' disabled') + ' title="' +
+      (left ? 'この教材の語をまとめて語彙帳に追加' : 'すべて語彙帳に入っています') + '">' + (left ? '全部☆' : '全部★') + '</button>';
+  }
+  function addWords(entries, after) {
+    var added = Vocab.addAll(entries);
+    if (!added.length) return;
+    toast(added.length + ' 語を語彙帳に追加しました', 0, { label: '元に戻す', fn: function () {
+      added.forEach(function (t) { Vocab.remove(t); });
+      toast('元に戻しました');
+      if (after) after();
+    } });
+  }
+
   /* ページをまたいで一度だけ出す短い知らせ。
      Finish のあとホームに戻り、そこで「Done」を出すために使う。
      タブを閉じたら消えてよいので sessionStorage に置く。 */
@@ -2501,7 +2593,7 @@
 
   global.TOEIC = {
     read: read, write: write,
-    Settings: Settings, Vocab: Vocab, Quiz: Quiz, Log: Log, Backup: Backup, TTS: TTS, AI: AI, posJa: posJa, exampleFor: exampleFor, contextExample: contextExample, dropWord: dropWord,
+    Settings: Settings, Vocab: Vocab, Quiz: Quiz, Freq: Freq, sourceOf: sourceOf, Log: Log, Backup: Backup, TTS: TTS, AI: AI, posJa: posJa, exampleFor: exampleFor, contextExample: contextExample, dropWord: dropWord, bulkButton: bulkButton, addWords: addWords,
     modal: modal, openSettings: openSettings,
     flash: flash, takeFlash: takeFlash, numberSets: numberSets, build: build,
     watchSelection: watchSelection, phrasePop: phrasePop,
