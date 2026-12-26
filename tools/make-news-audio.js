@@ -22,14 +22,11 @@
 const fs = require('fs');
 const path = require('path');
 const lib = require('./tts-lib');
+const { candidates } = require('./news-voice');
 
 const ROOT = path.resolve(__dirname, '..');
 const DIR = path.join(ROOT, 'data', 'news');
 const AUDIO_DIR = path.join(DIR, 'audio');
-
-/* 読み手は1人。記事ごとに変えない。
-   Part 3 の女性（W = Kore）と紛れないよう、別の女性の声にする。 */
-const VOICE = process.env.NEWS_TTS_VOICE || 'Leda';
 const KBPS = 32;   /* 1人が淡々と読むだけなので、会話より落として容量を抑える */
 
 /* 段落をまたいで1本の列にする。アプリの data-i と同じ並びにしないと、
@@ -42,7 +39,7 @@ function flatSentences(pack) {
   return out;
 }
 
-async function build(file, force) {
+async function build(file, force, prev) {
   const pack = JSON.parse(fs.readFileSync(file, 'utf8'));
   const id = pack.id || path.basename(file, '.json');
   const sents = flatSentences(pack);
@@ -62,12 +59,27 @@ async function build(file, force) {
 
   const dir = path.join(AUDIO_DIR, id);
   const lines = [];
+  const cands = candidates(prev);
+  let v = cands.shift();
+  console.log(`  声: ${v.voice}（${v.accent}）`);
   for (let i = 0; i < sents.length; i++) {
     const base = String(i).padStart(2, '0');
     process.stdout.write(`  ${i + 1}/${sents.length} `);
-    const pcm = await lib.tts(
-      { text: lib.speechText(sents[i].en), style: 'clear, at a steady pace, as a news reader would' },
-      lib.oneVoice(VOICE));
+    let pcm;
+    try {
+      pcm = await lib.tts(
+        { text: lib.speechText(sents[i].en), style: 'clear, at a steady pace, as a news reader would' },
+        lib.oneVoice(v.voice, v.lang));
+    } catch (e) {
+      /* 声そのものが使えなくなったとき（廃止など）は、次の国の声で頭から作り直す。
+         途中で声が替わらないよう、1つの教材は必ず同じ声でそろえる。 */
+      if (!/^(400|404):/.test(e.message) || !cands.length) throw e;
+      console.log(`${v.voice} が使えません（${e.message}）`);
+      v = cands.shift();
+      console.log(`  声を ${v.voice}（${v.accent}）に替えてやり直します`);
+      lines.length = 0; i = -1;
+      continue;
+    }
     const r = lib.writeAudio(dir, base, [pcm], KBPS);
     lib.trimSilence(path.join(dir, r.name), KBPS);
     lines.push(`audio/${id}/${r.name}`);
@@ -77,7 +89,8 @@ async function build(file, force) {
   const bytes = lines.reduce((n, f) => n + fs.statSync(path.join(DIR, f)).size, 0);
   pack.audio = {
     lines,
-    voice: VOICE,
+    voice: v.voice,
+    accent: v.accent,
     bytes,
     model: lib.MODEL,
     madeAt: new Date().toISOString()
@@ -85,6 +98,19 @@ async function build(file, force) {
   fs.writeFileSync(file, JSON.stringify(pack, null, 2) + '\n');
   console.log(`  → data/news/audio/${id}/ に ${lines.length} 本（合計 ${Math.round(bytes / 1024)} KB）`);
   return true;
+}
+
+/* 1つ前の、音声がある教材の audio。次の国を決めるのに使う */
+function audioBefore(file) {
+  const name = path.basename(file);
+  const names = fs.readdirSync(DIR)
+    .filter((f) => f.endsWith('.json') && f !== 'index.json' && f !== 'history.json' && f < name)
+    .sort().reverse();
+  for (const f of names) {
+    const a = JSON.parse(fs.readFileSync(path.join(DIR, f), 'utf8')).audio;
+    if (a) return a;
+  }
+  return null;
 }
 
 /* ---------------- 入口 ---------------- */
@@ -112,7 +138,7 @@ async function build(file, force) {
 
   let made = 0;
   for (const f of files) {
-    try { if (await build(f, force)) made++; }
+    try { if (await build(f, force, audioBefore(f))) made++; }
     catch (e) {
       console.error(`${path.basename(f)}: 失敗 — ${e.message}`);
       process.exitCode = 1;

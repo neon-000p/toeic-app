@@ -2,8 +2,8 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="app-build" content="2026-12-26 1242632">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQZky+k1gQh6QMJGIRzx/w8aKR/sToE7dS39Y4ZJdsc=' 'sha256-5MpuIhHAFtGKixknjVddE9obcplwXQLXoZBX1ODqUpk=' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://generativelanguage.googleapis.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com; frame-src https://neon-000p.github.io https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'">
+<meta name="app-build" content="2026-12-26 a3f3bde">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQZky+k1gQh6QMJGIRzx/w8aKR/sToE7dS39Y4ZJdsc=' 'sha256-SlrDph34vC2OvFcYR6wnWQPfTeQWxyW7gKv+oWpHAGE=' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://generativelanguage.googleapis.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com; frame-src https://neon-000p.github.io https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>News | AkariEN</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -1119,6 +1119,15 @@ details.src[open]>summary::before{content:"▾ ";}
     }).join('');
   }
 
+  /* 録音済みの音声がどこの国の英語か。教材ごとに米→英→豪→加と替わる。
+     accent が無いのは国を替える前の教材で、すべて米国の声。 */
+  var ACCENTS = { 'en-US': 'アメリカ', 'en-GB': 'イギリス', 'en-AU': 'オーストラリア', 'en-CA': 'カナダ' };
+  function accentNote() {
+    var a = DATA && DATA.audio;
+    var name = a && a.lines && a.lines.length ? ACCENTS[a.accent || 'en-US'] : '';
+    return name ? '<p class="small muted" id="accentNote" style="margin:0 0 6px">読み上げ：' + name + '英語</p>' : '';
+  }
+
   function viewTrans() {
     var showJa = T.Settings.get('showJa');
     var rate = T.Settings.get('rate');
@@ -1131,6 +1140,7 @@ details.src[open]>summary::before{content:"▾ ";}
             (showJa ? '和訳を隠す' : '和訳を出す') + '">訳</button>' +
           '<button class="btn btn-sm icon" id="copyAll" title="英文をすべてコピー" aria-label="英文をすべてコピー"><svg class="ico" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg></button>' +
         '</span></div>' +
+      accentNote() +
       lineRows('sum') +
       '<hr class="sep">' +
       '<div class="rate-row"><span class="small muted" style="flex:none">速度</span>' +
