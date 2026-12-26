@@ -220,6 +220,28 @@ async function settle(dev) {
   assert(!B.T.Vocab.has('tariff'), 'B でも戻ってこない');
   console.log('ok 5 削除・復習・設定の変更が届き、消した語は戻らない');
 
+  /* 例文を補っても、別の端末の新しい復習は消えない。例文は届く */
+  const noEx = { ja: '停止', box: 1, due: '2026-10-01', example: null };
+  A.T.Vocab.add(Object.assign({ term: 'halt' }, noEx));
+  await A.T.Sync.run(); await settle(A);
+  await B.T.Sync.run(); await settle(B);
+  await tick(5);
+  A.T.Vocab.update('halt', { box: 4 });
+  await A.T.Sync.run(); await settle(A);
+  await tick(5);
+  B.T.Vocab.setExamples({ halt: { en: 'Work came to a halt.', ja: '' } });   // B は A の復習をまだ知らない
+  await B.T.Sync.run(); await settle(B);
+  const halt = d => d.T.Vocab.all().filter(e => e.term === 'halt')[0];
+  assert.strictEqual(halt(B).box, 4, 'A の復習が残る');
+  B.T.Vocab.setExamples({ halt: { en: 'Work came to a halt.', ja: '' } });
+  await B.T.Sync.run(); await settle(B);
+  await A.T.Sync.run(); await settle(A);
+  assert.deepStrictEqual([halt(A).box, halt(A).example && halt(A).example.en], [4, 'Work came to a halt.'], '例文が A に届く');
+  A.T.Vocab.remove('halt');
+  await A.T.Sync.run(); await settle(A);
+  await B.T.Sync.run(); await settle(B);
+  console.log('ok 5-2 例文を補っても別の端末の復習は消えず、例文は届く');
+
   /* 6. 消した語をもう一度登録すると、また届く */
   A.T.Vocab.add({ term: 'tariff', ja: '関税' });
   await A.T.Sync.run(); await settle(A);
