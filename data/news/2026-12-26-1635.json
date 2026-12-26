@@ -1,0 +1,488 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-26-1635",
+  "date": "2026-12-26",
+  "time": "16:35",
+  "createdAt": "2026-12-26T16:35:00+09:00",
+  "genre": "小売・消費",
+  "genreEn": "Retail & Consumer",
+  "sample": false,
+  "title": {
+    "en": "More UK Shoppers to Join Boxing Day Sales but Spend Less",
+    "ja": "英年末セール、客は増えても支出は減少へ"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "More people in the UK plan to shop in this year's Boxing Day sales, but they are likely to spend less.",
+            "ja": "英国では、今年のボクシングデーのセールで買い物をする予定の人が増えているが、使う金額は減りそうだ。"
+          },
+          {
+            "en": "Boxing Day, December 26, is a major discount day for British retailers.",
+            "ja": "12月26日のボクシングデーは、英国の小売業者にとって大規模な割引の日である。"
+          },
+          {
+            "en": "According to a survey by Barclays, 37% of adults intend to take part, up from 26% last year.",
+            "ja": "バークレイズの調査によると、成人の37%が参加するつもりで、昨年の26%から増えた。"
+          },
+          {
+            "en": "However, total spending is likely to fall to about £3 billion, from £3.6 billion in 2025.",
+            "ja": "しかし、支出の総額は2025年の36億ポンドから約30億ポンドに減る見通しだ。"
+          },
+          {
+            "en": "The average shopper has a budget of £145.",
+            "ja": "買い物客の予算は平均145ポンドである。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The cost of living is a key factor, and 82% of adults say it will affect their purchases.",
+            "ja": "生活費が大きな要因で、成人の82%が買い物に影響すると答えている。"
+          },
+          {
+            "en": "Shoppers are putting more essentials, such as food and drink, on their lists.",
+            "ja": "買い物客は、食品や飲料などの必需品をより多く買い物リストに入れている。"
+          },
+          {
+            "en": "Two-thirds of consumers feel that Christmas sales no longer offer the same value for money.",
+            "ja": "消費者の3分の2は、クリスマスのセールには以前ほどのお得感がないと感じている。"
+          },
+          {
+            "en": "Many also question whether the discounts are as generous as they seem.",
+            "ja": "割引が見かけほど大きいのか、疑問に思う人も多い。"
+          },
+          {
+            "en": "In addition, some shoppers are waiting, as 65% plan to look for bargains in January.",
+            "ja": "さらに、65%が1月にお買い得品を探す予定で、購入を待つ人もいる。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "What percentage of adults plan to take part in the Boxing Day sales this year?",
+      "promptJa": "今年、ボクシングデーのセールに参加する予定の成人は何パーセントですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "26%",
+          "ja": "26%"
+        },
+        {
+          "key": "B",
+          "text": "37%",
+          "ja": "37%"
+        },
+        {
+          "key": "C",
+          "text": "65%",
+          "ja": "65%"
+        },
+        {
+          "key": "D",
+          "text": "82%",
+          "ja": "82%"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落3文目に 37% of adults intend to take part とある。(A) の26%は昨年の割合（up from 26% last year）。(C) の65%は1月にお買い得品を探す予定の人の割合で、ボクシングデーの数字ではない。(D) の82%は、生活費が買い物に影響すると答えた人の割合である。",
+      "evidence": {
+        "p": 0,
+        "s": 2
+      },
+      "tip": "割合が複数出る文章では、「何の割合か」と「いつの数字か」を確かめる。up from の後ろの数字は、今年ではなく以前の値である。"
+    },
+    {
+      "id": "q2",
+      "type": "not",
+      "prompt": "What is NOT mentioned as a reason why shoppers are being careful?",
+      "promptJa": "買い物客が慎重になっている理由として、述べられていないものはどれですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "The cost of living",
+          "ja": "生活費"
+        },
+        {
+          "key": "B",
+          "text": "Doubts about the size of discounts",
+          "ja": "割引の大きさへの疑問"
+        },
+        {
+          "key": "C",
+          "text": "A lack of products in stores",
+          "ja": "店の商品不足"
+        },
+        {
+          "key": "D",
+          "text": "A feeling that sales offer less value",
+          "ja": "セールのお得感の低下"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。店の商品が足りないという話は本文に出てこない。(A) は第2段落1文目の The cost of living is a key factor、(B) は4文目の question whether the discounts are as generous as they seem、(D) は3文目の no longer offer the same value for money と一致する。理由は第2段落の最初の文から順に述べられている。",
+      "evidence": {
+        "p": 1,
+        "s": 0
+      },
+      "tip": "NOT問題は、本文と合う選択肢を1つずつ消していく。question whether が doubts に言い換えられているように、同じ内容が別の語で書かれている点に注意する。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "retailer",
+      "pos": "名",
+      "ja": "小売業者",
+      "gloss": "",
+      "example": {
+        "en": "The retailer will open two new stores in spring.",
+        "ja": "その小売業者は春に2店舗を新規に開く。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "intend",
+      "pos": "動",
+      "ja": "〜するつもりだ、意図する",
+      "gloss": "",
+      "example": {
+        "en": "We intend to hire five new staff members this year.",
+        "ja": "当社は今年、新しいスタッフを5名採用するつもりだ。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "take part",
+      "pos": "熟",
+      "ja": "参加する",
+      "gloss": "",
+      "example": {
+        "en": "All managers must take part in the training session.",
+        "ja": "管理職は全員、その研修に参加しなければならない。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "budget",
+      "pos": "名・動",
+      "ja": "予算／予算を立てる",
+      "gloss": "",
+      "example": {
+        "en": "The marketing team stayed within its budget.",
+        "ja": "マーケティング部は予算内に収めた。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "affect",
+      "pos": "動",
+      "ja": "影響を与える",
+      "gloss": "",
+      "example": {
+        "en": "The road work will affect our delivery schedule.",
+        "ja": "道路工事は当社の配送予定に影響する。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "essential",
+      "pos": "名・形",
+      "ja": "必需品／不可欠な",
+      "gloss": "",
+      "example": {
+        "en": "The hotel shop sells travel essentials such as toothbrushes.",
+        "ja": "そのホテルの売店は、歯ブラシなど旅行の必需品を売っている。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "value for money",
+      "pos": "熟",
+      "ja": "値段に見合う価値、お得感",
+      "gloss": "",
+      "example": {
+        "en": "This restaurant offers good value for money.",
+        "ja": "このレストランは値段の割に満足度が高い。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "generous",
+      "pos": "形",
+      "ja": "気前のよい、（量や額が）たっぷりの",
+      "gloss": "",
+      "example": {
+        "en": "The company offers a generous benefits package.",
+        "ja": "その会社は手厚い福利厚生を提供している。"
+      }
+    }
+  ],
+  "glossary": {
+    "retailers": {
+      "lemma": "retailer",
+      "pos": "名",
+      "ja": "小売業者",
+      "note": ""
+    },
+    "according": {
+      "lemma": "according",
+      "pos": "副",
+      "ja": "（〜に）よれば",
+      "note": "according to で「〜によれば」"
+    },
+    "survey": {
+      "lemma": "survey",
+      "pos": "名",
+      "ja": "調査",
+      "note": ""
+    },
+    "intend": {
+      "lemma": "intend",
+      "pos": "動",
+      "ja": "〜するつもりだ",
+      "note": "intend to do の形で使う"
+    },
+    "part": {
+      "lemma": "part",
+      "pos": "名",
+      "ja": "参加、部分",
+      "note": "take part で「参加する」"
+    },
+    "total": {
+      "lemma": "total",
+      "pos": "形",
+      "ja": "合計の",
+      "note": ""
+    },
+    "spending": {
+      "lemma": "spending",
+      "pos": "名",
+      "ja": "支出",
+      "note": "動詞 spend から来た名詞"
+    },
+    "fall": {
+      "lemma": "fall",
+      "pos": "動",
+      "ja": "減る、下がる",
+      "note": ""
+    },
+    "average": {
+      "lemma": "average",
+      "pos": "形",
+      "ja": "平均的な",
+      "note": ""
+    },
+    "budget": {
+      "lemma": "budget",
+      "pos": "名",
+      "ja": "予算",
+      "note": ""
+    },
+    "factor": {
+      "lemma": "factor",
+      "pos": "名",
+      "ja": "要因",
+      "note": ""
+    },
+    "affect": {
+      "lemma": "affect",
+      "pos": "動",
+      "ja": "影響を与える",
+      "note": "名詞は effect（影響）"
+    },
+    "purchases": {
+      "lemma": "purchase",
+      "pos": "名",
+      "ja": "購入（品）",
+      "note": ""
+    },
+    "essentials": {
+      "lemma": "essential",
+      "pos": "名",
+      "ja": "必需品",
+      "note": "この意味では複数形で使う"
+    },
+    "consumers": {
+      "lemma": "consumer",
+      "pos": "名",
+      "ja": "消費者",
+      "note": ""
+    },
+    "longer": {
+      "lemma": "long",
+      "pos": "副",
+      "ja": "これ以上",
+      "note": "no longer で「もはや〜ない」"
+    },
+    "offer": {
+      "lemma": "offer",
+      "pos": "動",
+      "ja": "提供する",
+      "note": ""
+    },
+    "value": {
+      "lemma": "value",
+      "pos": "名",
+      "ja": "価値",
+      "note": "value for money で「値段に見合う価値」"
+    },
+    "question": {
+      "lemma": "question",
+      "pos": "動",
+      "ja": "疑問に思う",
+      "note": "ここでは名詞「質問」ではなく動詞"
+    },
+    "whether": {
+      "lemma": "whether",
+      "pos": "接",
+      "ja": "〜かどうか",
+      "note": ""
+    },
+    "discounts": {
+      "lemma": "discount",
+      "pos": "名",
+      "ja": "割引",
+      "note": ""
+    },
+    "discount": {
+      "lemma": "discount",
+      "pos": "名",
+      "ja": "割引",
+      "note": ""
+    },
+    "generous": {
+      "lemma": "generous",
+      "pos": "形",
+      "ja": "気前のよい",
+      "note": "割引や金額が「たっぷりの」という意味"
+    },
+    "seem": {
+      "lemma": "seem",
+      "pos": "動",
+      "ja": "〜のように見える",
+      "note": ""
+    },
+    "bargains": {
+      "lemma": "bargain",
+      "pos": "名",
+      "ja": "お買い得品",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "原級比較（as＋形容詞＋as＋S＋V：〜と同じくらい…）",
+    "quote": "Many also question whether the discounts are as generous as they seem.",
+    "quoteJa": "割引が見かけほど大きいのか、疑問に思う人も多い。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "as＋形容詞（または副詞）の原級＋as で「〜と同じくらい…」を表す。この文は the discounts are generous（割引は気前がよい）と they seem（それらはそう見える）を比べ、as generous as they seem で「見かけと同じくらい大きい」となる。they は the discounts を指し、seem の後ろには generous が省略されている。前にある whether は「〜かどうか」で、question whether で「〜かどうか疑問に思う」という意味になる。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "否定文にすると「〜ほど…ではない」になる。The discounts are not as generous as they seem.（割引は見かけほど大きくない）は、The discounts are less generous than they seem. とほぼ同じ意味である。as … as の間は原級、than の前は比較級と、形をセットで覚える。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では、as と as の間に入る語の形が問われる。more generous や most generous は入らない。形容詞か副詞かは、as を外した元の文で判断する。The discounts are generous. なら形容詞、The team works quickly. なら as quickly as と副詞になる。空所の後ろに as があれば、than ではなく前の as を選ぶ手がかりになる。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "The new printer is as fast as the old one.（新しいプリンターは古いものと同じくらい速い）／Sales were not as strong as we had hoped.（売上は期待していたほど好調ではなかった）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "調査は11月27日〜12月1日に、英国の成人2,000人を対象に行われた。セールで買う人の80%はネットを使う予定だ。1月のセールを待つ人の予算は平均169ポンドで、ボクシングデーより24ポンド多い。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "参加する人の割合は約1.4倍に増えるのに、総額は約17%減る。1人あたりの支出が大きく減る計算だ。店は値下げ(markdown)で客を呼べるが、1点あたりのもうけは薄くなる。売上から仕入れなどの原価を引いた割合を粗利益率(gross margin)といい、客が増えても1人の購入額が小さいと、値下げで下がった分を取り戻しにくい。"
+    },
+    {
+      "heading": "📌 3. 英国の他社ではどうだったか",
+      "body": "スポーツ用品のJDスポーツは2026年11月、通期の利益予想を7億〜8億ポンドから7億〜7億5000万ポンドに狭めた。競争力を保つため範囲を絞って値下げしたが、8〜10月期の既存事業の売上高は2.6%減った。衣料品のネクストは同じ月、8〜10月期の定価販売(full-price sales)が8.1%増えたと発表し、通期の定価売上高の予想を60億3000万ポンドに引き上げた。ただし英国内の伸びは2.0%で、予想を上回った分はすべて海外だった。前者は値下げをしても売上が減り、後者は定価の商品を海外で伸ばした。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "松屋銀座は2027年1月3日に店頭で売り出す「食の福ガチャ福袋」を、前回の8,000円から5,000円に下げた。限定200点で、米やオリーブオイルなど6,000円〜2万7,000円相当の商品が当たる。高島屋は、2027年4月に予定される飲食料品の消費税減税で冷凍食品の需要が増えると見て、家庭用冷凍庫と冷凍食品30食分の福袋を2万270円で用意した。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "markdown",
+      "pos": "名",
+      "ja": "値下げ",
+      "gloss": "（＝売り場の商品の価格を下げること）",
+      "example": {
+        "en": "The store announced a markdown on winter coats.",
+        "ja": "その店は冬物コートの値下げを発表した。"
+      }
+    },
+    {
+      "term": "gross margin",
+      "pos": "名",
+      "ja": "粗利益率",
+      "gloss": "（＝売上から原価を引いた利益の、売上に対する割合のこと）",
+      "example": {
+        "en": "Higher material costs reduced our gross margin.",
+        "ja": "材料費の上昇で、当社の粗利益率は下がった。"
+      }
+    },
+    {
+      "term": "full-price sales",
+      "pos": "名",
+      "ja": "定価販売、定価での売上高",
+      "gloss": "（＝割引をせずに売った分の売上のこと）",
+      "example": {
+        "en": "Full-price sales of the new shoes were strong in May.",
+        "ja": "新しい靴の定価での売上は5月に好調だった。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Boxing Day Sales 2026: Shoppers to Spend £3bn, Says Barclays",
+      "publisher": "365 Retail",
+      "url": "https://365retail.co.uk/barclays-boxing-day-sales-2026-spending-forecast/",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "More Britons plan to shop in Boxing Day sales but will spend less than last year",
+      "publisher": "LBC",
+      "url": "https://www.lbc.co.uk/article/584ef9d7e3604095ae4988ae5701609c-5Hjdpts_2/",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Q3 2026/27 Trading Statement",
+      "publisher": "Next plc",
+      "url": "https://www.nextplc.co.uk/~/media/Files/N/next-plc-v4/documents/2026/trading-statement-nov-26.pdf",
+      "date": "2026-11-05"
+    },
+    {
+      "title": "JD Sports narrows FY27 profit outlook as third-quarter footwear demand remains soft",
+      "publisher": "FashionUnited",
+      "url": "https://fashionunited.com/news/business/jd-sports-narrows-fy27-profit-outlook-as-third-quarter-footwear-demand-remains-soft/2026111975844",
+      "date": "2026-11-19"
+    },
+    {
+      "title": "27年の福袋は物価高で生活応援 消費減税見据え冷食 未年で毛刈り体験、ジンギスカンも",
+      "publisher": "産経新聞（Yahoo!ニュース）",
+      "url": "https://news.yahoo.co.jp/articles/ca0fdbb8f63421688209be32f080f35785e03bf4",
+      "date": "2026-12-05"
+    }
+  ]
+}
