@@ -2,8 +2,8 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="app-build" content="2026-12-26 a3f3bde">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQZky+k1gQh6QMJGIRzx/w8aKR/sToE7dS39Y4ZJdsc=' 'sha256-HsfEmFhDJmDajmDuHznGboXM+aRTPdOYrAZJ0MI9+wA=' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://generativelanguage.googleapis.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com; frame-src https://neon-000p.github.io https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'">
+<meta name="app-build" content="2026-12-26 56be118">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQZky+k1gQh6QMJGIRzx/w8aKR/sToE7dS39Y4ZJdsc=' 'sha256-NLlnfpK18oMNwvJFUR25gXZZiqS4kAHGgOYluSxTvaU=' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://generativelanguage.googleapis.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com; frame-src https://neon-000p.github.io https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>語彙帳 | AkariEN</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -66,9 +66,9 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
   text-align:left;min-height:50px;padding:10px 14px;border:1px solid var(--line-2);border-radius:var(--r);
   background:var(--surface);color:var(--ink);font:inherit;font-size:14.5px;font-weight:600;line-height:1.5;cursor:pointer;
 }
-.opts button:disabled{cursor:default;color:var(--muted);opacity:1}
-.opts button.right{border-color:var(--ok);color:var(--ok)}
-.opts button.wrong{border-color:var(--ng);color:var(--ng)}
+.flash .result{margin-top:10px;font-size:20px;font-weight:700;line-height:1.5}
+.flash .result.right{color:var(--ok)}
+.flash .picked{margin-top:2px;font-size:13.5px;color:var(--ng)}
 .opts .dunno{text-align:center;color:var(--muted);background:transparent}
 .flash.short{min-height:150px}
 .flash.tap{cursor:pointer}
@@ -316,7 +316,7 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
         '<div>' + frontHTML(e) + (card.note && !shown ? '<div class="note">' + card.note + '</div>' : '') + '</div>' +
         (shown ? '<div class="reveal">' + revealHTML(e) + '</div>' : '') +
       '</div>' +
-      (mode === 'choice' && (!shown || card.picked !== null) ? optsHTML() : '') +
+      (mode === 'choice' && !shown ? optsHTML() : '') +
       '<div class="judge">' + (shown ? judgeHTML(e)
         : mode === 'choice' ? ''
         : '<button class="btn btn-primary" id="show">' +
@@ -327,6 +327,7 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
   /* 見出し・品詞・発音ボタン */
   function wordHTML(e) {
     return '<div class="term">' + esc(e.term) + '</div>' + posHTML(e) +
+      (card.mode === 'choice' && shown ? resultHTML(e) : '') +
       '<button class="say" data-say="term">🔊 発音</button>';
   }
   function posHTML(e) { return e.pos ? '<div class="pos">（' + esc(T.posJa(e.pos)) + '）</div>' : ''; }
@@ -354,7 +355,7 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
   function revealHTML(e) {
     var mode = card.mode;
     return (mode === 'en' || mode === 'choice' ? '' : '<div class="answer">' + wordHTML(e) + '</div>') +
-      (mode === 'choice' && card.picked !== null ? ''   // 訳は、すぐ下に残る正解の選択肢で分かる
+      (mode === 'choice' ? ''   // 訳は、見出しのすぐ下に出してある（resultHTML）
         : '<div class="ja">' + esc(e.ja || '（意味が未登録）') + '</div>') +
       (e.gloss ? '<div class="tip">' + esc(e.gloss) + '</div>' : '') +
       (mode !== 'cloze' && e.example && e.example.en
@@ -365,15 +366,21 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
       '<div class="from">' + boxDots(e.box || 0) + T.Freq.html(e.term) + missHTML(e) + srcHTML(e) + '</div>';
   }
 
-  /* 4択。選んだあとは、正解と選んだものだけを残す（判定のボタンが画面の下に隠れないように） */
+  /* 4択の選択肢。選んだあとは消して、代わりに見出しの下へ結果を出す */
   function optsHTML() {
-    var done = card.picked !== null;
     return '<div class="opts">' + card.opts.map(function (o, i) {
-      var cls = !done ? '' : o.ok ? 'right' : i === card.picked ? 'wrong' : '';
-      if (done && !cls) return '';
-      return '<button data-opt="' + i + '"' + (cls ? ' class="' + cls + '"' : '') + (done ? ' disabled' : '') + '>' +
-        (cls === 'right' ? '○ ' : cls === 'wrong' ? '✕ ' : '') + esc(done ? o.ja : T.Quiz.plainJa(o.ja)) + '</button>';
-    }).join('') + (done ? '' : '<button class="dunno" data-opt="-1">わからない</button>') + '</div>';
+      return '<button data-opt="' + i + '">' + esc(T.Quiz.plainJa(o.ja)) + '</button>';
+    }).join('') + '<button class="dunno" data-opt="-1">わからない</button></div>';
+  }
+
+  /* 4択の結果。単語と意味を並べて見られるよう、見出しのすぐ下に正解を置く。
+     外したときは選んだものも小さく残す（「わからない」と、1つ前に戻ったときは正解だけ） */
+  function resultHTML(e) {
+    var o = card.picked === null ? null : card.opts[card.picked];
+    var hit = o && o.ok;
+    return '<div class="result' + (hit ? ' right' : '') + '">' + (hit ? '○ ' : '') +
+        esc(e.ja || '（意味が未登録）') + '</div>' +
+      (o && !hit ? '<div class="picked">✕ ' + esc(o.ja) + '</div>' : '');
   }
 
   /* 判定のボタン。押すと次にいつ出るかを添える。
