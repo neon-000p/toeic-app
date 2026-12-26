@@ -1,0 +1,38 @@
+name: アクセントの試聴
+
+# 試聴用の一時的なワークフロー。main には入れない。
+# 作った音声は成果物（artifact）に置くだけで、リポジトリには書かない。
+on:
+  push:
+    branches: ['claude/modest-pasteur-jpdxpn']
+    paths: ['tools/accent-*', '.github/workflows/accent-sample.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: 声の一覧
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node tools/accent-sample.js list
+      - name: 試聴用の音声
+        if: ${{ hashFiles('tools/accent-plan.json') != '' }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          node tools/accent-sample.js make tools/accent-plan.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: accent
+          path: out
+          retention-days: 7
