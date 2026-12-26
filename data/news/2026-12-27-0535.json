@@ -514,5 +514,25 @@
       "url": "https://www.jiji.com/jc/article?k=2026061100578&g=eco",
       "date": "2026-06-11"
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2026-12-27-0535/00.mp3",
+      "audio/2026-12-27-0535/01.mp3",
+      "audio/2026-12-27-0535/02.mp3",
+      "audio/2026-12-27-0535/03.mp3",
+      "audio/2026-12-27-0535/04.mp3",
+      "audio/2026-12-27-0535/05.mp3",
+      "audio/2026-12-27-0535/06.mp3",
+      "audio/2026-12-27-0535/07.mp3",
+      "audio/2026-12-27-0535/08.mp3",
+      "audio/2026-12-27-0535/09.mp3"
+    ],
+    "voice": "en-au-podcaster-4",
+    "accent": "en-AU",
+    "bytes": 234392,
+    "model": "gemini-3.8-flash-tts",
+    "madeAt": "2026-12-26T20:39:27.499Z",
+    "trimmed": true
+  }
 }
