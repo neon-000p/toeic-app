@@ -1,0 +1,518 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-27-0535",
+  "date": "2026-12-27",
+  "time": "05:35",
+  "createdAt": "2026-12-27T05:35:00+09:00",
+  "genre": "地政学",
+  "genreEn": "Geopolitics",
+  "sample": false,
+  "title": {
+    "en": "US and China Extend Trade Truce Until July 2027",
+    "ja": "米中、貿易休戦を2027年7月まで延長"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "The United States and China have agreed to extend their trade truce by six months.",
+            "ja": "米国と中国は、貿易休戦を6か月延長することで合意した。"
+          },
+          {
+            "en": "The agreement was due to expire on January 10, but it will now remain in effect until July 10, 2027.",
+            "ja": "この合意は1月10日に期限を迎える予定だったが、2027年7月10日まで有効となる。"
+          },
+          {
+            "en": "US officials announced the decision on December 23, and China confirmed it the following day.",
+            "ja": "米政府の高官が12月23日にこの決定を発表し、中国も翌日に認めた。"
+          },
+          {
+            "en": "Under the truce, both countries keep tariffs low and ease restrictions on exports.",
+            "ja": "休戦のもとで、両国は関税を低く保ち、輸出への規制を緩める。"
+          },
+          {
+            "en": "The previous extension, announced in September, was for only two months.",
+            "ja": "9月に発表された前回の延長は、わずか2か月だった。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "China's commerce ministry said the extension would bring greater certainty and stability to trade between the two countries.",
+            "ja": "中国商務省は、延長によって両国間の貿易の確実性と安定性が高まると述べた。"
+          },
+          {
+            "en": "US officials said it would avoid unnecessary disruption to the economy.",
+            "ja": "米政府の高官は、経済への不必要な混乱を避けられると述べた。"
+          },
+          {
+            "en": "The deal also covers critical minerals, which are essential materials for products such as cars and electronics.",
+            "ja": "この合意は重要鉱物も対象としている。自動車や電子機器などの製品に欠かせない材料である。"
+          },
+          {
+            "en": "Despite the agreement, tensions remain high over advanced computer chips.",
+            "ja": "合意にもかかわらず、先端半導体をめぐる緊張は依然として高い。"
+          },
+          {
+            "en": "President Trump said he would sign a bill that tightens controls on chip exports to China.",
+            "ja": "トランプ大統領は、中国への半導体輸出の規制を強化する法案に署名すると述べた。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "Until when will the trade truce remain in effect?",
+      "promptJa": "貿易休戦はいつまで有効ですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "December 23, 2026",
+          "ja": "2026年12月23日"
+        },
+        {
+          "key": "B",
+          "text": "January 10, 2027",
+          "ja": "2027年1月10日"
+        },
+        {
+          "key": "C",
+          "text": "July 10, 2027",
+          "ja": "2027年7月10日"
+        },
+        {
+          "key": "D",
+          "text": "September 10, 2027",
+          "ja": "2027年9月10日"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第1段落2文目に it will now remain in effect until July 10, 2027 とある。(A) の12月23日は、米政府の高官が延長を発表した日。(B) の1月10日は延長される前の期限で、was due to expire on January 10 と書かれている。(D) の9月は前回の延長が発表された月で、期限として9月10日という日付は本文にない。",
+      "evidence": {
+        "p": 0,
+        "s": 1
+      },
+      "tip": "日付が複数出る文章では、「何の日付か」を確かめる。was due to … but it will now … の形では、but の後ろが変更後の新しい情報である。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "According to US officials, what is a benefit of the extension?",
+      "promptJa": "米政府の高官によると、延長の利点は何ですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "It will prevent problems for the economy.",
+          "ja": "経済の問題を防ぐ"
+        },
+        {
+          "key": "B",
+          "text": "It will increase chip exports to China.",
+          "ja": "中国への半導体輸出が増える"
+        },
+        {
+          "key": "C",
+          "text": "It will lower the price of cars.",
+          "ja": "自動車の価格が下がる"
+        },
+        {
+          "key": "D",
+          "text": "It will end all restrictions on exports.",
+          "ja": "輸出規制がすべてなくなる"
+        }
+      ],
+      "answer": "A",
+      "explanation": "正解は (A)。第2段落2文目の it would avoid unnecessary disruption to the economy を言い換えている。(B) は本文と逆で、最後の文には半導体輸出の規制を強化する法案の話が出てくる。(C) の自動車は重要鉱物を使う製品の例として出るだけで、価格の話はない。(D) は言いすぎで、本文は規制を ease（緩める）と述べているだけである。",
+      "evidence": {
+        "p": 1,
+        "s": 1
+      },
+      "tip": "According to 〜 の設問は、その人物や組織が主語の文を探す。avoid disruption が prevent problems になるように、正解は別の語で言い換えられることが多い。all のような強い語を含む選択肢は、本文がそこまで述べているかを確かめる。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "extend",
+      "pos": "動",
+      "ja": "延長する、広げる",
+      "gloss": "",
+      "example": {
+        "en": "We decided to extend the contract by one year.",
+        "ja": "当社は契約を1年延長することに決めた。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "truce",
+      "pos": "名",
+      "ja": "休戦、一時停止の合意",
+      "gloss": "（＝争いをいったん止める約束のこと）",
+      "example": {
+        "en": "The two rival stores called a truce in their price war.",
+        "ja": "競合する2店は、値下げ競争をいったん休止した。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "expire",
+      "pos": "動",
+      "ja": "期限が切れる、失効する",
+      "gloss": "",
+      "example": {
+        "en": "Your membership will expire at the end of this month.",
+        "ja": "お客様の会員資格は今月末で失効します。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "in effect",
+      "pos": "熟",
+      "ja": "（規則・契約などが）有効で、実施されて",
+      "gloss": "",
+      "example": {
+        "en": "The new travel policy is in effect from today.",
+        "ja": "新しい出張規定は本日から有効です。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "restriction",
+      "pos": "名",
+      "ja": "制限、規制",
+      "gloss": "",
+      "example": {
+        "en": "There are restrictions on the size of carry-on bags.",
+        "ja": "機内持ち込み手荷物の大きさには制限がある。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "certainty",
+      "pos": "名",
+      "ja": "確実性、確信",
+      "gloss": "",
+      "example": {
+        "en": "We cannot say with certainty when the parts will arrive.",
+        "ja": "部品がいつ届くか、確実なことは言えない。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "disruption",
+      "pos": "名",
+      "ja": "混乱、中断",
+      "gloss": "",
+      "example": {
+        "en": "The office move caused little disruption to our work.",
+        "ja": "オフィスの移転による業務の混乱はほとんどなかった。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "tighten",
+      "pos": "動",
+      "ja": "厳しくする、きつく締める",
+      "gloss": "",
+      "example": {
+        "en": "The company will tighten its rules on travel expenses.",
+        "ja": "その会社は出張費の規則を厳しくする予定だ。"
+      }
+    }
+  ],
+  "glossary": {
+    "extend": {
+      "lemma": "extend",
+      "pos": "動",
+      "ja": "延長する",
+      "note": "extend A by＋期間 で「Aを〜だけ延長する」"
+    },
+    "trade": {
+      "lemma": "trade",
+      "pos": "名",
+      "ja": "貿易",
+      "note": ""
+    },
+    "truce": {
+      "lemma": "truce",
+      "pos": "名",
+      "ja": "休戦",
+      "note": ""
+    },
+    "due": {
+      "lemma": "due",
+      "pos": "形",
+      "ja": "〜する予定で",
+      "note": "be due to do で「〜する予定だ」"
+    },
+    "expire": {
+      "lemma": "expire",
+      "pos": "動",
+      "ja": "期限が切れる",
+      "note": ""
+    },
+    "remain": {
+      "lemma": "remain",
+      "pos": "動",
+      "ja": "〜のままである",
+      "note": "後ろに形容詞や in effect などが続く"
+    },
+    "effect": {
+      "lemma": "effect",
+      "pos": "名",
+      "ja": "効力、効果",
+      "note": "in effect で「有効で」"
+    },
+    "officials": {
+      "lemma": "official",
+      "pos": "名",
+      "ja": "高官、当局者",
+      "note": ""
+    },
+    "confirmed": {
+      "lemma": "confirm",
+      "pos": "動",
+      "ja": "認める、確認する",
+      "note": ""
+    },
+    "following": {
+      "lemma": "following",
+      "pos": "形",
+      "ja": "次の",
+      "note": "the following day で「翌日」"
+    },
+    "tariffs": {
+      "lemma": "tariff",
+      "pos": "名",
+      "ja": "関税",
+      "note": "輸入品にかかる税金"
+    },
+    "ease": {
+      "lemma": "ease",
+      "pos": "動",
+      "ja": "緩める",
+      "note": "形容詞は easy"
+    },
+    "restrictions": {
+      "lemma": "restriction",
+      "pos": "名",
+      "ja": "制限、規制",
+      "note": ""
+    },
+    "previous": {
+      "lemma": "previous",
+      "pos": "形",
+      "ja": "前回の",
+      "note": ""
+    },
+    "extension": {
+      "lemma": "extension",
+      "pos": "名",
+      "ja": "延長",
+      "note": "動詞は extend。「内線番号」の意味もある"
+    },
+    "commerce": {
+      "lemma": "commerce",
+      "pos": "名",
+      "ja": "商業、通商",
+      "note": ""
+    },
+    "ministry": {
+      "lemma": "ministry",
+      "pos": "名",
+      "ja": "省、省庁",
+      "note": ""
+    },
+    "certainty": {
+      "lemma": "certainty",
+      "pos": "名",
+      "ja": "確実性",
+      "note": "形容詞は certain"
+    },
+    "stability": {
+      "lemma": "stability",
+      "pos": "名",
+      "ja": "安定性",
+      "note": "形容詞は stable"
+    },
+    "avoid": {
+      "lemma": "avoid",
+      "pos": "動",
+      "ja": "避ける",
+      "note": "後ろの動詞は動名詞にする"
+    },
+    "unnecessary": {
+      "lemma": "unnecessary",
+      "pos": "形",
+      "ja": "不必要な",
+      "note": ""
+    },
+    "disruption": {
+      "lemma": "disruption",
+      "pos": "名",
+      "ja": "混乱、中断",
+      "note": ""
+    },
+    "covers": {
+      "lemma": "cover",
+      "pos": "動",
+      "ja": "対象に含む",
+      "note": ""
+    },
+    "critical": {
+      "lemma": "critical",
+      "pos": "形",
+      "ja": "極めて重要な",
+      "note": "critical minerals で「重要鉱物」"
+    },
+    "essential": {
+      "lemma": "essential",
+      "pos": "形",
+      "ja": "欠かせない",
+      "note": ""
+    },
+    "despite": {
+      "lemma": "despite",
+      "pos": "前",
+      "ja": "〜にもかかわらず",
+      "note": "後ろは名詞。文は続かない"
+    },
+    "tensions": {
+      "lemma": "tension",
+      "pos": "名",
+      "ja": "緊張、対立",
+      "note": ""
+    },
+    "advanced": {
+      "lemma": "advanced",
+      "pos": "形",
+      "ja": "先端の、高度な",
+      "note": ""
+    },
+    "bill": {
+      "lemma": "bill",
+      "pos": "名",
+      "ja": "法案",
+      "note": "「請求書」の意味もある"
+    },
+    "tightens": {
+      "lemma": "tighten",
+      "pos": "動",
+      "ja": "厳しくする",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "前置詞 despite（despite＋名詞：〜にもかかわらず）",
+    "quote": "Despite the agreement, tensions remain high over advanced computer chips.",
+    "quoteJa": "合意にもかかわらず、先端半導体をめぐる緊張は依然として高い。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "despite は「〜にもかかわらず」という意味の前置詞で、後ろには名詞（句）が来る。この文では the agreement（合意）が続き、「合意があるのに、緊張は高いままだ」という予想と逆の結果を述べている。主節は tensions（主語）＋remain（動詞）＋high（補語）で、remain high は「高いままである」という意味になる。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "接続詞 although を使うと、後ろに主語と動詞が必要になる。Although the two countries reached an agreement, tensions remain high.（両国は合意に達したが、緊張は高いままだ）。in spite of は despite と同じ意味で、In spite of the agreement と書き換えられる。despite of という形はない。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では、空所の後ろが名詞だけなら despite、主語＋動詞なら although を選ぶ問題がよく出る。意味はどちらも「〜だが」なので、訳ではなく後ろの形で判断する。Part 7 では、despite を含む文の主節に書き手の伝えたい内容が来るため、主節を先に押さえるとよい。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "Despite the heavy rain, the shipment arrived on time.（大雨にもかかわらず、荷物は時間どおりに届いた）／Despite higher costs, we will not raise our prices this year.（費用は増えたが、当社は今年値上げをしない）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "今の休戦は、2025年秋に韓国の釜山で行われた米中首脳会談での合意がもとになっている。延長は2026年9月に続くもので、期間は2か月から6か月へ長くなった。一方、中国外務省は米国の半導体法案が首脳間の了解に反すると反発している。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "関税を税関に納めるのは輸出側ではなく、商品を買い入れる国の輸入業者(importer)だ。税率が急に上がると、注文済みの商品の費用まで増えてしまう。また、休戦でもすべての規制が止まるわけではない。中国が2025年4月にレアアース7種類で始めた許可制は続いており、買い手は輸出許可(export license)が下りるのを待つ必要がある。"
+    },
+    {
+      "heading": "📌 3. 他社ではどうだったか",
+      "body": "米玩具大手ハズブロは2025年4月、米国で売る玩具・ゲームの約50%を中国から調達しており、2026年までに40%未満へ下げる目標を示した。だが2026年10月の決算説明会では、中国への関税率を12.5%と見込み、貿易環境が安定したとして、調達先の見直しをより慎重で柔軟に進めると説明した。米小売大手ターゲットは、他国へ移した注文の一部を中国の業者に戻したと、ロイターが2026年9月に関係者の話として報じた。移転先での供給網の混乱や生産能力の不足が理由だ。前者は関税の低下を見て移転の進め方を変え、後者は移転先の問題で注文を戻した。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "中国は2026年1月、日本向けの軍民両用品の輸出管理を強化しており、米中の休戦とは別の問題が残る。信越化学工業は同年6月、福井県にレアアースの新工場を建てる方針を明らかにした。時事通信によると、国の補助金(subsidy)175億円を活用する。同社は福井県越前市で、すでにレアアースの製錬と磁石の製造を手がけている。稼働時期は公表していない。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "importer",
+      "pos": "名",
+      "ja": "輸入業者",
+      "gloss": "（＝外国から商品を買い入れる会社のこと）",
+      "example": {
+        "en": "The importer paid the customs duty on the wine.",
+        "ja": "その輸入業者はワインの関税を支払った。"
+      }
+    },
+    {
+      "term": "export license",
+      "pos": "名",
+      "ja": "輸出許可",
+      "gloss": "（＝商品を国外へ売るために政府から受ける許可のこと）",
+      "example": {
+        "en": "We need an export license to ship this machine overseas.",
+        "ja": "この機械を海外へ発送するには輸出許可が必要だ。"
+      }
+    },
+    {
+      "term": "subsidy",
+      "pos": "名",
+      "ja": "補助金",
+      "gloss": "（＝国や自治体が事業を助けるために出すお金のこと）",
+      "example": {
+        "en": "The city offers a subsidy to small businesses.",
+        "ja": "その市は小規模企業に補助金を出している。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "US and China agree to extend their trade truce for 6 months",
+      "publisher": "ABC News (AP)",
+      "url": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Companies left China to dodge tariffs. Now some are heading back",
+      "publisher": "Reuters (Investing.com)",
+      "url": "https://www.investing.com/news/economy-news/companies-left-china-to-dodge-tariffs-now-some-are-heading-back-4898910",
+      "date": "2026-09-14"
+    },
+    {
+      "title": "Hasbro (HAS) Q3 2026 Earnings Call Transcript",
+      "publisher": "The Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/20/hasbro-has-q3-2026-earnings-call-transcript/",
+      "date": "2026-10-20"
+    },
+    {
+      "title": "Facing tariffs, Hasbro shifting some SKU origins away from China",
+      "publisher": "Supply Chain Dive",
+      "url": "https://www.supplychaindive.com/news/hasbro-tariffs-china-manufacturing-move/746683/",
+      "date": "2025-04"
+    },
+    {
+      "title": "信越化学、福井にレアアース新工場 供給力を増強へ",
+      "publisher": "時事ドットコム",
+      "url": "https://www.jiji.com/jc/article?k=2026061100578&g=eco",
+      "date": "2026-06-11"
+    }
+  ]
+}
