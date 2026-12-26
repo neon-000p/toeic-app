@@ -155,4 +155,46 @@ assert.deepStrictEqual(from('', ''), ['その他', '']);
 assert.deepStrictEqual(from('javascript:x', 'y'), ['その他', '']);
 ok('出典から、元の教材のページが決まる');
 
+/* 例文の補い */
+const P = T.Examples.pick;
+const plainEx = x => x && [x.en, x.ja];
+const news = {
+  summary: { paragraphs: [{ sentences: [{ en: 'They signed a lease.', ja: '結んだ。' }, { en: 'Costs were soaring.', ja: '急騰。' }] }] },
+  vocabulary: [{ term: 'lease', example: { en: 'The lease ends in May.', ja: '5月。' } }],
+  glossary: { signed: { lemma: 'sign' } }, questions: [{ prompt: 'What does the tenant want to do?', choices: [] }]
+};
+assert.deepStrictEqual(plainEx(P('lease', news)), ['The lease ends in May.', '5月。'], '語彙の例文を優先');
+assert.deepStrictEqual(plainEx(P('sign', news)), ['They signed a lease.', '結んだ。'], '語注の原形から');
+assert.deepStrictEqual(plainEx(P('soar', news)), ['Costs were soaring.', '急騰。'], '語注に無い変化形');
+assert.deepStrictEqual(plainEx(P('tenant', news)), ['What does the tenant want to do?', ''], '設問文');
+assert.strictEqual(P('merger', news), null);
+assert.strictEqual(P('ship', { lines: [{ en: 'Our ship is much later than we had expected.' }, { en: 'The ship left port on Monday.' }, { en: 'A ship?' }] }).en,
+  'The ship left port on Monday.', '短い文を選ぶ。短すぎる文は後回し');
+const ab = (text, ja) => [{ key: 'A', text, ja }, { key: 'B', text: 'wrong' }];
+assert.deepStrictEqual(plainEx(P('budget', { questions: [{ prompt: 'She ------- the budget.', ja: '承認した。', answer: 'A', choices: ab('approved') }] })),
+  ['She approved the budget.', '承認した。'], 'Part 5');
+const p6 = { paragraphs: [{ sentences: [{ en: 'Reports ------- monthly.', ja: '毎月。', q: 1 }, { en: '-------', q: 2 }] }],
+  questions: [{ answer: 'A', choices: ab('are due') }, { answer: 'A', choices: ab('Contact the office.', '連絡を。') }] };
+assert.deepStrictEqual(plainEx(P('report', p6)), ['Reports are due monthly.', '毎月。'], 'Part 6');
+assert.deepStrictEqual(plainEx(P('office', p6)), ['Contact the office.', '連絡を。'], 'Part 6 の一文挿入');
+assert.deepStrictEqual(plainEx(P('room', { docs: [{ paragraphs: [{ sentences: [{ en: 'The room is new.', ja: '新しい。' }] }] }] })), ['The room is new.', '新しい。'], 'Part 7');
+assert.deepStrictEqual(plainEx(P('quote', { lines: [{ en: 'Two quotes arrived.', ja: '届いた。' }] })), ['Two quotes arrived.', '届いた。'], 'Part 3・4');
+
+put([{ term: 'sign', box: 3, due: day(2), example: null, updatedAt: 'u1' }, { term: 'has', example: { en: 'Old.' } }, { term: 'del', deleted: true }]);
+const nu = { en: 'New.', ja: '' };
+assert.deepStrictEqual(Array.from(V.setExamples({ sign: nu, has: nu, del: nu })), ['sign']);
+assert.deepStrictEqual([get('sign').box, get('sign').updatedAt, get('sign').example.en, get('has').example.en], [3, 'u1', 'New.', 'Old.']);
+assert(V.raw()[2].deleted && !V.raw()[2].example);
+/* 語注にある語は、ほぼすべて元の教材から例文が見つかる */
+let have = 0, none = 0;
+['news', 'part3', 'part4', 'part5', 'part6', 'part7'].forEach(k => {
+  const d = path.join(__dirname, '..', 'data', k);
+  fs.readdirSync(d).filter(f => /^20.*\.json$/.test(f)).forEach(f => {
+    const set = JSON.parse(fs.readFileSync(path.join(d, f), 'utf8'));
+    Object.keys(set.glossary || {}).forEach(x => { P(set.glossary[x].lemma || x, set) ? have++ : none++; });
+  });
+});
+assert(none / (have + none) < 0.05, '例文の見つからない語が多い: ' + none + '/' + (have + none));
+ok('例文の無い語に、元の教材から例文を補える（語注 ' + (have + none) + ' 語のうち、見つからないのは ' + none + ' 語）');
+
 console.log('\nすべて通りました');

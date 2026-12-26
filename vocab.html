@@ -2,8 +2,8 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="app-build" content="2026-12-26 9753219">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQZky+k1gQh6QMJGIRzx/w8aKR/sToE7dS39Y4ZJdsc=' 'sha256-j14QG3N72FkTe7Z8fM4l1D4XT+KJBl041IlKjJqxwsM=' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://generativelanguage.googleapis.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com; frame-src https://neon-000p.github.io https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'">
+<meta name="app-build" content="2026-12-26 1242632">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQZky+k1gQh6QMJGIRzx/w8aKR/sToE7dS39Y4ZJdsc=' 'sha256-HsfEmFhDJmDajmDuHznGboXM+aRTPdOYrAZJ0MI9+wA=' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://generativelanguage.googleapis.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com; frame-src https://neon-000p.github.io https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>語彙帳 | AkariEN</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -159,7 +159,7 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
 
 <main class="wrap" id="main"></main>
 
-<script src="core.js?v=ae335217"></script>
+<script src="core.js?v=e1d2cd65"></script>
 <script>
 (function () {
   'use strict';
@@ -735,9 +735,21 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
 
   /* 別の端末の記録が届いたら描き直す。復習の途中と、貼り付け欄があるときは触らない */
   window.addEventListener('toeic:synced', function () {
+    fillExamples();
     if (queue.length || tab === 'data') return;
     render();
   });
+
+  /* 例文の無い語に、元の教材から例文を補う。終わったら、いま見えているところだけ描き直す */
+  function fillExamples() {
+    T.Examples.fill().then(function (terms) {
+      if (!terms.length) return;
+      T.toast(terms.length + ' 語に例文を補いました', 3000);
+      if (tab === 'list') renderRows();
+      else if (tab === 'review' && queue.length && terms.indexOf((byTerm(queue[0]) || {}).term) >= 0) render();
+      else if (tab === 'data') document.getElementById('out').value = JSON.stringify(T.Backup.dump());
+    });
+  }
 
   /* ホームの「今日の復習」から来たら、すぐ始める。再読み込みで始まり直さないよう印は消す */
   if (new URLSearchParams(location.search).get('start')) {
@@ -745,6 +757,7 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
     try { history.replaceState(null, '', 'vocab.html'); } catch (e) {}
   }
   render();
+  fillExamples();
 })();
 </script>
 </body>

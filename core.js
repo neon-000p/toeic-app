@@ -218,6 +218,19 @@
       write('vocab', Vocab.raw().filter(function (x) { return Vocab.key(x.term) !== k; }).concat([e]));
       return true;
     },
+    /* 例文の無い語に例文を入れる。found は { 語のキー: 例文 }。入れた見出しを返す。
+       updatedAt は進めない。進めると、別の端末で先に済ませた復習がまだ届いていないとき、
+       こちらの古い段階のほうが新しいと見なされて、その復習が消えてしまう。
+       同じ時刻どうしの突き合わせ（Merge の pick）では例文のあるほうが残るので、例文はほかの端末にも届く */
+    setExamples: function (found) {
+      var done = [], list = Vocab.raw();
+      list.forEach(function (e) {
+        var ex = !e.deleted && !(e.example && e.example.en) && found[Vocab.key(e.term)];
+        if (ex) { e.example = ex; done.push(e.term); }
+      });
+      if (done.length) write('vocab', list);
+      return done;
+    },
     /* 今日復習する語。期限を過ぎているものから順に、一度も復習していない語はそのあと（登録順） */
     due: function () {
       var today = todayKey();
@@ -310,6 +323,109 @@
       href: kind && known ? kind + '.html?id=' + encodeURIComponent(id) : ''
     };
   }
+
+  /* ---------- 例文の補い ----------
+     以前は、本文の語をタップして登録すると例文が入らなかった。
+     そういう語の例文を、登録した元の教材から探して入れる。 */
+  var Examples = (function () {
+    var BLANK = /-{4,}/, running = null;
+
+    /* 教材の文を { body: 本文, rest: 本文に無かったときのための控え } で返す。中は [{ en, ja }]。
+       空所は正解で埋める。教材の種類は持っている項目で見分ける */
+    function sentsOf(set) {
+      var out = [], body, qs = set.questions || [];
+      function add(en, ja) { if (en) out.push({ en: en, ja: ja || '' }); }
+      function answer(q) { return ((q && q.choices) || []).filter(function (c) { return c.key === q.answer; })[0] || null; }
+      function paras(list) {
+        (list || []).forEach(function (p) {
+          (p.sentences || []).forEach(function (s) {
+            var en = String(s.en || ''), c = s.q ? answer(qs[s.q - 1]) : null;
+            if (!BLANK.test(en)) add(en, s.ja);
+            else if (!c) return;
+            else if (/^-{4,}$/.test(en.trim())) add(c.text, c.ja);   // Part 6 の一文挿入
+            else add(en.replace(BLANK, c.text), s.ja);
+          });
+        });
+      }
+      paras(set.summary && set.summary.paragraphs);                  // 時事
+      (set.lines || []).forEach(function (s) { add(s.en, s.ja); });  // Part 3・4
+      paras(set.paragraphs);                                         // Part 6
+      (set.docs || []).forEach(function (d) { paras(d.paragraphs); });   // Part 7
+      qs.forEach(function (q) {                                      // Part 5
+        var c = answer(q);
+        if (c && BLANK.test(q.prompt || '')) add(q.prompt.replace(BLANK, c.text), q.ja);
+      });
+      body = out;
+      out = [];
+      (set.vocabulary || []).concat(set.keywords || []).forEach(function (v) {
+        if (v && v.example) add(v.example.en, v.example.ja);
+      });
+      qs.forEach(function (q) {
+        if (!BLANK.test(q.prompt || '')) out.push.apply(out, sentencesIn(q.prompt));
+      });
+      return { body: body, rest: out };
+    }
+
+    /* 語の例文を教材から選ぶ。無ければ null */
+    function pick(term, set) {
+      var k = Vocab.key(term), g = set.glossary || {}, sents = sentsOf(set);
+      /* 本文に何度も出てくるなら、覚えやすいよう短い文を選ぶ。ただし5語に満たない文は手がかりが少ないので後回し */
+      function best(test) {
+        function cost(s) { return s.en.length + (s.en.split(' ').length < 5 ? 1000 : 0); }
+        return sents.body.filter(test).sort(function (a, b) { return cost(a) - cost(b); })[0] || sents.rest.filter(test)[0];
+      }
+      var own = (set.vocabulary || []).concat(set.keywords || []).filter(function (v) {
+        return v && Vocab.key(v.term) === k && v.example && v.example.en;
+      })[0];
+      if (own) return { en: own.example.en, ja: own.example.ja || '' };
+      /* 原形で登録した語は、語注にある本文の形（signed など）でも探す */
+      var keys = [term].concat(Object.keys(g).filter(function (x) { return Vocab.key(g[x].lemma) === k; }));
+      return best(function (s) { return exampleFor(keys, [s]); }) || best(function (s) { return Quiz.locate(term, s.en); }) || null;
+    }
+
+    /* 例文の無い語をまとめて補い、入れた見出しの配列を返す（Promise）。
+       探しても無かった語はこの端末に控えておき、開くたびに読みに行かない */
+    function fill() {
+      if (running) return running;
+      var tried = read('exampleTried', {}) || {}, keep = {}, sets = {};
+      function mark(e) { return Vocab.key(e.term) + '|' + e.src; }
+      Vocab.all().forEach(function (e) {
+        var s = sourceOf(e);
+        if ((e.example && e.example.en) || !s.href) return;
+        if (tried[mark(e)]) { keep[mark(e)] = 1; return; }
+        var url = 'data/' + s.kind + '/' + encodeURIComponent(e.src) + '.json';
+        (sets[url] = sets[url] || []).push(e);
+      });
+      var urls = Object.keys(sets), filled = [];
+
+      function one(url) {
+        return fetch(url).then(function (r) {
+          if (r.status === 404) return {};          // 片づけられた教材
+          if (!r.ok) throw new Error(String(r.status));
+          return r.json();
+        }).then(function (set) {
+          var found = {};
+          sets[url].forEach(function (e) {
+            var ex = pick(e.term, set);
+            if (ex) found[Vocab.key(e.term)] = ex; else keep[mark(e)] = 1;
+          });
+          filled = filled.concat(Vocab.setExamples(found));
+        }).catch(function () {});                   // 通信の失敗は控えない。次に開いたときにまた試す
+      }
+      /* 一度に4本ずつ読む */
+      function next() {
+        var part = urls.splice(0, 4);
+        return part.length ? Promise.all(part.map(one)).then(next) : null;
+      }
+      running = Promise.resolve(next()).then(function () {
+        running = null;
+        if (JSON.stringify(keep) !== JSON.stringify(tried)) write('exampleTried', keep);
+        return filled;
+      });
+      return running;
+    }
+    return { fill: fill, pick: pick };
+  })();
 
   /* ---------- 何本の教材に出てくる語か ----------
      data/words.json（tools/word-freq.js が作る）を初めて使うときに1度だけ読む。
@@ -1056,7 +1172,7 @@
        sync.*        … 同期の控え（ログイン中のアカウントや版）。別の端末に持ち込むと
                         同期が済んでいると誤解して、記録を送らなくなる */
   var BACKUP_APP = 'toeic-daily';
-  function backupSkip(k) { return k.indexOf('sync.') === 0; }
+  function backupSkip(k) { return k.indexOf('sync.') === 0 || k === 'exampleTried'; }
   var Backup = {
     dump: function () {
       var data = {};
@@ -2593,7 +2709,7 @@
 
   global.TOEIC = {
     read: read, write: write,
-    Settings: Settings, Vocab: Vocab, Quiz: Quiz, Freq: Freq, sourceOf: sourceOf, Log: Log, Backup: Backup, TTS: TTS, AI: AI, posJa: posJa, exampleFor: exampleFor, contextExample: contextExample, dropWord: dropWord, bulkButton: bulkButton, addWords: addWords,
+    Settings: Settings, Vocab: Vocab, Quiz: Quiz, Freq: Freq, Examples: Examples, sourceOf: sourceOf, Log: Log, Backup: Backup, TTS: TTS, AI: AI, posJa: posJa, exampleFor: exampleFor, contextExample: contextExample, dropWord: dropWord, bulkButton: bulkButton, addWords: addWords,
     modal: modal, openSettings: openSettings,
     flash: flash, takeFlash: takeFlash, numberSets: numberSets, build: build,
     watchSelection: watchSelection, phrasePop: phrasePop,
