@@ -1,13 +1,13 @@
 #!/usr/bin/env node
 /* アクセント（英・豪など）の試聴用。教材には何も書かない。
-     node tools/accent-sample.js list           … 英語の声の一覧を out/voices.json に
-     node tools/accent-sample.js make plan.json … 並びのとおりに out/*.mp3 を作る
+     node tools/accent-sample.js list           … 英語の声の一覧を samples/accent/voices.json に
+     node tools/accent-sample.js make plan.json … 並びのとおりに samples/accent/*.mp3 を作る
    plan は { text, items: [{ name, voice, lang }] }。 */
 'use strict';
 const fs = require('fs');
 const path = require('path');
 const lib = require('./tts-lib');
-const OUT = path.resolve('out');
+const OUT = path.resolve('samples/accent');
 
 async function list() {
   const all = [];

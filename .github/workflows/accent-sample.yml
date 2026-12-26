@@ -1,14 +1,14 @@
 name: アクセントの試聴
 
 # 試聴用の一時的なワークフロー。main には入れない。
-# 作った音声は成果物（artifact）に置くだけで、リポジトリには書かない。
+# 作った音声は作業ブランチの samples/accent/ に置く。main に出す前に消す。
 on:
   push:
     branches: ['claude/modest-pasteur-jpdxpn']
     paths: ['tools/accent-*', '.github/workflows/accent-sample.yml']
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   sample:
@@ -30,9 +30,12 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           node tools/accent-sample.js make tools/accent-plan.json
-      - uses: actions/upload-artifact@v4
+      - name: 作業ブランチに置く
         if: always()
-        with:
-          name: accent
-          path: out
-          retention-days: 7
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add samples/accent
+          git diff --cached --quiet && exit 0
+          git commit -q -m "試聴用のアクセント音声（一時的）"
+          git push
