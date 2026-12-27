@@ -1,0 +1,500 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-28-0535",
+  "date": "2026-12-28",
+  "time": "05:35",
+  "createdAt": "2026-12-28T05:35:20+09:00",
+  "genre": "エネルギー",
+  "genreEn": "Energy",
+  "sample": false,
+  "title": {
+    "en": "Power Company Prepares for New Storm After Christmas Outages",
+    "ja": "米電力会社、停電復旧の直後に次の嵐へ備え"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "Eversource, a major power company, has restored electricity to more than 175,000 customers in Connecticut after a Christmas Eve storm.",
+            "ja": "大手電力会社のエバーソースは、クリスマスイブの嵐の後、コネティカット州で17万5,000件を超える顧客への送電を復旧させた。"
+          },
+          {
+            "en": "Heavy rain and strong winds hit the state on December 24, and fallen tree limbs caused most of the outages.",
+            "ja": "12月24日に大雨と強風が同州を襲い、停電の大半は落ちた木の枝が原因だった。"
+          },
+          {
+            "en": "Crews from several other states helped with the repairs over the holiday.",
+            "ja": "祝日の間、ほかの数州から来た作業班も修理を手伝った。"
+          },
+          {
+            "en": "By Saturday evening, workers were completing the final repairs.",
+            "ja": "土曜日の夕方には、作業員が最後の修理を仕上げていた。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "However, the company now has to prepare for another storm, which is expected to arrive on Monday.",
+            "ja": "しかし同社は今、月曜日に到来が予想される次の嵐に備えなければならない。"
+          },
+          {
+            "en": "The ground is already saturated, or full of water, so weakened trees could fall more easily.",
+            "ja": "地面はすでに飽和状態、つまり水をたっぷり含んでいるため、弱った木がより倒れやすくなっている。"
+          },
+          {
+            "en": "The company has warned that more rain and wind could cause new outages.",
+            "ja": "同社は、さらに雨や風が加われば新たな停電が起こりうると警告している。"
+          },
+          {
+            "en": "Its teams are inspecting power lines from the ground and by helicopter.",
+            "ja": "同社のチームは、地上とヘリコプターから送電線を点検している。"
+          },
+          {
+            "en": "Eversource also plans to have repair crews in position before the storm arrives.",
+            "ja": "エバーソースはまた、嵐が来る前に修理班を配置しておく計画だ。"
+          },
+          {
+            "en": "This preparation should help the company respond quickly to any damage.",
+            "ja": "こうした準備は、同社が被害に素早く対応するのに役立つはずだ。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "How many customers have had their electricity restored?",
+      "promptJa": "電気が復旧した顧客は何件ですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "About 24,000",
+          "ja": "約2万4,000件"
+        },
+        {
+          "key": "B",
+          "text": "About 75,000",
+          "ja": "約7万5,000件"
+        },
+        {
+          "key": "C",
+          "text": "Fewer than 157,000",
+          "ja": "15万7,000件未満"
+        },
+        {
+          "key": "D",
+          "text": "More than 175,000",
+          "ja": "17万5,000件超"
+        }
+      ],
+      "answer": "D",
+      "explanation": "正解は (D)。第1段落1文目に has restored electricity to more than 175,000 customers とある。設問の have had their electricity restored は「電気を復旧してもらった」という意味で、同じ内容を顧客の側から述べている。(A) の24は嵐が来た日付（12月24日）の数字を使った引っかけ。(B) の75,000と (C) の157,000は175,000に似せた数字で、本文にはない。",
+      "evidence": {
+        "p": 0,
+        "s": 0
+      },
+      "tip": "数字の問題では、桁や並びが似た選択肢が置かれやすい。本文の数字に戻り、more than（〜超）や fewer than（〜未満）まで合わせて確かめる。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why might trees fall more easily during the next storm?",
+      "promptJa": "次の嵐で木がより倒れやすくなるかもしれないのはなぜですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "The ground holds a lot of water.",
+          "ja": "地面が水を多く含んでいる"
+        },
+        {
+          "key": "B",
+          "text": "Heavy snow is covering the branches.",
+          "ja": "大雪が枝に積もっている"
+        },
+        {
+          "key": "C",
+          "text": "Workers have dug holes near the roots.",
+          "ja": "作業員が根元に穴を掘った"
+        },
+        {
+          "key": "D",
+          "text": "Helicopters have been flying too low.",
+          "ja": "ヘリコプターが低く飛びすぎた"
+        }
+      ],
+      "answer": "A",
+      "explanation": "正解は (A)。第2段落2文目に The ground is already saturated, or full of water, so weakened trees could fall more easily. とあり、so の前が理由にあたる。full of water が holds a lot of water に言い換えられている。(B) の雪は本文に出てこない。(C) の穴を掘ったという話もない。(D) のヘリコプターは4文目にあるが、送電線の点検に使われているだけで、木が倒れる理由ではない。",
+      "evidence": {
+        "p": 1,
+        "s": 1
+      },
+      "tip": "理由を問う問題では、so や because の前後を探す。so は「理由, so 結果」の順なので、答えは so の前にある。難しい語の直後の or は言い換えの合図になる。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "restore",
+      "pos": "動",
+      "ja": "復旧させる、元に戻す",
+      "gloss": "",
+      "example": {
+        "en": "The technician restored the network within an hour.",
+        "ja": "技術者は1時間以内にネットワークを復旧させた。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "outage",
+      "pos": "名",
+      "ja": "停電、（サービスの）停止",
+      "gloss": "（＝電気や通信が一時的に使えなくなること）",
+      "example": {
+        "en": "The outage affected all offices on the third floor.",
+        "ja": "その停電は3階の全オフィスに影響した。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "crew",
+      "pos": "名",
+      "ja": "作業班、乗組員",
+      "gloss": "",
+      "example": {
+        "en": "The cleaning crew arrives at six every morning.",
+        "ja": "清掃班は毎朝6時に到着する。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "repair",
+      "pos": "名",
+      "ja": "修理",
+      "gloss": "",
+      "example": {
+        "en": "The repair will take about three days.",
+        "ja": "その修理には約3日かかる。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "prepare for",
+      "pos": "熟",
+      "ja": "〜に備える、〜の準備をする",
+      "gloss": "",
+      "example": {
+        "en": "We need to prepare for the annual inspection.",
+        "ja": "私たちは年次検査に備える必要がある。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "saturated",
+      "pos": "形",
+      "ja": "水をたっぷり含んだ、飽和した",
+      "gloss": "（＝それ以上吸い込めないほどいっぱいの状態のこと）",
+      "example": {
+        "en": "The carpet was saturated after the pipe broke.",
+        "ja": "配管が壊れた後、カーペットは水浸しになっていた。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "inspect",
+      "pos": "動",
+      "ja": "点検する、検査する",
+      "gloss": "",
+      "example": {
+        "en": "A manager inspects the warehouse once a month.",
+        "ja": "管理者が月に1回、倉庫を点検する。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "in position",
+      "pos": "熟",
+      "ja": "所定の位置について、配置されて",
+      "gloss": "",
+      "example": {
+        "en": "All staff must be in position by 9 a.m.",
+        "ja": "全スタッフは午前9時までに持ち場についていなければならない。"
+      }
+    }
+  ],
+  "glossary": {
+    "major": {
+      "lemma": "major",
+      "pos": "形",
+      "ja": "大手の、主要な",
+      "note": ""
+    },
+    "restored": {
+      "lemma": "restore",
+      "pos": "動",
+      "ja": "復旧させた",
+      "note": "restore A to B で「AをBに戻す」"
+    },
+    "electricity": {
+      "lemma": "electricity",
+      "pos": "名",
+      "ja": "電気",
+      "note": ""
+    },
+    "customers": {
+      "lemma": "customer",
+      "pos": "名",
+      "ja": "顧客、契約者",
+      "note": ""
+    },
+    "hit": {
+      "lemma": "hit",
+      "pos": "動",
+      "ja": "襲う",
+      "note": "ここでは過去形（現在形と同じ形）"
+    },
+    "limbs": {
+      "lemma": "limb",
+      "pos": "名",
+      "ja": "大枝",
+      "note": "人の「手足」の意味もある"
+    },
+    "caused": {
+      "lemma": "cause",
+      "pos": "動",
+      "ja": "引き起こした",
+      "note": ""
+    },
+    "outages": {
+      "lemma": "outage",
+      "pos": "名",
+      "ja": "停電",
+      "note": ""
+    },
+    "crews": {
+      "lemma": "crew",
+      "pos": "名",
+      "ja": "作業班",
+      "note": ""
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "形",
+      "ja": "いくつかの",
+      "note": ""
+    },
+    "repairs": {
+      "lemma": "repair",
+      "pos": "名",
+      "ja": "修理",
+      "note": ""
+    },
+    "completing": {
+      "lemma": "complete",
+      "pos": "動",
+      "ja": "仕上げる、完了する",
+      "note": ""
+    },
+    "final": {
+      "lemma": "final",
+      "pos": "形",
+      "ja": "最後の",
+      "note": ""
+    },
+    "prepare": {
+      "lemma": "prepare",
+      "pos": "動",
+      "ja": "準備する",
+      "note": "prepare for で「〜に備える」"
+    },
+    "expected": {
+      "lemma": "expect",
+      "pos": "動",
+      "ja": "予想する",
+      "note": "be expected to do で「〜する見込みだ」"
+    },
+    "arrive": {
+      "lemma": "arrive",
+      "pos": "動",
+      "ja": "到来する、着く",
+      "note": ""
+    },
+    "already": {
+      "lemma": "already",
+      "pos": "副",
+      "ja": "すでに",
+      "note": ""
+    },
+    "saturated": {
+      "lemma": "saturated",
+      "pos": "形",
+      "ja": "水をたっぷり含んだ",
+      "note": "直後の or full of water が言い換え"
+    },
+    "weakened": {
+      "lemma": "weaken",
+      "pos": "動",
+      "ja": "弱らせる",
+      "note": "過去分詞で「弱った」"
+    },
+    "easily": {
+      "lemma": "easily",
+      "pos": "副",
+      "ja": "簡単に",
+      "note": ""
+    },
+    "warned": {
+      "lemma": "warn",
+      "pos": "動",
+      "ja": "警告する",
+      "note": ""
+    },
+    "inspecting": {
+      "lemma": "inspect",
+      "pos": "動",
+      "ja": "点検する",
+      "note": ""
+    },
+    "lines": {
+      "lemma": "line",
+      "pos": "名",
+      "ja": "電線、路線",
+      "note": "power line で「送電線・電線」"
+    },
+    "position": {
+      "lemma": "position",
+      "pos": "名",
+      "ja": "位置、配置",
+      "note": "in position で「所定の位置について」"
+    },
+    "preparation": {
+      "lemma": "preparation",
+      "pos": "名",
+      "ja": "準備",
+      "note": ""
+    },
+    "respond": {
+      "lemma": "respond",
+      "pos": "動",
+      "ja": "対応する",
+      "note": "respond to で「〜に対応する」"
+    },
+    "damage": {
+      "lemma": "damage",
+      "pos": "名",
+      "ja": "被害、損傷",
+      "note": "数えられない名詞"
+    }
+  },
+  "grammar": {
+    "topic": "時を表す接続詞 before と現在形（before＋S＋現在形：これから〜する前に）",
+    "quote": "Eversource also plans to have repair crews in position before the storm arrives.",
+    "quoteJa": "エバーソースはまた、嵐が来る前に修理班を配置しておく計画だ。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "before the storm arrives は「嵐が来る前に」という時を表す部分で、before は後ろに主語＋動詞を続ける接続詞である。嵐が来るのはこれから先のことだが、will arrive とせず現在形の arrives を使う。時を表す before / after / when / until / as soon as などの節では、未来のことも現在形で表す。have repair crews in position は「修理班を配置についた状態にしておく」という意味。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "before は前置詞としても使えるので、before the storm's arrival（嵐の到来の前に）と名詞を続けることもできる。節の中は現在形でも、主節では未来を表す will を使える。例：Eversource will have crews in position before the storm arrives."
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では、before the meeting ( ) のような空所に begins / will begin / began などが並ぶ。主節が未来の話でも、時を表す節の中では begins を選ぶ。また、空所の後ろが主語＋動詞なら接続詞の before、名詞だけなら前置詞の before や prior to と、後ろの形で判断する。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "Please check the figures before you submit the report.（報告書を提出する前に数字を確認してください）／We will call you before the technician arrives.（技術者が到着する前にお電話します）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "24日午後8時の時点でも、約3万7,800件が停電していた。作業中の自社トラックに木が倒れたが、けが人は報告されていない。応援はマサチューセッツやミシガンなどの州から入った。同社は26日までに、ふさがった道路373か所を通れるようにした。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "大きな停電では、被災していない地域の電力会社が作業員や車両を送る。これが相互応援(mutual assistance)である。嵐の後に頼むと到着が遅れるため、来る前に呼んで待機させる。もう一つの柱が、電線の近くの枝を切る樹木管理(vegetation management)だ。今回も、停電の主な原因は落ちた枝だった。"
+    },
+    {
+      "heading": "📌 3. 他社の嵐への備え",
+      "body": "米ナッシュビル電力では、2026年1月の氷の嵐で23万件超が停電した。独立調査によると、枝切りの量は嵐までの5年間で5割以上減り、外部応援の最大の集団が着いたのは嵐の8日後だった。早く動けば復旧を2〜5日縮められたという。一方、フロリダ・パワー＆ライトは電線の地中化(undergrounding)を進め、住宅地の約2,000マイルを地下に移した。2024年のハリケーン「ミルトン」では、200万件超の停電を6日以内に解消したと報告している。前者は応援と枝切りの遅れが響き、後者は設備に先に投資していた。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "東京電力パワーグリッドは、2026年9月の台風25号で千葉県の最大5万8千世帯が停電し、全て解消したのは12月16日だった。約3か月かかった理由は、土砂崩れで電柱が倒れ、道路も直る見込みが立たなかったことだ。最後まで残った富津市の約20世帯には、民有地に電柱を立て、電線を迂回させて電気を送った。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "mutual assistance",
+      "pos": "名",
+      "ja": "相互応援",
+      "gloss": "（＝会社どうしが困ったときに人や設備を出し合うこと）",
+      "example": {
+        "en": "The two hospitals signed a mutual assistance agreement.",
+        "ja": "その2つの病院は相互応援の協定を結んだ。"
+      }
+    },
+    {
+      "term": "vegetation management",
+      "pos": "名",
+      "ja": "樹木管理",
+      "gloss": "（＝設備の近くの木や草を切って整えること）",
+      "example": {
+        "en": "The railway increased its budget for vegetation management.",
+        "ja": "その鉄道会社は樹木管理の予算を増やした。"
+      }
+    },
+    {
+      "term": "undergrounding",
+      "pos": "名",
+      "ja": "（電線の）地中化",
+      "gloss": "（＝電線を地下に埋めること）",
+      "example": {
+        "en": "The city approved the undergrounding of cables on Main Street.",
+        "ja": "市はメインストリートの電線の地中化を承認した。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eversource prepares for nor’easter Monday right after restoring power to 175,000 CT customers",
+      "publisher": "FOX61",
+      "url": "https://www.fox61.com/article/weather/severe-weather/eversource-readies-for-noreaster-monday-right-after-restoring-power-to-175000-ct-customers/520-0a3e29de-982d-4f4a-85fc-36d3f98a7f09",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Eversource preparing additional crews ahead of expected nor’easter",
+      "publisher": "WTNH",
+      "url": "https://www.wtnh.com/news/connecticut/eversource-preparing-additional-crews-ahead-of-expected-noreaster/",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "NES ice storm review finds delayed response, tree trimming failures and poor emergency response plan",
+      "publisher": "NewsChannel 5 Nashville",
+      "url": "https://www.newschannel5.com/news/newschannel-5-investigates/nes-ice-storm-review-finds-delayed-response-tree-trimming-failures-and-poor-emergency-response-plan",
+      "date": "2026"
+    },
+    {
+      "title": "2,000 miles of powerlines now underground in Florida thanks to FPL",
+      "publisher": "Lake Okeechobee News",
+      "url": "https://www.lakeonews.com/labelle/stories/2000-miles-of-powerlines-now-underground-in-florida-thanks-to-fpl,88346",
+      "date": "2026"
+    },
+    {
+      "title": "千葉の停電、３カ月ぶり全て解消 台風２５号、最大５万８千世帯",
+      "publisher": "東京新聞（共同通信）",
+      "url": "https://www.tokyo-np.co.jp/article/535248",
+      "date": "2026-12-16"
+    }
+  ]
+}
