@@ -514,5 +514,25 @@
       "url": "https://k-tai.watch.impress.co.jp/docs/news/2082644.html",
       "date": "2026-02"
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2026-12-27-1635/00.mp3",
+      "audio/2026-12-27-1635/01.mp3",
+      "audio/2026-12-27-1635/02.mp3",
+      "audio/2026-12-27-1635/03.mp3",
+      "audio/2026-12-27-1635/04.mp3",
+      "audio/2026-12-27-1635/05.mp3",
+      "audio/2026-12-27-1635/06.mp3",
+      "audio/2026-12-27-1635/07.mp3",
+      "audio/2026-12-27-1635/08.mp3",
+      "audio/2026-12-27-1635/09.mp3"
+    ],
+    "voice": "en-ca-storyteller-2",
+    "accent": "en-CA",
+    "bytes": 212984,
+    "model": "gemini-3.8-flash-tts",
+    "madeAt": "2026-12-27T07:38:33.259Z",
+    "trimmed": true
+  }
 }
