@@ -1,0 +1,518 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-27-1635",
+  "date": "2026-12-27",
+  "time": "16:35",
+  "createdAt": "2026-12-27T16:35:00+09:00",
+  "genre": "テクノロジー",
+  "genreEn": "Technology",
+  "sample": false,
+  "title": {
+    "en": "Dutch Court Orders Meta to Stop Selling Smart Glasses",
+    "ja": "オランダ裁判所、メタの眼鏡型端末に販売停止命令"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "A Dutch court has ordered Meta to stop selling its smart glasses in the Netherlands because of privacy concerns.",
+            "ja": "オランダの裁判所は、プライバシー上の懸念を理由に、メタに対し同国でのスマートグラスの販売をやめるよう命じた。"
+          },
+          {
+            "en": "The interim ruling, issued on December 24, covers glasses that can take photos and record video.",
+            "ja": "12月24日に出されたこの暫定的な判決は、写真や動画を撮影できる眼鏡を対象としている。"
+          },
+          {
+            "en": "The court also barred the company from using recordings of Dutch residents to train its AI systems.",
+            "ja": "裁判所はまた、同社がオランダ居住者の録画・録音をAIの学習に使うことも禁じた。"
+          },
+          {
+            "en": "From January 18, Meta will face a penalty of 100,000 euros for each day it fails to comply.",
+            "ja": "1月18日以降、メタは命令に従わない場合、1日につき10万ユーロの制裁金を科される。"
+          },
+          {
+            "en": "The total penalty is limited to 10 million euros for each order.",
+            "ja": "制裁金の総額は、命令1件につき1,000万ユーロが上限である。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "Consumer and digital rights groups brought the case to court.",
+            "ja": "この裁判は、消費者団体とデジタル上の権利を守る団体が起こした。"
+          },
+          {
+            "en": "Meta argued that a small light on the glasses warns others during recording.",
+            "ja": "メタは、撮影中は眼鏡の小さなライトが周囲に知らせると主張した。"
+          },
+          {
+            "en": "However, the court was not convinced that the light is clearly visible.",
+            "ja": "しかし裁判所は、そのライトがはっきり見えるという主張に納得しなかった。"
+          },
+          {
+            "en": "It also said it is difficult for people nearby to tell whether glasses contain a camera.",
+            "ja": "また、眼鏡にカメラが付いているかどうかを近くの人が見分けるのは難しいとも述べた。"
+          },
+          {
+            "en": "The company disagrees with the decision and plans to appeal.",
+            "ja": "同社は決定に同意しておらず、上訴する方針だ。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "How much could Meta have to pay for each day it does not follow an order?",
+      "promptJa": "メタは命令に従わない場合、1日につきいくら支払う可能性がありますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "18,000 euros",
+          "ja": "1万8,000ユーロ"
+        },
+        {
+          "key": "B",
+          "text": "24,000 euros",
+          "ja": "2万4,000ユーロ"
+        },
+        {
+          "key": "C",
+          "text": "100,000 euros",
+          "ja": "10万ユーロ"
+        },
+        {
+          "key": "D",
+          "text": "10 million euros",
+          "ja": "1,000万ユーロ"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第1段落4文目に a penalty of 100,000 euros for each day it fails to comply とある。設問の does not follow は、本文の fails to comply の言い換えである。(D) の1,000万ユーロは1日分ではなく、命令1件あたりの総額の上限。(A) の18は制裁金が始まる日付（1月18日）、(B) の24は判決が出た日付（12月24日）の数字を使った引っかけで、金額としては本文にない。",
+      "evidence": {
+        "p": 0,
+        "s": 3
+      },
+      "tip": "金額が複数出る文章では、for each day（1日につき）や total（総額）など、数字の前後の語まで確かめる。同じ単位の数字ほど引っかけに使われやすい。"
+    },
+    {
+      "id": "q2",
+      "type": "not",
+      "prompt": "What is NOT mentioned about the case?",
+      "promptJa": "この裁判について述べられていないものはどれですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Consumer groups were involved in it.",
+          "ja": "消費者団体が関わった"
+        },
+        {
+          "key": "B",
+          "text": "Meta has agreed to redesign the glasses.",
+          "ja": "メタが設計変更に同意した"
+        },
+        {
+          "key": "C",
+          "text": "The court doubted that the light is easy to see.",
+          "ja": "裁判所はライトの見やすさを疑った"
+        },
+        {
+          "key": "D",
+          "text": "Meta intends to challenge the decision.",
+          "ja": "メタは決定を争うつもりだ"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。本文に眼鏡の設計を変えるという話はなく、第2段落5文目では、同社は決定に同意せず上訴する方針だと書かれている。(A) は第2段落1文目の Consumer and digital rights groups brought the case to court と一致する。(C) は3文目の was not convinced that the light is clearly visible の言い換え。(D) は5文目の plans to appeal の言い換えである。",
+      "evidence": {
+        "p": 1,
+        "s": 4
+      },
+      "tip": "NOT問題は、本文と一致する選択肢を1つずつ消していく。plans to appeal が intends to challenge になるように、一致する選択肢も別の語で書かれていることが多い。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "concern",
+      "pos": "名",
+      "ja": "懸念、心配",
+      "gloss": "",
+      "example": {
+        "en": "Customers expressed concerns about the delivery delay.",
+        "ja": "顧客は配達の遅れについて懸念を示した。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "interim",
+      "pos": "形",
+      "ja": "暫定的な、中間の",
+      "gloss": "（＝正式に決まるまでの間の、という意味）",
+      "example": {
+        "en": "Ms. Lee will serve as interim manager until June.",
+        "ja": "リーさんは6月まで暫定的に部長を務める。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "issue",
+      "pos": "動",
+      "ja": "（文書・命令などを）出す、発行する",
+      "gloss": "",
+      "example": {
+        "en": "The store will issue a refund within five days.",
+        "ja": "その店は5日以内に返金を行う。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "penalty",
+      "pos": "名",
+      "ja": "制裁金、違約金、罰則",
+      "gloss": "",
+      "example": {
+        "en": "There is a penalty for canceling the contract early.",
+        "ja": "契約を途中で解約すると違約金がかかる。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "comply",
+      "pos": "動",
+      "ja": "（規則・命令に）従う",
+      "gloss": "",
+      "example": {
+        "en": "All staff must comply with the new safety rules.",
+        "ja": "全従業員は新しい安全規則に従わなければならない。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "convinced",
+      "pos": "形",
+      "ja": "確信して、納得して",
+      "gloss": "",
+      "example": {
+        "en": "I am convinced that the plan will reduce costs.",
+        "ja": "私はその計画で費用が減ると確信している。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "visible",
+      "pos": "形",
+      "ja": "目に見える",
+      "gloss": "",
+      "example": {
+        "en": "Please keep your ID badge visible at all times.",
+        "ja": "社員証は常に見えるようにしておいてください。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "appeal",
+      "pos": "動",
+      "ja": "上訴する、異議を申し立てる",
+      "gloss": "",
+      "example": {
+        "en": "You can appeal if your application is rejected.",
+        "ja": "申請が却下された場合は、異議を申し立てることができます。"
+      }
+    }
+  ],
+  "glossary": {
+    "ordered": {
+      "lemma": "order",
+      "pos": "動",
+      "ja": "命じる",
+      "note": "order A to do で「Aに〜するよう命じる」"
+    },
+    "privacy": {
+      "lemma": "privacy",
+      "pos": "名",
+      "ja": "プライバシー",
+      "note": ""
+    },
+    "concerns": {
+      "lemma": "concern",
+      "pos": "名",
+      "ja": "懸念",
+      "note": ""
+    },
+    "interim": {
+      "lemma": "interim",
+      "pos": "形",
+      "ja": "暫定的な",
+      "note": ""
+    },
+    "ruling": {
+      "lemma": "ruling",
+      "pos": "名",
+      "ja": "判決、裁定",
+      "note": ""
+    },
+    "issued": {
+      "lemma": "issue",
+      "pos": "動",
+      "ja": "出す、発行する",
+      "note": "ここでは過去分詞で「出された」"
+    },
+    "covers": {
+      "lemma": "cover",
+      "pos": "動",
+      "ja": "対象に含む",
+      "note": ""
+    },
+    "record": {
+      "lemma": "record",
+      "pos": "動",
+      "ja": "録画・録音する",
+      "note": "名詞では「記録」"
+    },
+    "barred": {
+      "lemma": "bar",
+      "pos": "動",
+      "ja": "禁じる",
+      "note": "bar A from doing で「Aが〜するのを禁じる」"
+    },
+    "recordings": {
+      "lemma": "recording",
+      "pos": "名",
+      "ja": "録画、録音",
+      "note": ""
+    },
+    "residents": {
+      "lemma": "resident",
+      "pos": "名",
+      "ja": "居住者",
+      "note": ""
+    },
+    "train": {
+      "lemma": "train",
+      "pos": "動",
+      "ja": "学習させる、訓練する",
+      "note": "名詞では「電車」"
+    },
+    "face": {
+      "lemma": "face",
+      "pos": "動",
+      "ja": "直面する",
+      "note": "face a penalty で「制裁金を科される」"
+    },
+    "penalty": {
+      "lemma": "penalty",
+      "pos": "名",
+      "ja": "制裁金、罰則",
+      "note": ""
+    },
+    "fails": {
+      "lemma": "fail",
+      "pos": "動",
+      "ja": "〜しない、怠る",
+      "note": "fail to do で「〜しない」"
+    },
+    "comply": {
+      "lemma": "comply",
+      "pos": "動",
+      "ja": "従う",
+      "note": "comply with＋名詞 の形でも使う"
+    },
+    "limited": {
+      "lemma": "limit",
+      "pos": "動",
+      "ja": "制限する",
+      "note": "be limited to で「〜までに限られる」"
+    },
+    "rights": {
+      "lemma": "right",
+      "pos": "名",
+      "ja": "権利",
+      "note": ""
+    },
+    "brought": {
+      "lemma": "bring",
+      "pos": "動",
+      "ja": "持ち込む",
+      "note": "bring a case to court で「裁判を起こす」"
+    },
+    "argued": {
+      "lemma": "argue",
+      "pos": "動",
+      "ja": "主張する",
+      "note": ""
+    },
+    "warns": {
+      "lemma": "warn",
+      "pos": "動",
+      "ja": "警告する、知らせる",
+      "note": ""
+    },
+    "convinced": {
+      "lemma": "convinced",
+      "pos": "形",
+      "ja": "納得して",
+      "note": ""
+    },
+    "clearly": {
+      "lemma": "clearly",
+      "pos": "副",
+      "ja": "はっきりと",
+      "note": ""
+    },
+    "visible": {
+      "lemma": "visible",
+      "pos": "形",
+      "ja": "目に見える",
+      "note": ""
+    },
+    "nearby": {
+      "lemma": "nearby",
+      "pos": "副",
+      "ja": "近くに",
+      "note": "people nearby で「近くにいる人」"
+    },
+    "whether": {
+      "lemma": "whether",
+      "pos": "接",
+      "ja": "〜かどうか",
+      "note": ""
+    },
+    "contain": {
+      "lemma": "contain",
+      "pos": "動",
+      "ja": "含む",
+      "note": ""
+    },
+    "disagrees": {
+      "lemma": "disagree",
+      "pos": "動",
+      "ja": "同意しない",
+      "note": "disagree with で「〜に同意しない」"
+    },
+    "decision": {
+      "lemma": "decision",
+      "pos": "名",
+      "ja": "決定",
+      "note": ""
+    },
+    "appeal": {
+      "lemma": "appeal",
+      "pos": "動",
+      "ja": "上訴する",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "形式主語 it（it is＋形容詞＋for A＋to do：Aが〜するのは…だ）",
+    "quote": "It also said it is difficult for people nearby to tell whether glasses contain a camera.",
+    "quoteJa": "また、眼鏡にカメラが付いているかどうかを近くの人が見分けるのは難しいとも述べた。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "said の後ろの it は「それ」と訳す語ではなく、形だけの主語（形式主語）である。本当の主語は to tell whether glasses contain a camera（眼鏡にカメラが付いているかどうかを見分けること）で、長いため後ろに置かれている。for people nearby は、その動作をする人（意味上の主語）を表す。文頭の It は the court を指す普通の代名詞なので、2つの it を区別する。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "本当の主語を前に出すと To tell whether glasses contain a camera is difficult for people nearby. となるが、主語が長く読みにくい。People nearby have difficulty telling whether glasses contain a camera. と書き換えることもできる。have difficulty の後ろは to do ではなく doing になる。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では、it is の後ろに入る形容詞（difficult, important, necessary, possible など）や、for A の後ろの to do を選ぶ問題が出る。副詞の importantly などは入らない。Part 7 では、it is important for employees to do の形で、社員にしてほしいことが書かれることが多い。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "It is necessary for all visitors to sign in at the front desk.（来訪者は全員、受付で記名する必要がある）／It is difficult for us to change the delivery date.（当社が納品日を変更するのは難しい）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "命令を出したのはアムステルダムの地方裁判所で、規制当局の処分ではない。団体側は、オランダのプライバシー監督機関が消費者に購入しないよう呼びかけた数日後に提訴した。メタは2027年1月17日までに、命令にどう従ったかを書面で示す必要がある。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "カメラ付き眼鏡では、買った本人だけでなく、写り込んだ他人の個人データ(personal data)も集まる。裁判所は、周囲の人の情報が本人の求めなしにメタのサーバーへ送られ、その目的も説明されていないと指摘した。悪用の責任は使う人だけにあるという同社の主張も退けた。暫定的な命令だが、上訴しても効力は続く。"
+    },
+    {
+      "heading": "📌 3. 他社の眼鏡型端末",
+      "body": "グーグルは2026年12月10日、米国などでカメラ付きの眼鏡型端末を395ドルから発売した。安全策(safeguard)として、細工されにくい撮影ランプを付け、AIが映像を処理する前に人の顔を自動で隠す。顔認識機能は加えないとも説明した。それでも専門家からは、ランプだけでは周囲の人を守れないとの声が出ている。一方、イーブン・リアリティーズは、599ドルの「G2」にカメラを載せていない。同社のCEOは、初代から一度も付けたことがなく、技術や制度がまだ十分に整っていないと説明する。前者はカメラを残して対策を重ね、後者はカメラそのものを外した。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "「眼鏡市場」は2026年2月6日、カメラ付きの「Linse」を5万5,000円で発売した。撮影中は正面のLEDが光り、写真を撮ると音が鳴る。LEDを指などで覆うと撮影できない。カメラのない「Linse Lite」も1万9,800円で用意し、どちらも6,200円の追加で度付きレンズ(prescription lenses)に替えられる。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "personal data",
+      "pos": "名",
+      "ja": "個人データ",
+      "gloss": "（＝名前や顔など、個人を特定できる情報のこと）",
+      "example": {
+        "en": "We never share your personal data with other companies.",
+        "ja": "当社がお客様の個人データを他社に渡すことはありません。"
+      }
+    },
+    {
+      "term": "safeguard",
+      "pos": "名",
+      "ja": "安全策、保護手段",
+      "gloss": "（＝問題が起きないように前もって設ける仕組みのこと）",
+      "example": {
+        "en": "The bank added a new safeguard against online fraud.",
+        "ja": "その銀行はネット詐欺を防ぐ新しい安全策を加えた。"
+      }
+    },
+    {
+      "term": "prescription lenses",
+      "pos": "名",
+      "ja": "度付きレンズ",
+      "gloss": "（＝視力検査の結果に合わせて作るレンズのこと）",
+      "example": {
+        "en": "Prescription lenses are ready in about one week.",
+        "ja": "度付きレンズは約1週間で出来上がります。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dutch court orders Meta to halt sales of smart glasses in Netherlands",
+      "publisher": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Dutch Court Bans Meta Glasses Sales in Interim Privacy Ruling",
+      "publisher": "Recording Law",
+      "url": "https://www.recordinglaw.com/news/netherlands-court-bans-meta-glasses-sales/",
+      "date": "2026-12"
+    },
+    {
+      "title": "Google knows smart glasses have a privacy problem. Here’s how it’s trying to fix it",
+      "publisher": "CNN",
+      "url": "https://www.cnn.com/2026/11/12/tech/google-glasses-privacy-concerns",
+      "date": "2026-11-12"
+    },
+    {
+      "title": "Why Even Realities is shunning cameras to save smartglasses",
+      "publisher": "Yahoo Tech",
+      "url": "https://tech.yahoo.com/ar-vr/articles/why-even-realities-shunning-cameras-123011097.html",
+      "date": "2026"
+    },
+    {
+      "title": "眼鏡市場、カメラ搭載スマートグラス「Linse」を2月6日発売 “毎日かけるメガネ”を基準に開発",
+      "publisher": "ケータイ Watch",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2082644.html",
+      "date": "2026-02"
+    }
+  ]
+}
