@@ -496,5 +496,25 @@
       "url": "https://www.tokyo-np.co.jp/article/535248",
       "date": "2026-12-16"
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2026-12-28-0535/00.mp3",
+      "audio/2026-12-28-0535/01.mp3",
+      "audio/2026-12-28-0535/02.mp3",
+      "audio/2026-12-28-0535/03.mp3",
+      "audio/2026-12-28-0535/04.mp3",
+      "audio/2026-12-28-0535/05.mp3",
+      "audio/2026-12-28-0535/06.mp3",
+      "audio/2026-12-28-0535/07.mp3",
+      "audio/2026-12-28-0535/08.mp3",
+      "audio/2026-12-28-0535/09.mp3"
+    ],
+    "voice": "Leda",
+    "accent": "en-US",
+    "bytes": 219896,
+    "model": "gemini-3.8-flash-tts",
+    "madeAt": "2026-12-27T20:39:35.470Z",
+    "trimmed": true
+  }
 }
