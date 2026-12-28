@@ -1,0 +1,490 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-28-1635",
+  "date": "2026-12-28",
+  "time": "16:35",
+  "createdAt": "2026-12-28T16:35:30+09:00",
+  "genre": "企業決算",
+  "genreEn": "Corporate Earnings",
+  "sample": false,
+  "title": {
+    "en": "Clothing Company Cuts Profit Forecast After Weak Coat Sales",
+    "ja": "三陽商会、コート不振で営業利益予想を3分の1に"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "Sanyo Shokai, a Japanese clothing company, sharply lowered its annual profit forecast on December 28.",
+            "ja": "日本の衣料品会社である三陽商会は12月28日、通期の利益予想を大幅に引き下げた。"
+          },
+          {
+            "en": "It now expects an operating profit of 700 million yen, down from its earlier forecast of 2.1 billion yen.",
+            "ja": "同社は現在、営業利益を7億円と見込んでおり、従来予想の21億円から減ることになる。"
+          },
+          {
+            "en": "The company also reduced its sales forecast from 60 billion yen to 57 billion yen.",
+            "ja": "売上高の予想も、600億円から570億円に引き下げた。"
+          },
+          {
+            "en": "Unusual weather since October delayed the start of its autumn and winter season, and demand for heavy coats was weak.",
+            "ja": "10月以降の天候不順で秋冬商戦の立ち上がりが遅れ、厚手のコートの需要は弱かった。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "Sales of heavy clothing finally improved in mid-December, when temperatures fell.",
+            "ja": "12月中旬に気温が下がると、厚手の衣料品の販売はようやく上向いた。"
+          },
+          {
+            "en": "However, the company decided that it was too late to make up for the lost sales.",
+            "ja": "しかし同社は、失った売り上げを取り戻すにはもう遅すぎると判断した。"
+          },
+          {
+            "en": "Lower spending by foreign visitors also hurt its November results, after Japan changed its tax-free shopping system.",
+            "ja": "日本の免税制度が変わった後、訪日客の消費が減ったことも、11月の業績に響いた。"
+          },
+          {
+            "en": "Even so, its forecast for net profit, the money left after all costs, remains at about 4 billion yen.",
+            "ja": "それでも、すべての費用を引いた後に残るお金である純利益の予想は、約40億円のまま変わらない。"
+          },
+          {
+            "en": "This is because the company plans to sell some of its shares in another company early next year.",
+            "ja": "これは、同社が来年の初めに、保有する他社の株式の一部を売却する計画だからである。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "What is the company's new forecast for annual sales?",
+      "promptJa": "同社の通期売上高の新しい予想はいくらですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "700 million yen",
+          "ja": "7億円"
+        },
+        {
+          "key": "B",
+          "text": "2.1 billion yen",
+          "ja": "21億円"
+        },
+        {
+          "key": "C",
+          "text": "57 billion yen",
+          "ja": "570億円"
+        },
+        {
+          "key": "D",
+          "text": "60 billion yen",
+          "ja": "600億円"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第1段落3文目に reduced its sales forecast from 60 billion yen to 57 billion yen とあり、to の後ろが新しい予想である。(D) の600億円は from の後ろにある引き下げ前の予想。(A) の7億円は営業利益の新しい予想、(B) の21億円は営業利益の以前の予想で、どちらも売上高ではない。",
+      "evidence": {
+        "p": 0,
+        "s": 2
+      },
+      "tip": "from A to B の数字は、A が変更前、B が変更後。設問の new や original を見て、どちらを聞かれているか確かめる。sales（売上高）と profit（利益）の取り違えにも注意する。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why has the net profit forecast stayed about the same?",
+      "promptJa": "純利益の予想がほぼ変わらないのはなぜですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Foreign visitors are spending more money.",
+          "ja": "訪日客の消費が増えている"
+        },
+        {
+          "key": "B",
+          "text": "The company plans to sell some shares.",
+          "ja": "会社が株式の一部を売る計画だ"
+        },
+        {
+          "key": "C",
+          "text": "Coat prices were raised in October.",
+          "ja": "10月にコートを値上げした"
+        },
+        {
+          "key": "D",
+          "text": "Winter sales were better than planned.",
+          "ja": "冬の販売が計画を上回った"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第2段落4文目で純利益の予想が約40億円のままだと述べ、続く5文目に This is because the company plans to sell some of its shares in another company とその理由がある。(A) は本文と逆で、3文目では訪日客の消費が減ったとされている。(C) のコートの値上げは本文にない。(D) も逆で、冬物の販売不振が予想を引き下げた理由である。",
+      "evidence": {
+        "p": 1,
+        "s": 4
+      },
+      "tip": "理由を問う問題では This is because が大きな手がかり。This は直前の文の内容を指すので、前の文と合わせて2文で読む。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "sharply",
+      "pos": "副",
+      "ja": "大幅に、急激に",
+      "gloss": "",
+      "example": {
+        "en": "Travel costs rose sharply this year.",
+        "ja": "今年、出張費が大幅に増えた。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "forecast",
+      "pos": "名",
+      "ja": "予想、見通し",
+      "gloss": "",
+      "example": {
+        "en": "The sales forecast will be updated next month.",
+        "ja": "売上予想は来月更新される。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "operating profit",
+      "pos": "名",
+      "ja": "営業利益",
+      "gloss": "（＝本業でかせいだ利益のこと）",
+      "example": {
+        "en": "The restaurant chain reported a higher operating profit.",
+        "ja": "そのレストランチェーンは営業利益の増加を発表した。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "reduce",
+      "pos": "動",
+      "ja": "減らす、引き下げる",
+      "gloss": "",
+      "example": {
+        "en": "We reduced our printing costs by 15 percent.",
+        "ja": "私たちは印刷費を15％減らした。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "delay",
+      "pos": "動",
+      "ja": "遅らせる",
+      "gloss": "",
+      "example": {
+        "en": "Heavy traffic delayed the delivery by two hours.",
+        "ja": "ひどい渋滞で配達が2時間遅れた。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "demand",
+      "pos": "名",
+      "ja": "需要",
+      "gloss": "",
+      "example": {
+        "en": "Demand for rental offices is growing in the city.",
+        "ja": "市内では賃貸オフィスの需要が伸びている。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "make up for",
+      "pos": "熟",
+      "ja": "〜を埋め合わせる、取り戻す",
+      "gloss": "",
+      "example": {
+        "en": "We worked on Saturday to make up for the lost time.",
+        "ja": "遅れた時間を取り戻すため、私たちは土曜日に働いた。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "remain",
+      "pos": "動",
+      "ja": "〜のままである",
+      "gloss": "",
+      "example": {
+        "en": "The registration fee remains at 50 dollars.",
+        "ja": "登録料は50ドルのままである。"
+      }
+    }
+  ],
+  "glossary": {
+    "sharply": {
+      "lemma": "sharply",
+      "pos": "副",
+      "ja": "大幅に",
+      "note": ""
+    },
+    "lowered": {
+      "lemma": "lower",
+      "pos": "動",
+      "ja": "引き下げた",
+      "note": ""
+    },
+    "annual": {
+      "lemma": "annual",
+      "pos": "形",
+      "ja": "年間の",
+      "note": "ここでは会計年度1年分のこと"
+    },
+    "profit": {
+      "lemma": "profit",
+      "pos": "名",
+      "ja": "利益",
+      "note": "operating profit は営業利益、net profit は純利益"
+    },
+    "forecast": {
+      "lemma": "forecast",
+      "pos": "名",
+      "ja": "予想",
+      "note": "動詞で「予想する」の意味もある"
+    },
+    "expects": {
+      "lemma": "expect",
+      "pos": "動",
+      "ja": "見込む",
+      "note": ""
+    },
+    "operating": {
+      "lemma": "operating",
+      "pos": "形",
+      "ja": "営業上の",
+      "note": "operating profit で「営業利益」"
+    },
+    "billion": {
+      "lemma": "billion",
+      "pos": "名",
+      "ja": "10億",
+      "note": "2.1 billion は21億"
+    },
+    "reduced": {
+      "lemma": "reduce",
+      "pos": "動",
+      "ja": "引き下げた",
+      "note": ""
+    },
+    "unusual": {
+      "lemma": "unusual",
+      "pos": "形",
+      "ja": "いつもと違う",
+      "note": ""
+    },
+    "delayed": {
+      "lemma": "delay",
+      "pos": "動",
+      "ja": "遅らせた",
+      "note": ""
+    },
+    "demand": {
+      "lemma": "demand",
+      "pos": "名",
+      "ja": "需要",
+      "note": "demand for で「〜の需要」"
+    },
+    "improved": {
+      "lemma": "improve",
+      "pos": "動",
+      "ja": "上向いた、改善した",
+      "note": ""
+    },
+    "temperatures": {
+      "lemma": "temperature",
+      "pos": "名",
+      "ja": "気温",
+      "note": ""
+    },
+    "decided": {
+      "lemma": "decide",
+      "pos": "動",
+      "ja": "判断した",
+      "note": ""
+    },
+    "lost": {
+      "lemma": "lose",
+      "pos": "動",
+      "ja": "失った",
+      "note": "lost sales で「失った売り上げ」"
+    },
+    "spending": {
+      "lemma": "spending",
+      "pos": "名",
+      "ja": "消費、支出",
+      "note": ""
+    },
+    "visitors": {
+      "lemma": "visitor",
+      "pos": "名",
+      "ja": "訪問客",
+      "note": "foreign visitors は訪日客"
+    },
+    "hurt": {
+      "lemma": "hurt",
+      "pos": "動",
+      "ja": "打撃を与えた",
+      "note": "過去形も同じ形"
+    },
+    "results": {
+      "lemma": "result",
+      "pos": "名",
+      "ja": "業績、結果",
+      "note": ""
+    },
+    "tax-free": {
+      "lemma": "tax-free",
+      "pos": "形",
+      "ja": "免税の",
+      "note": ""
+    },
+    "net": {
+      "lemma": "net",
+      "pos": "形",
+      "ja": "差し引き後の",
+      "note": "net profit で「純利益」"
+    },
+    "costs": {
+      "lemma": "cost",
+      "pos": "名",
+      "ja": "費用",
+      "note": ""
+    },
+    "remains": {
+      "lemma": "remain",
+      "pos": "動",
+      "ja": "〜のままである",
+      "note": ""
+    },
+    "shares": {
+      "lemma": "share",
+      "pos": "名",
+      "ja": "株式",
+      "note": ""
+    },
+    "make": {
+      "lemma": "make",
+      "pos": "動",
+      "ja": "（熟語の一部）",
+      "note": "make up for で「〜を取り戻す」"
+    }
+  },
+  "grammar": {
+    "topic": "too＋形容詞＋to do（too late to do：遅すぎて〜できない）",
+    "quote": "However, the company decided that it was too late to make up for the lost sales.",
+    "quoteJa": "しかし同社は、失った売り上げを取り戻すにはもう遅すぎると判断した。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "too＋形容詞＋to do は「〜するには…すぎる」「…すぎて〜できない」という意味を表す。too late to make up for the lost sales は「失った売り上げを取り戻すには遅すぎる」、つまり「もう取り戻せない」ということ。not がなくても否定の意味になる点が大切である。it は時間や状況を表す主語で、「それ」とは訳さない。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "so＋形容詞＋that＋S＋can't を使っても、ほぼ同じ内容になる。例：It was so late that the company could not make up for the lost sales. 逆に「〜するのに十分…だ」は、形容詞＋enough to do で表す。例：It was early enough to change the plan.（計画を変えるのに十分早かった）"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では、The box is ( ) heavy to carry. のような空所に too / so / very / enough が並ぶ。後ろに to do があれば too、that＋S＋V があれば so を選ぶ。enough は形容詞の後ろに置くので、この位置には入らない。Part 7 では、too が入った文を「できない」と読み取れるかが問われる。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "It is too late to change the order.（注文を変更するにはもう遅すぎます）／The meeting room is too small to hold 30 people.（その会議室は30人を収容するには狭すぎます）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "予想の対象は2027年2月期の1年間で、新しい営業利益の予想は前期より46.1%少ない。3〜11月の実績も、売上高は2.7%減の414億円、営業利益は68.2%減の1億3200万円だった。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "営業利益は本業のもうけで、株を売った利益は入らない。株の売却益は、その年だけの特別利益(extraordinary income)として純利益に加わる。同社は2027年1〜2月に上場株1銘柄の一部を売り、39億〜41億円の売却益を見込む。前期も営業利益の予想を下げたが、41億1500万円の売却益で純利益の計画を守った。"
+    },
+    {
+      "heading": "📌 3. 他社の暖かい秋",
+      "body": "米ギャップは2026年11月、通期の売上高予想を「1〜1.5%増」から「ほぼ横ばい」に下げた。品ぞろえが防寒着に偏っていたところに暖かい10月が重なり、在庫を減らすための値下げ(markdown)や販促を増やした。米バーリントンも10月の暖かさが響き、8〜10月期の既存店売上高(same-store sales)は1%増にとどまった。同社は暖かい地域で厚手のコートを減らし、フリースや軽い上着を増やしている。前者は仕入れた後の値段で、後者は地域ごとの品ぞろえで対応した。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "ユニクロも2026年10月は気温が高く、冬物が伸び悩んで国内の既存店売上高が前年より5.5%減った。11月は20日に始めた「感謝祭」の時期に寒気が入り、カシミヤのニットなどが売れて5.3%増に戻した。一方、アンドエスティ（旧アダストリア）は11月前半の暖かさで冬物の動きが鈍く、同月の売上高は前年より6.0%少なかった。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "extraordinary income",
+      "pos": "名",
+      "ja": "特別利益",
+      "gloss": "（＝土地や株の売却など、その年だけの利益のこと）",
+      "example": {
+        "en": "The sale of the old factory was recorded as extraordinary income.",
+        "ja": "古い工場の売却は特別利益として計上された。"
+      }
+    },
+    {
+      "term": "markdown",
+      "pos": "名",
+      "ja": "値下げ",
+      "gloss": "（＝売れ残りを減らすために価格を下げること）",
+      "example": {
+        "en": "The store announced a markdown on all summer shoes.",
+        "ja": "その店は夏物の靴全品の値下げを発表した。"
+      }
+    },
+    {
+      "term": "same-store sales",
+      "pos": "名",
+      "ja": "既存店売上高",
+      "gloss": "（＝新しい店を除き、前からある店だけで比べた売上高のこと）",
+      "example": {
+        "en": "The bakery chain's same-store sales rose 3 percent in May.",
+        "ja": "そのベーカリーチェーンの5月の既存店売上高は3％増えた。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "三陽商会、27年2月期の営業益46%減、天候不順で冬物低迷",
+      "publisher": "日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC281030Y6A221C2000000/",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "三陽商会／通期予想の営業利益66.7％下方修正、秋冬商戦苦戦で",
+      "publisher": "流通ニュース",
+      "url": "https://www.ryutsuu.biz/accounts/s122814.html",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Warmer-than-normal temperatures explain soft fall sales, and a Super El Niño may prolong the weakness",
+      "publisher": "EMARKETER",
+      "url": "https://www.emarketer.com/content/warm-weather-el-nino-retail-sales-gap-cold-weather-apparel",
+      "date": "2026"
+    },
+    {
+      "title": "Burlington Stores, Inc. - Form 8-K - FY2026",
+      "publisher": "SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001579298/000119312526473122/burl-ex99_1.htm",
+      "date": "2026"
+    },
+    {
+      "title": "感謝祭でカシミヤなど好調、ユニクロ5.3％増 国内アパレル関連大手2026年11月度",
+      "publisher": "FASHIONSNAP",
+      "url": "https://www.fashionsnap.com/article/2026-12-07/monthly-achievement-26-11/",
+      "date": "2026-12-07"
+    }
+  ]
+}
