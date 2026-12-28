@@ -509,3 +509,14 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:16px 0}
   font-weight:700;opacity:.85;
   overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
 }
+
+/* 語彙ステップのカード（News・Part 3〜7 共通）。
+   ☆ は右上に浮かせ、避けるのは見出しと意味の行だけにする。例文と補足は ☆ の下まで広げる。
+   例文の ▶ は右端に浮かせ、英文の最後の行に入らなければ和訳の行に並べる（▶ だけの行を作らない）。 */
+.vcard{position:relative}
+.vcard>.star{position:absolute;right:0}
+.vcard .body{min-height:38px}
+.vcard .vterm,.vcard .vja{padding-right:48px}
+.vcard .vex{padding-right:0}
+.vcard .vex .say-btn{position:static;float:right;margin:0 0 0 8px}
+.vcard .vex::after{content:"";display:block;clear:both}
