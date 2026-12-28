@@ -1,0 +1,512 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-29-0535",
+  "date": "2026-12-29",
+  "time": "05:35",
+  "createdAt": "2026-12-29T05:35:23+09:00",
+  "genre": "地政学",
+  "genreEn": "Geopolitics",
+  "sample": false,
+  "title": {
+    "en": "U.S. Strikes on Cuba Force Airlines to Cancel Flights",
+    "ja": "米国のキューバ攻撃で、米航空各社が欠航"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "The United States carried out military strikes on Havana, the capital of Cuba, early on December 28.",
+            "ja": "米国は12月28日未明、キューバの首都ハバナに対して軍事攻撃を行った。"
+          },
+          {
+            "en": "The U.S. aviation regulator then barred the country's carriers from Cuban airspace for safety reasons.",
+            "ja": "その後、米国の航空規制当局は安全上の理由から、自国の航空会社がキューバの空域に入ることを禁じた。"
+          },
+          {
+            "en": "As a result, American Airlines canceled all 24 of its flights to and from Cuba that day.",
+            "ja": "その結果、アメリカン航空はその日、キューバを発着する自社便24便をすべて欠航にした。"
+          },
+          {
+            "en": "Two other U.S. airlines also canceled their Cuba services.",
+            "ja": "ほかの米航空会社2社も、キューバ便を欠航にした。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The ban also affected travelers who were not going to the island.",
+            "ja": "この禁止措置は、キューバに行く予定のない旅行者にも影響した。"
+          },
+          {
+            "en": "Three American Airlines flights to Florida were diverted, or sent to a different airport, overnight.",
+            "ja": "フロリダに向かっていたアメリカン航空の3便は、夜間に行き先を変更し、別の空港に向かった。"
+          },
+          {
+            "en": "Some other flights in the region took longer routes, so passengers faced possible delays.",
+            "ja": "この地域のほかの便にも遠回りの経路をとるものがあり、乗客は遅延の可能性に直面した。"
+          },
+          {
+            "en": "American Airlines issued a travel waiver, a notice that relaxes its normal ticket rules.",
+            "ja": "アメリカン航空は、通常の航空券の規則を緩める通知である「特別対応」を出した。"
+          },
+          {
+            "en": "The waiver allows affected passengers to change their reservations without paying a fee.",
+            "ja": "この特別対応により、影響を受けた乗客は手数料を払わずに予約を変更できる。"
+          },
+          {
+            "en": "The regulator later extended the ban, and it was unclear when normal service would resume.",
+            "ja": "規制当局はその後、禁止措置を延長し、通常の運航がいつ再開されるかは不明だった。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "How many of its Cuba flights did American Airlines cancel on December 28?",
+      "promptJa": "アメリカン航空は12月28日、キューバ便を何便欠航にしましたか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "2",
+          "ja": "2便"
+        },
+        {
+          "key": "B",
+          "text": "3",
+          "ja": "3便"
+        },
+        {
+          "key": "C",
+          "text": "24",
+          "ja": "24便"
+        },
+        {
+          "key": "D",
+          "text": "28",
+          "ja": "28便"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第1段落3文目に American Airlines canceled all 24 of its flights to and from Cuba とある。(A) の2は、同じようにキューバ便を欠航にした「ほかの航空会社」の数。(B) の3は、行き先を変えた便の数で、欠航した便ではない。(D) の28は日付の数字である。",
+      "evidence": {
+        "p": 0,
+        "s": 2
+      },
+      "tip": "数字を問う問題では、数字だけでなく「何の数か」を確かめる。本文に出てくる別の数字（日付や会社の数）が誤答に使われやすい。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why did American Airlines cancel its flights to and from Cuba?",
+      "promptJa": "アメリカン航空がキューバ発着便を欠航にしたのはなぜですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Too few passengers had made reservations.",
+          "ja": "予約した乗客が少なすぎた"
+        },
+        {
+          "key": "B",
+          "text": "U.S. airlines were not allowed to enter the airspace.",
+          "ja": "米航空会社は空域に入れなかった"
+        },
+        {
+          "key": "C",
+          "text": "Its airplanes needed safety repairs.",
+          "ja": "機体に安全上の修理が必要だった"
+        },
+        {
+          "key": "D",
+          "text": "Its workers refused to work that day.",
+          "ja": "従業員がその日の勤務を拒んだ"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落2文目に、規制当局が barred the country's carriers from Cuban airspace（自国の航空会社がキューバの空域に入ることを禁じた）とあり、続く文が As a result で始まっている。(A) の予約の少なさは本文にない。(C) は safety という語を使った引っかけで、本文の「安全上の理由」は空域の話であり、機体の修理ではない。(D) は strikes を「ストライキ」と読み違えた人を誘う選択肢で、ここでは「攻撃」の意味である。",
+      "evidence": {
+        "p": 0,
+        "s": 1
+      },
+      "tip": "As a result（その結果）の直前の文が原因にあたる。本文の barred が、選択肢では were not allowed to と言い換えられている点にも注目する。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "carry out",
+      "pos": "熟",
+      "ja": "実行する、行う",
+      "gloss": "",
+      "example": {
+        "en": "The team will carry out a customer survey in May.",
+        "ja": "チームは5月に顧客調査を行う。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "regulator",
+      "pos": "名",
+      "ja": "規制当局",
+      "gloss": "",
+      "example": {
+        "en": "The regulator approved the bank's new service.",
+        "ja": "規制当局はその銀行の新サービスを承認した。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "carrier",
+      "pos": "名",
+      "ja": "航空会社、運送会社",
+      "gloss": "",
+      "example": {
+        "en": "We changed carriers to lower our shipping costs.",
+        "ja": "送料を下げるため、私たちは運送会社を変えた。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "divert",
+      "pos": "動",
+      "ja": "行き先を変える、迂回させる",
+      "gloss": "（＝予定とは別の場所や道に向かわせること）",
+      "example": {
+        "en": "Traffic was diverted because of road repairs.",
+        "ja": "道路工事のため、車は迂回させられた。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "issue",
+      "pos": "動",
+      "ja": "発行する、（通知などを）出す",
+      "gloss": "",
+      "example": {
+        "en": "The hotel will issue a receipt at checkout.",
+        "ja": "ホテルはチェックアウト時に領収書を発行する。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "waiver",
+      "pos": "名",
+      "ja": "免除、規則の特別な緩和",
+      "gloss": "（＝手数料や条件を特別になしにすること）",
+      "example": {
+        "en": "New members receive a waiver of the registration fee.",
+        "ja": "新規会員は登録料の免除を受けられる。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "extend",
+      "pos": "動",
+      "ja": "延長する",
+      "gloss": "",
+      "example": {
+        "en": "The store extended its opening hours for the holidays.",
+        "ja": "その店は休暇シーズンに営業時間を延長した。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "resume",
+      "pos": "動",
+      "ja": "再開する",
+      "gloss": "",
+      "example": {
+        "en": "The meeting will resume at two o'clock.",
+        "ja": "会議は2時に再開する。"
+      }
+    }
+  ],
+  "glossary": {
+    "carried": {
+      "lemma": "carry",
+      "pos": "動",
+      "ja": "行った",
+      "note": "carry out で「実行する」"
+    },
+    "strikes": {
+      "lemma": "strike",
+      "pos": "名",
+      "ja": "攻撃",
+      "note": "「ストライキ」の意味もある"
+    },
+    "capital": {
+      "lemma": "capital",
+      "pos": "名",
+      "ja": "首都",
+      "note": "「資本」の意味もある"
+    },
+    "aviation": {
+      "lemma": "aviation",
+      "pos": "名",
+      "ja": "航空",
+      "note": ""
+    },
+    "regulator": {
+      "lemma": "regulator",
+      "pos": "名",
+      "ja": "規制当局",
+      "note": ""
+    },
+    "barred": {
+      "lemma": "bar",
+      "pos": "動",
+      "ja": "禁じた",
+      "note": "bar A from B で「AをBから締め出す」"
+    },
+    "carriers": {
+      "lemma": "carrier",
+      "pos": "名",
+      "ja": "航空会社",
+      "note": ""
+    },
+    "airspace": {
+      "lemma": "airspace",
+      "pos": "名",
+      "ja": "空域",
+      "note": "国などが管理する空の範囲"
+    },
+    "canceled": {
+      "lemma": "cancel",
+      "pos": "動",
+      "ja": "欠航にした",
+      "note": ""
+    },
+    "services": {
+      "lemma": "service",
+      "pos": "名",
+      "ja": "便、運航",
+      "note": ""
+    },
+    "ban": {
+      "lemma": "ban",
+      "pos": "名",
+      "ja": "禁止措置",
+      "note": ""
+    },
+    "affected": {
+      "lemma": "affect",
+      "pos": "動",
+      "ja": "影響した／影響を受けた",
+      "note": "affected passengers は「影響を受けた乗客」"
+    },
+    "diverted": {
+      "lemma": "divert",
+      "pos": "動",
+      "ja": "行き先を変えられた",
+      "note": ""
+    },
+    "overnight": {
+      "lemma": "overnight",
+      "pos": "副",
+      "ja": "夜間に",
+      "note": ""
+    },
+    "region": {
+      "lemma": "region",
+      "pos": "名",
+      "ja": "地域",
+      "note": ""
+    },
+    "routes": {
+      "lemma": "route",
+      "pos": "名",
+      "ja": "経路",
+      "note": ""
+    },
+    "faced": {
+      "lemma": "face",
+      "pos": "動",
+      "ja": "直面した",
+      "note": ""
+    },
+    "possible": {
+      "lemma": "possible",
+      "pos": "形",
+      "ja": "起こりうる",
+      "note": ""
+    },
+    "delays": {
+      "lemma": "delay",
+      "pos": "名",
+      "ja": "遅延",
+      "note": ""
+    },
+    "issued": {
+      "lemma": "issue",
+      "pos": "動",
+      "ja": "出した",
+      "note": ""
+    },
+    "waiver": {
+      "lemma": "waiver",
+      "pos": "名",
+      "ja": "免除、特別対応",
+      "note": ""
+    },
+    "notice": {
+      "lemma": "notice",
+      "pos": "名",
+      "ja": "通知",
+      "note": ""
+    },
+    "relaxes": {
+      "lemma": "relax",
+      "pos": "動",
+      "ja": "緩める",
+      "note": ""
+    },
+    "allows": {
+      "lemma": "allow",
+      "pos": "動",
+      "ja": "可能にする",
+      "note": "allow A to do で「Aが〜できるようにする」"
+    },
+    "reservations": {
+      "lemma": "reservation",
+      "pos": "名",
+      "ja": "予約",
+      "note": ""
+    },
+    "fee": {
+      "lemma": "fee",
+      "pos": "名",
+      "ja": "手数料",
+      "note": ""
+    },
+    "extended": {
+      "lemma": "extend",
+      "pos": "動",
+      "ja": "延長した",
+      "note": ""
+    },
+    "unclear": {
+      "lemma": "unclear",
+      "pos": "形",
+      "ja": "不明な",
+      "note": ""
+    },
+    "resume": {
+      "lemma": "resume",
+      "pos": "動",
+      "ja": "再開する",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "allow＋A＋to不定詞（Aが〜することを可能にする・許可する）",
+    "quote": "The waiver allows affected passengers to change their reservations without paying a fee.",
+    "quoteJa": "この特別対応により、影響を受けた乗客は手数料を払わずに予約を変更できる。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "allow＋A＋to do は「Aが〜することを可能にする・許可する」という意味を表す。この文では A が affected passengers（影響を受けた乗客）、to do が to change their reservations（予約を変更する）である。主語が The waiver のような物のときは、「この特別対応により、乗客は〜できる」と、A を主語のように訳すと自然になる。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "受動態にすると A が主語になる。例：Affected passengers are allowed to change their reservations.（影響を受けた乗客は予約を変更できる）。let も「〜させる」の意味だが、後ろは to のない動詞の原形になる。例：The airline lets passengers change their reservations."
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では、The new system allows employees ( ) from home. のような空所に work / working / to work / worked が並ぶ。allow＋人の後ろは to 不定詞なので to work を選ぶ。enable、permit、encourage も同じ形をとる。Part 7 では、be allowed to が can や be permitted to に言い換えられることが多い。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "This card allows visitors to enter the building.（このカードで来客は建物に入れます）／The new schedule will allow us to finish the project on time.（新しい日程なら、私たちは予定どおりにプロジェクトを終えられます）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "米軍が攻撃したのは、ハバナ港にある軍事施設と造船所である。アメリカン航空の24便は、マイアミとキューバの6都市を結ぶ路線だった。サウスウエスト航空はタンパ―ハバナ便、デルタ航空はマイアミ―ハバナ便を欠航にした。"
+    },
+    {
+      "heading": "📌 2. 禁止と勧告の違い",
+      "body": "米当局の禁止命令は、米国の航空会社や米国登録の機体が対象で、外国の航空会社には及ばない。欧州の当局は、キューバの空域を避けるよう求める勧告(advisory)を出し、独ルフトハンザ・グループは少なくとも24時間の回避を決めた。空域は上を通り過ぎるだけの便も使うため、南米からマイアミに向かう3便もメキシコのカンクンに降りた。"
+    },
+    {
+      "heading": "📌 3. 他社ではどうだったか",
+      "body": "エア・カナダは2026年2月、キューバの空港で航空燃料が足りなくなり、同国への全便を止めた。乗客を乗せない機体を現地に送り、滞在中の約3,000人を帰国させる対応をとった。一方、インドのエア・インディアは2025年4月以降、パキスタンの空域を使えないまま欧米への便を続けた。遠回りで燃料費と乗務員の費用が増え、北米便には途中の給油(refueling)も必要になった。CEOは2025年10月、影響額を約400億ルピーと説明した。前者は運航を止めて乗客の帰国を優先し、後者は費用をかけて飛び続けた。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "日本航空は、中東情勢の悪化で2026年2月28日から羽田―ドーハ線を欠航にした。欠航の延長を重ねたすえ、8月18日には2026年度下期の運休を発表した。その間は、カタール航空が運航する共同運航便(code-share flight)で中東・アフリカへの需要に応える。自社便の再開は2027年度を目指している。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "advisory",
+      "pos": "名",
+      "ja": "勧告、注意の呼びかけ",
+      "gloss": "（＝危険などを知らせ、行動を促す公式な通知のこと）",
+      "example": {
+        "en": "The city issued an advisory about heavy snow.",
+        "ja": "市は大雪に関する注意の呼びかけを出した。"
+      }
+    },
+    {
+      "term": "refueling",
+      "pos": "名",
+      "ja": "給油",
+      "gloss": "（＝乗り物に燃料を補給すること）",
+      "example": {
+        "en": "The bus stopped for refueling on the way to the airport.",
+        "ja": "バスは空港へ向かう途中、給油のために停車した。"
+      }
+    },
+    {
+      "term": "code-share flight",
+      "pos": "名",
+      "ja": "共同運航便",
+      "gloss": "（＝1つの便を複数の航空会社が自社の便名で売るもの）",
+      "example": {
+        "en": "Please check in at the partner airline's counter for a code-share flight.",
+        "ja": "共同運航便の場合は、提携航空会社のカウンターで手続きをしてください。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "American, Southwest cancel Cuba flights as FAA extends airspace restrictions",
+      "publisher": "KERA News",
+      "url": "https://www.kera.org/2026/12/28/american-southwest-cancel-cuba-flights-as-faa-extends-airspace-restrictions/",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Flight disruptions ripple across the Americas after US attack on Cuba",
+      "publisher": "ABC News",
+      "url": "https://abcnews.com/Travel/wireStory/travel-disruptions-deepen-caribbean-after-us-attacks-cuba-139213969",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Air Canada suspends flights to Cuba due to fuel shortage",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/amp/economy/2026/2/9/air-canada-suspends-flights-to-cuba-due-to-fuel-shortage",
+      "date": "2026-02-09"
+    },
+    {
+      "title": "'Pak airspace closure had an impact of ₹4,000 crore': Air India CEO Campbell Wilson says Europe, US routes were hit",
+      "publisher": "Business Today",
+      "url": "https://www.businesstoday.in/india/story/pak-airspace-closure-had-an-impact-of-rs4000-crore-air-india-ceo-campbell-wilson-says-europe-us-routes-were-hit-500006-2025-10-29",
+      "date": "2025-10-29"
+    },
+    {
+      "title": "2026年度 下期のJALグループ路線便数計画を一部変更",
+      "publisher": "PR TIMES（日本航空）",
+      "url": "https://prtimes.jp/main/html/rd/p/000001545.000030684.html",
+      "date": "2026-08-18"
+    }
+  ]
+}
