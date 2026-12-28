@@ -2,8 +2,8 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="app-build" content="2026-12-28 b66d3e2">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQZky+k1gQh6QMJGIRzx/w8aKR/sToE7dS39Y4ZJdsc=' 'sha256-PWDHISMaolsenTCmT5PCFamMSM/J5iOKdehVwlNlRh8=' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://generativelanguage.googleapis.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com; frame-src https://neon-000p.github.io https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'">
+<meta name="app-build" content="2026-12-28 b9dd076">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQZky+k1gQh6QMJGIRzx/w8aKR/sToE7dS39Y4ZJdsc=' 'sha256-uKWOVRhi1ymri6kDCY6yL3p4ziS0ekXlRZuF41/1VVo=' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://generativelanguage.googleapis.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com; frame-src https://neon-000p.github.io https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>News | AkariEN</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -183,15 +183,17 @@ details.src[open]>summary::before{content:"▾ ";}
 .terms-only .vja,.terms-only .vgloss,.terms-only .vex{display:none}
 .terms-only .vcard.open .vja,.terms-only .vcard.open .vgloss,.terms-only .vcard.open .vex{display:block}
 .terms-only .vcard{cursor:pointer}
-.sline{display:flex;gap:10px;align-items:flex-start;padding:8px 8px;border-radius:9px}
+/* 光る背景のぶんの余白は左右にはみ出させ、英文の幅を削らない */
+.sline{display:flex;margin:0 -8px;padding:8px;border-radius:9px}
 /* 区切り線は置かない。再生中の行が光るので、行の切れ目はそれで分かる */
 /* 対訳では読みを妨げないよう語の下線を出さない（タップは従来どおり効く） */
 .sline .body{flex:1;min-width:0}
 .sline .e{display:block;font-family:var(--serif);font-size:16.5px;line-height:1.6}
 @media (min-width:600px){.sline .e{font-size:17.5px}}
 .sline .j{display:block;font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.6}
+/* ▶ は英文の最後に置いて右へ浮かせる。最後の行に入らないときは、和訳の行の右に下りる */
 .sline .pl{
-  flex:none;align-self:flex-start;margin-top:2px;
+  float:right;margin:1px 0 0 8px;user-select:none;-webkit-user-select:none;
   width:26px;height:26px;padding:0;border-radius:8px;
   border:1px solid var(--line-2);background:var(--surface);
   color:var(--accent);font-size:10px;line-height:1;cursor:pointer;
@@ -1113,9 +1115,9 @@ details.src[open]>summary::before{content:"▾ ";}
   function lineRows(src) {
     return linesFor(src).map(function (s, i) {
       return '<div class="sline" data-src="' + src + '" data-i="' + i + '">' +
-        '<span class="body"><span class="e">' + T.markupEnglish(s.en, DATA.glossary) + '</span>' +
-        '<span class="j">' + esc(s.ja || '') + '</span></span>' +
-        '<button class="pl" data-play="' + i + '" title="この文を再生">▶</button></div>';
+        '<span class="body"><span class="e">' + T.markupEnglish(s.en, DATA.glossary) +
+          '<button class="pl" data-play="' + i + '" title="この文を再生">▶</button></span>' +
+        '<span class="j">' + esc(s.ja || '') + '</span></span></div>';
     }).join('');
   }
 
@@ -1147,7 +1149,7 @@ details.src[open]>summary::before{content:"▾ ";}
         '<input type="range" id="rate" min="0.6" max="1.2" step="0.05" value="' + rate + '">' +
         '<span class="v" id="rateV">' + Number(rate).toFixed(2) + '</span></div>' +
       '</div>' +
-      '<p class="hint">行をタップするとその1文を再生し、再生中の行が光ります。英単語のタップは語注です。シャドーイングは速度 0.8 前後から。</p>';
+      '<p class="hint">▶ でその1文を再生し、再生中の行が光ります。英単語のタップは語注です。シャドーイングは速度 0.8 前後から。</p>';
   }
 
   /* ---- 語彙 ---- */
