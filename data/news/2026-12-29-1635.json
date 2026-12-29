@@ -1,0 +1,518 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-29-1635",
+  "date": "2026-12-29",
+  "time": "16:35",
+  "createdAt": "2026-12-29T16:35:29+09:00",
+  "genre": "テクノロジー",
+  "genreEn": "Technology",
+  "sample": false,
+  "title": {
+    "en": "U.S. to Tighten Limits on AI Chip Sales to China",
+    "ja": "米、AI半導体の対中輸出規制を強化へ"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "The U.S. president said on December 27 that he would not sign a bill limiting exports of AI chips to China.",
+            "ja": "米大統領は12月27日、AI半導体の中国への輸出を制限する法案に署名しないと述べた。"
+          },
+          {
+            "en": "However, he will let it become law, and this is expected to happen on January 1.",
+            "ja": "ただし法律になることは認める考えで、1月1日に成立する見込みである。"
+          },
+          {
+            "en": "A bill can become law if the president neither signs nor rejects it within 10 days.",
+            "ja": "法案は、大統領が10日以内に署名も拒否もしなければ、法律になることがある。"
+          },
+          {
+            "en": "The lower house approved the bill 331 to 0, and the upper house also passed it unanimously.",
+            "ja": "下院はこの法案を331対0で可決し、上院も全会一致で可決した。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The law will bar Nvidia from selling its most advanced chips to Chinese customers.",
+            "ja": "この法律により、エヌビディアは最先端の半導体を中国の顧客に販売できなくなる。"
+          },
+          {
+            "en": "Some older models can still be shipped, but the seller must first obtain a license, or official permission.",
+            "ja": "一部の旧型品は引き続き出荷できるが、販売する側は事前にライセンス、つまり公的な許可を取得しなければならない。"
+          },
+          {
+            "en": "The government must also notify lawmakers before it grants these licenses.",
+            "ja": "政府も、こうした許可を与える前に議員に通知しなければならない。"
+          },
+          {
+            "en": "In addition, the law requires steps to verify that chips have not reached banned buyers.",
+            "ja": "さらにこの法律は、半導体が禁止対象の買い手に渡っていないことを確かめる措置も求めている。"
+          },
+          {
+            "en": "The president called the bill unnecessary and said it would damage relations with China.",
+            "ja": "大統領はこの法案を不必要だとし、中国との関係を損なうと述べた。"
+          },
+          {
+            "en": "China has threatened to take countermeasures.",
+            "ja": "中国は対抗措置をとると警告している。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "When is the bill expected to become law?",
+      "promptJa": "この法案はいつ法律になる見込みですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "On December 10",
+          "ja": "12月10日"
+        },
+        {
+          "key": "B",
+          "text": "On December 27",
+          "ja": "12月27日"
+        },
+        {
+          "key": "C",
+          "text": "On January 1",
+          "ja": "1月1日"
+        },
+        {
+          "key": "D",
+          "text": "On January 10",
+          "ja": "1月10日"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第1段落2文目に this is expected to happen on January 1 とあり、this は直前の「法律になること」を指す。(B) の12月27日は、大統領が署名しないと述べた日である。(A) と (D) は、本文の「10日以内」の10を日付に見せかけた引っかけで、どちらの日付も本文にない。",
+      "evidence": {
+        "p": 0,
+        "s": 1
+      },
+      "tip": "日付を問う問題では、本文の日付ごとに「何が起きた日か」を結びつける。this や it が指す内容を直前の文から確かめると、正解の根拠がはっきりする。"
+    },
+    {
+      "id": "q2",
+      "type": "not",
+      "prompt": "What is NOT true about the new law?",
+      "promptJa": "新しい法律について、正しくないものはどれですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "It stops sales of Nvidia's top chips to China.",
+          "ja": "最上位品の対中販売を止める"
+        },
+        {
+          "key": "B",
+          "text": "It bans shipments of all older chips to China.",
+          "ja": "旧型品の対中出荷をすべて禁じる"
+        },
+        {
+          "key": "C",
+          "text": "Lawmakers must be told before licenses are given.",
+          "ja": "許可の前に議員への通知が必要"
+        },
+        {
+          "key": "D",
+          "text": "It calls for checks on where chips end up.",
+          "ja": "半導体の行き先の確認を求める"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第2段落2文目に Some older models can still be shipped とあり、一部の旧型品は許可を取れば出荷できるので、「すべて禁じる」は本文と逆の内容になる。(A) は同じ段落の1文目、(C) は3文目、(D) は4文目の内容と一致するため、正しい記述であり、答えにはならない。",
+      "evidence": {
+        "p": 1,
+        "s": 1
+      },
+      "tip": "NOT問題は、本文と合う選択肢を1つずつ消していく。all や only のような言い切りの語を含む選択肢は、本文の some や still と食い違っていないかを確かめる。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "reject",
+      "pos": "動",
+      "ja": "拒否する、却下する",
+      "gloss": "",
+      "example": {
+        "en": "The manager rejected the plan because of its high cost.",
+        "ja": "部長は費用が高いことを理由に、その計画を却下した。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "approve",
+      "pos": "動",
+      "ja": "承認する、可決する",
+      "gloss": "",
+      "example": {
+        "en": "The board approved the budget for next year.",
+        "ja": "取締役会は来年度の予算を承認した。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "unanimously",
+      "pos": "副",
+      "ja": "全会一致で、満場一致で",
+      "gloss": "",
+      "example": {
+        "en": "The committee unanimously chose Ms. Lee as its leader.",
+        "ja": "委員会は満場一致でリーさんをリーダーに選んだ。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "obtain",
+      "pos": "動",
+      "ja": "取得する、手に入れる",
+      "gloss": "",
+      "example": {
+        "en": "Visitors must obtain a pass at the front desk.",
+        "ja": "来客は受付で通行証を受け取らなければならない。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "license",
+      "pos": "名",
+      "ja": "許可、免許",
+      "gloss": "",
+      "example": {
+        "en": "The restaurant needs a license to sell alcohol.",
+        "ja": "そのレストランが酒類を販売するには許可が必要だ。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "notify",
+      "pos": "動",
+      "ja": "通知する、知らせる",
+      "gloss": "",
+      "example": {
+        "en": "Please notify us of any change to your address.",
+        "ja": "住所に変更があれば、当社までお知らせください。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "grant",
+      "pos": "動",
+      "ja": "（許可などを）与える、認める",
+      "gloss": "",
+      "example": {
+        "en": "The company granted him two weeks of leave.",
+        "ja": "会社は彼に2週間の休暇を認めた。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "verify",
+      "pos": "動",
+      "ja": "確かめる、検証する",
+      "gloss": "",
+      "example": {
+        "en": "Please verify the total before you pay the invoice.",
+        "ja": "請求書の支払いをする前に、合計額を確かめてください。"
+      }
+    }
+  ],
+  "glossary": {
+    "sign": {
+      "lemma": "sign",
+      "pos": "動",
+      "ja": "署名する",
+      "note": ""
+    },
+    "bill": {
+      "lemma": "bill",
+      "pos": "名",
+      "ja": "法案",
+      "note": "「請求書」の意味もある"
+    },
+    "limiting": {
+      "lemma": "limit",
+      "pos": "動",
+      "ja": "制限する",
+      "note": "a bill を後ろから説明する"
+    },
+    "exports": {
+      "lemma": "export",
+      "pos": "名",
+      "ja": "輸出",
+      "note": ""
+    },
+    "expected": {
+      "lemma": "expect",
+      "pos": "動",
+      "ja": "見込まれている",
+      "note": "be expected to do で「〜する見込み」"
+    },
+    "neither": {
+      "lemma": "neither",
+      "pos": "副",
+      "ja": "どちらも〜ない",
+      "note": "neither A nor B で「AもBも〜ない」"
+    },
+    "rejects": {
+      "lemma": "reject",
+      "pos": "動",
+      "ja": "拒否する",
+      "note": ""
+    },
+    "within": {
+      "lemma": "within",
+      "pos": "前",
+      "ja": "〜以内に",
+      "note": ""
+    },
+    "approved": {
+      "lemma": "approve",
+      "pos": "動",
+      "ja": "承認した、可決した",
+      "note": ""
+    },
+    "passed": {
+      "lemma": "pass",
+      "pos": "動",
+      "ja": "可決した",
+      "note": ""
+    },
+    "unanimously": {
+      "lemma": "unanimously",
+      "pos": "副",
+      "ja": "全会一致で",
+      "note": ""
+    },
+    "bar": {
+      "lemma": "bar",
+      "pos": "動",
+      "ja": "禁じる",
+      "note": "bar A from doing で「Aが〜するのを禁じる」"
+    },
+    "advanced": {
+      "lemma": "advanced",
+      "pos": "形",
+      "ja": "先進的な",
+      "note": ""
+    },
+    "shipped": {
+      "lemma": "ship",
+      "pos": "動",
+      "ja": "出荷される",
+      "note": ""
+    },
+    "obtain": {
+      "lemma": "obtain",
+      "pos": "動",
+      "ja": "取得する",
+      "note": ""
+    },
+    "license": {
+      "lemma": "license",
+      "pos": "名",
+      "ja": "許可、免許",
+      "note": ""
+    },
+    "licenses": {
+      "lemma": "license",
+      "pos": "名",
+      "ja": "許可、免許",
+      "note": ""
+    },
+    "official": {
+      "lemma": "official",
+      "pos": "形",
+      "ja": "公式の",
+      "note": ""
+    },
+    "permission": {
+      "lemma": "permission",
+      "pos": "名",
+      "ja": "許可",
+      "note": ""
+    },
+    "notify": {
+      "lemma": "notify",
+      "pos": "動",
+      "ja": "通知する",
+      "note": ""
+    },
+    "lawmakers": {
+      "lemma": "lawmaker",
+      "pos": "名",
+      "ja": "議員",
+      "note": ""
+    },
+    "grants": {
+      "lemma": "grant",
+      "pos": "動",
+      "ja": "与える",
+      "note": ""
+    },
+    "requires": {
+      "lemma": "require",
+      "pos": "動",
+      "ja": "求める、必要とする",
+      "note": ""
+    },
+    "verify": {
+      "lemma": "verify",
+      "pos": "動",
+      "ja": "確かめる",
+      "note": ""
+    },
+    "banned": {
+      "lemma": "ban",
+      "pos": "動",
+      "ja": "禁止された",
+      "note": ""
+    },
+    "unnecessary": {
+      "lemma": "unnecessary",
+      "pos": "形",
+      "ja": "不必要な",
+      "note": ""
+    },
+    "damage": {
+      "lemma": "damage",
+      "pos": "動",
+      "ja": "損なう",
+      "note": ""
+    },
+    "relations": {
+      "lemma": "relation",
+      "pos": "名",
+      "ja": "関係",
+      "note": ""
+    },
+    "threatened": {
+      "lemma": "threaten",
+      "pos": "動",
+      "ja": "〜すると警告した",
+      "note": ""
+    },
+    "countermeasures": {
+      "lemma": "countermeasure",
+      "pos": "名",
+      "ja": "対抗措置",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "neither A nor B（AもBも〜ない）",
+    "quote": "A bill can become law if the president neither signs nor rejects it within 10 days.",
+    "quoteJa": "法案は、大統領が10日以内に署名も拒否もしなければ、法律になることがある。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "neither A nor B は「AもBも〜ない」と、2つのことをまとめて打ち消す表現である。A と B には同じ形の語を置く。この文では signs と rejects という動詞が並び、どちらも主語 the president に合わせて三人称単数の s が付いている。it は a bill を指し、signs と rejects の両方の目的語になっている。neither 自体に否定の意味があるため、not は付けない。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "not を使うと、The president does not sign or reject the bill. と言い換えられる。似た形に、both A and B（AもBも両方）と either A or B（AかBのどちらか）がある。例：The store is open on both Saturday and Sunday.（その店は土曜も日曜も開いている）／You can pay by either cash or card.（現金かカードのどちらかで支払える）"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では、Neither the manager ( ) the assistant was at the meeting. のような空所に and / or / nor / but が並ぶ。文中の neither を見つけたら nor を選ぶ。either なら or、both なら and が相手になる。主語に使うと、動詞は B に合わせるのが基本である。Part 7 の NOT問題では、neither A nor B と書かれた2つがどちらも否定されている点を読み落とさない。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "The price includes neither tax nor shipping.（価格には税も送料も含まれていません）／Neither the invoice nor the receipt was in the envelope.（封筒には請求書も領収書も入っていませんでした）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "上院は2026年12月20日、下院は21日に法案を可決した。大統領は数日前まで署名すると話していたが、27日のSNS投稿で方針を変えた。中国商務省は「断固たる対抗措置」をとると警告している。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "大統領は反対する法案に拒否権(veto)を使える。ただし、上下両院がそれぞれ3分の2以上の賛成で再可決すれば覆される。今回は下院で反対票が1つもなかった。法律は半導体を性能で分け、上位品には中国向けの輸出許可を出さない。その下の旧世代品は、議会に15日前までに通知すれば許可できる。"
+    },
+    {
+      "heading": "📌 3. 他社ではどうだったか",
+      "body": "米AMDは2025年4月、中国向けAI半導体に輸出許可が必要になり、4〜6月期に約8億ドルの在庫評価損(inventory write-down)などを計上した。その後は許可を得て出荷を再開し、10〜12月期に中国で約3.9億ドルを売り上げた。オランダの製造装置大手ASMLは、2026年の中国の売上比率が約20%に下がると見込む。それでもAI向けの需要が強く、10月には通年の売上高見通し(guidance)の下限を430億ユーロから440億ユーロに引き上げた。AMDは許可を得て中国での販売を一部取り戻し、ASMLは中国以外の需要で補った。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "今回の法案は半導体の製造装置も対象に含む。東京エレクトロンは2026年7〜9月期、中国での売上高が3,399億円となり、全体の36.4%を占めた。会社は通期の比率を30%台前半と想定している。12月の法案可決を受けて株価は下落し、中国に納めた装置の保守事業への影響も懸念されている。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "veto",
+      "pos": "名・動",
+      "ja": "拒否権、拒否する",
+      "gloss": "（＝決まりかけたことを1人の権限で止めること）",
+      "example": {
+        "en": "The owner has a veto over any change to the design.",
+        "ja": "オーナーは、デザインのどんな変更に対しても拒否権を持つ。"
+      }
+    },
+    {
+      "term": "inventory write-down",
+      "pos": "熟",
+      "ja": "在庫評価損",
+      "gloss": "（＝売れにくくなった在庫の価値を帳簿上で下げること）",
+      "example": {
+        "en": "The clothing store reported an inventory write-down after a warm winter.",
+        "ja": "その衣料品店は、暖冬のあと在庫評価損を計上した。"
+      }
+    },
+    {
+      "term": "guidance",
+      "pos": "名",
+      "ja": "業績見通し",
+      "gloss": "（＝会社が自ら発表する売上や利益の予想のこと）",
+      "example": {
+        "en": "The hotel group lowered its guidance for the second half.",
+        "ja": "そのホテルグループは下半期の業績見通しを引き下げた。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Trump says he won't sign chip export control bill but will let it become law",
+      "publisher": "ABC News",
+      "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
+      "date": "2026-12-27"
+    },
+    {
+      "title": "Trump says he will let export control bill become law without his signature",
+      "publisher": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "date": "2026-12-27"
+    },
+    {
+      "title": "AMD Reports Fourth Quarter and Full Year 2025 Financial Results",
+      "publisher": "AMD",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1276/",
+      "date": "2026-02-03"
+    },
+    {
+      "title": "ASML China sales more than double in Q3, but China's share is down from a year ago",
+      "publisher": "Tech Wire Asia",
+      "url": "https://techwireasia.com/2026/10/asml-china-sales-q3-2026/",
+      "date": "2026-10"
+    },
+    {
+      "title": "東京エレクトロンが通期予想を初公表、「営業利益87％増」の強気計画の裏付けは？",
+      "publisher": "マネーポストWEB（Yahoo!ニュース）",
+      "url": "https://news.yahoo.co.jp/articles/908f022cd40b5c9a4daf4cf23e9ed8a28ea6de06",
+      "date": "2026-11"
+    }
+  ]
+}
