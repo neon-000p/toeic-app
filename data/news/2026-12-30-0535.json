@@ -1,0 +1,512 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-30-0535",
+  "date": "2026-12-30",
+  "time": "05:35",
+  "createdAt": "2026-12-30T05:35:34+09:00",
+  "genre": "金融",
+  "genreEn": "Finance",
+  "sample": false,
+  "title": {
+    "en": "Weak Yen Worried Bank of Japan Board, Summary Shows",
+    "ja": "日銀の12月会合、円安による物価高を警戒"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "The Bank of Japan released a summary of its December board meeting on December 28.",
+            "ja": "日本銀行は12月28日、12月の政策委員会の会合の要旨を公表した。"
+          },
+          {
+            "en": "At the meeting, members voted seven to two to raise the key interest rate to about 1.5%.",
+            "ja": "この会合で委員は、7対2の賛成多数で政策金利を約1.5%に引き上げることを決めた。"
+          },
+          {
+            "en": "The summary shows that the weak yen was a major concern.",
+            "ja": "要旨からは、円安が大きな懸念だったことがわかる。"
+          },
+          {
+            "en": "One member called the currency one of the most important factors affecting prices in Japan.",
+            "ja": "ある委員は、為替を日本の物価に影響する最も重要な要因の1つと呼んだ。"
+          },
+          {
+            "en": "Another opinion said that delaying the increase would carry considerable risk.",
+            "ja": "利上げを先送りすればかなりのリスクを伴う、という意見もあった。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "A weak yen makes imported goods more expensive, so it can push up the cost of living.",
+            "ja": "円安は輸入品を割高にするため、生活費を押し上げることがある。"
+          },
+          {
+            "en": "However, the two members who voted against the increase wanted to wait until consumer spending improved.",
+            "ja": "しかし、利上げに反対した2人の委員は、個人消費が改善するまで待つことを望んだ。"
+          },
+          {
+            "en": "Other opinions said the bank should closely monitor whether small companies can secure enough funding.",
+            "ja": "中小企業が十分な資金を確保できるかを、日銀は注意深く見守るべきだという意見もあった。"
+          },
+          {
+            "en": "The summary gave no clear timetable for the next increase.",
+            "ja": "要旨は、次の利上げの明確な日程を示さなかった。"
+          },
+          {
+            "en": "The board's next policy meeting is scheduled for January 21 and 22.",
+            "ja": "政策委員会の次回の会合は、1月21日と22日に予定されている。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "When will the board hold its next policy meeting?",
+      "promptJa": "政策委員会は次回の会合をいつ開きますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "On December 28",
+          "ja": "12月28日"
+        },
+        {
+          "key": "B",
+          "text": "In late January",
+          "ja": "1月下旬"
+        },
+        {
+          "key": "C",
+          "text": "When consumer spending improves",
+          "ja": "個人消費が改善したとき"
+        },
+        {
+          "key": "D",
+          "text": "The date has not been decided.",
+          "ja": "日程は未定である"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第2段落の最後の文に The board's next policy meeting is scheduled for January 21 and 22. とあり、これを late January（1月下旬）と言い換えている。(A) の12月28日は要旨が公表された日で、会合の日ではない。(C) は、反対した2人の委員が利上げを待ちたいと考えた時期であり、会合の日程とは関係がない。(D) は、直前の文の no clear timetable を使った引っかけで、決まっていないのは次の「利上げ」の時期であり、会合の日程は決まっている。",
+      "evidence": {
+        "p": 1,
+        "s": 4
+      },
+      "tip": "日付を問う問題では、本文の具体的な日付が late January のような大まかな表現に言い換えられることがある。どの出来事の日付かも必ず確かめる。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why did two members vote against the rate increase?",
+      "promptJa": "2人の委員が利上げに反対したのはなぜですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "They thought the yen was too strong.",
+          "ja": "円が強すぎると考えた"
+        },
+        {
+          "key": "B",
+          "text": "They expected import prices to fall.",
+          "ja": "輸入価格の下落を予想した"
+        },
+        {
+          "key": "C",
+          "text": "They wanted a larger increase.",
+          "ja": "より大幅な利上げを望んだ"
+        },
+        {
+          "key": "D",
+          "text": "They wanted to see stronger consumer spending first.",
+          "ja": "まず消費の改善を確かめたかった"
+        }
+      ],
+      "answer": "D",
+      "explanation": "正解は (D)。第2段落2文目に、反対した2人は wanted to wait until consumer spending improved（個人消費が改善するまで待つことを望んだ）とある。(A) は本文と逆で、問題になっていたのは円安（weak yen）である。(B) も、円安で輸入品は高くなるという本文の説明と合わない。(C) のより大幅な利上げは、本文に書かれていない。",
+      "evidence": {
+        "p": 1,
+        "s": 1
+      },
+      "tip": "However の後ろには、それまでと反対の立場や情報が来る。理由を問う設問の答えがここに置かれることが多い。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "release",
+      "pos": "動",
+      "ja": "公表する、発売する",
+      "gloss": "",
+      "example": {
+        "en": "The company will release its annual report next week.",
+        "ja": "その会社は来週、年次報告書を公表する。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "concern",
+      "pos": "名",
+      "ja": "懸念、心配事",
+      "gloss": "",
+      "example": {
+        "en": "Safety is our main concern at the factory.",
+        "ja": "工場では安全が私たちの一番の関心事だ。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "factor",
+      "pos": "名",
+      "ja": "要因、要素",
+      "gloss": "",
+      "example": {
+        "en": "Location is a key factor in choosing an office.",
+        "ja": "オフィスを選ぶとき、立地は重要な要素だ。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "delay",
+      "pos": "動",
+      "ja": "遅らせる、先送りする",
+      "gloss": "",
+      "example": {
+        "en": "We had to delay the product launch by a month.",
+        "ja": "私たちは製品の発売を1か月遅らせなければならなかった。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "considerable",
+      "pos": "形",
+      "ja": "かなりの、相当な",
+      "gloss": "",
+      "example": {
+        "en": "The new system saved a considerable amount of time.",
+        "ja": "新しいシステムのおかげで、かなりの時間を節約できた。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "monitor",
+      "pos": "動",
+      "ja": "監視する、見守る",
+      "gloss": "",
+      "example": {
+        "en": "Managers monitor the progress of each project.",
+        "ja": "管理職は各プロジェクトの進み具合を見守っている。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "secure",
+      "pos": "動",
+      "ja": "確保する、手に入れる",
+      "gloss": "",
+      "example": {
+        "en": "Our team secured a contract with a major retailer.",
+        "ja": "私たちのチームは大手小売業者との契約を獲得した。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "funding",
+      "pos": "名",
+      "ja": "資金、資金調達",
+      "gloss": "（＝事業などに使うために集めるお金のこと）",
+      "example": {
+        "en": "The city approved funding for a new library.",
+        "ja": "市は新しい図書館のための資金を承認した。"
+      }
+    }
+  ],
+  "glossary": {
+    "released": {
+      "lemma": "release",
+      "pos": "動",
+      "ja": "公表した",
+      "note": ""
+    },
+    "summary": {
+      "lemma": "summary",
+      "pos": "名",
+      "ja": "要旨、まとめ",
+      "note": ""
+    },
+    "board": {
+      "lemma": "board",
+      "pos": "名",
+      "ja": "委員会、役員会",
+      "note": "ここでは日銀の政策委員会のこと"
+    },
+    "voted": {
+      "lemma": "vote",
+      "pos": "動",
+      "ja": "投票した",
+      "note": "vote against で「〜に反対票を投じる」"
+    },
+    "raise": {
+      "lemma": "raise",
+      "pos": "動",
+      "ja": "引き上げる",
+      "note": ""
+    },
+    "interest": {
+      "lemma": "interest",
+      "pos": "名",
+      "ja": "利子、金利",
+      "note": "interest rate で「金利」"
+    },
+    "rate": {
+      "lemma": "rate",
+      "pos": "名",
+      "ja": "率、金利",
+      "note": ""
+    },
+    "concern": {
+      "lemma": "concern",
+      "pos": "名",
+      "ja": "懸念",
+      "note": ""
+    },
+    "currency": {
+      "lemma": "currency",
+      "pos": "名",
+      "ja": "通貨、為替",
+      "note": "ここでは円のこと"
+    },
+    "factors": {
+      "lemma": "factor",
+      "pos": "名",
+      "ja": "要因",
+      "note": ""
+    },
+    "affecting": {
+      "lemma": "affect",
+      "pos": "動",
+      "ja": "影響する",
+      "note": ""
+    },
+    "opinion": {
+      "lemma": "opinion",
+      "pos": "名",
+      "ja": "意見",
+      "note": ""
+    },
+    "delaying": {
+      "lemma": "delay",
+      "pos": "動",
+      "ja": "先送りすること",
+      "note": ""
+    },
+    "increase": {
+      "lemma": "increase",
+      "pos": "名",
+      "ja": "引き上げ、増加",
+      "note": ""
+    },
+    "carry": {
+      "lemma": "carry",
+      "pos": "動",
+      "ja": "（危険などを）伴う",
+      "note": "carry risk で「リスクを伴う」"
+    },
+    "considerable": {
+      "lemma": "considerable",
+      "pos": "形",
+      "ja": "かなりの",
+      "note": ""
+    },
+    "imported": {
+      "lemma": "imported",
+      "pos": "形",
+      "ja": "輸入された",
+      "note": ""
+    },
+    "goods": {
+      "lemma": "goods",
+      "pos": "名",
+      "ja": "商品、品物",
+      "note": ""
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "副",
+      "ja": "しかしながら",
+      "note": ""
+    },
+    "consumer": {
+      "lemma": "consumer",
+      "pos": "名",
+      "ja": "消費者",
+      "note": "consumer spending で「個人消費」"
+    },
+    "spending": {
+      "lemma": "spending",
+      "pos": "名",
+      "ja": "支出",
+      "note": ""
+    },
+    "improved": {
+      "lemma": "improve",
+      "pos": "動",
+      "ja": "改善した",
+      "note": ""
+    },
+    "closely": {
+      "lemma": "closely",
+      "pos": "副",
+      "ja": "注意深く",
+      "note": ""
+    },
+    "monitor": {
+      "lemma": "monitor",
+      "pos": "動",
+      "ja": "見守る",
+      "note": ""
+    },
+    "secure": {
+      "lemma": "secure",
+      "pos": "動",
+      "ja": "確保する",
+      "note": ""
+    },
+    "funding": {
+      "lemma": "funding",
+      "pos": "名",
+      "ja": "資金",
+      "note": ""
+    },
+    "timetable": {
+      "lemma": "timetable",
+      "pos": "名",
+      "ja": "日程、予定表",
+      "note": ""
+    },
+    "policy": {
+      "lemma": "policy",
+      "pos": "名",
+      "ja": "政策、方針",
+      "note": ""
+    },
+    "scheduled": {
+      "lemma": "schedule",
+      "pos": "動",
+      "ja": "予定されている",
+      "note": "be scheduled for＋日時"
+    }
+  },
+  "grammar": {
+    "topic": "one of the＋最上級＋複数名詞（最も〜なものの1つ）",
+    "quote": "One member called the currency one of the most important factors affecting prices in Japan.",
+    "quoteJa": "ある委員は、為替を日本の物価に影響する最も重要な要因の1つと呼んだ。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "one of the＋最上級＋複数名詞は「最も〜なものの1つ」という意味を表す。「複数ある中の1つ」なので、後ろの名詞は factors のように必ず複数形になる。この文は call A B（AをBと呼ぶ）の形で、A が the currency、B が one of the most important factors 以下である。affecting prices in Japan は factors を後ろから説明している。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "The currency is the most important factor. は「為替が一番重要だ」と1つに絞る言い方で、名詞は単数形になる。one of the most important factors なら、ほかにも同じくらい重要な要因があることになる。among を使って The currency is among the most important factors. と言い換えることもできる。"
+      },
+      {
+        "heading": "TOEICでの出題",
+        "body": "Part 5 では、one of the largest ( ) in the region の空所に supplier / suppliers / supply / supplying が並ぶような問題が出る。one of the の後ろなので複数形の suppliers を選ぶ。主語になるときは One of our stores is closed. のように、動詞は one に合わせて単数で受ける。直前の複数名詞につられて are を選ばないよう注意する。"
+      },
+      {
+        "heading": "ビジネスでの応用",
+        "body": "She is one of the most experienced engineers on our team.（彼女は当チームで最も経験豊富な技術者の1人です）／One of the biggest challenges is finding skilled workers.（最大の課題の1つは、熟練した働き手を見つけることです）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "日銀は12月18日の会合で政策金利を1.25%から1.5%に上げ、21日から適用した。6月、9月に続く今年3回目の利上げである。28日に要旨が出た後も円相場は大きく動かず、1ドル＝162円前後だった。"
+    },
+    {
+      "heading": "📌 2. 円安と物価の仕組み",
+      "body": "円安が物価に響くのは、輸入代金の多くをドルで払うためだ。10ドルの商品の仕入れ値は、為替レート(exchange rate)が1ドル＝150円なら1,500円、160円なら1,600円になる。金利を上げると円で預けたときの利息が増え、円を買う動きが出やすい。一方で企業の借入の利息も増えるため、資金に余裕の少ない中小企業には負担になる。"
+    },
+    {
+      "heading": "📌 3. 他国の中央銀行ではどうだったか",
+      "body": "韓国銀行は2026年7月16日、政策金利を2.5%から2.75%に上げた。2023年1月以来の利上げで、原油高に加え、ウォン安が輸入費用を押し上げていた。その後も利上げを重ね、11月26日には3.25%とした。一方、インド準備銀行は7月下旬、ルピーを買い支えるため、1日で約70億ドルを売る為替介入(currency intervention)をしたと報じられた。5月に1ドル＝96.96ルピーの最安値をつけていたためだ。10月からは利上げにも動き、12月4日に6%とした。韓国は早くから金利を上げ、インドは先にドル売りで通貨を支えた。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "「無印良品」の良品計画は2026年12月3日、95品目の値上げを発表した。2027年2月5日から実施する。原料費、物流費、人件費の上昇に円安の影響が重なり、自社の努力だけでは吸収しきれないという。価格改定(price revision)の対象は生活雑貨が91品目を占め、竹のティシューペーパーは199円から299円に、持ち運びできるLED照明は7,990円から8,990円になる。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "exchange rate",
+      "pos": "名",
+      "ja": "為替レート",
+      "gloss": "（＝ある国のお金を別の国のお金に替えるときの比率のこと）",
+      "example": {
+        "en": "Please check today's exchange rate before you pay the hotel.",
+        "ja": "ホテルに支払う前に、今日の為替レートを確認してください。"
+      }
+    },
+    {
+      "term": "currency intervention",
+      "pos": "名",
+      "ja": "為替介入",
+      "gloss": "（＝国や中央銀行が通貨を売買して相場を動かそうとすること）",
+      "example": {
+        "en": "The government warned that currency intervention was possible.",
+        "ja": "政府は、為替介入の可能性があると警告した。"
+      }
+    },
+    {
+      "term": "price revision",
+      "pos": "名",
+      "ja": "価格改定",
+      "gloss": "（＝商品の値段を見直して変えること。多くは値上げを指す）",
+      "example": {
+        "en": "We will notify customers of the price revision by e-mail.",
+        "ja": "価格改定については、お客様にメールでお知らせします。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
+      "publisher": "Reuters（Yahoo Finance）",
+      "url": "https://finance.yahoo.com/economy/policy/articles/boj-debated-inflationary-impact-weak-001749369.html",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "利上げ見送れば円安リスク 物価上振れ懸念―日銀１２月会合",
+      "publisher": "時事ドットコム",
+      "url": "https://www.jiji.com/jc/article?k=2026122800275&g=eco",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "BOK signals further rate hikes after first increase in three and half years",
+      "publisher": "Korea JoongAng Daily",
+      "url": "https://www.koreajoongangdaily.com/business/bok-signals-further-rate-hikes-after-first-increase-in-three-and-half-years/12777037",
+      "date": "2026-07-16"
+    },
+    {
+      "title": "India Central Bank Sold About $7 Billion to Defend Rupee on Friday",
+      "publisher": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-07-30/inr-usd-india-central-bank-sold-about-7-billion-to-defend-rupee-on-friday",
+      "date": "2026-07-30"
+    },
+    {
+      "title": "無印良品 一部商品　価格改定のお知らせ",
+      "publisher": "良品計画",
+      "url": "https://www.ryohin-keikaku.jp/news/articles/2026_1203_01",
+      "date": "2026-12-03"
+    }
+  ]
+}
