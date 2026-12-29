@@ -514,5 +514,25 @@
       "url": "https://news.yahoo.co.jp/articles/908f022cd40b5c9a4daf4cf23e9ed8a28ea6de06",
       "date": "2026-11"
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2026-12-29-1635/00.mp3",
+      "audio/2026-12-29-1635/01.mp3",
+      "audio/2026-12-29-1635/02.mp3",
+      "audio/2026-12-29-1635/03.mp3",
+      "audio/2026-12-29-1635/04.mp3",
+      "audio/2026-12-29-1635/05.mp3",
+      "audio/2026-12-29-1635/06.mp3",
+      "audio/2026-12-29-1635/07.mp3",
+      "audio/2026-12-29-1635/08.mp3",
+      "audio/2026-12-29-1635/09.mp3"
+    ],
+    "voice": "en-ca-storyteller-2",
+    "accent": "en-CA",
+    "bytes": 223256,
+    "model": "gemini-3.8-flash-tts",
+    "madeAt": "2026-12-29T07:40:05.692Z",
+    "trimmed": true
+  }
 }
