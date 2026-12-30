@@ -1,0 +1,504 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-30-1635",
+  "date": "2026-12-30",
+  "time": "16:35",
+  "createdAt": "2026-12-30T16:35:27+09:00",
+  "genre": "物流",
+  "genreEn": "Logistics",
+  "sample": false,
+  "title": {
+    "en": "US Agency Investigates Truck Fees at Two Major Ports",
+    "ja": "米当局、西海岸2港のトラック手数料を調査"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "The US Federal Maritime Commission has opened an investigation into truck fees at the ports of Los Angeles and Long Beach.",
+            "ja": "米連邦海事委員会は、ロサンゼルス港とロングビーチ港のトラック関連の手数料について調査を開始した。"
+          },
+          {
+            "en": "The agency published an official notice on December 29.",
+            "ja": "同委員会は12月29日に正式な公示を出した。"
+          },
+          {
+            "en": "The review covers 12 terminal operators, the companies that load and unload containers there.",
+            "ja": "調査の対象は、両港でコンテナの積み降ろしを行う12のターミナル運営会社である。"
+          },
+          {
+            "en": "Trucks need an appointment, and a flat fee applies to most containers at any hour.",
+            "ja": "トラックには予約が必要で、ほとんどのコンテナに、時間帯を問わず一律の手数料がかかる。"
+          },
+          {
+            "en": "The fee is now $40.63 for a 20-foot container and $81.26 for other sizes.",
+            "ja": "手数料は現在、20フィートコンテナで40.63ドル、その他のサイズで81.26ドルである。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "Until 2018, containers moved at night or on weekends were exempt from the fee.",
+            "ja": "2018年までは、夜間や週末に運ばれるコンテナは手数料を免除されていた。"
+          },
+          {
+            "en": "The agency says the current system seems less effective than free night access at easing weekday congestion.",
+            "ja": "同委員会は、平日の混雑を和らげる効果について、現在の制度は夜間を無料にする方式より低いようだとしている。"
+          },
+          {
+            "en": "It is also asking whether the system allocates costs fairly among port users.",
+            "ja": "また、この制度が港の利用者の間で費用を公平に配分しているかどうかも問うている。"
+          },
+          {
+            "en": "The fees generated about $317 million in revenue last year.",
+            "ja": "この手数料は昨年、約3億1,700万ドルの収入を生んだ。"
+          },
+          {
+            "en": "So far, the agency has not found any violation.",
+            "ja": "これまでのところ、同委員会は違反を認定していない。"
+          },
+          {
+            "en": "Truck companies and cargo owners can submit comments for 60 days.",
+            "ja": "トラック会社や荷主は、60日間にわたり意見を提出できる。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "How much revenue did the fees bring in last year?",
+      "promptJa": "手数料は昨年、どのくらいの収入をもたらしましたか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "About $12 million",
+          "ja": "約1,200万ドル"
+        },
+        {
+          "key": "B",
+          "text": "About $81 million",
+          "ja": "約8,100万ドル"
+        },
+        {
+          "key": "C",
+          "text": "About $317 million",
+          "ja": "約3億1,700万ドル"
+        },
+        {
+          "key": "D",
+          "text": "The amount was not reported.",
+          "ja": "金額は報告されていない"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第2段落4文目に The fees generated about $317 million in revenue last year. とある。設問の bring in は、本文の generated（生み出した）の言い換えである。(A) の12は調査対象の運営会社の数、(B) の81は20フィート以外のコンテナ1本にかかる手数料81.26ドルの数字を使った引っかけで、どちらも収入の総額ではない。(D) は、本文に金額が明記されているので誤り。",
+      "evidence": {
+        "p": 1,
+        "s": 3
+      },
+      "tip": "数字を問う問題では、本文の別の数字が選択肢に混ざる。数字だけで選ばず、何の数字か（会社数・単価・総額）と単位まで確かめる。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why does the agency have doubts about the current system?",
+      "promptJa": "同委員会が現在の制度に疑問を持っているのはなぜですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "It may do less to reduce weekday traffic.",
+          "ja": "平日の混雑を減らす力が弱い可能性がある"
+        },
+        {
+          "key": "B",
+          "text": "It does not require appointments.",
+          "ja": "予約を必要としない"
+        },
+        {
+          "key": "C",
+          "text": "It is free on weekends.",
+          "ja": "週末は無料である"
+        },
+        {
+          "key": "D",
+          "text": "It has been proven to break the law.",
+          "ja": "法律違反だと証明された"
+        }
+      ],
+      "answer": "A",
+      "explanation": "正解は (A)。第2段落2文目に、現在の制度は seems less effective ... at easing weekday congestion（平日の混雑を和らげる効果がより低いようだ）とある。これを do less to reduce weekday traffic と言い換えている。(B) は本文と逆で、第1段落に Trucks need an appointment とある。(C) は2018年までの制度の説明で、現在は時間帯を問わず手数料がかかる。(D) は、違反はまだ認定されていないという本文と合わない。",
+      "evidence": {
+        "p": 1,
+        "s": 1
+      },
+      "tip": "Until 2018 のような時の表現があれば、「以前の制度」と「現在の制度」を分けて読む。以前の内容を現在のことのように書いた選択肢は、典型的な引っかけである。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "investigation",
+      "pos": "名",
+      "ja": "調査",
+      "gloss": "",
+      "example": {
+        "en": "The company began an investigation into the missing payment.",
+        "ja": "その会社は、行方のわからない支払いについて調査を始めた。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "appointment",
+      "pos": "名",
+      "ja": "予約、（面会の）約束",
+      "gloss": "",
+      "example": {
+        "en": "Please make an appointment before visiting our office.",
+        "ja": "当社にお越しの前に、予約をお取りください。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "exempt",
+      "pos": "形",
+      "ja": "免除された",
+      "gloss": "",
+      "example": {
+        "en": "Orders over $50 are exempt from the delivery charge.",
+        "ja": "50ドルを超える注文は、配送料が免除される。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "effective",
+      "pos": "形",
+      "ja": "効果的な、有効な",
+      "gloss": "",
+      "example": {
+        "en": "Email is an effective way to reach our regular customers.",
+        "ja": "メールは、常連のお客様に連絡する効果的な方法である。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "congestion",
+      "pos": "名",
+      "ja": "混雑、渋滞",
+      "gloss": "",
+      "example": {
+        "en": "The delivery was late because of traffic congestion.",
+        "ja": "交通渋滞のため、配達が遅れた。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "allocate",
+      "pos": "動",
+      "ja": "配分する、割り当てる",
+      "gloss": "",
+      "example": {
+        "en": "The manager will allocate more staff to the project.",
+        "ja": "部長は、そのプロジェクトにより多くの人員を割り当てる予定だ。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "revenue",
+      "pos": "名",
+      "ja": "収入、収益",
+      "gloss": "",
+      "example": {
+        "en": "Online sales account for half of the store's revenue.",
+        "ja": "オンライン販売は、その店の収益の半分を占める。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "submit",
+      "pos": "動",
+      "ja": "提出する",
+      "gloss": "",
+      "example": {
+        "en": "Employees must submit travel receipts by Friday.",
+        "ja": "従業員は、金曜日までに出張の領収書を提出しなければならない。"
+      }
+    }
+  ],
+  "glossary": {
+    "investigation": {
+      "lemma": "investigation",
+      "pos": "名",
+      "ja": "調査",
+      "note": ""
+    },
+    "agency": {
+      "lemma": "agency",
+      "pos": "名",
+      "ja": "政府機関、当局",
+      "note": "ここでは連邦海事委員会を指す"
+    },
+    "official": {
+      "lemma": "official",
+      "pos": "形",
+      "ja": "正式な、公式の",
+      "note": ""
+    },
+    "notice": {
+      "lemma": "notice",
+      "pos": "名",
+      "ja": "公示、通知",
+      "note": ""
+    },
+    "review": {
+      "lemma": "review",
+      "pos": "名",
+      "ja": "調査、検討",
+      "note": ""
+    },
+    "covers": {
+      "lemma": "cover",
+      "pos": "動",
+      "ja": "対象とする",
+      "note": ""
+    },
+    "terminal": {
+      "lemma": "terminal",
+      "pos": "名",
+      "ja": "港のターミナル",
+      "note": "コンテナを積み降ろしする施設"
+    },
+    "operators": {
+      "lemma": "operator",
+      "pos": "名",
+      "ja": "運営会社",
+      "note": ""
+    },
+    "unload": {
+      "lemma": "unload",
+      "pos": "動",
+      "ja": "荷を降ろす",
+      "note": "load（積む）の反対"
+    },
+    "appointment": {
+      "lemma": "appointment",
+      "pos": "名",
+      "ja": "予約",
+      "note": ""
+    },
+    "flat": {
+      "lemma": "flat",
+      "pos": "形",
+      "ja": "一律の、均一の",
+      "note": "flat fee で「一律料金」"
+    },
+    "applies": {
+      "lemma": "apply",
+      "pos": "動",
+      "ja": "適用される",
+      "note": "apply to 〜の形で使う"
+    },
+    "exempt": {
+      "lemma": "exempt",
+      "pos": "形",
+      "ja": "免除された",
+      "note": "exempt from 〜の形で使う"
+    },
+    "current": {
+      "lemma": "current",
+      "pos": "形",
+      "ja": "現在の",
+      "note": ""
+    },
+    "effective": {
+      "lemma": "effective",
+      "pos": "形",
+      "ja": "効果的な",
+      "note": ""
+    },
+    "access": {
+      "lemma": "access",
+      "pos": "名",
+      "ja": "立ち入り、利用",
+      "note": ""
+    },
+    "easing": {
+      "lemma": "ease",
+      "pos": "動",
+      "ja": "和らげる",
+      "note": ""
+    },
+    "weekday": {
+      "lemma": "weekday",
+      "pos": "名",
+      "ja": "平日",
+      "note": ""
+    },
+    "congestion": {
+      "lemma": "congestion",
+      "pos": "名",
+      "ja": "混雑",
+      "note": ""
+    },
+    "allocates": {
+      "lemma": "allocate",
+      "pos": "動",
+      "ja": "配分する",
+      "note": ""
+    },
+    "fairly": {
+      "lemma": "fairly",
+      "pos": "副",
+      "ja": "公平に",
+      "note": ""
+    },
+    "generated": {
+      "lemma": "generate",
+      "pos": "動",
+      "ja": "生み出す",
+      "note": ""
+    },
+    "revenue": {
+      "lemma": "revenue",
+      "pos": "名",
+      "ja": "収入",
+      "note": ""
+    },
+    "violation": {
+      "lemma": "violation",
+      "pos": "名",
+      "ja": "違反",
+      "note": ""
+    },
+    "cargo": {
+      "lemma": "cargo",
+      "pos": "名",
+      "ja": "貨物",
+      "note": "cargo owner で「荷主」"
+    },
+    "submit": {
+      "lemma": "submit",
+      "pos": "動",
+      "ja": "提出する",
+      "note": ""
+    },
+    "comments": {
+      "lemma": "comment",
+      "pos": "名",
+      "ja": "意見",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "名詞節を導く whether（ask whether＋S＋V：〜かどうかを尋ねる）",
+    "quote": "It is also asking whether the system allocates costs fairly among port users.",
+    "quoteJa": "また、この制度が港の利用者の間で費用を公平に配分しているかどうかも問うている。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "whether＋S＋V は「SがVするかどうか」という意味の名詞のかたまり（名詞節）を作る。ここでは whether the system allocates costs fairly 全体が、is asking の目的語になっている。whether の後ろは疑問文の語順にせず、the system allocates のように「主語＋動詞」の順に置く。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "もとの疑問文は Does the system allocate costs fairly?（この制度は費用を公平に配分しているか）。これを文の中に入れると、does が消え、動詞に三単現の s が付いて whether the system allocates ... となる。ask や know の目的語になるときは if でも言い換えられるが、前置詞の後ろや to do の前では whether しか使えない（例：whether to accept the offer）。"
+      },
+      {
+        "heading": "TOEICでの出題傾向",
+        "body": "Part 5 では、空所の後ろが「主語＋動詞」の完全な文で、前に ask / decide / determine / be not sure などがあれば whether が有力な候補になる。文末や後半の or not も目印である。that は「〜ということ」と事実を述べるときに使うので、まだ決まっていない内容には whether を選ぶ。"
+      },
+      {
+        "heading": "ビジネスでの応用例",
+        "body": "Please let us know whether you can attend the meeting.（会議に出席できるかどうかをお知らせください。） / We have not decided whether to renew the contract.（契約を更新するかどうかは、まだ決めていません。）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "米連邦海事委員会が12月29日付の官報で調査を公示した。対象は両港の12のターミナル運営会社である。手数料は2026年8月に引き上げられ、今の額になった。意見の募集は60日間で、違反の認定はまだない。"
+    },
+    {
+      "heading": "📌 2. 予約制と一律料金の仕組み",
+      "body": "港のゲートには、平日の昼にトラックが集中しやすい。夜間や週末などのオフピーク(off-peak)を無料にすれば、昼の一部がそちらへ移る。両港は2018年11月にこの無料枠をやめ、全時間帯で一律の料金と予約制に切り替えた。予約制は時間ごとの台数を調整できるが、料金が同じなら、夜に走る金銭的な利点はなくなる。"
+    },
+    {
+      "heading": "📌 3. 他の港の料金の決め方",
+      "body": "英国のサウサンプトン港では、運営会社のDPワールドが2026年、平日の混雑時間帯の予約に約10ポンドを課し、それ以外の予約は無料にしている。2025年からの方式を続けた形だ。オーストラリアのパトリックは2026年12月、フリマントル港の輸入コンテナの料金を2027年1月に38%上げ、約133豪ドルにすると通知した。設備投資(capital investment)の費用を支えるためだが、業界団体は相次ぐ値上げに反発し、規制を求めている。前者の料金は混雑を散らす手段、後者は投資の費用をまかなう手段である。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "日本郵船が借り受け、ユニエツクスNCTが運営する東京港の大井6・7号ターミナルは、2026年3月に予約制の常時運用を始めた。国と東京都の発表では、予約したトラックがコンテナを搬入する際の待機時間(waiting time)は、ゲート前で平均20.4分、率にして73.1%短くなった。一方、業界紙のカーゴニュースは、予約のない車の待機が悪化した可能性を伝えている。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "off-peak",
+      "pos": "形",
+      "ja": "混雑時間帯以外の、閑散時の",
+      "gloss": "（＝利用者が少なく空いている時間帯のこと）",
+      "example": {
+        "en": "Off-peak train tickets are cheaper than regular ones.",
+        "ja": "閑散時間帯の列車の切符は、通常のものより安い。"
+      }
+    },
+    {
+      "term": "capital investment",
+      "pos": "熟",
+      "ja": "設備投資",
+      "gloss": "（＝建物や機械など長く使うものにお金を使うこと）",
+      "example": {
+        "en": "The factory needs capital investment to replace its old machines.",
+        "ja": "その工場は、古い機械を入れ替えるための設備投資を必要としている。"
+      }
+    },
+    {
+      "term": "waiting time",
+      "pos": "熟",
+      "ja": "待ち時間、待機時間",
+      "gloss": "",
+      "example": {
+        "en": "The clinic reduced its average waiting time to ten minutes.",
+        "ja": "その診療所は、平均の待ち時間を10分に減らした。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "In the Matter of West Coast Marine Terminal Operators Agreement, FMC No. 201143",
+      "publisher": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26369/in-the-matter-of-west-coast-marine-terminal-operators-agreement-fmc-no-201143",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "FMC Launches Investigation Into $317 Million-a-Year Southern California Port Fee Program",
+      "publisher": "gCaptain",
+      "url": "https://gcaptain.com/fmc-launches-investigation-into-317-million-a-year-southern-california-port-fee-program/",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Charges and Peak Periods",
+      "publisher": "DP World Southampton",
+      "url": "https://www.dpworld.com/southampton/vehicle-booking-system/charges-and-peak-periods",
+      "date": ""
+    },
+    {
+      "title": "FTA News - Patrick Terminals",
+      "publisher": "Freight & Trade Alliance",
+      "url": "https://www.ftalliance.com.au/newsdetails/41610",
+      "date": ""
+    },
+    {
+      "title": "東京港でCONPAS®を活用したコンテナ搬出入予約制事業を実施",
+      "publisher": "国土交通省関東地方整備局",
+      "url": "https://www.ktr.mlit.go.jp/kisha/kisha_03235.pdf",
+      "date": "2026-03-30"
+    }
+  ]
+}
