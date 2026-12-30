@@ -1,0 +1,510 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-31-0535",
+  "date": "2026-12-31",
+  "time": "05:35",
+  "createdAt": "2026-12-31T05:35:34+09:00",
+  "genre": "雇用・人事",
+  "genreEn": "Employment & HR",
+  "sample": false,
+  "title": {
+    "en": "Sixteen US States to Raise Minimum Wages on January 1",
+    "ja": "米16州、1月1日に最低賃金を引き上げ"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "Sixteen US states will raise their minimum wages on January 1, 2027.",
+            "ja": "米国の16州が、2027年1月1日に最低賃金を引き上げる。"
+          },
+          {
+            "en": "The Economic Policy Institute, a research group, estimates that about 6.6 million workers will benefit.",
+            "ja": "調査機関の経済政策研究所は、約660万人の労働者が恩恵を受けると推計している。"
+          },
+          {
+            "en": "Their combined annual earnings will rise by roughly $4.3 billion, or an average of $645 per worker.",
+            "ja": "対象者の年間収入は合計で約43億ドル、1人当たり平均で645ドル増える見込みだ。"
+          },
+          {
+            "en": "Michigan will have the largest increase, from $13.73 to $15 an hour.",
+            "ja": "上げ幅が最も大きいのはミシガン州で、時給13.73ドルから15ドルになる。"
+          },
+          {
+            "en": "The smallest increase is only 26 cents.",
+            "ja": "最も小さい上げ幅は、わずか26セントである。"
+          },
+          {
+            "en": "Washington will have the highest rate among the states, at $17.73.",
+            "ja": "州の中で最も高い額になるのはワシントン州で、17.73ドルである。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "Most of the increases are automatic adjustments that reflect inflation, the general rise in prices.",
+            "ja": "引き上げの大半は、インフレ、つまり物価全般の上昇を反映した自動的な調整である。"
+          },
+          {
+            "en": "Others, including the one in Michigan, were set by state law.",
+            "ja": "ミシガン州を含むその他の引き上げは、州法で金額が定められた。"
+          },
+          {
+            "en": "With this change, 18 states will require employers to pay at least $15 an hour.",
+            "ja": "今回の変更により、18の州が雇用主に時給15ドル以上の支払いを義務づけることになる。"
+          },
+          {
+            "en": "By contrast, the federal minimum wage has remained at $7.25 an hour since 2009.",
+            "ja": "これに対し、連邦の最低賃金は2009年から時給7.25ドルのままである。"
+          },
+          {
+            "en": "Twenty states still follow that rate.",
+            "ja": "今も20の州がその額に従っている。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "What will the minimum hourly wage be in Michigan after the change?",
+      "promptJa": "変更後、ミシガン州の最低時給はいくらになりますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "$13.73",
+          "ja": "13.73ドル"
+        },
+        {
+          "key": "B",
+          "text": "$15.00",
+          "ja": "15ドル"
+        },
+        {
+          "key": "C",
+          "text": "$17.73",
+          "ja": "17.73ドル"
+        },
+        {
+          "key": "D",
+          "text": "$7.25",
+          "ja": "7.25ドル"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落4文目に from $13.73 to $15 an hour とあり、to の後ろの15ドルが変更後の額である。(A) の13.73ドルは変更前の額、(C) の17.73ドルは州の中で最も高いワシントン州の額、(D) の7.25ドルは連邦の最低賃金なので、いずれも誤り。",
+      "evidence": {
+        "p": 0,
+        "s": 3
+      },
+      "tip": "from A to B は「AからBへ」。設問の after the change のような時の表現を確かめ、変更前と変更後の数字を取り違えないようにする。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why are most of the states raising their minimum wages?",
+      "promptJa": "大半の州が最低賃金を引き上げるのはなぜですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "The federal minimum wage went up.",
+          "ja": "連邦の最低賃金が上がった"
+        },
+        {
+          "key": "B",
+          "text": "Employers asked for higher rates.",
+          "ja": "雇用主が増額を求めた"
+        },
+        {
+          "key": "C",
+          "text": "Many workers moved to other states.",
+          "ja": "多くの労働者が他州へ移った"
+        },
+        {
+          "key": "D",
+          "text": "Prices have generally gone up.",
+          "ja": "物価が全般に上がった"
+        }
+      ],
+      "answer": "D",
+      "explanation": "正解は (D)。第2段落1文目に、引き上げの大半は automatic adjustments that reflect inflation, the general rise in prices（物価全般の上昇を反映した自動的な調整）とある。(A) は本文と逆で、連邦の最低賃金は2009年から変わっていない。(B) の雇用主からの要望と (C) の労働者の移動は、本文に書かれていない。",
+      "evidence": {
+        "p": 1,
+        "s": 0
+      },
+      "tip": "because がなくても、reflect（反映する）のような動詞が理由を示すことがある。難しい語の直後にコンマで続く言い換え（ここでは the general rise in prices）も手がかりになる。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "estimate",
+      "pos": "動",
+      "ja": "推計する、見積もる",
+      "gloss": "",
+      "example": {
+        "en": "The contractor estimates that repairs will take two weeks.",
+        "ja": "業者は、修理に2週間かかると見積もっている。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "benefit",
+      "pos": "動",
+      "ja": "恩恵を受ける、利益を得る",
+      "gloss": "",
+      "example": {
+        "en": "New employees will benefit from the training program.",
+        "ja": "新入社員は、その研修プログラムから恩恵を受けるだろう。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "combined",
+      "pos": "形",
+      "ja": "合計の、合わせた",
+      "gloss": "",
+      "example": {
+        "en": "The two branches have a combined staff of 80.",
+        "ja": "その2つの支店は、合わせて80人の従業員を抱える。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "earnings",
+      "pos": "名",
+      "ja": "収入、（企業の）収益",
+      "gloss": "",
+      "example": {
+        "en": "Overtime pay is included in your monthly earnings.",
+        "ja": "残業代は、月々の収入に含まれる。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "adjustment",
+      "pos": "名",
+      "ja": "調整、修正",
+      "gloss": "",
+      "example": {
+        "en": "We made a small adjustment to the delivery schedule.",
+        "ja": "当社は、配送予定に小さな調整を加えた。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "reflect",
+      "pos": "動",
+      "ja": "反映する",
+      "gloss": "",
+      "example": {
+        "en": "The new prices reflect higher shipping costs.",
+        "ja": "新しい価格は、輸送費の上昇を反映している。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "remain",
+      "pos": "動",
+      "ja": "〜のままである",
+      "gloss": "",
+      "example": {
+        "en": "The store will remain open during the renovation.",
+        "ja": "その店は、改装中も営業を続ける。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "require",
+      "pos": "動",
+      "ja": "義務づける、必要とする",
+      "gloss": "",
+      "example": {
+        "en": "The company requires visitors to wear a badge.",
+        "ja": "その会社は、来訪者に名札の着用を義務づけている。"
+      }
+    }
+  ],
+  "glossary": {
+    "raise": {
+      "lemma": "raise",
+      "pos": "動",
+      "ja": "引き上げる",
+      "note": ""
+    },
+    "minimum": {
+      "lemma": "minimum",
+      "pos": "形",
+      "ja": "最低限の",
+      "note": "minimum wage で「最低賃金」"
+    },
+    "wages": {
+      "lemma": "wage",
+      "pos": "名",
+      "ja": "賃金",
+      "note": "時給で払う賃金に使うことが多い"
+    },
+    "research": {
+      "lemma": "research",
+      "pos": "名",
+      "ja": "調査、研究",
+      "note": ""
+    },
+    "estimates": {
+      "lemma": "estimate",
+      "pos": "動",
+      "ja": "推計する",
+      "note": ""
+    },
+    "benefit": {
+      "lemma": "benefit",
+      "pos": "動",
+      "ja": "恩恵を受ける",
+      "note": ""
+    },
+    "combined": {
+      "lemma": "combined",
+      "pos": "形",
+      "ja": "合計の",
+      "note": ""
+    },
+    "annual": {
+      "lemma": "annual",
+      "pos": "形",
+      "ja": "年間の",
+      "note": ""
+    },
+    "earnings": {
+      "lemma": "earnings",
+      "pos": "名",
+      "ja": "収入",
+      "note": ""
+    },
+    "roughly": {
+      "lemma": "roughly",
+      "pos": "副",
+      "ja": "およそ",
+      "note": "about と同じ意味"
+    },
+    "average": {
+      "lemma": "average",
+      "pos": "名",
+      "ja": "平均",
+      "note": ""
+    },
+    "per": {
+      "lemma": "per",
+      "pos": "前",
+      "ja": "〜につき",
+      "note": ""
+    },
+    "increase": {
+      "lemma": "increase",
+      "pos": "名",
+      "ja": "増加、引き上げ",
+      "note": ""
+    },
+    "rate": {
+      "lemma": "rate",
+      "pos": "名",
+      "ja": "（時間当たりの）額",
+      "note": ""
+    },
+    "among": {
+      "lemma": "among",
+      "pos": "前",
+      "ja": "〜の中で",
+      "note": ""
+    },
+    "automatic": {
+      "lemma": "automatic",
+      "pos": "形",
+      "ja": "自動的な",
+      "note": ""
+    },
+    "adjustments": {
+      "lemma": "adjustment",
+      "pos": "名",
+      "ja": "調整",
+      "note": ""
+    },
+    "reflect": {
+      "lemma": "reflect",
+      "pos": "動",
+      "ja": "反映する",
+      "note": ""
+    },
+    "inflation": {
+      "lemma": "inflation",
+      "pos": "名",
+      "ja": "物価上昇",
+      "note": ""
+    },
+    "general": {
+      "lemma": "general",
+      "pos": "形",
+      "ja": "全般的な",
+      "note": ""
+    },
+    "including": {
+      "lemma": "including",
+      "pos": "前",
+      "ja": "〜を含めて",
+      "note": ""
+    },
+    "require": {
+      "lemma": "require",
+      "pos": "動",
+      "ja": "義務づける",
+      "note": "require A to do で「Aに〜するよう義務づける」"
+    },
+    "employers": {
+      "lemma": "employer",
+      "pos": "名",
+      "ja": "雇用主",
+      "note": ""
+    },
+    "contrast": {
+      "lemma": "contrast",
+      "pos": "名",
+      "ja": "対照",
+      "note": "by contrast で「これに対し」"
+    },
+    "federal": {
+      "lemma": "federal",
+      "pos": "形",
+      "ja": "連邦の",
+      "note": "州ではなく国全体の制度を指す"
+    },
+    "remained": {
+      "lemma": "remain",
+      "pos": "動",
+      "ja": "〜のままである",
+      "note": ""
+    },
+    "since": {
+      "lemma": "since",
+      "pos": "前",
+      "ja": "〜以来",
+      "note": ""
+    },
+    "follow": {
+      "lemma": "follow",
+      "pos": "動",
+      "ja": "従う",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "現在完了形＋since（have/has＋過去分詞＋since＋過去の時点：〜以来ずっと…している）",
+    "quote": "By contrast, the federal minimum wage has remained at $7.25 an hour since 2009.",
+    "quoteJa": "これに対し、連邦の最低賃金は2009年から時給7.25ドルのままである。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "has remained は現在完了形（have/has＋過去分詞）で、過去に始まった状態が今も続いていることを表す。since 2009 は「2009年以来」と、その始まりの時点を示す。主語の the federal minimum wage が単数なので、have ではなく has になる。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "期間の長さで言うときは for を使い、The rate has remained the same for more than 15 years. とする。since の後ろは「始まった時点」、for の後ろは「続いた長さ」である。過去形の The rate rose in 2009. は2009年の出来事だけを述べ、今の状態には触れない。"
+      },
+      {
+        "heading": "TOEICでの出題傾向",
+        "body": "Part 5 では、文中の since＋過去の時点が、現在完了形を選ぶ目印になる。last year や in 2009 のように過去の一時点だけを示す語句があれば過去形を選ぶ。since の後ろに文が続くときは、since she joined the company のように、その中の動詞は過去形になるのが基本である。"
+      },
+      {
+        "heading": "ビジネスでの応用例",
+        "body": "Our prices have remained the same since April.（当社の価格は4月から変わっていません。） / Ms. Lee has managed the branch since 2022.（リーさんは2022年からその支店を管理しています。）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "2027年1月1日、米国の16州で最低賃金が上がる。上げ幅は最小がネブラスカ州の26セント、最大がミシガン州の1.27ドル（9.25%）である。ミシガン州の15ドルは、2025年に成立した州法が定めた。"
+    },
+    {
+      "heading": "📌 2. 物価連動の仕組み",
+      "body": "金額が同じままだと、物価が上がるほど賃金で買える量、つまり購買力(purchasing power)は下がる。そこでカリフォルニアやワシントンなどの州は、消費者物価の指標に合わせて毎年、金額を見直す。ミシガン州も2028年から物価連動に移る。一方、連邦の最低賃金にはこの仕組みがなく、法律を改めない限り7.25ドルのままである。"
+    },
+    {
+      "heading": "📌 3. 米企業の対応",
+      "body": "アマゾンは2026年9月、米国の物流などの現場で働くフルタイム従業員の入社時の賃金(starting pay)を、1ドル上げて時給20ドルにした。15億ドルを超える投資の一部で、平均時給は約24ドルになる。一方、カリフォルニア州のハンバーガー店チェーン、バーガー・ラウンジは2026年12月、連邦破産法11条の適用を申請した。牛肉の値上がりや人件費(labor costs)の増加が重荷となり、不採算店を閉めたうえで、残る店の売却を目指している。前者は投資として賃金を引き上げ、後者は増えた費用を負担しきれなかった。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "イオンリテールは2026年2月、パート約6万5,000人の時給を8.38%、額にして101.8円引き上げることで労働組合と妥結した。前年の7.07%を上回り、7%を超える賃上げは4年連続となった。日本の2026年度の最低賃金は、各地の審議会の答申に基づく全国平均で1,177円と、前年度より56円高い。イオンリテールの上げ幅は、この56円を大きく上回る。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "purchasing power",
+      "pos": "熟",
+      "ja": "購買力",
+      "gloss": "（＝同じ金額でどれだけの物を買えるかということ）",
+      "example": {
+        "en": "A weaker currency reduces the purchasing power of travelers.",
+        "ja": "通貨安は、旅行者の購買力を下げる。"
+      }
+    },
+    {
+      "term": "starting pay",
+      "pos": "熟",
+      "ja": "入社時の賃金、初任給",
+      "gloss": "（＝働き始めるときに支払われる賃金のこと）",
+      "example": {
+        "en": "The job advertisement lists the starting pay and working hours.",
+        "ja": "その求人広告には、初任給と勤務時間が載っている。"
+      }
+    },
+    {
+      "term": "labor costs",
+      "pos": "熟",
+      "ja": "人件費",
+      "gloss": "（＝賃金や手当など、人を雇うのにかかる費用のこと）",
+      "example": {
+        "en": "The new software helped the hotel reduce its labor costs.",
+        "ja": "新しいソフトは、そのホテルが人件費を減らすのに役立った。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "16 states raising minimum wage 2027 to boost pay for 6.6 million workers",
+      "publisher": "Fox Business",
+      "url": "https://www.foxbusiness.com/economy/millions-americans-get-pay-bump-days-states-minimum-wage-increases-2027",
+      "date": ""
+    },
+    {
+      "title": "Amazon increases minimum starting hourly wage for full-time core operations employees",
+      "publisher": "ABC News (AP)",
+      "url": "https://abcnews.com/US/wireStory/amazon-increases-minimum-starting-hourly-wage-full-time-136508327",
+      "date": "2026-09-16"
+    },
+    {
+      "title": "Burger Lounge files for Chapter 11 bankruptcy",
+      "publisher": "Restaurant Dive",
+      "url": "https://www.restaurantdive.com/news/burger-lounge-california-chapter-11-bankruptcy/876592/",
+      "date": ""
+    },
+    {
+      "title": "イオンリテール、パート賃上げ８％超で妥結　２６年春闘",
+      "publisher": "時事ドットコム",
+      "url": "https://www.jiji.com/jc/article?k=2026021900993&g=eco",
+      "date": "2026-02-19"
+    },
+    {
+      "title": "最低賃金 2026年｜47都道府県の答申額・引上げ額・発効予定日一覧",
+      "publisher": "いまいくら",
+      "url": "https://imaikura.com/minimum-wage-2026/",
+      "date": ""
+    }
+  ]
+}
