@@ -1,0 +1,516 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2027-01-01-0537",
+  "date": "2027-01-01",
+  "time": "05:37",
+  "createdAt": "2027-01-01T05:37:42+09:00",
+  "genre": "地政学",
+  "genreEn": "Geopolitics",
+  "sample": false,
+  "title": {
+    "en": "US Puts 15% Tariff on Refined Copper Imports",
+    "ja": "米国、輸入する精製銅に15%の関税"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "On December 30, President Donald Trump imposed a 15% tariff on refined copper imported into the United States.",
+            "ja": "12月30日、ドナルド・トランプ大統領は、米国に輸入される精製銅に15%の関税を課した。"
+          },
+          {
+            "en": "Refined copper is metal that has been processed to remove other materials.",
+            "ja": "精製銅とは、ほかの物質を取り除く加工を施した金属である。"
+          },
+          {
+            "en": "The tariff will take effect on January 1, 2027, and rise to 30% a year later.",
+            "ja": "この関税は2027年1月1日に発効し、1年後には30%に上がる。"
+          },
+          {
+            "en": "It does not cover copper ore or scrap.",
+            "ja": "銅鉱石や銅くずは対象に含まれない。"
+          },
+          {
+            "en": "The White House says the goal is to protect national security and expand domestic production.",
+            "ja": "ホワイトハウスは、国家安全保障を守り、国内生産を拡大することが目的だとしている。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The country produced only about half of the refined copper it used in 2025.",
+            "ja": "同国が2025年に生産した精製銅は、使用量の約半分にすぎなかった。"
+          },
+          {
+            "en": "Chile is its largest foreign supplier.",
+            "ja": "最大の海外供給国はチリである。"
+          },
+          {
+            "en": "Copper prices rose sharply after the announcement.",
+            "ja": "発表後、銅の価格は大きく上昇した。"
+          },
+          {
+            "en": "The tariff could raise costs for manufacturers of cars and electrical equipment.",
+            "ja": "この関税により、自動車や電気機器のメーカーのコストが上がる可能性がある。"
+          },
+          {
+            "en": "No country is exempt for now.",
+            "ja": "今のところ、免除されている国はない。"
+          },
+          {
+            "en": "However, the government may change or suspend the tariff for countries that reach a trade agreement by January 1, 2028.",
+            "ja": "ただし、2028年1月1日までに貿易協定で合意した国については、政府が関税を変更または停止する可能性がある。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "What will the tariff rate be in January 2028?",
+      "promptJa": "2028年1月の関税率は何%になりますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "15%",
+          "ja": "15%"
+        },
+        {
+          "key": "B",
+          "text": "20%",
+          "ja": "20%"
+        },
+        {
+          "key": "C",
+          "text": "30%",
+          "ja": "30%"
+        },
+        {
+          "key": "D",
+          "text": "50%",
+          "ja": "50%"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第1段落3文目に will take effect on January 1, 2027, and rise to 30% a year later とある。2027年1月1日の a year later（1年後）は2028年1月なので、税率は30%になる。(A) の15%は2027年1月に始まる時点の税率である。(B) の20%と (D) の50%は本文に出てこない。",
+      "evidence": {
+        "p": 0,
+        "s": 2
+      },
+      "tip": "a year later のような相対的な時の表現は、直前の日付を基準に計算する。設問の日付が本文にそのまま書かれているとは限らない。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "According to the White House, what is one purpose of the tariff?",
+      "promptJa": "ホワイトハウスによると、関税の目的の1つは何ですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "To increase copper production in the country",
+          "ja": "国内の銅の生産を増やす"
+        },
+        {
+          "key": "B",
+          "text": "To lower the price of copper",
+          "ja": "銅の価格を下げる"
+        },
+        {
+          "key": "C",
+          "text": "To buy more copper from Chile",
+          "ja": "チリからの銅の購入を増やす"
+        },
+        {
+          "key": "D",
+          "text": "To help car makers cut costs",
+          "ja": "自動車メーカーの費用を減らす"
+        }
+      ],
+      "answer": "A",
+      "explanation": "正解は (A)。第1段落5文目に the goal is to protect national security and expand domestic production とある。expand domestic production が、選択肢では increase copper production in the country と言い換えられている。(B) は、発表後に価格が上昇したという第2段落3文目と逆の内容である。(C) のチリは最大の海外供給国として出てくるだけで、購入を増やすとは書かれていない。(D) は、メーカーの費用が上がる可能性を述べた第2段落4文目と逆である。",
+      "evidence": {
+        "p": 0,
+        "s": 4
+      },
+      "tip": "目的を問う設問では、goal、aim、purpose や to 不定詞の周辺を探す。正解は本文の語を別の語に言い換えていることが多い。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "impose",
+      "pos": "動",
+      "ja": "（税・規則などを）課す",
+      "gloss": "",
+      "example": {
+        "en": "The city will impose a new fee on large trucks.",
+        "ja": "市は大型トラックに新たな料金を課す。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "refined",
+      "pos": "形",
+      "ja": "精製された",
+      "gloss": "（＝混じり物を取り除いて純度を高めた状態のこと）",
+      "example": {
+        "en": "The factory uses refined sugar in its products.",
+        "ja": "その工場は製品に精製された砂糖を使っている。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "take effect",
+      "pos": "熟",
+      "ja": "発効する、実施される",
+      "gloss": "",
+      "example": {
+        "en": "The new travel policy will take effect next Monday.",
+        "ja": "新しい出張規程は来週の月曜日に実施される。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "domestic",
+      "pos": "形",
+      "ja": "国内の",
+      "gloss": "",
+      "example": {
+        "en": "Domestic flights leave from Terminal 1.",
+        "ja": "国内線は第1ターミナルから出発する。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "supplier",
+      "pos": "名",
+      "ja": "供給業者、仕入れ先",
+      "gloss": "",
+      "example": {
+        "en": "We are looking for a new supplier of office furniture.",
+        "ja": "当社はオフィス家具の新しい仕入れ先を探している。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "exempt",
+      "pos": "形",
+      "ja": "免除された",
+      "gloss": "",
+      "example": {
+        "en": "Part-time staff are exempt from this training.",
+        "ja": "パート従業員は、この研修を免除されている。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "suspend",
+      "pos": "動",
+      "ja": "一時停止する",
+      "gloss": "",
+      "example": {
+        "en": "The company suspended deliveries because of the storm.",
+        "ja": "同社は嵐のため配送を一時停止した。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "agreement",
+      "pos": "名",
+      "ja": "合意、契約、協定",
+      "gloss": "",
+      "example": {
+        "en": "Both companies signed the agreement on Friday.",
+        "ja": "両社は金曜日に契約書に署名した。"
+      }
+    }
+  ],
+  "glossary": {
+    "imposed": {
+      "lemma": "impose",
+      "pos": "動",
+      "ja": "課す",
+      "note": "impose A on B で「BにAを課す」"
+    },
+    "tariff": {
+      "lemma": "tariff",
+      "pos": "名",
+      "ja": "関税",
+      "note": ""
+    },
+    "refined": {
+      "lemma": "refined",
+      "pos": "形",
+      "ja": "精製された",
+      "note": ""
+    },
+    "copper": {
+      "lemma": "copper",
+      "pos": "名",
+      "ja": "銅",
+      "note": ""
+    },
+    "imported": {
+      "lemma": "import",
+      "pos": "動",
+      "ja": "輸入する",
+      "note": "ここでは「輸入される」と copper を説明する"
+    },
+    "processed": {
+      "lemma": "process",
+      "pos": "動",
+      "ja": "加工する",
+      "note": ""
+    },
+    "remove": {
+      "lemma": "remove",
+      "pos": "動",
+      "ja": "取り除く",
+      "note": ""
+    },
+    "materials": {
+      "lemma": "material",
+      "pos": "名",
+      "ja": "物質、材料",
+      "note": ""
+    },
+    "effect": {
+      "lemma": "effect",
+      "pos": "名",
+      "ja": "効力",
+      "note": "take effect で「発効する」"
+    },
+    "cover": {
+      "lemma": "cover",
+      "pos": "動",
+      "ja": "対象に含む",
+      "note": ""
+    },
+    "ore": {
+      "lemma": "ore",
+      "pos": "名",
+      "ja": "鉱石",
+      "note": ""
+    },
+    "scrap": {
+      "lemma": "scrap",
+      "pos": "名",
+      "ja": "くず、廃材",
+      "note": ""
+    },
+    "goal": {
+      "lemma": "goal",
+      "pos": "名",
+      "ja": "目的、目標",
+      "note": ""
+    },
+    "security": {
+      "lemma": "security",
+      "pos": "名",
+      "ja": "安全保障",
+      "note": ""
+    },
+    "expand": {
+      "lemma": "expand",
+      "pos": "動",
+      "ja": "拡大する",
+      "note": ""
+    },
+    "domestic": {
+      "lemma": "domestic",
+      "pos": "形",
+      "ja": "国内の",
+      "note": ""
+    },
+    "production": {
+      "lemma": "production",
+      "pos": "名",
+      "ja": "生産",
+      "note": ""
+    },
+    "supplier": {
+      "lemma": "supplier",
+      "pos": "名",
+      "ja": "供給元",
+      "note": ""
+    },
+    "sharply": {
+      "lemma": "sharply",
+      "pos": "副",
+      "ja": "急激に",
+      "note": ""
+    },
+    "announcement": {
+      "lemma": "announcement",
+      "pos": "名",
+      "ja": "発表",
+      "note": ""
+    },
+    "costs": {
+      "lemma": "cost",
+      "pos": "名",
+      "ja": "費用",
+      "note": ""
+    },
+    "manufacturers": {
+      "lemma": "manufacturer",
+      "pos": "名",
+      "ja": "製造業者",
+      "note": ""
+    },
+    "electrical": {
+      "lemma": "electrical",
+      "pos": "形",
+      "ja": "電気の",
+      "note": ""
+    },
+    "equipment": {
+      "lemma": "equipment",
+      "pos": "名",
+      "ja": "機器、設備",
+      "note": "数えられない名詞"
+    },
+    "exempt": {
+      "lemma": "exempt",
+      "pos": "形",
+      "ja": "免除された",
+      "note": "exempt from 〜 で「〜を免除されて」"
+    },
+    "suspend": {
+      "lemma": "suspend",
+      "pos": "動",
+      "ja": "一時停止する",
+      "note": ""
+    },
+    "reach": {
+      "lemma": "reach",
+      "pos": "動",
+      "ja": "（合意に）達する",
+      "note": ""
+    },
+    "trade": {
+      "lemma": "trade",
+      "pos": "名",
+      "ja": "貿易",
+      "note": ""
+    },
+    "agreement": {
+      "lemma": "agreement",
+      "pos": "名",
+      "ja": "協定、合意",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "現在完了の受動態（have/has been＋過去分詞：〜された状態にある・〜されてきた）",
+    "quote": "Refined copper is metal that has been processed to remove other materials.",
+    "quoteJa": "精製銅とは、ほかの物質を取り除く加工を施した金属である。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "has been processed は、現在完了（have/has＋過去分詞）と受動態（be＋過去分詞）を組み合わせた形で、「加工された状態にある」という意味を表す。metal は加工する側ではなく、加工される側なので受動態になる。that has been processed 以下は、直前の metal を説明する関係代名詞の節である。that が指す metal は単数扱いなので、have ではなく has を使う。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "能動態にすると、Workers have processed the metal.（作業員がその金属を加工した）となる。The metal was processed in 2025. は、過去のある時点の出来事を述べる。The metal has been processed. は、加工が済んでいるという今の状態に目を向ける。The metal is being processed. は「いま加工されている最中」で、been と being の違いに注意する。"
+      },
+      {
+        "heading": "TOEICでの出題傾向",
+        "body": "Part 5 では、has processed と has been processed のような能動・受動の選択が問われる。主語が動作を「する側」か「される側」かを確かめ、空所の後ろに目的語がなければ受動態を疑う。Part 6・7 の社内通知では、has been changed や has been canceled が、変更や中止を知らせる文でよく使われる。"
+      },
+      {
+        "heading": "ビジネスでの応用例",
+        "body": "Your order has been shipped.（ご注文の品は発送済みです。） / The meeting has been moved to Room 5.（会議は5号室に変更になりました。）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "2026年12月30日、米大統領が布告に署名した。税率は2027年1月1日から15%、2028年1月1日から30%。ロイター通信によると、米国の精製銅の輸入に占める割合はチリが46%で最も大きく、カナダなどが続く。"
+    },
+    {
+      "heading": "📌 2. 対象が広がった仕組み",
+      "body": "米国は2025年7月、管や線などに加工した銅の半製品へ50%の関税を課すと発表した。このとき精製銅は対象から外れていた。今回はその手前の素材にも関税が及ぶ。鉱石と銅くずは対象外なので、国内の精錬所(smelter)は、原料の輸入にこの関税を払わずに済む。商務省は今後、銅を使った製品も対象に加える提案をする予定である。"
+    },
+    {
+      "heading": "📌 3. 他社の銅高対策",
+      "body": "米空調大手レノックスは2026年半ばに値上げをしたが、住宅の持ち主の負担感や競争の激化で定着しなかった。同年7〜9月期は、関税とそれに伴う物価上昇による費用増が、生産性の改善分を差し引いても4,700万ドルに達し、通期の利益見通しを下げた。一方、独BMWは新型車の配線で、銅からアルミへの代替(substitution)を始めたと2026年6月に報じられた。アルミの価格は銅の約4分の1だが、電気を通す力は61%にとどまるため、線を太くする必要がある。前者は売値、後者は材料を変えて対応した。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "因幡電機産業は、空調の配管に使う被覆銅管の標準単価を、2026年2月1日の出荷分から20%以上引き上げると発表した。銅地金に上乗せされる割増金(premium)の大幅な上昇を理由に挙げている。ダイキン工業は2025年の年次報告書で、銅からアルミへの切り替えによって費用の削減を進めていると説明した。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "smelter",
+      "pos": "名",
+      "ja": "精錬所",
+      "gloss": "（＝鉱石などを溶かして金属を取り出す工場のこと）",
+      "example": {
+        "en": "The smelter employs about 300 local workers.",
+        "ja": "その精錬所は地元の従業員を約300人雇っている。"
+      }
+    },
+    {
+      "term": "substitution",
+      "pos": "名",
+      "ja": "代替、置き換え",
+      "gloss": "（＝あるものの代わりに別のものを使うこと）",
+      "example": {
+        "en": "Any substitution of parts must be approved by the manager.",
+        "ja": "部品を代替品に替える場合は、必ず部長の承認が必要だ。"
+      }
+    },
+    {
+      "term": "premium",
+      "pos": "名",
+      "ja": "割増金、上乗せ料金",
+      "gloss": "（＝通常の価格に加えて払うお金のこと）",
+      "example": {
+        "en": "Customers pay a premium for same-day delivery.",
+        "ja": "顧客は当日配送に割増金を払う。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "What do Trump's new copper tariffs cover and who supplies the US?",
+      "publisher": "Reuters（BOE Report 掲載）",
+      "url": "https://boereport.com/2026/12/31/what-do-trumps-new-copper-tariffs-cover-and-who-supplies-the-us/",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+      "publisher": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "Lennox (LII) Q3 2026 Earnings Call Transcript",
+      "publisher": "The Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/28/lennox-lii-q3-2026-earnings-call-transcript/",
+      "date": "2026-10-28"
+    },
+    {
+      "title": "Factbox-Why companies are swapping copper for aluminium",
+      "publisher": "Reuters（KFGO 掲載）",
+      "url": "https://kfgo.com/2026/06/30/factbox-why-companies-are-swapping-copper-for-aluminium/",
+      "date": "2026-06-30"
+    },
+    {
+      "title": "製品供給体制及び価格改定のお願い",
+      "publisher": "因幡電機産業",
+      "url": "https://www.inaba-denko.com/ja/news/detail/873",
+      "date": ""
+    }
+  ]
+}
