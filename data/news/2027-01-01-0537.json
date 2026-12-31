@@ -512,5 +512,26 @@
       "url": "https://www.inaba-denko.com/ja/news/detail/873",
       "date": ""
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2027-01-01-0537/00.mp3",
+      "audio/2027-01-01-0537/01.mp3",
+      "audio/2027-01-01-0537/02.mp3",
+      "audio/2027-01-01-0537/03.mp3",
+      "audio/2027-01-01-0537/04.mp3",
+      "audio/2027-01-01-0537/05.mp3",
+      "audio/2027-01-01-0537/06.mp3",
+      "audio/2027-01-01-0537/07.mp3",
+      "audio/2027-01-01-0537/08.mp3",
+      "audio/2027-01-01-0537/09.mp3",
+      "audio/2027-01-01-0537/10.mp3"
+    ],
+    "voice": "Leda",
+    "accent": "en-US",
+    "bytes": 215332,
+    "model": "gemini-3.8-flash-tts",
+    "madeAt": "2026-12-31T20:40:06.683Z",
+    "trimmed": true
+  }
 }
