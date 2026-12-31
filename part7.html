@@ -2,8 +2,8 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="app-build" content="2026-12-28 b9dd076">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQZky+k1gQh6QMJGIRzx/w8aKR/sToE7dS39Y4ZJdsc=' 'sha256-bEB9FIbvrY8WGDf1Lk83s8M7n2ejpvK8rIbkc0ErNNE=' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://generativelanguage.googleapis.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com; frame-src https://neon-000p.github.io https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'">
+<meta name="app-build" content="2027-01-01 3349fdb">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQZky+k1gQh6QMJGIRzx/w8aKR/sToE7dS39Y4ZJdsc=' 'sha256-zlcTjwA7fJNB97/cy1iq8GbsQw03AGnb8bE+kqF2284=' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://generativelanguage.googleapis.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com; frame-src https://neon-000p.github.io https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Part 7 | AkariEN</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -115,7 +115,8 @@ body{padding-bottom:calc(58px + env(safe-area-inset-bottom))}
 .qhead .qnum{margin:0;flex:1;min-width:0}
 
 /* 対訳 */
-.line{display:flex;gap:9px;align-items:flex-start;padding:7px 6px;border-radius:8px}
+/* 光る背景のぶんの余白は左右にはみ出させ、英文の幅を削らない */
+.line{display:flex;gap:9px;align-items:flex-start;margin:0 -6px;padding:7px 6px;border-radius:8px}
 .line .tag{
   flex:none;width:22px;height:20px;border-radius:5px;background:var(--surface-2);
   border:1px solid var(--line);font-size:10px;font-weight:800;color:var(--muted);
@@ -125,8 +126,9 @@ body{padding-bottom:calc(58px + env(safe-area-inset-bottom))}
 .line .body{flex:1;min-width:0}
 .line .e{display:block;font-family:var(--serif);font-size:15.5px;line-height:1.6}
 .line .j{display:block;font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.6}
+/* ▶ は英文の最後に置いて右へ浮かせる。最後の行に入らないときは、和訳の行の右に下りる */
 .line .pl{
-  flex:none;align-self:flex-start;margin-top:2px;
+  float:right;margin:0 0 0 8px;user-select:none;-webkit-user-select:none;
   width:26px;height:26px;padding:0;border-radius:8px;
   border:1px solid var(--line-2);background:var(--surface);
   color:var(--accent);font-size:10px;line-height:1;cursor:pointer;
@@ -544,9 +546,9 @@ body{padding-bottom:calc(58px + env(safe-area-inset-bottom))}
           : ((prev && prev.p !== x.p) ? '<div class="pbreak"></div>' : '');
         return head + '<div class="line" data-i="' + i + '">' +
           '<span class="tag">' + (i + 1) + '</span>' +
-          '<span class="body"><span class="e">' + T.markupEnglish(x.s.en, SET.glossary) + '</span>' +
-          '<span class="j">' + esc(x.s.ja || '') + '</span></span>' +
-          '<button class="pl" data-play="' + i + '" title="この文を再生">▶</button></div>';
+          '<span class="body"><span class="e">' + T.markupEnglish(x.s.en, SET.glossary) +
+            '<button class="pl" data-play="' + i + '" title="この文を再生">▶</button></span>' +
+          '<span class="j">' + esc(x.s.ja || '') + '</span></span></div>';
       }).join('') +
       '</div><p class="hint">文をタップすると語注が出ます。' +
       '▶ で1文、見出しの ▶ で全体を読み上げます。</p>';
