@@ -514,5 +514,25 @@
       "url": "https://www.tuv.com/press/jp/press-releases/newsroom-detail-page_522112.html",
       "date": ""
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2026-12-31-1635/00.mp3",
+      "audio/2026-12-31-1635/01.mp3",
+      "audio/2026-12-31-1635/02.mp3",
+      "audio/2026-12-31-1635/03.mp3",
+      "audio/2026-12-31-1635/04.mp3",
+      "audio/2026-12-31-1635/05.mp3",
+      "audio/2026-12-31-1635/06.mp3",
+      "audio/2026-12-31-1635/07.mp3",
+      "audio/2026-12-31-1635/08.mp3",
+      "audio/2026-12-31-1635/09.mp3"
+    ],
+    "voice": "en-ca-storyteller-2",
+    "accent": "en-CA",
+    "bytes": 215960,
+    "model": "gemini-3.8-flash-tts",
+    "madeAt": "2026-12-31T07:39:05.098Z",
+    "trimmed": true
+  }
 }
