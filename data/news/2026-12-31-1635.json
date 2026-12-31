@@ -1,0 +1,518 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2026-12-31-1635",
+  "date": "2026-12-31",
+  "time": "16:35",
+  "createdAt": "2026-12-31T16:35:26+09:00",
+  "genre": "生成AI",
+  "genreEn": "Generative AI",
+  "sample": false,
+  "title": {
+    "en": "Five AI Chiefs to Testify Before Congress in February",
+    "ja": "AI大手5社のトップ、2月に米議会で証言へ"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "The chief executives of five leading AI companies will testify before the US Congress on February 9, 2027.",
+            "ja": "AI大手5社の最高経営責任者が、2027年2月9日に米議会で証言する。"
+          },
+          {
+            "en": "The group includes the heads of OpenAI and Google.",
+            "ja": "その中には、OpenAIとグーグルのトップが含まれる。"
+          },
+          {
+            "en": "Frank Pallone, the incoming chair of a House committee, announced the hearing on December 29.",
+            "ja": "下院の委員会の次期委員長であるフランク・パローン氏が、12月29日にこの公聴会を発表した。"
+          },
+          {
+            "en": "At a hearing, lawmakers question experts or executives in public.",
+            "ja": "公聴会とは、議員が専門家や企業幹部に公開の場で質問するものである。"
+          },
+          {
+            "en": "It is expected to be the first major AI hearing of the new Congress.",
+            "ja": "新しい議会では初の、AIに関する大型の公聴会になる見通しだ。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "Pallone says the public wants Congress to set rules for AI, and he has promised strong, enforceable safeguards.",
+            "ja": "パローン氏は、国民は議会がAIのルールを定めることを望んでいると述べ、強制力のある強固な安全策を約束している。"
+          },
+          {
+            "en": "Concerns about the security of advanced AI systems are growing.",
+            "ja": "高度なAIシステムの安全性をめぐる懸念は高まっている。"
+          },
+          {
+            "en": "One proposal, released as a draft in December, would require major developers to give independent inspectors access to their systems.",
+            "ja": "12月に草案として公表されたある案は、大手開発企業に対し、独立した検査官が自社のシステムを調べられるようにすることを義務づける内容だ。"
+          },
+          {
+            "en": "They would also have to report serious safety incidents to the government.",
+            "ja": "開発企業は、安全に関わる重大な事案を政府に報告する必要も生じる。"
+          },
+          {
+            "en": "However, the proposal has not become law.",
+            "ja": "ただし、この案はまだ法律になっていない。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "When will the executives appear before Congress?",
+      "promptJa": "企業幹部が議会に出席するのはいつですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "On December 29",
+          "ja": "12月29日"
+        },
+        {
+          "key": "B",
+          "text": "On January 5",
+          "ja": "1月5日"
+        },
+        {
+          "key": "C",
+          "text": "On January 29",
+          "ja": "1月29日"
+        },
+        {
+          "key": "D",
+          "text": "On February 9",
+          "ja": "2月9日"
+        }
+      ],
+      "answer": "D",
+      "explanation": "正解は (D)。第1段落1文目に will testify before the US Congress on February 9, 2027 とある。設問の appear before Congress は、本文の testify before the US Congress の言い換えである。(A) の12月29日は公聴会が発表された日で、開催日ではない。(B) の1月5日と (C) の1月29日は本文に出てこない。",
+      "evidence": {
+        "p": 0,
+        "s": 0
+      },
+      "tip": "本文に日付が2つ以上あるときは、それぞれ「何の日か」を確かめる。発表日と実施日の取り違えは、Part 7 の典型的な引っかけである。"
+    },
+    {
+      "id": "q2",
+      "type": "not",
+      "prompt": "What is NOT true about the proposal?",
+      "promptJa": "提案について正しくないものはどれですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "It was released in December.",
+          "ja": "12月に公表された"
+        },
+        {
+          "key": "B",
+          "text": "It has already become law.",
+          "ja": "すでに法律になった"
+        },
+        {
+          "key": "C",
+          "text": "It would affect major AI developers.",
+          "ja": "大手AI開発企業が対象になる"
+        },
+        {
+          "key": "D",
+          "text": "It covers the reporting of safety incidents.",
+          "ja": "安全上の事案の報告を扱う"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第2段落5文目に the proposal has not become law（この案はまだ法律になっていない）とあり、(B) は本文と逆の内容である。(A) は第2段落3文目の released as a draft in December、(C) は同じ文の would require major developers、(D) は4文目の report serious safety incidents と一致するため、いずれも正しい内容で、答えにはならない。",
+      "evidence": {
+        "p": 1,
+        "s": 4
+      },
+      "tip": "NOT問題は、本文と合う選択肢を1つずつ消していく。However で始まる文は、直前までの内容に条件や逆の情報を加えるため、答えの根拠になりやすい。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "executive",
+      "pos": "名",
+      "ja": "（企業の）幹部、重役",
+      "gloss": "",
+      "example": {
+        "en": "The executives will visit the new factory next month.",
+        "ja": "幹部らは来月、新しい工場を訪れる。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "testify",
+      "pos": "動",
+      "ja": "証言する",
+      "gloss": "（＝公式の場で、知っていることを述べること）",
+      "example": {
+        "en": "The former manager agreed to testify in court.",
+        "ja": "元部長は、法廷で証言することに同意した。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "incoming",
+      "pos": "形",
+      "ja": "次期の、新任の",
+      "gloss": "",
+      "example": {
+        "en": "The incoming president will meet the staff on Monday.",
+        "ja": "次期社長は、月曜日に従業員と顔を合わせる。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "hearing",
+      "pos": "名",
+      "ja": "公聴会、聴聞会",
+      "gloss": "（＝議会や役所が関係者から公式に話を聞く会のこと）",
+      "example": {
+        "en": "The city will hold a public hearing on the new parking fees.",
+        "ja": "市は、新しい駐車料金について公聴会を開く。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "concern",
+      "pos": "名",
+      "ja": "懸念、心配",
+      "gloss": "",
+      "example": {
+        "en": "Several customers expressed concerns about the delivery delay.",
+        "ja": "数人の顧客が、配送の遅れに懸念を示した。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "proposal",
+      "pos": "名",
+      "ja": "提案、案",
+      "gloss": "",
+      "example": {
+        "en": "Please submit your proposal by the end of this week.",
+        "ja": "今週末までに提案書を提出してください。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "access",
+      "pos": "名",
+      "ja": "利用・立ち入りの権利、アクセス",
+      "gloss": "",
+      "example": {
+        "en": "Only authorized staff have access to the storage room.",
+        "ja": "許可を受けた従業員だけが、その保管室に入れる。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "incident",
+      "pos": "名",
+      "ja": "出来事、事案",
+      "gloss": "",
+      "example": {
+        "en": "All incidents must be reported to the safety manager.",
+        "ja": "すべての事案は、安全管理者に報告しなければならない。"
+      }
+    }
+  ],
+  "glossary": {
+    "chief": {
+      "lemma": "chief",
+      "pos": "形",
+      "ja": "最高位の",
+      "note": "chief executive で「最高経営責任者」"
+    },
+    "executives": {
+      "lemma": "executive",
+      "pos": "名",
+      "ja": "幹部、重役",
+      "note": ""
+    },
+    "leading": {
+      "lemma": "leading",
+      "pos": "形",
+      "ja": "主要な、大手の",
+      "note": ""
+    },
+    "testify": {
+      "lemma": "testify",
+      "pos": "動",
+      "ja": "証言する",
+      "note": "testify before 〜 で「〜の場で証言する」"
+    },
+    "includes": {
+      "lemma": "include",
+      "pos": "動",
+      "ja": "含む",
+      "note": ""
+    },
+    "heads": {
+      "lemma": "head",
+      "pos": "名",
+      "ja": "トップ、長",
+      "note": ""
+    },
+    "incoming": {
+      "lemma": "incoming",
+      "pos": "形",
+      "ja": "次期の",
+      "note": ""
+    },
+    "chair": {
+      "lemma": "chair",
+      "pos": "名",
+      "ja": "委員長、議長",
+      "note": ""
+    },
+    "committee": {
+      "lemma": "committee",
+      "pos": "名",
+      "ja": "委員会",
+      "note": ""
+    },
+    "announced": {
+      "lemma": "announce",
+      "pos": "動",
+      "ja": "発表する",
+      "note": ""
+    },
+    "hearing": {
+      "lemma": "hearing",
+      "pos": "名",
+      "ja": "公聴会",
+      "note": ""
+    },
+    "lawmakers": {
+      "lemma": "lawmaker",
+      "pos": "名",
+      "ja": "議員",
+      "note": ""
+    },
+    "question": {
+      "lemma": "question",
+      "pos": "動",
+      "ja": "質問する",
+      "note": "ここでは名詞ではなく動詞"
+    },
+    "experts": {
+      "lemma": "expert",
+      "pos": "名",
+      "ja": "専門家",
+      "note": ""
+    },
+    "expected": {
+      "lemma": "expect",
+      "pos": "動",
+      "ja": "予想する",
+      "note": "be expected to do で「〜する見通しだ」"
+    },
+    "promised": {
+      "lemma": "promise",
+      "pos": "動",
+      "ja": "約束する",
+      "note": ""
+    },
+    "enforceable": {
+      "lemma": "enforceable",
+      "pos": "形",
+      "ja": "強制力のある",
+      "note": ""
+    },
+    "safeguards": {
+      "lemma": "safeguard",
+      "pos": "名",
+      "ja": "安全策、保護策",
+      "note": ""
+    },
+    "concerns": {
+      "lemma": "concern",
+      "pos": "名",
+      "ja": "懸念",
+      "note": ""
+    },
+    "security": {
+      "lemma": "security",
+      "pos": "名",
+      "ja": "安全性",
+      "note": ""
+    },
+    "advanced": {
+      "lemma": "advanced",
+      "pos": "形",
+      "ja": "高度な",
+      "note": ""
+    },
+    "proposal": {
+      "lemma": "proposal",
+      "pos": "名",
+      "ja": "提案、案",
+      "note": ""
+    },
+    "released": {
+      "lemma": "release",
+      "pos": "動",
+      "ja": "公表する",
+      "note": ""
+    },
+    "draft": {
+      "lemma": "draft",
+      "pos": "名",
+      "ja": "草案、下書き",
+      "note": ""
+    },
+    "require": {
+      "lemma": "require",
+      "pos": "動",
+      "ja": "義務づける",
+      "note": "require A to do で「Aに〜するよう義務づける」"
+    },
+    "developers": {
+      "lemma": "developer",
+      "pos": "名",
+      "ja": "開発企業",
+      "note": ""
+    },
+    "independent": {
+      "lemma": "independent",
+      "pos": "形",
+      "ja": "独立した",
+      "note": ""
+    },
+    "inspectors": {
+      "lemma": "inspector",
+      "pos": "名",
+      "ja": "検査官",
+      "note": ""
+    },
+    "access": {
+      "lemma": "access",
+      "pos": "名",
+      "ja": "利用・立ち入りの権利",
+      "note": "access to 〜 の形で使う"
+    },
+    "incidents": {
+      "lemma": "incident",
+      "pos": "名",
+      "ja": "事案、出来事",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "提案の内容を述べる would（主語＋would＋動詞の原形：実現すれば〜することになる）",
+    "quote": "One proposal, released as a draft in December, would require major developers to give independent inspectors access to their systems.",
+    "quoteJa": "12月に草案として公表されたある案は、大手開発企業に対し、独立した検査官が自社のシステムを調べられるようにすることを義務づける内容だ。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "主語は One proposal、動詞は would require である。間の released as a draft in December は、主語に説明を加える挿入句にあたる。この案はまだ成立していないため、「成立すれば義務づけることになる」という意味で would を使う。次の文の They would also have to report も同じ用法である。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "条件を補うと、If it became law, the proposal would require major developers to give inspectors access. となる。すでに施行された規則なら、The law requires major developers to give inspectors access. と現在形で書く。成立が決まっている場合は will require を使う。would、will、現在形の違いで、実現の度合いが分かる。"
+      },
+      {
+        "heading": "TOEICでの出題傾向",
+        "body": "Part 7 では、proposed や plan とともに would が出てきたら「まだ決まっていないこと」と読む。決定済みと述べる選択肢は誤りになる。Part 5 では、would の後ろに動詞の原形を選ぶ問題や、require A to do の to do を選ぶ問題に注意する。"
+      },
+      {
+        "heading": "ビジネスでの応用例",
+        "body": "The proposed schedule would give us two extra weeks.（提案中の日程なら、2週間の余裕ができます。） / This change would reduce our shipping costs.（この変更を行えば、当社の送料は下がるでしょう。）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "2026年12月29日、米下院エネルギー・商業委員会の次期委員長が、AI大手5社のトップを招く公聴会の開催を発表した。開催日は2027年2月9日で、メタ、アンソロピック、スペースXのトップも出席する予定である。"
+    },
+    {
+      "heading": "📌 2. 公聴会と法案の関係",
+      "body": "公聴会は、議員が証人に質問し、法律づくりの材料を集める場であり、その日に規則が決まるわけではない。一方、12月に公表された草案は、企業が自社のAIの安全性を自分で採点する状態を改める内容である。独立した検査官を大手の社内に置き、監督(oversight)を社外の目に委ねる。効力を持つのは、法律として成立した後になる。"
+    },
+    {
+      "heading": "📌 3. AI企業の安全対策",
+      "body": "対話AIのキャラクターAIは2025年11月、18歳未満の利用者が自由に会話できる機能を止めた。10代の利用者の家族から訴えられていた同社は、2026年1月、グーグルとともに和解(settlement)に合意した。一方、OpenAIは2026年8月、10代向けの「ChatGPT for Teens」を始めた。米団体コモン・センス・メディアは10月、これを「容認できないリスク」と評価したが、OpenAIは検証の時期を理由に、結果は不正確だと反論した。前者は機能を止め、後者は専用版を設けて提供を続けた。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "NTTデータグループは2025年11月、生成AIサービスの開発と提供について、AIの管理体制に関する国際規格「ISO/IEC 42001」の第三者認証(third-party certification)を取得した。審査したテュフ ラインランド ジャパンにとって、この規格で初めて発行した認証である。自社の採点ではなく、社外の機関の審査によって管理体制を示した。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "oversight",
+      "pos": "名",
+      "ja": "監督、監視",
+      "gloss": "（＝仕事や組織が正しく動いているか見守ること）",
+      "example": {
+        "en": "The finance team has oversight of all travel expenses.",
+        "ja": "財務チームが、すべての出張費を監督している。"
+      }
+    },
+    {
+      "term": "settlement",
+      "pos": "名",
+      "ja": "和解、合意",
+      "gloss": "（＝裁判の判決を待たず、話し合いで争いを終えること）",
+      "example": {
+        "en": "The two companies reached a settlement over the contract.",
+        "ja": "両社は、その契約をめぐって和解に達した。"
+      }
+    },
+    {
+      "term": "third-party certification",
+      "pos": "熟",
+      "ja": "第三者認証",
+      "gloss": "（＝当事者ではない外部の機関が、基準を満たすと認めること）",
+      "example": {
+        "en": "The supplier received third-party certification for its food products.",
+        "ja": "その納入業者は、食品について第三者認証を受けた。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "House calls Musk, Amodei, Altman and Zuckerberg to AI hearing",
+      "publisher": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Trahan Releases FRONTIER 2.0 Discussion Draft",
+      "publisher": "Office of Rep. Lori Trahan",
+      "url": "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3886",
+      "date": ""
+    },
+    {
+      "title": "Character.AI and Google settle with families in teen suicide and self-harm lawsuits",
+      "publisher": "Engadget",
+      "url": "https://www.engadget.com/ai/characterai-and-google-settle-with-families-in-teen-suicide-and-self-harm-lawsuits-201059912.html",
+      "date": ""
+    },
+    {
+      "title": "ChatGPT for Teens is not necessarily 'safer than the previous version,' Common Sense Media finds",
+      "publisher": "CNBC Make It",
+      "url": "https://www.cnbc.com/make-it/2026/10/09/chatgpt-for-teens-safety-common-sense-media.html",
+      "date": "2026-10-09"
+    },
+    {
+      "title": "株式会社NTTデータグループにISO/IEC 42001を発行",
+      "publisher": "テュフ ラインランド ジャパン",
+      "url": "https://www.tuv.com/press/jp/press-releases/newsroom-detail-page_522112.html",
+      "date": ""
+    }
+  ]
+}
