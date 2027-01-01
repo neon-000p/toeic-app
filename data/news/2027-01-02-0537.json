@@ -518,5 +518,26 @@
       "url": "https://www.itoyokado.co.jp/special/happyday/",
       "date": ""
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2027-01-02-0537/00.mp3",
+      "audio/2027-01-02-0537/01.mp3",
+      "audio/2027-01-02-0537/02.mp3",
+      "audio/2027-01-02-0537/03.mp3",
+      "audio/2027-01-02-0537/04.mp3",
+      "audio/2027-01-02-0537/05.mp3",
+      "audio/2027-01-02-0537/06.mp3",
+      "audio/2027-01-02-0537/07.mp3",
+      "audio/2027-01-02-0537/08.mp3",
+      "audio/2027-01-02-0537/09.mp3",
+      "audio/2027-01-02-0537/10.mp3"
+    ],
+    "voice": "en-au-podcaster-4",
+    "accent": "en-AU",
+    "bytes": 228868,
+    "model": "gemini-3.8-flash-tts",
+    "madeAt": "2027-01-01T20:39:14.027Z",
+    "trimmed": true
+  }
 }
