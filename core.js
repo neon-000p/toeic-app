@@ -1351,7 +1351,11 @@
       }
       return pickDefault();
     }
-    function cancel() { if (synth) { try { synth.cancel(); } catch (e) {} } }
+    /* いま有効な読み上げの番号。止めたり次を喋らせたりすると進む。
+       止めた文の onend を後から知らせてくるブラウザがあり、そのまま受けると、
+       別の文から再生し直したときに古い続きまで動いて二重に鳴る。 */
+    var turn = 0;
+    function cancel() { turn++; if (synth) { try { synth.cancel(); } catch (e) {} } }
     /* 読み上げに渡す前の下ごしらえ。Ms. のような敬称の点を落とす。
        点を見た合成器はそこを文の終わりと見なし、「Hello, Ms.」で切って
        そのあとを次の文として続けてしまう（本物の文末では切らなくなる）。
@@ -1370,8 +1374,8 @@
     function speak(text, opts) {
       if (!synth || !text) { if (opts && opts.onend) opts.onend(); return null; }
       if (!ready && !cache.length) {
-        var fired = false;
-        var go = function () { if (fired) return; fired = true; doSpeak(text, opts); };
+        var fired = false, mine = ++turn;
+        var go = function () { if (fired || mine !== turn) return; fired = true; doSpeak(text, opts); };
         onReady(go);
         setTimeout(go, 2500);   /* 一覧が来ない端末でも詰まらないように */
         return null;
@@ -1382,13 +1386,15 @@
     function doSpeak(text, opts) {
       opts = opts || {};
       cancel();
+      var mine = turn;
       var u = new SpeechSynthesisUtterance(forSpeech(text));
       var v = resolve(opts.voiceURI !== undefined ? opts.voiceURI : Settings.get('voiceURI'));
       if (v) { u.voice = v; u.lang = v.lang; } else { u.lang = 'en-US'; }
       u.rate = opts.rate || 1;
       u.pitch = opts.pitch || 1;
-      if (opts.onend) u.onend = opts.onend;
+      if (opts.onend) u.onend = function (e) { if (mine === turn) opts.onend(e); };
       u.onerror = function (e) {
+        if (mine !== turn) return;
         var why = (e && e.error) || '';
         /* cancel() 由来は失敗ではないので何もしない */
         if (why === 'canceled' || why === 'interrupted') return;
@@ -1431,7 +1437,7 @@
        鳴り終わりの知らせの遅れが乗る。この上乗せは端末ごとに違うので、
        「文が鳴り終わってから次の文が鳴り始めるまで」を毎回測り、無音をそのぶん短くして
        聞こえる間を決めた長さにそろえる */
-    var extra = 100, pending = null, silentNow = false, halted = false;
+    var extra = 100, pending = null, silentNow = false, halted = false, held = false;
     function now() { return typeof performance !== 'undefined' ? performance.now() : Date.now(); }
     var hasSession = typeof navigator !== 'undefined' && 'mediaSession' in navigator;
 
@@ -1439,7 +1445,7 @@
       if (!el) {
         el = new Audio();
         el.preload = 'auto';
-        el.addEventListener('play', function () { halted = false; state('playing'); });
+        el.addEventListener('play', function () { halted = held = false; state('playing'); });
         el.addEventListener('playing', function () {
           if (!pending || silentNow) return;
           var over = now() - pending.at - pending.len;
@@ -1447,7 +1453,7 @@
           if (over >= 0 && over < 1000) extra = extra * 0.7 + over * 0.3;
         });
         /* stop() で止めたときは「一時停止中」ではなく、何も鳴らしていない状態にする */
-        el.addEventListener('pause', function () { if (!el.ended && !halted) state('paused'); });
+        el.addEventListener('pause', function () { if (!el.ended && !halted) { held = true; state('paused'); } });
       }
       return el;
     }
@@ -1489,6 +1495,7 @@
       opts = opts || {};
       var a = player(), my = ++token;
       a.onended = a.onerror = a.ontimeupdate = null;
+      held = false;
       silentNow = !!opts.silent;
       a.src = src;
       /* src を替えると playbackRate は defaultPlaybackRate に戻るので、両方そろえる */
@@ -1522,6 +1529,7 @@
       token++;
       pending = null;
       halted = true;
+      held = false;
       if (!el) return;
       el.onended = el.onerror = el.ontimeupdate = null;
       try { el.pause(); } catch (e) {}
@@ -1548,8 +1556,10 @@
 
     /* いま鳴らしている途中か（一時停止中は含まない） */
     function busy() { return !!el && !el.paused && !el.ended; }
+    /* ロック画面やイヤホンのボタンで一時停止している途中か */
+    function paused() { return held; }
 
-    return { play: play, gap: gap, stop: stop, preload: preload, session: session, busy: busy };
+    return { play: play, gap: gap, stop: stop, preload: preload, session: session, busy: busy, paused: paused };
   })();
 
   /* ---------- Gemini（語の文脈的な意味） ----------
@@ -2378,7 +2388,10 @@
   /* root の中で語をタップするか、なぞって選ぶと「意味」のボタンを出す。
      押して初めて語義を引く。触れただけで出てしまうと、引くつもりのない語で
      照会が走る（通信も消費する）ので、必ずこのボタンを1つ挟む。
-     opts: { ctx: 文を探すセレクタ, onPick: function (text, ctx, rect) } */
+     opts: { ctx: 文を探すセレクタ, onPick: function (text, ctx, rect),
+             seek: { row: 対訳の1行のセレクタ, go: function (i) } }
+     seek を渡すと、読み上げている間に行をタップしたとき、語義ではなくその行からの再生になる。
+     再生中かどうかは、読み上げ中の行に付く .play で見る。 */
   function watchSelection(root, opts) {
     if (!root || root.dataset.selWatch) return;
     root.dataset.selWatch = '1';
@@ -2480,6 +2493,14 @@
       offer(got.text, contextOfRange(got.range, (opts && opts.ctx) || 'p, div'), rect, true);
     }
 
+    /* 読み上げ中に対訳の行をタップしたら、その行の番号を返す。それ以外は -1 */
+    function seekIndex(t) {
+      var s = opts && opts.seek;
+      var row = s && t.closest ? t.closest(s.row) : null;
+      if (!row || t.closest('button, a')) return -1;
+      return root.querySelector(s.row + '.play') && !Clip.paused() ? +row.dataset.i : -1;
+    }
+
     /* 語（または語注の見出しになっているまとまり）をタップしたとき。
        ここでは語義を出さない。ボタンを出すところまで。 */
     root.addEventListener('click', function (e) {
@@ -2488,6 +2509,8 @@
          ここで引っ込めると、選んだ直後にボタンが消えてしまう。 */
       var sel = window.getSelection && window.getSelection();
       if (sel && !sel.isCollapsed) return;
+      var to = seekIndex(e.target);
+      if (to >= 0) { hide(); opts.seek.go(to); return; }
       var w = e.target.closest ? e.target.closest('.w') : null;
       if (!w) { hide(); return; }
 

@@ -2,14 +2,14 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="app-build" content="2027-01-01 3349fdb">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQZky+k1gQh6QMJGIRzx/w8aKR/sToE7dS39Y4ZJdsc=' 'sha256-uKWOVRhi1ymri6kDCY6yL3p4ziS0ekXlRZuF41/1VVo=' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://generativelanguage.googleapis.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com; frame-src https://neon-000p.github.io https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'">
+<meta name="app-build" content="2027-01-01 14728ca">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQZky+k1gQh6QMJGIRzx/w8aKR/sToE7dS39Y4ZJdsc=' 'sha256-iJsTJclaV5Vh9X6s/ZQxeBmDrJL/JHgMw1p9AZomjFk=' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://generativelanguage.googleapis.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com; frame-src https://neon-000p.github.io https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>News | AkariEN</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="manifest" href="site.webmanifest">
-<link rel="stylesheet" href="style.css?v=b802105f">
+<link rel="stylesheet" href="style.css?v=60fe67d4">
 <script>/* 保存した配色と明るさを、描く前に当てる（読み込み後に切り替わってちらつかないように） */
 (function(){try{var s=JSON.parse(localStorage.getItem('toeic.settings')||'{}'),d=document.documentElement;var p=/^(teal|indigo|violet|sepia|graphite)$/.test(s.palette)?s.palette:'indigo';if(p!=='teal')d.setAttribute('data-palette',p);if(s.mode==='light'||s.mode==='dark')d.setAttribute('data-theme',s.mode)}catch(e){}})();</script>
 <style>
@@ -204,6 +204,7 @@ details.src[open]>summary::before{content:"▾ ";}
 .rate-row{display:flex;align-items:center;gap:10px;margin-top:12px}
 .rate-row input{flex:1}
 .rate-row .v{font-size:13px;font-weight:700;width:42px;text-align:right;color:var(--muted)}
+.rate-row .restart{flex:none;width:28px;height:28px;min-height:0;padding:0;border-radius:8px;color:var(--muted)}
 
 /* 完了 */
 
@@ -681,7 +682,7 @@ details.src[open]>summary::before{content:"▾ ";}
   "sources": []
 }
 </script>
-<script src="core.js?v=e1d2cd65"></script>
+<script src="core.js?v=9bf43e9a"></script>
 <script>
 (function () {
   'use strict';
@@ -1147,9 +1148,10 @@ details.src[open]>summary::before{content:"▾ ";}
       '<hr class="sep">' +
       '<div class="rate-row"><span class="small muted" style="flex:none">速度</span>' +
         '<input type="range" id="rate" min="0.6" max="1.2" step="0.05" value="' + rate + '">' +
-        '<span class="v" id="rateV">' + Number(rate).toFixed(2) + '</span></div>' +
+        '<span class="v" id="rateV">' + Number(rate).toFixed(2) + '</span>' +
+        '<button class="btn btn-sm icon restart" data-play-all="sum" title="最初から再生" aria-label="最初から再生"><svg class="ico" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v5h5"/><path d="M4.6 9A8.5 8.5 0 1 1 3.5 13"/></svg></button></div>' +
       '</div>' +
-      '<p class="hint">▶ でその1文を再生し、再生中の行が光ります。英単語のタップは語注です。シャドーイングは速度 0.8 前後から。</p>';
+      '<p class="hint">▶ でその1文を再生し、再生中の行が光ります。英単語のタップは語注です。再生中は、文のタップでそこから続けて再生します。シャドーイングは速度 0.8 前後から。</p>';
   }
 
   /* ---- 語彙 ---- */
@@ -1586,6 +1588,7 @@ details.src[open]>summary::before{content:"▾ ";}
   /* 文中をなぞって選ぶと「意味」のボタンが出る。熟語はタップでは指せないため */
   T.watchSelection(stage, {
     ctx: '.sent, .sline, .evid-line, .quote, .vex, .para',
+    seek: { row: '.sline[data-i]', go: function (i) { stopPlay(); playAll('sum', i); } },
     onPick: function (text, ctx, rect) {
       var g = DATA.glossary && DATA.glossary[text.toLowerCase()];
       T.phrasePop({ text: text, ctx: ctx, rect: rect, gloss: g, sents: exampleSents(),
