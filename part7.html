@@ -2,14 +2,14 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="app-build" content="2027-01-01 14728ca">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQZky+k1gQh6QMJGIRzx/w8aKR/sToE7dS39Y4ZJdsc=' 'sha256-72G19PjS+Rwf9o65ZC/o+V25OkNxGyrHJK4SLCI+Qlk=' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://generativelanguage.googleapis.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com; frame-src https://neon-000p.github.io https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'">
+<meta name="app-build" content="2027-01-01 d2fe48f">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQZky+k1gQh6QMJGIRzx/w8aKR/sToE7dS39Y4ZJdsc=' 'sha256-7c1p2iJcxfZGllqHZDmRDKoJ/RAUmBhBUBoJLWF7Nwg=' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://generativelanguage.googleapis.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com; frame-src https://neon-000p.github.io https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Part 7 | AkariEN</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="manifest" href="site.webmanifest">
-<link rel="stylesheet" href="style.css?v=60fe67d4">
+<link rel="stylesheet" href="style.css?v=9c4e7c95">
 <script>/* 保存した配色と明るさを、描く前に当てる（読み込み後に切り替わってちらつかないように） */
 (function(){try{var s=JSON.parse(localStorage.getItem('toeic.settings')||'{}'),d=document.documentElement;var p=/^(teal|indigo|violet|sepia|graphite)$/.test(s.palette)?s.palette:'indigo';if(p!=='teal')d.setAttribute('data-palette',p);if(s.mode==='light'||s.mode==='dark')d.setAttribute('data-theme',s.mode)}catch(e){}})();</script>
 <style>
@@ -230,7 +230,7 @@ body{padding-bottom:calc(58px + env(safe-area-inset-bottom))}
   </div>
 </nav>
 
-<script src="core.js?v=9bf43e9a"></script>
+<script src="core.js?v=40e36499"></script>
 <script>
 (function () {
   'use strict';
@@ -550,7 +550,7 @@ body{padding-bottom:calc(58px + env(safe-area-inset-bottom))}
             '<button class="pl" data-play="' + i + '" title="この文を再生">▶</button></span>' +
           '<span class="j">' + esc(x.s.ja || '') + '</span></span></div>';
       }).join('') +
-      '</div><p class="hint">単語をタップすると語注が出ます。再生中は、文のタップでそこから続けて読み上げます。' +
+      '</div><p class="hint">単語をタップすると語注が出ます。再生中は、光っている文のタップで一時停止（もう一度で再開）、ほかの文ならそこから読み上げます。' +
       '▶ で1文、見出しの ▶ で全体を読み上げます。</p>';
   }
 
@@ -638,7 +638,7 @@ body{padding-bottom:calc(58px + env(safe-area-inset-bottom))}
      端末（Chrome / Edge）の読み上げで鳴らす。音声ファイルは持たない。
      読ませるのは空所を正解で埋めた文。 */
 
-  var chain = false, gapTimer = null;
+  var chain = false;
 
   function markPlay(i) {
     var els = stage.querySelectorAll('.line[data-i]');
@@ -648,7 +648,7 @@ body{padding-bottom:calc(58px + env(safe-area-inset-bottom))}
       if (c) c.scrollIntoView({ block: 'center', behavior: 'smooth' });
     }
   }
-  function stopPlay() { chain = false; clearTimeout(gapTimer); T.TTS.cancel(); markPlay(-1); }
+  function stopPlay() { chain = false; T.TTS.cancel(); markPlay(-1); }
 
   function speakOne(i, onend) {
     var x = flat()[i];
@@ -669,7 +669,7 @@ body{padding-bottom:calc(58px + env(safe-area-inset-bottom))}
       if (!chain || i >= flat().length) { chain = false; markPlay(-1); return; }
       speakOne(i, function () {
         if (!chain) return;
-        gapTimer = setTimeout(function () { if (chain) next(i + 1); }, GAP);
+        T.TTS.gap(GAP, function () { if (chain) next(i + 1); });
       });
     })(from || 0);
   }

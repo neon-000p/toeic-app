@@ -441,7 +441,12 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:16px 0}
 /* 語注のある語に下線は引かない。本文が読みにくくなるうえ、
    タップすれば語注が出ることはもう分かっている。 */
 .w{cursor:pointer}
-/* 読み上げ中は、対訳の行のどこを押してもそこから再生になる */
+/* 一時停止中の行。色を薄くして枠を付け、再生中と見分ける */
+.held .line.play,.held .sline.play{
+  background:color-mix(in srgb,var(--mark-soft) 45%,transparent);
+  outline:1.5px dashed var(--mark);outline-offset:-1.5px;
+}
+/* 読み上げ中は、対訳の行のどこを押しても再生の操作になる */
 .card:has(.line.play) .line[data-i],.card:has(.sline.play) .sline{cursor:pointer}
 .w.open{background:var(--mark-soft);border-radius:3px}
 .pop{
