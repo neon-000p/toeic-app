@@ -506,5 +506,26 @@
       "url": "https://www.mixonline.jp/tabid55.html?artid=80171",
       "date": ""
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2027-01-01-1635/00.mp3",
+      "audio/2027-01-01-1635/01.mp3",
+      "audio/2027-01-01-1635/02.mp3",
+      "audio/2027-01-01-1635/03.mp3",
+      "audio/2027-01-01-1635/04.mp3",
+      "audio/2027-01-01-1635/05.mp3",
+      "audio/2027-01-01-1635/06.mp3",
+      "audio/2027-01-01-1635/07.mp3",
+      "audio/2027-01-01-1635/08.mp3",
+      "audio/2027-01-01-1635/09.mp3",
+      "audio/2027-01-01-1635/10.mp3"
+    ],
+    "voice": "en-gb-podcaster-3",
+    "accent": "en-GB",
+    "bytes": 280420,
+    "model": "gemini-3.8-flash-tts",
+    "madeAt": "2027-01-01T07:39:24.438Z",
+    "trimmed": true
+  }
 }
