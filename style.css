@@ -441,6 +441,8 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:16px 0}
 /* 語注のある語に下線は引かない。本文が読みにくくなるうえ、
    タップすれば語注が出ることはもう分かっている。 */
 .w{cursor:pointer}
+/* 読み上げ中は、対訳の行のどこを押してもそこから再生になる */
+.card:has(.line.play) .line[data-i],.card:has(.sline.play) .sline{cursor:pointer}
 .w.open{background:var(--mark-soft);border-radius:3px}
 .pop{
   position:absolute;z-index:70;max-width:min(320px,calc(100vw - 24px));
