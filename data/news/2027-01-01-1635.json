@@ -1,0 +1,510 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2027-01-01-1635",
+  "date": "2027-01-01",
+  "time": "16:35",
+  "createdAt": "2027-01-01T16:35:39+09:00",
+  "genre": "医療",
+  "genreEn": "Healthcare",
+  "sample": false,
+  "title": {
+    "en": "Medicare Price Cuts on 15 Drugs Take Effect",
+    "ja": "米公的保険、処方薬15品目の値下げを開始"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "New prices for 15 prescription drugs took effect on January 1 under Medicare, the US health program mainly for older people.",
+            "ja": "主に高齢者を対象とする米国の公的医療保険「メディケア」で、処方薬15品目の新価格が1月1日に発効した。"
+          },
+          {
+            "en": "The government negotiated the prices directly with drug companies.",
+            "ja": "価格は、政府が製薬会社と直接交渉して決めた。"
+          },
+          {
+            "en": "The best-known product is Ozempic, a diabetes drug made by Novo Nordisk.",
+            "ja": "最もよく知られている製品は、ノボノルディスクの糖尿病薬「オゼンピック」である。"
+          },
+          {
+            "en": "Its price is now $274 for a 30-day supply, 71% below the 2024 list price.",
+            "ja": "その価格は30日分で274ドルとなり、2024年の定価を71%下回る。"
+          },
+          {
+            "en": "Discounts across the 15 drugs range from 38% to 85%.",
+            "ja": "15品目の値引き率は38%から85%にわたる。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The government says it would have saved about $12 billion if the prices had been in place in 2024.",
+            "ja": "政府は、この価格が2024年に適用されていたら、約120億ドルを節約できていただろうとしている。"
+          },
+          {
+            "en": "Patients are expected to save about $685 million this year.",
+            "ja": "患者の負担は、今年およそ6億8,500万ドル減る見込みである。"
+          },
+          {
+            "en": "However, $274 is not the amount that patients pay at the pharmacy.",
+            "ja": "ただし、274ドルは患者が薬局で支払う金額ではない。"
+          },
+          {
+            "en": "Their share still depends on their insurance plan.",
+            "ja": "患者の負担分は、これまでどおり加入している保険プランによって決まる。"
+          },
+          {
+            "en": "For drug makers, the lower prices could reduce revenue from each sale.",
+            "ja": "製薬会社にとっては、価格の引き下げで販売1件あたりの収入が減る可能性がある。"
+          },
+          {
+            "en": "This is the second round of cuts, after prices for 10 other drugs fell in January 2026.",
+            "ja": "引き下げは、2026年1月に別の10品目の価格が下がったのに続く第2弾である。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "How far below its 2024 list price is the new price of Ozempic?",
+      "promptJa": "オゼンピックの新価格は、2024年の定価をどれだけ下回っていますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "38%",
+          "ja": "38%"
+        },
+        {
+          "key": "B",
+          "text": "56%",
+          "ja": "56%"
+        },
+        {
+          "key": "C",
+          "text": "71%",
+          "ja": "71%"
+        },
+        {
+          "key": "D",
+          "text": "85%",
+          "ja": "85%"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第1段落4文目に 71% below the 2024 list price とある。文頭の Its は、直前の文の Ozempic を指す。(A) の38%と (D) の85%は、15品目全体の値引き率の下限と上限であり、オゼンピックの数字ではない。(B) の56%は本文に出てこない。",
+      "evidence": {
+        "p": 0,
+        "s": 3
+      },
+      "tip": "同じ段落に割合が複数あるときは、どの数字が何を説明しているかを主語で確かめる。Its のような代名詞は、前の文に戻って指すものを特定する。"
+    },
+    {
+      "id": "q2",
+      "type": "not",
+      "prompt": "What is NOT true about the $274 price?",
+      "promptJa": "274ドルという価格について、正しくないものはどれですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "It is for a 30-day supply.",
+          "ja": "30日分の価格である"
+        },
+        {
+          "key": "B",
+          "text": "It is lower than the 2024 list price.",
+          "ja": "2024年の定価より安い"
+        },
+        {
+          "key": "C",
+          "text": "It was set through negotiations.",
+          "ja": "交渉を通じて決められた"
+        },
+        {
+          "key": "D",
+          "text": "It is what patients pay at the pharmacy.",
+          "ja": "患者が薬局で払う額である"
+        }
+      ],
+      "answer": "D",
+      "explanation": "正解は (D)。第2段落3文目に $274 is not the amount that patients pay at the pharmacy とあり、(D) は本文と逆の内容である。患者の負担分は、次の文にあるとおり保険プランによって決まる。(A) は第1段落4文目の for a 30-day supply、(B) は同じ文の 71% below the 2024 list price、(C) は第1段落2文目の The government negotiated the prices と一致するため、いずれも正しい内容である。",
+      "evidence": {
+        "p": 1,
+        "s": 2
+      },
+      "tip": "NOT問題は、本文と一致する選択肢を1つずつ消していく。However の後ろには読み手の誤解を正す情報が来やすく、設問で狙われる。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "prescription",
+      "pos": "名",
+      "ja": "処方箋、処方薬",
+      "gloss": "（＝医師の指示に基づいて出される薬やその指示書のこと）",
+      "example": {
+        "en": "You need a prescription to buy this medicine.",
+        "ja": "この薬を買うには処方箋が必要だ。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "negotiate",
+      "pos": "動",
+      "ja": "交渉する、交渉して決める",
+      "gloss": "",
+      "example": {
+        "en": "We negotiated a better rate with the hotel.",
+        "ja": "当社はホテルと交渉して、より有利な料金を取り決めた。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "supply",
+      "pos": "名",
+      "ja": "供給量、一定期間分の量",
+      "gloss": "",
+      "example": {
+        "en": "The office has a two-month supply of printer paper.",
+        "ja": "事務所にはプリンター用紙が2か月分ある。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "list price",
+      "pos": "名",
+      "ja": "定価、表示価格",
+      "gloss": "",
+      "example": {
+        "en": "Members can buy the software at 20% below the list price.",
+        "ja": "会員はそのソフトを定価の20%引きで購入できる。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "range",
+      "pos": "動",
+      "ja": "（範囲が）及ぶ、わたる",
+      "gloss": "",
+      "example": {
+        "en": "Ticket prices range from $20 to $80.",
+        "ja": "チケットの価格は20ドルから80ドルまである。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "in place",
+      "pos": "熟",
+      "ja": "実施されて、整って",
+      "gloss": "",
+      "example": {
+        "en": "The new safety rules are already in place.",
+        "ja": "新しい安全規則はすでに実施されている。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "depend on",
+      "pos": "熟",
+      "ja": "〜によって決まる、〜次第である",
+      "gloss": "",
+      "example": {
+        "en": "Delivery times depend on your location.",
+        "ja": "配達時間はお住まいの地域によって決まる。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "revenue",
+      "pos": "名",
+      "ja": "収益、売上高",
+      "gloss": "",
+      "example": {
+        "en": "The hotel's revenue increased during the summer.",
+        "ja": "そのホテルの収益は夏の間に増えた。"
+      }
+    }
+  ],
+  "glossary": {
+    "prescription": {
+      "lemma": "prescription",
+      "pos": "名",
+      "ja": "処方（薬）",
+      "note": "prescription drug で「処方薬」"
+    },
+    "effect": {
+      "lemma": "effect",
+      "pos": "名",
+      "ja": "効力",
+      "note": "take effect で「発効する」"
+    },
+    "negotiated": {
+      "lemma": "negotiate",
+      "pos": "動",
+      "ja": "交渉して決める",
+      "note": ""
+    },
+    "directly": {
+      "lemma": "directly",
+      "pos": "副",
+      "ja": "直接",
+      "note": ""
+    },
+    "product": {
+      "lemma": "product",
+      "pos": "名",
+      "ja": "製品",
+      "note": ""
+    },
+    "diabetes": {
+      "lemma": "diabetes",
+      "pos": "名",
+      "ja": "糖尿病",
+      "note": ""
+    },
+    "supply": {
+      "lemma": "supply",
+      "pos": "名",
+      "ja": "（一定期間の）量",
+      "note": "a 30-day supply で「30日分」"
+    },
+    "below": {
+      "lemma": "below",
+      "pos": "前",
+      "ja": "〜を下回って",
+      "note": ""
+    },
+    "list": {
+      "lemma": "list",
+      "pos": "名",
+      "ja": "一覧、表",
+      "note": "list price で「定価」"
+    },
+    "discounts": {
+      "lemma": "discount",
+      "pos": "名",
+      "ja": "値引き",
+      "note": ""
+    },
+    "range": {
+      "lemma": "range",
+      "pos": "動",
+      "ja": "（範囲が）及ぶ",
+      "note": "range from A to B で「AからBにわたる」"
+    },
+    "saved": {
+      "lemma": "save",
+      "pos": "動",
+      "ja": "節約する",
+      "note": ""
+    },
+    "billion": {
+      "lemma": "billion",
+      "pos": "名",
+      "ja": "10億",
+      "note": ""
+    },
+    "place": {
+      "lemma": "place",
+      "pos": "名",
+      "ja": "場所",
+      "note": "in place で「実施されて」"
+    },
+    "patients": {
+      "lemma": "patient",
+      "pos": "名",
+      "ja": "患者",
+      "note": ""
+    },
+    "expected": {
+      "lemma": "expect",
+      "pos": "動",
+      "ja": "予想する",
+      "note": "be expected to do で「〜する見込みだ」"
+    },
+    "amount": {
+      "lemma": "amount",
+      "pos": "名",
+      "ja": "金額、量",
+      "note": ""
+    },
+    "pharmacy": {
+      "lemma": "pharmacy",
+      "pos": "名",
+      "ja": "薬局",
+      "note": ""
+    },
+    "share": {
+      "lemma": "share",
+      "pos": "名",
+      "ja": "負担分、割り当て",
+      "note": ""
+    },
+    "depends": {
+      "lemma": "depend",
+      "pos": "動",
+      "ja": "〜次第である",
+      "note": "depend on で「〜によって決まる」"
+    },
+    "insurance": {
+      "lemma": "insurance",
+      "pos": "名",
+      "ja": "保険",
+      "note": ""
+    },
+    "plan": {
+      "lemma": "plan",
+      "pos": "名",
+      "ja": "（保険の）プラン",
+      "note": ""
+    },
+    "makers": {
+      "lemma": "maker",
+      "pos": "名",
+      "ja": "製造会社",
+      "note": ""
+    },
+    "reduce": {
+      "lemma": "reduce",
+      "pos": "動",
+      "ja": "減らす",
+      "note": ""
+    },
+    "revenue": {
+      "lemma": "revenue",
+      "pos": "名",
+      "ja": "収益、収入",
+      "note": ""
+    },
+    "round": {
+      "lemma": "round",
+      "pos": "名",
+      "ja": "（一連の中の）1回",
+      "note": "the second round で「第2弾」"
+    },
+    "cuts": {
+      "lemma": "cut",
+      "pos": "名",
+      "ja": "引き下げ、削減",
+      "note": ""
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "動",
+      "ja": "下がる",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "仮定法過去完了（S would have＋過去分詞 if S had＋過去分詞：もし〜だったら…していただろう）",
+    "quote": "The government says it would have saved about $12 billion if the prices had been in place in 2024.",
+    "quoteJa": "政府は、この価格が2024年に適用されていたら、約120億ドルを節約できていただろうとしている。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "if の節に had＋過去分詞（had been）、もう一方の節に would have＋過去分詞（would have saved）を置き、「実際には起きなかった過去」を仮定する形である。新価格の発効は2027年1月なので、2024年には適用されていなかった。その事実と反対の条件を置いて、節約できたはずの額を示している。The government says の後ろには、接続詞 that が省略されている。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "if の節を前に出すと、If the prices had been in place in 2024, the government would have saved about $12 billion. となり、節の間にコンマが入る。If the prices are in place, the government will save money. は、これから起こりうることを述べる文である。If the prices were in place now, the government would save money. は、今の事実と反対の仮定を表す。"
+      },
+      {
+        "heading": "TOEICでの出題傾向",
+        "body": "Part 5 では、if の節の had＋過去分詞を手がかりに、もう一方の節の would have＋過去分詞を選ぶ形が問われる。逆に would have＋過去分詞を見て、had＋過去分詞を選ばせることもある。if の節の中に would have を入れた選択肢は誤りである。If が省略されて Had the prices been 〜 と倒置になる形も覚えておきたい。"
+      },
+      {
+        "heading": "ビジネスでの応用例",
+        "body": "If we had ordered earlier, the parts would have arrived on time.（もっと早く注文していたら、部品は予定どおり届いていただろう。） / We would have offered a discount if you had contacted us last week.（先週ご連絡をいただいていたら、割引をご提供していました。）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "2027年1月1日、公的保険で使う薬15品目に、政府との交渉で決めた価格が適用された。2026年の10品目と合わせて25品目になる。政府の試算では、2024年に適用していれば薬代の純支出は44%減っていた。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "交渉の対象は、公的保険の支出が大きく、後発薬(generic drug)などの競合品がない薬である。71%という下げ幅は定価と比べた数字だ。製薬会社はもともと保険側に割り戻しをしており、それを引いた実質価格(net price)は定価より低い。そのため、会社の減収の割合は71%より小さくなりやすい。"
+    },
+    {
+      "heading": "📌 3. 先に値下げした2社",
+      "body": "2026年1月の第1弾では、米ブリストル・マイヤーズスクイブの血栓を防ぐ薬が、2023年の定価より56%安い231ドルになった。それでも同年7〜9月期のこの薬の売上は、米国での平均の実質価格が上がったことを主因に25%増えた。一方、米メルクの糖尿病薬は527ドルから113ドルへ79%下がった。同年5月には米国で独占販売期間(market exclusivity)も終わり、7〜9月期の売上は配合剤を含めて39%減の3億8,000万ドルだった。前者は独占を保ったまま売上を伸ばし、後者は安い競合品に需要を奪われた。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "アステラス製薬の前立腺がん薬も、今回の15品目に入った。この薬の2025年度の売上は9,608億円で、社長は2026年4月、2026年度は約500億円の減収になると説明した。米国の価格引き下げの影響は2027年1〜3月期から出る。同社はがんや目の病気の新しい薬を伸ばし、減収を補う計画だ。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "generic drug",
+      "pos": "名",
+      "ja": "後発薬、ジェネリック医薬品",
+      "gloss": "（＝特許などが切れた後に他社が出す、同じ成分の安い薬のこと）",
+      "example": {
+        "en": "The pharmacist offered me a generic drug at half the price.",
+        "ja": "薬剤師は、半額の後発薬を勧めてくれた。"
+      }
+    },
+    {
+      "term": "net price",
+      "pos": "名",
+      "ja": "実質価格、正味価格",
+      "gloss": "（＝値引きや割り戻しを引いた後の価格のこと）",
+      "example": {
+        "en": "The net price after the discount is $45 per unit.",
+        "ja": "値引き後の実質価格は1個45ドルである。"
+      }
+    },
+    {
+      "term": "market exclusivity",
+      "pos": "名",
+      "ja": "独占販売期間、市場独占権",
+      "gloss": "（＝ほかの会社が同じ製品を売れない期間や権利のこと）",
+      "example": {
+        "en": "The firm has five years of market exclusivity for its new device.",
+        "ja": "その会社は新しい機器について5年間の独占販売権を持つ。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "CMS Delivers Savings for Seniors on 15 Major Drugs for Cancer, Chronic Disease",
+      "publisher": "CMS（米メディケア・メディケイド・サービスセンター）",
+      "url": "https://www.cms.gov/newsroom/press-releases/cms-delivers-savings-seniors-15-major-drugs-cancer-chronic-disease",
+      "date": "2025-11-25"
+    },
+    {
+      "title": "Medicare negotiated drug prices 2027 put Ozempic at $274",
+      "publisher": "Trend and Ticker",
+      "url": "https://trendandticker.com/news/markets/pharma/2026-12-31/novo-nordisk-nvo-semaglutide-medicare-negotiated-price-274",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "Bristol Myers Squibb Form 8-K（2026年7〜9月期決算）",
+      "publisher": "SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000014272/000001427226000022/a2026q3ex991-filing.htm",
+      "date": "2026-10-29"
+    },
+    {
+      "title": "Merck & Co. Announces Third-Quarter 2026 Financial Results",
+      "publisher": "Business Wire",
+      "url": "https://www.businesswire.com/news/home/20261029138599/en/Merck-Co.-Inc.-Rahway-N.J.-USA-Announces-Third-Quarter-2026-Financial-Results-Highlights-Multiple-Milestones-Advancing-Broad-Diverse-Pipeline",
+      "date": "2026-10-29"
+    },
+    {
+      "title": "アステラス製薬・岡村社長 初の売上収益２兆円超えに自信 今期継続もイクスタンジは米IRAで減収予測",
+      "publisher": "ミクスOnline",
+      "url": "https://www.mixonline.jp/tabid55.html?artid=80171",
+      "date": ""
+    }
+  ]
+}
