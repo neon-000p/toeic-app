@@ -2,14 +2,14 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="app-build" content="2027-01-01 14728ca">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQZky+k1gQh6QMJGIRzx/w8aKR/sToE7dS39Y4ZJdsc=' 'sha256-iJsTJclaV5Vh9X6s/ZQxeBmDrJL/JHgMw1p9AZomjFk=' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://generativelanguage.googleapis.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com; frame-src https://neon-000p.github.io https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'">
+<meta name="app-build" content="2027-01-01 d2fe48f">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQZky+k1gQh6QMJGIRzx/w8aKR/sToE7dS39Y4ZJdsc=' 'sha256-Gbstc+4aJanqrebkSFAOhY+cOXq+lwmvw2zXr20D/yI=' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://generativelanguage.googleapis.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com; frame-src https://neon-000p.github.io https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>News | AkariEN</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="manifest" href="site.webmanifest">
-<link rel="stylesheet" href="style.css?v=60fe67d4">
+<link rel="stylesheet" href="style.css?v=9c4e7c95">
 <script>/* 保存した配色と明るさを、描く前に当てる（読み込み後に切り替わってちらつかないように） */
 (function(){try{var s=JSON.parse(localStorage.getItem('toeic.settings')||'{}'),d=document.documentElement;var p=/^(teal|indigo|violet|sepia|graphite)$/.test(s.palette)?s.palette:'indigo';if(p!=='teal')d.setAttribute('data-palette',p);if(s.mode==='light'||s.mode==='dark')d.setAttribute('data-theme',s.mode)}catch(e){}})();</script>
 <style>
@@ -682,7 +682,7 @@ details.src[open]>summary::before{content:"▾ ";}
   "sources": []
 }
 </script>
-<script src="core.js?v=9bf43e9a"></script>
+<script src="core.js?v=40e36499"></script>
 <script>
 (function () {
   'use strict';
@@ -1151,7 +1151,7 @@ details.src[open]>summary::before{content:"▾ ";}
         '<span class="v" id="rateV">' + Number(rate).toFixed(2) + '</span>' +
         '<button class="btn btn-sm icon restart" data-play-all="sum" title="最初から再生" aria-label="最初から再生"><svg class="ico" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v5h5"/><path d="M4.6 9A8.5 8.5 0 1 1 3.5 13"/></svg></button></div>' +
       '</div>' +
-      '<p class="hint">▶ でその1文を再生し、再生中の行が光ります。英単語のタップは語注です。再生中は、文のタップでそこから続けて再生します。シャドーイングは速度 0.8 前後から。</p>';
+      '<p class="hint">▶ でその1文を再生し、再生中の行が光ります。英単語のタップは語注です。再生中は、光っている文のタップで一時停止（もう一度で続きから）、ほかの文ならそこから再生します。シャドーイングは速度 0.8 前後から。</p>';
   }
 
   /* ---- 語彙 ---- */

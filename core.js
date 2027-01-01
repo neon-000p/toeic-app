@@ -1355,7 +1355,36 @@
        止めた文の onend を後から知らせてくるブラウザがあり、そのまま受けると、
        別の文から再生し直したときに古い続きまで動いて二重に鳴る。 */
     var turn = 0;
-    function cancel() { turn++; if (synth) { try { synth.cancel(); } catch (e) {} } }
+    function hush() { turn++; if (synth) { try { synth.cancel(); } catch (e) {} } }
+
+    /* 一時停止。端末の読み上げは途中からの再開が当てにならない（Android では止まったきりになる）ので、
+       止めた文を覚えておき、再開ではその文の頭から読み直す。続きの文への流れ（onend）はそのまま。
+       cur は、いま読んでいる文（または文と文の間）をもう一度始める関数。kept は一時停止で取っておいたもの。 */
+    var cur = null, kept = null, gapTimer = null;
+    function drop() { clearTimeout(gapTimer); hush(); cur = null; }
+    function cancel() { drop(); kept = null; paintHeld(); }
+    function hold() {
+      if (!cur) return false;
+      var c = cur;
+      drop();
+      kept = c;
+      paintHeld();
+      return true;
+    }
+    function resume() {
+      if (!kept) return;
+      var c = kept;
+      kept = null;
+      c();
+      paintHeld();
+    }
+    /* 文と文の間。タイマーで待つが、一時停止・停止の対象になる */
+    function gap(ms, cb) {
+      drop();
+      kept = null;
+      cur = function () { gap(ms, cb); };
+      gapTimer = setTimeout(function () { cur = null; cb(); }, ms);
+    }
     /* 読み上げに渡す前の下ごしらえ。Ms. のような敬称の点を落とす。
        点を見た合成器はそこを文の終わりと見なし、「Hello, Ms.」で切って
        そのあとを次の文として続けてしまう（本物の文末では切らなくなる）。
@@ -1367,12 +1396,15 @@
       return String(text == null ? '' : text).replace(TITLE, '$1').replace(PLACE, '$1');
     }
 
-    /* speak(text, {rate, voiceURI, pitch, onend, onerror})
+    /* speak(text, {rate, voiceURI, pitch, onend, onerror, aside})
+       aside は、単語の発音のような割り込み。文を読んでいる途中なら一時停止にして残す。
        音声一覧がまだ届いていない状態で喋らせると、声が無いまま失敗して
        onend が即座に呼ばれる。連続再生だと全部の行が一瞬で流れてしまうので、
        一覧が来るまで待ってから喋る。 */
     function speak(text, opts) {
       if (!synth || !text) { if (opts && opts.onend) opts.onend(); return null; }
+      if (opts && opts.aside) { hold(); drop(); }
+      else { drop(); kept = null; cur = function () { speak(text, opts); }; }
       if (!ready && !cache.length) {
         var fired = false, mine = ++turn;
         var go = function () { if (fired || mine !== turn) return; fired = true; doSpeak(text, opts); };
@@ -1385,14 +1417,18 @@
 
     function doSpeak(text, opts) {
       opts = opts || {};
-      cancel();
+      hush();
       var mine = turn;
       var u = new SpeechSynthesisUtterance(forSpeech(text));
       var v = resolve(opts.voiceURI !== undefined ? opts.voiceURI : Settings.get('voiceURI'));
       if (v) { u.voice = v; u.lang = v.lang; } else { u.lang = 'en-US'; }
       u.rate = opts.rate || 1;
       u.pitch = opts.pitch || 1;
-      if (opts.onend) u.onend = function (e) { if (mine === turn) opts.onend(e); };
+      u.onend = function (e) {
+        if (mine !== turn) return;
+        cur = null;
+        if (opts.onend) opts.onend(e);
+      };
       u.onerror = function (e) {
         if (mine !== turn) return;
         var why = (e && e.error) || '';
@@ -1408,6 +1444,7 @@
             return;
           }
         }
+        cur = null;
         if (opts.onerror) opts.onerror(e);
         else if (opts.onend) opts.onend();
       };
@@ -1418,7 +1455,8 @@
       available: !!synth, onReady: onReady, voices: function () { return cache; },
       english: english, ranked: ranked, label: label,
       speakerPlan: speakerPlan, forSpeech: forSpeech,
-      pickDefault: pickDefault, speak: speak, cancel: cancel
+      pickDefault: pickDefault, speak: speak, cancel: cancel, gap: gap,
+      hold: hold, resume: resume, held: function () { return !!kept; }
     };
   })();
 
@@ -1437,7 +1475,7 @@
        鳴り終わりの知らせの遅れが乗る。この上乗せは端末ごとに違うので、
        「文が鳴り終わってから次の文が鳴り始めるまで」を毎回測り、無音をそのぶん短くして
        聞こえる間を決めた長さにそろえる */
-    var extra = 100, pending = null, silentNow = false, halted = false, held = false;
+    var extra = 100, pending = null, silentNow = false, halted = false, held = false, live = false;
     function now() { return typeof performance !== 'undefined' ? performance.now() : Date.now(); }
     var hasSession = typeof navigator !== 'undefined' && 'mediaSession' in navigator;
 
@@ -1445,7 +1483,7 @@
       if (!el) {
         el = new Audio();
         el.preload = 'auto';
-        el.addEventListener('play', function () { halted = held = false; state('playing'); });
+        el.addEventListener('play', function () { halted = held = false; state('playing'); paintHeld(); });
         el.addEventListener('playing', function () {
           if (!pending || silentNow) return;
           var over = now() - pending.at - pending.len;
@@ -1453,7 +1491,7 @@
           if (over >= 0 && over < 1000) extra = extra * 0.7 + over * 0.3;
         });
         /* stop() で止めたときは「一時停止中」ではなく、何も鳴らしていない状態にする */
-        el.addEventListener('pause', function () { if (!el.ended && !halted) { held = true; state('paused'); } });
+        el.addEventListener('pause', function () { if (el.paused && !el.ended && !halted) { held = true; state('paused'); paintHeld(); } });
       }
       return el;
     }
@@ -1496,16 +1534,18 @@
       var a = player(), my = ++token;
       a.onended = a.onerror = a.ontimeupdate = null;
       held = false;
+      live = true;
       silentNow = !!opts.silent;
       a.src = src;
       /* src を替えると playbackRate は defaultPlaybackRate に戻るので、両方そろえる */
       a.defaultPlaybackRate = a.playbackRate = opts.rate || 1;
       if (opts.ontime) a.ontimeupdate = function () { if (my === token) opts.ontime(a.currentTime, a.duration || 0); };
-      a.onended = function () { if (my !== token) return; a.ontimeupdate = null; if (opts.onend) opts.onend(); };
+      a.onended = function () { if (my !== token) return; live = false; a.ontimeupdate = null; if (opts.onend) opts.onend(); };
       var failed = false;
       var fail = function (e) {
         if (my !== token || failed) return;
         failed = true;
+        live = false;
         a.onended = a.ontimeupdate = null;
         if (opts.onerror) opts.onerror(e);
       };
@@ -1523,13 +1563,14 @@
       var go = function () { if (!done) { done = true; cb(); } };
       var len = Math.max(40, Math.round((ms - extra) / 5) * 5);
       pending = { at: now(), len: len };
-      start(silence(len), { rate: 1, silent: true, onend: go, onerror: function () { pending = null; setTimeout(go, ms); } });
+      start(silence(len), { rate: 1, silent: true, onend: go, onerror: function () { pending = null; TTS.gap(ms, go); } });
     }
     function stop() {
       token++;
       pending = null;
       halted = true;
-      held = false;
+      held = live = false;
+      paintHeld();
       if (!el) return;
       el.onended = el.onerror = el.ontimeupdate = null;
       try { el.pause(); } catch (e) {}
@@ -1558,9 +1599,40 @@
     function busy() { return !!el && !el.paused && !el.ended; }
     /* ロック画面やイヤホンのボタンで一時停止している途中か */
     function paused() { return held; }
+    /* 一時停止と再開。止めた位置から続く。鳴らしていなければ hold は false */
+    function hold() {
+      if (!el || !live) return false;
+      pending = null;   /* 止めていた時間を、文と文の間の測定に入れない */
+      held = true;
+      el.pause();
+      paintHeld();
+      return true;
+    }
+    function resume() {
+      if (!el || !held) return;
+      held = false;
+      paintHeld();
+      var p = el.play();
+      if (p && p.catch) p.catch(function () {});
+    }
 
-    return { play: play, gap: gap, stop: stop, preload: preload, session: session, busy: busy, paused: paused };
+    return { play: play, gap: gap, stop: stop, preload: preload, session: session, busy: busy, paused: paused, hold: hold, resume: resume };
   })();
+
+  /* 読み上げの一時停止と再開。録音（Clip）と端末の読み上げ（TTS）のどちらで鳴っていても同じに扱う */
+  function isHeld() { return Clip.paused() || TTS.held(); }
+  function holdPlay() { return Clip.hold() || TTS.hold(); }
+  function resumePlay() {
+    if (TTS.held()) { TTS.resume(); return; }
+    TTS.cancel();   /* 単語の発音が残っていれば止める */
+    Clip.resume();
+  }
+  /* 一時停止中の行の見た目（style.css の .held）。ロック画面から止めたときも同じ印になる */
+  function paintHeld() {
+    if (typeof document !== 'undefined' && document.documentElement && document.documentElement.classList) {
+      document.documentElement.classList.toggle('held', isHeld());
+    }
+  }
 
   /* ---------- Gemini（語の文脈的な意味） ----------
      API キーはこの端末の localStorage にだけ置く。リポジトリは公開なので
@@ -2114,7 +2186,7 @@
           bg.querySelector('#cfgRateV').textContent = parseFloat(rate.value).toFixed(2);
         };
         bg.querySelector('#cfgTest').onclick = function () {
-          TTS.speak('The shipment will arrive at the warehouse on Friday.', { rate: Settings.get('rate') });
+          TTS.speak('The shipment will arrive at the warehouse on Friday.', { rate: Settings.get('rate'), aside: true });
         };
 
         /* --- Gemini --- */
@@ -2390,8 +2462,9 @@
      照会が走る（通信も消費する）ので、必ずこのボタンを1つ挟む。
      opts: { ctx: 文を探すセレクタ, onPick: function (text, ctx, rect),
              seek: { row: 対訳の1行のセレクタ, go: function (i) } }
-     seek を渡すと、読み上げている間に行をタップしたとき、語義ではなくその行からの再生になる。
-     再生中かどうかは、読み上げ中の行に付く .play で見る。 */
+     seek を渡すと、読み上げの間は行のタップが次の働きになる。読み上げ中の行は .play で見分ける。
+       再生中   … 読み上げ中の行なら一時停止し、押した語の「意味」ボタンを出す。ほかの行ならそこから再生
+       一時停止中 … 止めた行なら続きから再生。ほかの行は止まっているときと同じ（語の「意味」） */
   function watchSelection(root, opts) {
     if (!root || root.dataset.selWatch) return;
     root.dataset.selWatch = '1';
@@ -2493,12 +2566,23 @@
       offer(got.text, contextOfRange(got.range, (opts && opts.ctx) || 'p, div'), rect, true);
     }
 
-    /* 読み上げ中に対訳の行をタップしたら、その行の番号を返す。それ以外は -1 */
-    function seekIndex(t) {
+    /* 読み上げの間の、対訳の行のタップ。ここで用が済んだら true。
+       一時停止したときは false を返し、続けて語の「意味」ボタンを出させる */
+    function seekTap(t) {
       var s = opts && opts.seek;
       var row = s && t.closest ? t.closest(s.row) : null;
-      if (!row || t.closest('button, a')) return -1;
-      return root.querySelector(s.row + '.play') && !Clip.paused() ? +row.dataset.i : -1;
+      if (!row || t.closest('button, a') || !root.querySelector(s.row + '.play')) return false;
+      var on = row.classList.contains('play');
+      if (isHeld()) {
+        if (!on) return false;
+        hide();
+        resumePlay();
+        return true;
+      }
+      if (on && holdPlay()) return false;
+      hide();
+      s.go(+row.dataset.i);
+      return true;
     }
 
     /* 語（または語注の見出しになっているまとまり）をタップしたとき。
@@ -2509,8 +2593,7 @@
          ここで引っ込めると、選んだ直後にボタンが消えてしまう。 */
       var sel = window.getSelection && window.getSelection();
       if (sel && !sel.isCollapsed) return;
-      var to = seekIndex(e.target);
-      if (to >= 0) { hide(); opts.seek.go(to); return; }
+      if (seekTap(e.target)) return;
       var w = e.target.closest ? e.target.closest('.w') : null;
       if (!w) { hide(); return; }
 
@@ -2661,7 +2744,7 @@
         return;
       }
       var say = e.target.closest('[data-sayw]');
-      if (say) { TTS.cancel(); TTS.speak(say.dataset.sayw, { rate: 0.85 }); }
+      if (say) TTS.speak(say.dataset.sayw, { rate: 0.85, aside: true });
     });
 
     return pop;
