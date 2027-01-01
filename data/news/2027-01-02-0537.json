@@ -1,0 +1,522 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2027-01-02-0537",
+  "date": "2027-01-02",
+  "time": "05:37",
+  "createdAt": "2027-01-02T05:37:58+09:00",
+  "genre": "小売・消費",
+  "genreEn": "Retail & Consumer",
+  "sample": false,
+  "title": {
+    "en": "Illinois Limits App-Only Grocery Discounts",
+    "ja": "米イリノイ州、アプリ限定の割引を規制"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "A new Illinois law on digital discounts took effect on January 1.",
+            "ja": "デジタル割引に関するイリノイ州の新しい法律が、1月1日に施行された。"
+          },
+          {
+            "en": "It covers grocery stores and similar retailers that promote in-store deals through their own apps.",
+            "ja": "対象は、店内向けの割引を自社アプリで宣伝する食料品店や、それに類する小売業者である。"
+          },
+          {
+            "en": "These stores must now give eligible shoppers a practical way to get the same discount without using the app.",
+            "ja": "こうした店は今後、条件を満たす買い物客に、アプリを使わずに同じ割引を受けられる現実的な方法を提供しなければならない。"
+          },
+          {
+            "en": "Chains with their own apps include Jewel-Osco, which has 184 stores in the state.",
+            "ja": "自社アプリを持つチェーンには、州内に184店を構えるジュエル・オスコなどがある。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "The law aims to help customers who have trouble with app-only coupons.",
+            "ja": "この法律は、アプリ限定のクーポンをうまく使えない客を助けることを目的としている。"
+          },
+          {
+            "en": "Lawmakers first planned to require paper coupons, but they later dropped that requirement.",
+            "ja": "議員らは当初、紙のクーポンを義務づける予定だったが、のちにその要件を取り下げた。"
+          },
+          {
+            "en": "Instead, each store can choose its own method.",
+            "ja": "その代わり、各店が独自の方法を選べる。"
+          },
+          {
+            "en": "For example, cashiers may apply the discount at the register, or customers may submit a receipt after their purchase.",
+            "ja": "例えば、レジ係が会計時に割引を適用してもよいし、客が購入後にレシートを提出する方法でもよい。"
+          },
+          {
+            "en": "The value must be equal to the advertised offer.",
+            "ja": "割引の価値は、宣伝された内容と同等でなければならない。"
+          },
+          {
+            "en": "However, the law does not cover online, delivery, or pickup orders.",
+            "ja": "ただし、オンライン注文、配達、店頭受け取りの注文は対象外である。"
+          },
+          {
+            "en": "Stores may also limit a deal to members of their loyalty programs.",
+            "ja": "また、店は割引の対象を自店のポイントプログラムの会員に限ることもできる。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "What does the new law require stores to do?",
+      "promptJa": "新しい法律は、店に何をするよう義務づけていますか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Print paper coupons for every sale",
+          "ja": "全セールで紙クーポンを印刷する"
+        },
+        {
+          "key": "B",
+          "text": "Offer app deals in another practical way",
+          "ja": "アプリの割引を別の方法でも提供する"
+        },
+        {
+          "key": "C",
+          "text": "Lower the prices of online orders",
+          "ja": "オンライン注文の価格を下げる"
+        },
+        {
+          "key": "D",
+          "text": "Close their loyalty programs",
+          "ja": "ポイントプログラムを終了する"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落3文目に must now give eligible shoppers a practical way to get the same discount without using the app とあり、アプリを使わない方法の提供が義務である。(A) の紙のクーポンは、第2段落2文目で義務づけを取り下げたとある。(C) のオンライン注文は法律の対象外で、値下げの話も出てこない。(D) は、割引を会員に限ってもよいという最終文の内容と合わない。",
+      "evidence": {
+        "p": 0,
+        "s": 2
+      },
+      "tip": "義務を問う設問では、must や be required to を含む文を探す。正解の選択肢は、本文の without using the app を another way のように言い換えていることが多い。"
+    },
+    {
+      "id": "q2",
+      "type": "not",
+      "prompt": "What is NOT true about the law?",
+      "promptJa": "この法律について、正しくないものはどれですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "It lets each store choose a method.",
+          "ja": "各店が方法を選べる"
+        },
+        {
+          "key": "B",
+          "text": "It took effect on January 1.",
+          "ja": "1月1日に施行された"
+        },
+        {
+          "key": "C",
+          "text": "It applies to delivery orders.",
+          "ja": "配達の注文に適用される"
+        },
+        {
+          "key": "D",
+          "text": "It requires discounts of equal value.",
+          "ja": "同等の割引を義務づけている"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第2段落6文目に does not cover online, delivery, or pickup orders とあり、配達の注文は対象外なので、(C) は本文と逆の内容である。(A) は第2段落3文目の each store can choose its own method、(B) は第1段落1文目、(D) は第2段落5文目の The value must be equal to the advertised offer と一致するため、いずれも正しい内容である。",
+      "evidence": {
+        "p": 1,
+        "s": 5
+      },
+      "tip": "NOT問題は、本文と一致する選択肢を1つずつ消していく。法律や規則の文章では、However の後ろに来る「対象外」の条件が狙われやすい。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "promote",
+      "pos": "動",
+      "ja": "宣伝する、販売を促進する",
+      "gloss": "",
+      "example": {
+        "en": "We will promote the new product at the trade show.",
+        "ja": "当社は見本市で新製品を宣伝する予定だ。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "eligible",
+      "pos": "形",
+      "ja": "資格がある、条件を満たす",
+      "gloss": "",
+      "example": {
+        "en": "Full-time employees are eligible for the bonus.",
+        "ja": "正社員は賞与を受け取る資格がある。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "practical",
+      "pos": "形",
+      "ja": "現実的な、実用的な",
+      "gloss": "",
+      "example": {
+        "en": "We need a practical solution to the parking problem.",
+        "ja": "駐車場の問題には現実的な解決策が必要だ。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "requirement",
+      "pos": "名",
+      "ja": "要件、必要条件",
+      "gloss": "",
+      "example": {
+        "en": "A driver's license is a requirement for this job.",
+        "ja": "この仕事には運転免許が必要条件である。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "register",
+      "pos": "名",
+      "ja": "レジ",
+      "gloss": "",
+      "example": {
+        "en": "Please show your membership card at the register.",
+        "ja": "レジで会員カードをご提示ください。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "submit",
+      "pos": "動",
+      "ja": "提出する",
+      "gloss": "",
+      "example": {
+        "en": "Please submit your travel expenses by Friday.",
+        "ja": "出張費の申請は金曜までに提出してください。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "receipt",
+      "pos": "名",
+      "ja": "レシート、領収書",
+      "gloss": "",
+      "example": {
+        "en": "Keep the receipt in case you need to return the item.",
+        "ja": "返品する場合に備えて、レシートを保管してください。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "loyalty program",
+      "pos": "名",
+      "ja": "ポイントプログラム、会員優待制度",
+      "gloss": "（＝何度も利用する客に特典を与える仕組みのこと）",
+      "example": {
+        "en": "The hotel's loyalty program offers free nights to regular guests.",
+        "ja": "そのホテルの会員制度では、常連客に無料宿泊を提供している。"
+      }
+    }
+  ],
+  "glossary": {
+    "digital": {
+      "lemma": "digital",
+      "pos": "形",
+      "ja": "デジタルの",
+      "note": ""
+    },
+    "discounts": {
+      "lemma": "discount",
+      "pos": "名",
+      "ja": "割引",
+      "note": ""
+    },
+    "effect": {
+      "lemma": "effect",
+      "pos": "名",
+      "ja": "効力",
+      "note": "take effect で「施行される」"
+    },
+    "covers": {
+      "lemma": "cover",
+      "pos": "動",
+      "ja": "対象とする",
+      "note": ""
+    },
+    "grocery": {
+      "lemma": "grocery",
+      "pos": "名",
+      "ja": "食料品",
+      "note": "grocery store で「食料品店」"
+    },
+    "similar": {
+      "lemma": "similar",
+      "pos": "形",
+      "ja": "類似の",
+      "note": ""
+    },
+    "retailers": {
+      "lemma": "retailer",
+      "pos": "名",
+      "ja": "小売業者",
+      "note": ""
+    },
+    "promote": {
+      "lemma": "promote",
+      "pos": "動",
+      "ja": "宣伝する",
+      "note": ""
+    },
+    "deals": {
+      "lemma": "deal",
+      "pos": "名",
+      "ja": "お買い得品、割引",
+      "note": ""
+    },
+    "eligible": {
+      "lemma": "eligible",
+      "pos": "形",
+      "ja": "条件を満たす",
+      "note": ""
+    },
+    "practical": {
+      "lemma": "practical",
+      "pos": "形",
+      "ja": "現実的な",
+      "note": ""
+    },
+    "chains": {
+      "lemma": "chain",
+      "pos": "名",
+      "ja": "チェーン店",
+      "note": ""
+    },
+    "include": {
+      "lemma": "include",
+      "pos": "動",
+      "ja": "含む",
+      "note": ""
+    },
+    "aims": {
+      "lemma": "aim",
+      "pos": "動",
+      "ja": "目的とする",
+      "note": "aim to do で「〜することを目指す」"
+    },
+    "trouble": {
+      "lemma": "trouble",
+      "pos": "名",
+      "ja": "困難",
+      "note": "have trouble with で「〜に苦労する」"
+    },
+    "lawmakers": {
+      "lemma": "lawmaker",
+      "pos": "名",
+      "ja": "議員",
+      "note": ""
+    },
+    "require": {
+      "lemma": "require",
+      "pos": "動",
+      "ja": "義務づける",
+      "note": ""
+    },
+    "dropped": {
+      "lemma": "drop",
+      "pos": "動",
+      "ja": "取り下げる",
+      "note": ""
+    },
+    "requirement": {
+      "lemma": "requirement",
+      "pos": "名",
+      "ja": "要件",
+      "note": ""
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "副",
+      "ja": "その代わりに",
+      "note": ""
+    },
+    "method": {
+      "lemma": "method",
+      "pos": "名",
+      "ja": "方法",
+      "note": ""
+    },
+    "cashiers": {
+      "lemma": "cashier",
+      "pos": "名",
+      "ja": "レジ係",
+      "note": ""
+    },
+    "apply": {
+      "lemma": "apply",
+      "pos": "動",
+      "ja": "適用する",
+      "note": ""
+    },
+    "register": {
+      "lemma": "register",
+      "pos": "名",
+      "ja": "レジ",
+      "note": ""
+    },
+    "submit": {
+      "lemma": "submit",
+      "pos": "動",
+      "ja": "提出する",
+      "note": ""
+    },
+    "receipt": {
+      "lemma": "receipt",
+      "pos": "名",
+      "ja": "レシート",
+      "note": ""
+    },
+    "purchase": {
+      "lemma": "purchase",
+      "pos": "名",
+      "ja": "購入",
+      "note": ""
+    },
+    "equal": {
+      "lemma": "equal",
+      "pos": "形",
+      "ja": "同等の",
+      "note": "be equal to で「〜と等しい」"
+    },
+    "advertised": {
+      "lemma": "advertise",
+      "pos": "動",
+      "ja": "宣伝する",
+      "note": "過去分詞が名詞 offer を前から修飾"
+    },
+    "loyalty": {
+      "lemma": "loyalty",
+      "pos": "名",
+      "ja": "愛着、ひいき",
+      "note": "loyalty program で「ポイントプログラム」"
+    }
+  },
+  "grammar": {
+    "topic": "前置詞 without＋動名詞（without doing：〜せずに・〜しないで）",
+    "quote": "These stores must now give eligible shoppers a practical way to get the same discount without using the app.",
+    "quoteJa": "こうした店は今後、条件を満たす買い物客に、アプリを使わずに同じ割引を受けられる現実的な方法を提供しなければならない。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "without は前置詞なので、後ろに動詞を置くときは動名詞（-ing形）にする。without using the app は「アプリを使わずに」という意味で、get the same discount（同じ割引を受ける）のやり方を説明している。using の意味上の主語は、割引を受ける eligible shoppers である。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "後ろに名詞を置いて without the app としても、ほぼ同じ意味になる。接続詞を使うなら even if they do not use the app（アプリを使わなくても）と、主語と動詞のある形にする。反対の意味の「〜することによって」は by using the app で表す。"
+      },
+      {
+        "heading": "TOEICでの出題傾向",
+        "body": "Part 5 では、without の後ろの空所に use / used / using / to use などから using を選ぶ形が問われる。before, after, by, instead of の後ろも同じ考え方でよい。また、空所の後ろが動名詞や名詞なら前置詞 without、主語＋動詞なら接続詞 unless と見分ける。"
+      },
+      {
+        "heading": "ビジネスでの応用例",
+        "body": "Please do not leave the office without locking the door.（ドアに鍵をかけずに退社しないでください。） / You can change your reservation without paying a fee.（手数料を払わずに予約を変更できます。）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "2027年1月1日、イリノイ州で店の価格表示に関する改正法が施行された。法案は2026年4月に下院を105対0、5月に上院を56対0で通過し、6月に知事が署名した。紙のクーポンの義務づけは、審議の途中で外れた。"
+    },
+    {
+      "heading": "📌 2. 仕組み・用語",
+      "body": "対象は、食品や市販薬などが総売上高(gross sales)の55%以上を占め、自社アプリで店内向けの割引を出す店だ。代わりの方法には、自動値引き、レジ係の操作、QRコード、購入後のレシート提出などがある。会員登録が条件の割引なら、未登録の客に適用する必要はない。違反を通知された店には15日の是正期間があり、いきなり罰金を科されることはない。"
+    },
+    {
+      "heading": "📌 3. 先に規制された街の2社",
+      "body": "カリフォルニア州サンディエゴ市は2025年、アプリ限定の割引に店頭での代替手段を義務づけた。スーパーのボンズは、系列を含む市内29店でデジタル割引の数を減らした。一部のメーカーが代わりの引き換え方法を用意していないため、という説明だった。2026年7月には、200件超まで戻したと報じられた。一方、競合のラルフスは、アプリと同じ割引を載せたチラシ(flyer)を店内に置き、会計(checkout)で読み取る方式にして、デジタル割引を続けた。前者は割引を減らして規則に合わせ、後者は紙を足して割引を残した。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "イトーヨーカドーは、原則として毎月8・18・28日に5%引きを行う（一部店舗を除く）。アプリ会員には2026年4月以降、アプリに届くクーポンを会計時に見せる方式へ順次切り替えている。一方、電子マネーのナナコや自社系カードで払う客も割引の対象なので、アプリがなくても5%引きを受けられる。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "gross sales",
+      "pos": "名",
+      "ja": "総売上高",
+      "gloss": "（＝返品や値引きなどを差し引く前の売上の合計のこと）",
+      "example": {
+        "en": "The store's gross sales reached $2 million last year.",
+        "ja": "その店の総売上高は昨年200万ドルに達した。"
+      }
+    },
+    {
+      "term": "flyer",
+      "pos": "名",
+      "ja": "チラシ",
+      "gloss": "（＝宣伝や案内のために配る1枚刷りの紙のこと）",
+      "example": {
+        "en": "We handed out flyers in front of the station.",
+        "ja": "私たちは駅前でチラシを配った。"
+      }
+    },
+    {
+      "term": "checkout",
+      "pos": "名",
+      "ja": "会計、レジ",
+      "gloss": "（＝店で代金を払う手続きや場所のこと）",
+      "example": {
+        "en": "There was a long line at the checkout.",
+        "ja": "会計には長い列ができていた。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Illinois General Assembly - Public Act 104-0476",
+      "publisher": "Illinois General Assembly（イリノイ州議会）",
+      "url": "https://ilga.gov/legislation/PublicActs/View/104-0476",
+      "date": ""
+    },
+    {
+      "title": "Illinois Grocers With Their Own Apps, Like Jewel-Osco’s 184 Stores, Must Offer a Practical Way to Get Digital Coupon Deals at the Register Starting Jan. 1, 2027",
+      "publisher": "NewsBreak",
+      "url": "https://www.newsbreak.com/timeless-dishes-377396610/5100906182287-illinois-grocers-with-their-own-apps-like-jewel-osco-s-184-stores-must-offer-a-practical-way-to-get-digital-coupon-deals-at-the-register-starting-jan-1-2027",
+      "date": ""
+    },
+    {
+      "title": "Grocery stores adjust as San Diego’s digital-only coupon ban takes effect",
+      "publisher": "FOX 5 San Diego",
+      "url": "https://fox5sandiego.com/news/local-news/digital-coupon-ban-san-diego/",
+      "date": ""
+    },
+    {
+      "title": "Disappeared Digital Coupons Slowly Start To Come Back",
+      "publisher": "Coupons in the News",
+      "url": "https://couponsinthenews.com/2026/07/09/disappeared-digital-coupons-slowly-start-to-come-back/",
+      "date": "2026-07-09"
+    },
+    {
+      "title": "毎月８がつく日はハッピーデー",
+      "publisher": "イトーヨーカドー",
+      "url": "https://www.itoyokado.co.jp/special/happyday/",
+      "date": ""
+    }
+  ]
+}
