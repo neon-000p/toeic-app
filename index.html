@@ -2,8 +2,8 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="app-build" content="2027-01-01 d2fe48f">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQZky+k1gQh6QMJGIRzx/w8aKR/sToE7dS39Y4ZJdsc=' 'sha256-Uo3iKnUxgE81YnV69Ii+8XoMYQrM4yIEx5pFyxnDdA8=' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://generativelanguage.googleapis.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com; frame-src https://neon-000p.github.io https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'">
+<meta name="app-build" content="2027-01-02 01c8927">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQZky+k1gQh6QMJGIRzx/w8aKR/sToE7dS39Y4ZJdsc=' 'sha256-V/e4813ARfIjFqF/53VT2AXqQOPo4ZC+6c7ojP1qR2s=' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://generativelanguage.googleapis.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com; frame-src https://neon-000p.github.io https://accounts.google.com https://apis.google.com; object-src 'none'; base-uri 'none'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>AkariEN</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -28,7 +28,33 @@ body{padding-bottom:24px}
 }
 .stats .n{font-size:22px;font-weight:800;line-height:1.1}
 .stats .l{font-size:11px;color:var(--muted);margin-top:3px}
-a.stat .l{color:var(--accent)}
+.stat .l{color:var(--accent)}
+button.stat{font:inherit;cursor:pointer}
+button.stat span{display:block}
+
+/* 学習カレンダー（連続日数から開く） */
+.cal .stats{margin-top:0}
+.cal .stats .n small{font-size:12px;font-weight:700;margin-left:2px}
+.cal-nav{display:flex;align-items:center;justify-content:space-between;max-width:420px;margin:14px auto 6px}
+.cal-nav b{font-size:15px}
+.cal-nav .icon-btn:disabled{opacity:.3;cursor:default}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);row-gap:4px;max-width:420px;margin:0 auto}
+.cal-grid .w{font-size:11px;color:var(--muted);text-align:center;padding:4px 0}
+.cal-grid .c{position:relative;height:38px;display:flex;align-items:center;justify-content:center}
+.cal-grid .c i{
+  position:relative;width:34px;height:34px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-style:normal;font-size:13.5px;color:var(--muted);font-variant-numeric:tabular-nums;
+}
+.cal-grid .later i{opacity:.45}
+.cal-grid .on i{background:var(--accent);color:var(--on-accent);font-weight:700}
+.cal-grid .now i{box-shadow:0 0 0 2px var(--accent);color:var(--ink);font-weight:700}
+.cal-grid .now.on i{box-shadow:0 0 0 2px var(--surface),0 0 0 4px var(--accent);color:var(--on-accent)}
+/* 続いた日を帯でつなぐ。週や月をまたぐところは端まで伸ばす */
+.cal-grid .c::before{content:"";position:absolute;top:2px;bottom:2px;left:50%;right:50%;background:var(--accent-soft)}
+.cal-grid .pre::before{left:0}
+.cal-grid .post::before{right:0}
+.cal-foot{display:flex;justify-content:flex-end;margin-top:12px}
 
 .tabs{display:flex;gap:4px;margin-top:18px;border-bottom:1px solid var(--line)}
 .tabs button{
@@ -97,7 +123,7 @@ a.row .w{color:var(--accent)}
       <button class="icon-btn" id="btnCfg" title="設定">⚙</button>
     </div>
     <div class="stats">
-      <div><div class="n" id="stStreak">0</div><div class="l">連続日数</div></div>
+      <button class="stat" id="btnCal"><span class="n" id="stStreak">0</span><span class="l">連続日数 →</span></button>
       <a class="stat" href="vocab.html"><div class="n" id="stVocab">0</div><div class="l">語彙帳 →</div></a>
       <div><div class="n" id="stDone">0</div><div class="l">学習した教材</div></div>
     </div>
@@ -117,7 +143,7 @@ a.row .w{color:var(--accent)}
   <div class="ver" id="ver"></div>
 </div>
 
-<script src="core.js?v=40e36499"></script>
+<script src="core.js?v=95246e29"></script>
 <script>
 (function () {
   'use strict';
@@ -147,6 +173,79 @@ a.row .w{color:var(--accent)}
   counts();
   /* 復習から「戻る」で帰ってきたとき、前の数字のまま出さない */
   window.addEventListener('pageshow', function (e) { if (e.persisted) counts(); });
+
+  /* ---------- 学習カレンダー ---------- */
+  function openCalendar() {
+    var now = new Date(), y = now.getFullYear(), m = now.getMonth();   // 表示中の年月
+
+    T.modal('<div class="cal"><h2>学習カレンダー</h2>' +
+      '<div class="stats">' +
+        '<div><div class="n"><span id="calNow"></span><small>日</small></div><div class="l">連続</div></div>' +
+        '<div><div class="n"><span id="calBest"></span><small>日</small></div><div class="l">最長</div></div>' +
+        '<div><div class="n"><span id="calSum"></span><small>日</small></div><div class="l" id="calSumL"></div></div>' +
+      '</div>' +
+      '<div class="cal-nav">' +
+        '<button class="icon-btn" id="calPrev" aria-label="前の月">‹</button>' +
+        '<b id="calYm" aria-live="polite"></b>' +
+        '<button class="icon-btn" id="calNext" aria-label="次の月">›</button>' +
+      '</div>' +
+      '<div class="cal-grid" id="calGrid"></div>' +
+      '<div class="cal-foot"><button class="btn" id="calClose">閉じる</button></div></div>',
+    function (bg) {
+      var $ = function (id) { return bg.querySelector('#' + id); };
+
+      function draw() {
+        var days = T.Log.days(), set = {};
+        days.forEach(function (d) { set[d] = 1; });
+        var key = function (d) { return T.Log.todayKey(new Date(y, m, d)); };
+        var today = T.Log.todayKey(), ym = key(1).slice(0, 7), thisYm = today.slice(0, 7);
+        var last = new Date(y, m + 1, 0).getDate(), lead = new Date(y, m, 1).getDay(), sum = 0;
+
+        var html = ['日', '月', '火', '水', '木', '金', '土'].map(function (w) {
+          return '<span class="w">' + w + '</span>';
+        }).join('');
+        /* いつも6週ぶん置く。月を替えても高さが変わらず、‹ › の位置が動かない */
+        for (var i = 0; i < 42; i++) {
+          var d = i - lead + 1;
+          if (d < 1 || d > last) { html += '<span class="c"></span>'; continue; }
+          var k = key(d), on = set[k], cls = 'c';
+          if (on) {
+            sum++;
+            cls += ' on' + (set[key(d - 1)] ? ' pre' : '') + (set[key(d + 1)] ? ' post' : '');
+          }
+          if (k === today) cls += ' now';
+          if (k > today) cls += ' later';
+          html += '<span class="' + cls + '" role="img" aria-label="' + (m + 1) + '月' + d + '日' +
+            (k === today ? '（今日）' : '') + (on ? ' 学習した' : k < today ? ' 記録なし' : '') + '"><i>' + d + '</i></span>';
+        }
+        $('calGrid').innerHTML = html;
+        $('calYm').textContent = y + '年' + (m + 1) + '月';
+        $('calNow').textContent = T.Log.streak();
+        $('calBest').textContent = T.Log.bestStreak();
+        $('calSum').textContent = sum;
+        $('calSumL').textContent = ym === thisYm ? '今月' : (m + 1) + '月';
+        $('calPrev').disabled = !days.length || ym <= days[0].slice(0, 7);   // 最初の記録がある月まで
+        $('calNext').disabled = ym >= thisYm;
+      }
+      function move(n) {
+        var d = new Date(y, m + n, 1);
+        y = d.getFullYear(); m = d.getMonth();
+        draw();
+      }
+      /* 開いている間に別の端末の記録が届いたら描き直す */
+      function synced() {
+        if (!bg.isConnected) { window.removeEventListener('toeic:synced', synced); return; }
+        draw();
+      }
+      window.addEventListener('toeic:synced', synced);
+      $('calPrev').addEventListener('click', function () { move(-1); });
+      $('calNext').addEventListener('click', function () { move(1); });
+      $('calClose').addEventListener('click', function () { bg.remove(); document.getElementById('btnCal').focus(); });
+      draw();
+      $('calClose').focus({ preventScroll: true });
+    });
+  }
+  document.getElementById('btnCal').addEventListener('click', openCalendar);
 
   var newsAll = false;   /* 時事英語の一覧を全部出すか */
 
