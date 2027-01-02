@@ -1,0 +1,522 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2027-01-02-1224",
+  "date": "2027-01-02",
+  "time": "12:24",
+  "createdAt": "2027-01-02T12:24:11+09:00",
+  "genre": "ITマネジメント",
+  "genreEn": "IT Management",
+  "sample": false,
+  "title": {
+    "en": "Wyoming Rebuilds State Systems After Cyberattacks",
+    "ja": "米ワイオミング州、攻撃受けたシステムを再構築"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "Wyoming declared a state of emergency in late December after a series of cyberattacks on its computer systems.",
+            "ja": "ワイオミング州は、州のコンピューターシステムへの相次ぐサイバー攻撃を受け、12月下旬に非常事態を宣言した。"
+          },
+          {
+            "en": "The state took affected servers offline as a precaution, and this disrupted many public websites.",
+            "ja": "州は予防措置として影響を受けたサーバーをネットワークから切り離し、その結果、多くの公共サイトの利用に支障が出た。"
+          },
+          {
+            "en": "More than 30 agencies and services are under security review or repair.",
+            "ja": "30を超える機関やサービスが、安全性の点検または修復の対象となっている。"
+          },
+          {
+            "en": "Officials also confirmed that some personal information was stolen.",
+            "ja": "当局は、一部の個人情報が盗まれたことも認めた。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "Instead of simply fixing the old servers, the state is rebuilding its websites and applications on clean ones.",
+            "ja": "州は古いサーバーを単に修理するのではなく、安全なサーバー上にサイトやアプリを作り直している。"
+          },
+          {
+            "en": "It is also replacing login credentials, such as passwords.",
+            "ja": "パスワードなどのログイン用の認証情報も交換している。"
+          },
+          {
+            "en": "This approach takes longer, but it helps prevent attackers from returning.",
+            "ja": "この方法は時間がかかるが、攻撃者が再び侵入するのを防ぐのに役立つ。"
+          },
+          {
+            "en": "Each system must pass a full security review before it goes back online.",
+            "ja": "各システムは、再び稼働する前に、全面的な安全審査に合格しなければならない。"
+          },
+          {
+            "en": "On December 30, three applications for the transportation and revenue departments were restored.",
+            "ja": "12月30日には、運輸部門と歳入部門の3つのアプリが復旧した。"
+          },
+          {
+            "en": "The remaining services will return in phases, with priority given to essential operations.",
+            "ja": "残りのサービスは、不可欠な業務を優先しながら、段階的に再開される。"
+          },
+          {
+            "en": "Members of the National Guard are helping with the work.",
+            "ja": "州兵の隊員も作業を支援している。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "How many applications were restored on December 30?",
+      "promptJa": "12月30日に復旧したアプリはいくつですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Three",
+          "ja": "3つ"
+        },
+        {
+          "key": "B",
+          "text": "Twelve",
+          "ja": "12"
+        },
+        {
+          "key": "C",
+          "text": "Thirty",
+          "ja": "30"
+        },
+        {
+          "key": "D",
+          "text": "More than 30",
+          "ja": "30超"
+        }
+      ],
+      "answer": "A",
+      "explanation": "正解は (A)。第2段落5文目に On December 30, three applications ... were restored とある。(C) の30は、同じ文の December 30 という日付の数字を使った引っかけである。(D) の More than 30 は、第1段落3文目にある点検や修復の対象となっている機関やサービスの数で、復旧したアプリの数ではない。(B) の12という数は本文に出てこない。",
+      "evidence": {
+        "p": 1,
+        "s": 4
+      },
+      "tip": "数字を問う設問では、数字だけを探さず「何の数か」まで確認する。設問の日付 December 30 を手がかりに該当する文を見つけると速い。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why is the state rebuilding its systems on clean servers?",
+      "promptJa": "州はなぜ、安全なサーバー上にシステムを作り直しているのですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "To reduce the cost of repairs",
+          "ja": "修理の費用を減らすため"
+        },
+        {
+          "key": "B",
+          "text": "To finish the work more quickly",
+          "ja": "作業を早く終えるため"
+        },
+        {
+          "key": "C",
+          "text": "To create new state agencies",
+          "ja": "新しい州機関を作るため"
+        },
+        {
+          "key": "D",
+          "text": "To keep attackers from coming back",
+          "ja": "攻撃者の再侵入を防ぐため"
+        }
+      ],
+      "answer": "D",
+      "explanation": "正解は (D)。第2段落3文目に it helps prevent attackers from returning とあり、prevent ... from returning が keep ... from coming back に言い換えられている。(B) は、同じ文の This approach takes longer（この方法は時間がかかる）と逆の内容である。(A) の費用と (C) の新しい機関の設立については、本文に書かれていない。",
+      "evidence": {
+        "p": 1,
+        "s": 2
+      },
+      "tip": "Why の設問の答えは、because だけでなく help や prevent を含む文にも表れる。正解の選択肢では、本文の動詞が別の表現に言い換えられやすい。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "precaution",
+      "pos": "名",
+      "ja": "予防措置、用心",
+      "gloss": "",
+      "example": {
+        "en": "Please back up your files as a precaution.",
+        "ja": "念のため、ファイルのバックアップを取ってください。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "disrupt",
+      "pos": "動",
+      "ja": "混乱させる、中断させる",
+      "gloss": "",
+      "example": {
+        "en": "Heavy snow disrupted train service this morning.",
+        "ja": "今朝は大雪で列車の運行が乱れた。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "credential",
+      "pos": "名",
+      "ja": "認証情報、資格証明",
+      "gloss": "（＝本人だと確かめるためのIDやパスワードなどのこと）",
+      "example": {
+        "en": "Never share your login credentials with anyone.",
+        "ja": "ログイン用の認証情報は誰にも教えないでください。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "approach",
+      "pos": "名",
+      "ja": "方法、取り組み方",
+      "gloss": "",
+      "example": {
+        "en": "We need a new approach to customer service.",
+        "ja": "顧客対応には新しいやり方が必要だ。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "restore",
+      "pos": "動",
+      "ja": "復旧させる、元に戻す",
+      "gloss": "",
+      "example": {
+        "en": "The technician restored power to the building within an hour.",
+        "ja": "技術者は1時間以内に建物の電力を復旧させた。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "remaining",
+      "pos": "形",
+      "ja": "残りの",
+      "gloss": "",
+      "example": {
+        "en": "The remaining items will be shipped next week.",
+        "ja": "残りの商品は来週発送されます。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "priority",
+      "pos": "名",
+      "ja": "優先、優先事項",
+      "gloss": "",
+      "example": {
+        "en": "Customer safety is our top priority.",
+        "ja": "お客様の安全が当社の最優先事項です。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "essential",
+      "pos": "形",
+      "ja": "不可欠な、極めて重要な",
+      "gloss": "",
+      "example": {
+        "en": "Good communication is essential for this position.",
+        "ja": "この職には優れた意思疎通の力が不可欠だ。"
+      }
+    }
+  ],
+  "glossary": {
+    "declared": {
+      "lemma": "declare",
+      "pos": "動",
+      "ja": "宣言する",
+      "note": ""
+    },
+    "emergency": {
+      "lemma": "emergency",
+      "pos": "名",
+      "ja": "緊急事態",
+      "note": "state of emergency で「非常事態」"
+    },
+    "series": {
+      "lemma": "series",
+      "pos": "名",
+      "ja": "一連",
+      "note": "a series of で「一連の、相次ぐ」"
+    },
+    "cyberattacks": {
+      "lemma": "cyberattack",
+      "pos": "名",
+      "ja": "サイバー攻撃",
+      "note": ""
+    },
+    "affected": {
+      "lemma": "affected",
+      "pos": "形",
+      "ja": "影響を受けた",
+      "note": ""
+    },
+    "servers": {
+      "lemma": "server",
+      "pos": "名",
+      "ja": "サーバー",
+      "note": ""
+    },
+    "offline": {
+      "lemma": "offline",
+      "pos": "副",
+      "ja": "接続を切って",
+      "note": "take A offline で「Aをネットから切り離す」"
+    },
+    "precaution": {
+      "lemma": "precaution",
+      "pos": "名",
+      "ja": "予防措置",
+      "note": "as a precaution で「念のため」"
+    },
+    "disrupted": {
+      "lemma": "disrupt",
+      "pos": "動",
+      "ja": "混乱させる",
+      "note": ""
+    },
+    "public": {
+      "lemma": "public",
+      "pos": "形",
+      "ja": "公共の",
+      "note": ""
+    },
+    "agencies": {
+      "lemma": "agency",
+      "pos": "名",
+      "ja": "（行政の）機関",
+      "note": ""
+    },
+    "review": {
+      "lemma": "review",
+      "pos": "名",
+      "ja": "審査、点検",
+      "note": ""
+    },
+    "repair": {
+      "lemma": "repair",
+      "pos": "名",
+      "ja": "修理、修復",
+      "note": ""
+    },
+    "officials": {
+      "lemma": "official",
+      "pos": "名",
+      "ja": "当局者、職員",
+      "note": ""
+    },
+    "confirmed": {
+      "lemma": "confirm",
+      "pos": "動",
+      "ja": "確認する、認める",
+      "note": ""
+    },
+    "personal": {
+      "lemma": "personal",
+      "pos": "形",
+      "ja": "個人の",
+      "note": ""
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "副",
+      "ja": "その代わりに",
+      "note": "instead of doing で「〜する代わりに」"
+    },
+    "rebuilding": {
+      "lemma": "rebuild",
+      "pos": "動",
+      "ja": "作り直す",
+      "note": ""
+    },
+    "applications": {
+      "lemma": "application",
+      "pos": "名",
+      "ja": "アプリ",
+      "note": "「申し込み」の意味もある"
+    },
+    "replacing": {
+      "lemma": "replace",
+      "pos": "動",
+      "ja": "交換する",
+      "note": ""
+    },
+    "credentials": {
+      "lemma": "credential",
+      "pos": "名",
+      "ja": "認証情報",
+      "note": ""
+    },
+    "approach": {
+      "lemma": "approach",
+      "pos": "名",
+      "ja": "やり方",
+      "note": ""
+    },
+    "prevent": {
+      "lemma": "prevent",
+      "pos": "動",
+      "ja": "防ぐ",
+      "note": "prevent A from doing で「Aが〜するのを防ぐ」"
+    },
+    "attackers": {
+      "lemma": "attacker",
+      "pos": "名",
+      "ja": "攻撃者",
+      "note": ""
+    },
+    "revenue": {
+      "lemma": "revenue",
+      "pos": "名",
+      "ja": "歳入、収益",
+      "note": "ここでは税金を扱う部署の名前"
+    },
+    "restored": {
+      "lemma": "restore",
+      "pos": "動",
+      "ja": "復旧させる",
+      "note": ""
+    },
+    "remaining": {
+      "lemma": "remaining",
+      "pos": "形",
+      "ja": "残りの",
+      "note": ""
+    },
+    "phases": {
+      "lemma": "phase",
+      "pos": "名",
+      "ja": "段階",
+      "note": "in phases で「段階的に」"
+    },
+    "priority": {
+      "lemma": "priority",
+      "pos": "名",
+      "ja": "優先",
+      "note": ""
+    },
+    "essential": {
+      "lemma": "essential",
+      "pos": "形",
+      "ja": "不可欠な",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "付帯状況の with（with＋名詞＋過去分詞：〜が…された状態で）",
+    "quote": "The remaining services will return in phases, with priority given to essential operations.",
+    "quoteJa": "残りのサービスは、不可欠な業務を優先しながら、段階的に再開される。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "with＋名詞＋過去分詞で「〜が…された状態で」という意味になり、主節の動作がどんな状況で行われるかを付け加える。この文では priority（優先）が名詞、given が過去分詞で、直訳は「優先が不可欠な業務に与えられた状態で」となる。優先は「与えられる」側なので、過去分詞の given を使う。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "2文に分けると、The remaining services will return in phases. Priority will be given to essential operations. となる。名詞が「する」側なら現在分詞を使う。例えば with costs rising は「費用が上がっている中で」の意味で、費用が自ら上がるので rising になる。"
+      },
+      {
+        "heading": "TOEICでの出題傾向",
+        "body": "Part 5 では、with＋名詞の後ろの空所に現在分詞と過去分詞のどちらが入るかが問われることがある。名詞と動詞の関係が「する」なら -ing形、「される」なら過去分詞と判断する。Part 7 では、文末の with 以下に条件や補足の情報が置かれることがあるので、読み飛ばさない。"
+      },
+      {
+        "heading": "ビジネスでの応用例",
+        "body": "The project was completed on time, with all costs kept within the budget.（すべての費用が予算内に収まり、プロジェクトは期限どおりに完了した。） / The store will reopen in May, with two new sections added.（その店は2つの売り場を新設し、5月に再開する。）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "2026年12月20日に州のサーバーへの攻撃が見つかり、25日にも攻撃があった。州知事は28日に非常事態の宣言を発表した。サイバー攻撃を理由とする宣言は、12月に入って全米で4州目だった。"
+    },
+    {
+      "heading": "📌 2. 止めることと、取り除くこと",
+      "body": "攻撃への対応では、被害の広がりを止める「封じ込め(containment)」と、侵入の足がかりを取り除く「根絶(eradication)」を分けて考える。今回は、サーバーの切り離しが前者、作り直しと認証情報の交換が後者に当たる。根絶を省いて急いで戻すと、残った足がかりから再び侵入されるおそれがある。"
+    },
+    {
+      "heading": "📌 3. 他の組織の復旧",
+      "body": "ネバダ州は2025年8月、データを暗号化して金銭を要求するランサムウェアの被害を受けた。身代金を払わず28日間で復旧し、費用は少なくとも約150万ドルだった。起点は、職員が5月に誤って入れた不正なツールだった。英自動車大手JLRは2025年の攻撃で6週間近く生産を止め、10月8日にエンジンと電池の拠点から段階的に再開した。その間、未払いの請求書(outstanding invoice)を手作業で処理し、部品会社への支払いを進めた。前者は自らのシステムの復旧が中心で、後者は取引先の資金繰りも同時に支えた。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "電力量計メーカーの大崎電気工業は2026年11月17日、サーバーのデータが暗号化されているのを見つけ、埼玉などの拠点で生産関連システムを止めた。侵入経路は、社外から社内網につなぐVPN機器だった。経路を遮断し、安全を確認できた範囲から、27日以降に生産を、12月1日に出荷を再開した。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "containment",
+      "pos": "名",
+      "ja": "封じ込め",
+      "gloss": "（＝被害がそれ以上広がらないように止めること）",
+      "example": {
+        "en": "Quick containment of the leak saved the factory.",
+        "ja": "漏れを素早く封じ込めたことで、工場は救われた。"
+      }
+    },
+    {
+      "term": "eradication",
+      "pos": "名",
+      "ja": "根絶",
+      "gloss": "（＝問題の原因を完全に取り除くこと）",
+      "example": {
+        "en": "The eradication of pests took several weeks.",
+        "ja": "害虫の根絶には数週間かかった。"
+      }
+    },
+    {
+      "term": "outstanding invoice",
+      "pos": "熟",
+      "ja": "未払いの請求書",
+      "gloss": "（＝まだ支払いが済んでいない請求書のこと）",
+      "example": {
+        "en": "Please pay the outstanding invoice by Friday.",
+        "ja": "未払いの請求書を金曜までにお支払いください。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "2026 Cyber Incident Update",
+      "publisher": "Wyoming Enterprise Technology Services（ワイオミング州）",
+      "url": "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+      "publisher": "SecurityWeek",
+      "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+      "date": ""
+    },
+    {
+      "title": "Nevada completes 28-day recovery from statewide cyber incident; refuses ransom and releases After-Action Report",
+      "publisher": "State of Nevada（ネバダ州）",
+      "url": "https://gov.nv.gov/Newsroom/PRs/2025/2025-11-05_nevada-completes-28-day-recovery-from-statewide-cyber-incident",
+      "date": "2025-11-05"
+    },
+    {
+      "title": "JLR restarts manufacturing and introduces new financing solution to pay JLR suppliers early",
+      "publisher": "JLR",
+      "url": "https://media.jaguarlandrover.com/news/2025/10/jlr-restarts-manufacturing-and-introduces-new-financing-solution-pay-jlr-suppliers",
+      "date": "2025-10-07"
+    },
+    {
+      "title": "ランサム被害の大崎電気工業が出荷を再開、出荷用システムが復旧",
+      "publisher": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03493/",
+      "date": ""
+    }
+  ]
+}
