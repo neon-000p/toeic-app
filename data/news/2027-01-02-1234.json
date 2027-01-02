@@ -1,0 +1,528 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2027-01-02-1234",
+  "date": "2027-01-02",
+  "time": "12:34",
+  "createdAt": "2027-01-02T12:34:09+09:00",
+  "genre": "データマネジメント",
+  "genreEn": "Data Management",
+  "sample": false,
+  "title": {
+    "en": "Meta Drops Appeal Against Italian Data Fine",
+    "ja": "メタ、伊のデータ収集めぐる制裁金を受け入れ"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "Meta has dropped its appeal against a 25-million-euro fine in Italy over the collection of user data.",
+            "ja": "メタは、利用者データの収集をめぐりイタリアで科された2,500万ユーロの制裁金に対する不服申し立てを取り下げた。"
+          },
+          {
+            "en": "The country's privacy regulator announced the decision on December 30.",
+            "ja": "同国の個人情報保護当局が、12月30日にこの決定を発表した。"
+          },
+          {
+            "en": "The case involves a social media feature that reminded users to vote in the 2022 national election.",
+            "ja": "問題となったのは、2022年の総選挙で投票に行くよう利用者に促した、SNSの機能である。"
+          },
+          {
+            "en": "The regulator imposed the fine in 2024, and the money will now be collected by the state.",
+            "ja": "当局が制裁金を科したのは2024年で、今後、国がこの金額を徴収する。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "According to the regulator, the company did not have an adequate legal basis, or a valid legal reason, for handling the data.",
+            "ja": "当局によると、同社にはこのデータを取り扱うための十分な法的根拠、つまり法律上の正当な理由がなかった。"
+          },
+          {
+            "en": "It had also failed to explain clearly how the information would be used and stored.",
+            "ja": "また同社は、情報がどのように利用され、保存されるのかを明確に説明していなかった。"
+          },
+          {
+            "en": "The feature recorded how users responded, along with details such as their age and location.",
+            "ja": "この機能は、利用者がどう反応したかを、年齢や所在地などの情報とともに記録していた。"
+          },
+          {
+            "en": "In addition to the fine, the regulator prohibited the company from keeping the data.",
+            "ja": "当局は制裁金に加えて、同社がこのデータを保管し続けることも禁じた。"
+          },
+          {
+            "en": "Meta still disagrees with the ruling.",
+            "ja": "メタは今も、この決定に同意していない。"
+          },
+          {
+            "en": "It says the findings do not reflect later changes to the legal basis.",
+            "ja": "同社は、当局の調査結果には、その後に行った法的根拠の変更が反映されていないとしている。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "When did the regulator impose the fine?",
+      "promptJa": "当局が制裁金を科したのはいつですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "In 2022",
+          "ja": "2022年"
+        },
+        {
+          "key": "B",
+          "text": "In 2024",
+          "ja": "2024年"
+        },
+        {
+          "key": "C",
+          "text": "In 2025",
+          "ja": "2025年"
+        },
+        {
+          "key": "D",
+          "text": "In 2026",
+          "ja": "2026年"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落4文目に The regulator imposed the fine in 2024 とある。(A) の2022年は、同じ段落の3文目にある総選挙の年で、制裁金の年ではない。(D) の2026年は、不服申し立ての取り下げが発表された年に当たり、制裁金を科した年と取り違えないようにする。(C) の2025年は本文に出てこない。",
+      "evidence": {
+        "p": 0,
+        "s": 3
+      },
+      "tip": "年を問う設問では、本文に複数の年が出てくることが多い。設問の動詞（impose）と同じ動詞を本文で探し、その文にある年を選ぶ。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why was the company fined?",
+      "promptJa": "同社はなぜ制裁金を科されたのですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "It sold user data to other companies.",
+          "ja": "利用者データを他社に売った"
+        },
+        {
+          "key": "B",
+          "text": "It told users not to vote.",
+          "ja": "利用者に投票しないよう伝えた"
+        },
+        {
+          "key": "C",
+          "text": "It lacked a proper legal reason to handle user data.",
+          "ja": "データを扱う正当な法的理由がなかった"
+        },
+        {
+          "key": "D",
+          "text": "It deleted important election records.",
+          "ja": "選挙の重要な記録を削除した"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第2段落1文目の did not have an adequate legal basis, or a valid legal reason が、lacked a proper legal reason に言い換えられている。(B) は、投票を促したという第1段落3文目の内容と逆である。(A) の他社への販売は本文に書かれていない。(D) の記録の削除も本文になく、当局が問題にしたのはデータの取り扱いと保管である。",
+      "evidence": {
+        "p": 1,
+        "s": 0
+      },
+      "tip": "did not have が lacked に、adequate が proper に変わるように、正解の選択肢では本文の語がそのまま使われないことが多い。意味が同じかどうかで判断する。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "appeal",
+      "pos": "名",
+      "ja": "不服申し立て、上訴",
+      "gloss": "",
+      "example": {
+        "en": "The company filed an appeal against the decision.",
+        "ja": "その会社は決定に対して不服を申し立てた。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "regulator",
+      "pos": "名",
+      "ja": "規制当局",
+      "gloss": "（＝企業が規則を守っているかを監督する公的機関のこと）",
+      "example": {
+        "en": "The bank sent its annual report to the regulator.",
+        "ja": "その銀行は年次報告書を規制当局に送った。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "feature",
+      "pos": "名",
+      "ja": "機能、特徴",
+      "gloss": "",
+      "example": {
+        "en": "The new printer has several useful features.",
+        "ja": "その新しいプリンターには便利な機能がいくつかある。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "impose",
+      "pos": "動",
+      "ja": "科す、課す",
+      "gloss": "",
+      "example": {
+        "en": "The city will impose a new parking fee in April.",
+        "ja": "市は4月に新しい駐車料金を課す。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "adequate",
+      "pos": "形",
+      "ja": "十分な、適切な",
+      "gloss": "",
+      "example": {
+        "en": "Please allow adequate time for delivery.",
+        "ja": "配達には十分な時間を見込んでください。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "prohibit",
+      "pos": "動",
+      "ja": "禁止する",
+      "gloss": "",
+      "example": {
+        "en": "The policy prohibits employees from sharing passwords.",
+        "ja": "その規定は、従業員がパスワードを共有することを禁じている。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "ruling",
+      "pos": "名",
+      "ja": "決定、裁定",
+      "gloss": "",
+      "example": {
+        "en": "Both companies accepted the ruling.",
+        "ja": "両社ともその裁定を受け入れた。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "reflect",
+      "pos": "動",
+      "ja": "反映する",
+      "gloss": "",
+      "example": {
+        "en": "The new price reflects higher shipping costs.",
+        "ja": "新しい価格には輸送費の上昇が反映されている。"
+      }
+    }
+  ],
+  "glossary": {
+    "appeal": {
+      "lemma": "appeal",
+      "pos": "名",
+      "ja": "不服申し立て、上訴",
+      "note": "drop an appeal で「不服申し立てを取り下げる」"
+    },
+    "dropped": {
+      "lemma": "drop",
+      "pos": "動",
+      "ja": "取り下げる",
+      "note": ""
+    },
+    "fine": {
+      "lemma": "fine",
+      "pos": "名",
+      "ja": "制裁金、罰金",
+      "note": "ここでは「元気な」の意味ではない"
+    },
+    "collection": {
+      "lemma": "collection",
+      "pos": "名",
+      "ja": "収集",
+      "note": ""
+    },
+    "privacy": {
+      "lemma": "privacy",
+      "pos": "名",
+      "ja": "個人情報の保護",
+      "note": ""
+    },
+    "regulator": {
+      "lemma": "regulator",
+      "pos": "名",
+      "ja": "規制当局",
+      "note": ""
+    },
+    "announced": {
+      "lemma": "announce",
+      "pos": "動",
+      "ja": "発表する",
+      "note": ""
+    },
+    "involves": {
+      "lemma": "involve",
+      "pos": "動",
+      "ja": "関係する",
+      "note": ""
+    },
+    "feature": {
+      "lemma": "feature",
+      "pos": "名",
+      "ja": "機能",
+      "note": ""
+    },
+    "reminded": {
+      "lemma": "remind",
+      "pos": "動",
+      "ja": "思い出させる",
+      "note": "remind A to do で「Aに〜するよう促す」"
+    },
+    "national": {
+      "lemma": "national",
+      "pos": "形",
+      "ja": "国の、全国の",
+      "note": ""
+    },
+    "election": {
+      "lemma": "election",
+      "pos": "名",
+      "ja": "選挙",
+      "note": ""
+    },
+    "imposed": {
+      "lemma": "impose",
+      "pos": "動",
+      "ja": "科す",
+      "note": ""
+    },
+    "collected": {
+      "lemma": "collect",
+      "pos": "動",
+      "ja": "徴収する",
+      "note": "ここでは「お金を集める」の意味"
+    },
+    "according": {
+      "lemma": "according",
+      "pos": "副",
+      "ja": "（to と）〜によれば",
+      "note": "according to A で「Aによれば」"
+    },
+    "adequate": {
+      "lemma": "adequate",
+      "pos": "形",
+      "ja": "十分な、適切な",
+      "note": ""
+    },
+    "legal": {
+      "lemma": "legal",
+      "pos": "形",
+      "ja": "法的な",
+      "note": ""
+    },
+    "basis": {
+      "lemma": "basis",
+      "pos": "名",
+      "ja": "根拠、基礎",
+      "note": ""
+    },
+    "valid": {
+      "lemma": "valid",
+      "pos": "形",
+      "ja": "正当な、有効な",
+      "note": ""
+    },
+    "handling": {
+      "lemma": "handle",
+      "pos": "動",
+      "ja": "取り扱う",
+      "note": ""
+    },
+    "failed": {
+      "lemma": "fail",
+      "pos": "動",
+      "ja": "〜しない、怠る",
+      "note": "fail to do で「〜しない」"
+    },
+    "stored": {
+      "lemma": "store",
+      "pos": "動",
+      "ja": "保存する",
+      "note": ""
+    },
+    "recorded": {
+      "lemma": "record",
+      "pos": "動",
+      "ja": "記録する",
+      "note": ""
+    },
+    "responded": {
+      "lemma": "respond",
+      "pos": "動",
+      "ja": "反応する",
+      "note": ""
+    },
+    "along": {
+      "lemma": "along",
+      "pos": "副",
+      "ja": "一緒に",
+      "note": "along with A で「Aとともに」"
+    },
+    "prohibited": {
+      "lemma": "prohibit",
+      "pos": "動",
+      "ja": "禁止する",
+      "note": "prohibit A from doing で「Aが〜するのを禁じる」"
+    },
+    "disagrees": {
+      "lemma": "disagree",
+      "pos": "動",
+      "ja": "同意しない",
+      "note": ""
+    },
+    "ruling": {
+      "lemma": "ruling",
+      "pos": "名",
+      "ja": "決定、裁定",
+      "note": ""
+    },
+    "findings": {
+      "lemma": "finding",
+      "pos": "名",
+      "ja": "調査結果",
+      "note": "複数形で使うことが多い"
+    },
+    "reflect": {
+      "lemma": "reflect",
+      "pos": "動",
+      "ja": "反映する",
+      "note": ""
+    }
+  },
+  "grammar": {
+    "topic": "fail to do（fail＋to不定詞：〜しない・〜することを怠る）",
+    "quote": "It had also failed to explain clearly how the information would be used and stored.",
+    "quoteJa": "また同社は、情報がどのように利用され、保存されるのかを明確に説明していなかった。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "fail to do は「〜しない」「〜することを怠る」という意味で、するべきことや期待されていたことをしなかった場合に使う。「失敗する」と訳すと不自然になることが多い。この文では、利用者に説明するべきだったのに説明しなかったことを表す。had failed と過去完了形になっているのは、制裁金を科された時点よりも前のことだからである。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "It had not explained clearly ... としても事実は同じだが、fail to do を使うと「するべきことをしなかった」という批判の意味が加わる。否定の never fail to do は「必ず〜する」という意味になる。例えば She never fails to meet deadlines. は「彼女は必ず締め切りを守る」となる。"
+      },
+      {
+        "heading": "TOEICでの出題傾向",
+        "body": "Part 5 では、fail の後ろに to不定詞を選ばせる形に注意する。動名詞を続けて「〜しない」の意味を表すことはできない。Part 7 では、not がなくても否定の内容になるため、読み落とすと選択肢の正誤を逆に判断してしまう。名詞の failure も failure to do の形で使う。"
+      },
+      {
+        "heading": "ビジネスでの応用例",
+        "body": "The supplier failed to deliver the parts on time.（その供給業者は部品を期日どおりに納品しなかった。） / If you fail to submit the form by Friday, your request will not be processed.（金曜までに用紙を提出しない場合、申請は処理されません。）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "対象の機能は、2022年9月の総選挙の5日前に始まった。案内を押したイタリアの利用者は、メタの集計で660万人を超えた。当局は2024年6月20日に処分を決め、同社は裁判で争っていたが、2026年12月に取り下げた。"
+    },
+    {
+      "heading": "📌 2. データの入口と出口",
+      "body": "個人データは、集める入口と消す出口の両方に決まりが要る。入口は、使ってよい理由を示す「法的根拠(legal basis)」、出口は、いつ消すかを定める「保存期間(retention period)」だ。メタは反応を90日以内に集計すると説明したが、当局は、集計後に個人データを持ち続ける期限がないと指摘した。入口と出口の両方に不備があった。"
+    },
+    {
+      "heading": "📌 3. 争いをやめた会社、勝った会社",
+      "body": "掲示板サイトのRedditは2026年2月、英国の当局から約1,447万ポンドの制裁金を科された。規約で13歳未満の利用を禁じながら、有効な年齢確認をしていなかったためだ。4月に不服を申し立てたが、12月に取り下げ、制裁金が確定した。一方、OpenAIは2024年末、対話AIでの個人データの扱いをめぐり、イタリア当局から1,500万ユーロの制裁金を科されたが、ローマの裁判所が2026年3月に取り消した。別の国の当局が担当すべきだという、管轄(jurisdiction)が理由だった。前者は処分を受け入れ、後者は手続き面で争って勝った。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "九州電力送配電は2026年6月、顧客情報を保存したバックアップ用の記憶媒体がなくなったと公表した。4月27日に保管を確認した後、5月26日まで紛失に気づかなかった。対象は個人と法人で計1,354万件に上る。同社は、媒体の管理と、作業を任せた委託先(contractor)への監督が不十分だったとし、7月8日に再発防止策を経済産業省に報告した。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "legal basis",
+      "pos": "熟",
+      "ja": "法的根拠",
+      "gloss": "（＝法律の上で、その行為をしてよいとされる理由のこと）",
+      "example": {
+        "en": "The lawyer explained the legal basis for the claim.",
+        "ja": "弁護士はその請求の法的根拠を説明した。"
+      }
+    },
+    {
+      "term": "retention period",
+      "pos": "熟",
+      "ja": "保存期間",
+      "gloss": "（＝書類やデータを残しておくと決めた期間のこと）",
+      "example": {
+        "en": "The retention period for invoices is seven years.",
+        "ja": "請求書の保存期間は7年です。"
+      }
+    },
+    {
+      "term": "jurisdiction",
+      "pos": "名",
+      "ja": "管轄、管轄権",
+      "gloss": "（＝その件を扱う権限が及ぶ範囲のこと）",
+      "example": {
+        "en": "This matter is outside the jurisdiction of the city.",
+        "ja": "この件は市の管轄外です。"
+      }
+    },
+    {
+      "term": "contractor",
+      "pos": "名",
+      "ja": "委託先、請負業者",
+      "gloss": "（＝契約を結んで仕事を引き受ける会社や人のこと）",
+      "example": {
+        "en": "We hired a contractor to repair the roof.",
+        "ja": "屋根の修理のために請負業者を雇った。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Meta drops appeal against €25 million fine for Italy election data collection, regulator says",
+      "publisher": "Reuters（WHBL掲載）",
+      "url": "https://whbl.com/2026/12/30/meta-drops-appeal-against-e25-million-fine-for-italy-election-data-collection-regulator-says/",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "Meta multa Garante Privacy: 25 milioni per dati elettorali 2022",
+      "publisher": "Il Fatto Quotidiano",
+      "url": "https://www.ilfattoquotidiano.it/2026/12/30/meta-multa-garante-privacy-25-milioni-notizie/8616042/",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "Reddit Withdraws Appeal Over £14.5m Data Privacy Fine",
+      "publisher": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/reddit-withdraws-appeal-145m-data/",
+      "date": ""
+    },
+    {
+      "title": "Rome Court Overturns €15 Million Fine on OpenAI",
+      "publisher": "Devdiscourse",
+      "url": "https://www.devdiscourse.com/article/law-order/3843501-rome-court-overturns-15-million-fine-on-openai",
+      "date": ""
+    },
+    {
+      "title": "九州電力送配電、顧客情報1354万件漏洩の恐れ　データ保存用のSSD紛失",
+      "publisher": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/01157/071400165/",
+      "date": ""
+    }
+  ]
+}
