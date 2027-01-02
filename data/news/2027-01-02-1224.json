@@ -518,5 +518,26 @@
       "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03493/",
       "date": ""
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2027-01-02-1224/00.mp3",
+      "audio/2027-01-02-1224/01.mp3",
+      "audio/2027-01-02-1224/02.mp3",
+      "audio/2027-01-02-1224/03.mp3",
+      "audio/2027-01-02-1224/04.mp3",
+      "audio/2027-01-02-1224/05.mp3",
+      "audio/2027-01-02-1224/06.mp3",
+      "audio/2027-01-02-1224/07.mp3",
+      "audio/2027-01-02-1224/08.mp3",
+      "audio/2027-01-02-1224/09.mp3",
+      "audio/2027-01-02-1224/10.mp3"
+    ],
+    "voice": "en-ca-storyteller-2",
+    "accent": "en-CA",
+    "bytes": 232324,
+    "model": "gemini-3.8-flash-tts",
+    "madeAt": "2027-01-02T03:28:11.482Z",
+    "trimmed": true
+  }
 }
