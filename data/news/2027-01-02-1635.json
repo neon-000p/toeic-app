@@ -1,0 +1,498 @@
+{
+  "schemaVersion": 1,
+  "type": "news",
+  "id": "2027-01-02-1635",
+  "date": "2027-01-02",
+  "time": "16:35",
+  "createdAt": "2027-01-02T16:35:36+09:00",
+  "genre": "建設・施設管理",
+  "genreEn": "Construction & Facilities",
+  "sample": false,
+  "title": {
+    "en": "Virginia County Approves New Google Data Center Deal",
+    "ja": "米バージニア州の郡、グーグル施設の契約を再承認"
+  },
+  "summary": {
+    "paragraphs": [
+      {
+        "role": "what",
+        "sentences": [
+          {
+            "en": "A county in Virginia has approved a revised agreement with Google for a $3 billion data center project.",
+            "ja": "バージニア州のある郡が、30億ドル規模のデータセンター計画をめぐるグーグルとの改定契約を承認した。"
+          },
+          {
+            "en": "The Botetourt County board voted 4 to 1 on December 28, after more than three hours of public comments.",
+            "ja": "ボトトート郡の委員会は12月28日、3時間を超える住民の意見表明の後、4対1で可決した。"
+          },
+          {
+            "en": "A judge had halted construction in November because the county's original approval violated the state's open-meeting rules.",
+            "ja": "これに先立つ11月、郡による当初の承認が州の会議公開の規則に違反していたとして、裁判官が工事を停止させていた。"
+          }
+        ]
+      },
+      {
+        "role": "why",
+        "sentences": [
+          {
+            "en": "Many residents were worried about water, which is often used to cool computer equipment.",
+            "ja": "多くの住民が心配していたのは、コンピューター機器の冷却によく使われる水のことだった。"
+          },
+          {
+            "en": "The new agreement limits the site's water use to 2 million gallons per day, measured by a meter.",
+            "ja": "新しい契約は、施設の水の使用量を、メーターでの計測で1日200万ガロンまでに制限している。"
+          },
+          {
+            "en": "The company may not drill new wells, and it must cover the cost of new water lines.",
+            "ja": "同社は新しい井戸を掘ってはならず、新しい水道管の費用も負担しなければならない。"
+          },
+          {
+            "en": "It also increased its planned contribution to the community from $4 million to $10 million.",
+            "ja": "同社はまた、地域社会への拠出予定額を400万ドルから1,000万ドルに増やした。"
+          },
+          {
+            "en": "A county development authority approved the deal the next day, and this cleared the way for construction to continue.",
+            "ja": "翌日には郡の開発公社も契約を承認し、工事の継続に道が開かれた。"
+          }
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "prompt": "How much does the company now plan to contribute to the community?",
+      "promptJa": "同社は現在、地域社会にいくら拠出する予定ですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "$2 million",
+          "ja": "200万ドル"
+        },
+        {
+          "key": "B",
+          "text": "$4 million",
+          "ja": "400万ドル"
+        },
+        {
+          "key": "C",
+          "text": "$10 million",
+          "ja": "1,000万ドル"
+        },
+        {
+          "key": "D",
+          "text": "$3 billion",
+          "ja": "30億ドル"
+        }
+      ],
+      "answer": "C",
+      "explanation": "正解は (C)。第2段落4文目に increased its planned contribution to the community from $4 million to $10 million とあり、to の後ろの1,000万ドルが増額後の金額である。(B) の400万ドルは from の後ろにある増額前の金額。(A) の2 million は1日に使える水の量（ガロン）の数字で、金額ではない。(D) の30億ドルはデータセンター計画全体の規模である。",
+      "evidence": {
+        "p": 1,
+        "s": 3
+      },
+      "tip": "from A to B の文では、A が変更前、B が変更後を表す。設問に now があれば、変更後の数字を選ぶ。"
+    },
+    {
+      "id": "q2",
+      "type": "reason",
+      "prompt": "Why was construction stopped in November?",
+      "promptJa": "11月に工事が止められたのはなぜですか。",
+      "choices": [
+        {
+          "key": "A",
+          "text": "The company used too much water.",
+          "ja": "同社が水を使いすぎた"
+        },
+        {
+          "key": "B",
+          "text": "The county did not follow meeting rules.",
+          "ja": "郡が会議の規則を守らなかった"
+        },
+        {
+          "key": "C",
+          "text": "The company ran out of funds.",
+          "ja": "同社の資金が尽きた"
+        },
+        {
+          "key": "D",
+          "text": "The board rejected the new agreement.",
+          "ja": "委員会が新契約を否決した"
+        }
+      ],
+      "answer": "B",
+      "explanation": "正解は (B)。第1段落3文目の because 以下に the county's original approval violated the state's open-meeting rules とあり、violated ... rules が did not follow ... rules に言い換えられている。(A) の水は住民の心配事として出てくるが、使いすぎがあったとは書かれていない。(C) の資金不足は本文にない。(D) は、委員会が4対1で新しい契約を承認したという内容と逆である。",
+      "evidence": {
+        "p": 0,
+        "s": 2
+      },
+      "tip": "Why の設問では because の後ろを先に確認する。誰が規則に反したのか（会社か郡か）という主語の取り違えにも注意する。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "no": 1,
+      "term": "revised",
+      "pos": "形",
+      "ja": "改定された、修正された",
+      "gloss": "",
+      "example": {
+        "en": "Please sign the revised contract by Monday.",
+        "ja": "月曜までに改定後の契約書に署名してください。"
+      }
+    },
+    {
+      "no": 2,
+      "term": "agreement",
+      "pos": "名",
+      "ja": "契約、合意",
+      "gloss": "",
+      "example": {
+        "en": "The two companies signed a five-year agreement.",
+        "ja": "両社は5年間の契約を結んだ。"
+      }
+    },
+    {
+      "no": 3,
+      "term": "halt",
+      "pos": "動",
+      "ja": "停止させる、中断する",
+      "gloss": "",
+      "example": {
+        "en": "The factory halted production for two days.",
+        "ja": "その工場は生産を2日間停止した。"
+      }
+    },
+    {
+      "no": 4,
+      "term": "violate",
+      "pos": "動",
+      "ja": "（規則・法律に）違反する",
+      "gloss": "",
+      "example": {
+        "en": "Employees who violate the policy will receive a warning.",
+        "ja": "規定に違反した従業員は警告を受けます。"
+      }
+    },
+    {
+      "no": 5,
+      "term": "equipment",
+      "pos": "名",
+      "ja": "機器、設備",
+      "gloss": "",
+      "example": {
+        "en": "All office equipment is checked once a year.",
+        "ja": "事務機器はすべて年に1回点検される。"
+      }
+    },
+    {
+      "no": 6,
+      "term": "cover",
+      "pos": "動",
+      "ja": "（費用を）負担する、賄う",
+      "gloss": "",
+      "example": {
+        "en": "The company will cover your travel expenses.",
+        "ja": "出張費は会社が負担します。"
+      }
+    },
+    {
+      "no": 7,
+      "term": "contribution",
+      "pos": "名",
+      "ja": "拠出金、貢献",
+      "gloss": "",
+      "example": {
+        "en": "The bank made a large contribution to the local school.",
+        "ja": "その銀行は地元の学校に多額の寄付をした。"
+      }
+    },
+    {
+      "no": 8,
+      "term": "authority",
+      "pos": "名",
+      "ja": "公的機関、当局、権限",
+      "gloss": "",
+      "example": {
+        "en": "The port authority announced new opening hours.",
+        "ja": "港湾当局は新しい営業時間を発表した。"
+      }
+    }
+  ],
+  "glossary": {
+    "county": {
+      "lemma": "county",
+      "pos": "名",
+      "ja": "郡",
+      "note": ""
+    },
+    "approved": {
+      "lemma": "approve",
+      "pos": "動",
+      "ja": "承認する",
+      "note": ""
+    },
+    "revised": {
+      "lemma": "revised",
+      "pos": "形",
+      "ja": "改定された",
+      "note": ""
+    },
+    "agreement": {
+      "lemma": "agreement",
+      "pos": "名",
+      "ja": "契約、合意",
+      "note": ""
+    },
+    "board": {
+      "lemma": "board",
+      "pos": "名",
+      "ja": "委員会、理事会",
+      "note": "ここでは郡の議決機関"
+    },
+    "voted": {
+      "lemma": "vote",
+      "pos": "動",
+      "ja": "投票する",
+      "note": "vote 4 to 1 で「4対1で可決する」"
+    },
+    "comments": {
+      "lemma": "comment",
+      "pos": "名",
+      "ja": "意見",
+      "note": ""
+    },
+    "judge": {
+      "lemma": "judge",
+      "pos": "名",
+      "ja": "裁判官",
+      "note": ""
+    },
+    "halted": {
+      "lemma": "halt",
+      "pos": "動",
+      "ja": "停止させる",
+      "note": ""
+    },
+    "construction": {
+      "lemma": "construction",
+      "pos": "名",
+      "ja": "建設工事",
+      "note": ""
+    },
+    "original": {
+      "lemma": "original",
+      "pos": "形",
+      "ja": "当初の",
+      "note": ""
+    },
+    "approval": {
+      "lemma": "approval",
+      "pos": "名",
+      "ja": "承認",
+      "note": ""
+    },
+    "violated": {
+      "lemma": "violate",
+      "pos": "動",
+      "ja": "違反する",
+      "note": ""
+    },
+    "residents": {
+      "lemma": "resident",
+      "pos": "名",
+      "ja": "住民",
+      "note": ""
+    },
+    "equipment": {
+      "lemma": "equipment",
+      "pos": "名",
+      "ja": "機器、設備",
+      "note": "数えられない名詞"
+    },
+    "limits": {
+      "lemma": "limit",
+      "pos": "動",
+      "ja": "制限する",
+      "note": "limit A to B で「AをBまでに制限する」"
+    },
+    "measured": {
+      "lemma": "measure",
+      "pos": "動",
+      "ja": "測定する",
+      "note": ""
+    },
+    "meter": {
+      "lemma": "meter",
+      "pos": "名",
+      "ja": "計測器",
+      "note": ""
+    },
+    "drill": {
+      "lemma": "drill",
+      "pos": "動",
+      "ja": "（穴を）掘る",
+      "note": ""
+    },
+    "wells": {
+      "lemma": "well",
+      "pos": "名",
+      "ja": "井戸",
+      "note": ""
+    },
+    "cover": {
+      "lemma": "cover",
+      "pos": "動",
+      "ja": "（費用を）負担する",
+      "note": ""
+    },
+    "increased": {
+      "lemma": "increase",
+      "pos": "動",
+      "ja": "増やす",
+      "note": ""
+    },
+    "planned": {
+      "lemma": "planned",
+      "pos": "形",
+      "ja": "予定された",
+      "note": ""
+    },
+    "contribution": {
+      "lemma": "contribution",
+      "pos": "名",
+      "ja": "拠出金、貢献",
+      "note": ""
+    },
+    "community": {
+      "lemma": "community",
+      "pos": "名",
+      "ja": "地域社会",
+      "note": ""
+    },
+    "development": {
+      "lemma": "development",
+      "pos": "名",
+      "ja": "開発",
+      "note": ""
+    },
+    "authority": {
+      "lemma": "authority",
+      "pos": "名",
+      "ja": "公的機関、当局",
+      "note": ""
+    },
+    "cleared": {
+      "lemma": "clear",
+      "pos": "動",
+      "ja": "取り除く",
+      "note": "clear the way for で「〜への道を開く」"
+    }
+  },
+  "grammar": {
+    "topic": "助動詞 may not（契約・規則の禁止：〜してはならない）",
+    "quote": "The company may not drill new wells, and it must cover the cost of new water lines.",
+    "quoteJa": "同社は新しい井戸を掘ってはならず、新しい水道管の費用も負担しなければならない。",
+    "blocks": [
+      {
+        "heading": "構文",
+        "body": "may not＋動詞の原形は、契約書や規則の中では「〜してはならない」という禁止を表す。may には「〜してもよい」という許可の意味があり、それを否定した形である。この文では、前半の may not が禁止、後半の must が義務を表し、契約で決まった2つの条件を並べている。"
+      },
+      {
+        "heading": "書き換え・比較",
+        "body": "The company is not allowed to drill new wells. や The company must not drill new wells. と書き換えられる。一方、The company may not finish the work this year. のような文では「終えないかもしれない」という推量になる。規則や条件の話なら禁止、見通しの話なら推量と判断する。"
+      },
+      {
+        "heading": "TOEICでの出題傾向",
+        "body": "Part 7 の利用規約・契約書・施設の案内では、may not や must not で示された禁止事項が設問で問われることがある。選択肢では be prohibited や be not permitted などに言い換えられる。Part 5 では、助動詞の後ろに動詞の原形を選ぶ問題に注意する。"
+      },
+      {
+        "heading": "ビジネスでの応用例",
+        "body": "Visitors may not take photos inside the plant.（見学者は工場内で写真を撮ってはならない。） / Contractors may not start work without written approval.（請負業者は、書面による承認なしに作業を始めてはならない。）"
+      }
+    ]
+  },
+  "background": [
+    {
+      "heading": "📌 1. 何が起きたのか",
+      "body": "郡の委員会は2025年6月に最初の契約を承認したが、裁判官は2026年11月23日、非公開の会議で実質的に決めていたと判断し、承認を無効とした。郡は公聴会を開いて契約を作り直し、12月28日に委員会、29日に開発公社が承認した。"
+    },
+    {
+      "heading": "📌 2. 水で冷やすか、空気で冷やすか",
+      "body": "水を蒸発させて熱を逃がす「蒸発冷却(evaporative cooling)」は、電力を抑えられる代わりに水を多く使う。空気で冷やす方式は水をほとんど使わないが、電力の使用が増えやすい。グーグルは2026年7月、この敷地に計画する3棟のうち、少なくとも1棟目を空冷にすると発表した。1日200万ガロン（約760万リットル）の上限は、残る2棟の冷却方式を選ぶ際の条件にもなる。"
+    },
+    {
+      "heading": "📌 3. 他社の計画はどうなったか",
+      "body": "データセンター大手のQTSは2026年7月、同じ州の別の郡で進めていた最大37棟の計画を打ち切った。土地の用途変更(rezoning)を審議する公聴会について、郡が新聞に出した公告(public notice)の間隔が規定に足りず、裁判所が用途変更を無効にしたためだ。マイクロソフトは2025年10月、ウィスコンシン州で約99ヘクタールの建設計画を取り下げた。約2,000人の反対署名が集まり、別の用地を探すことにした。前者は行政の手続きの不備で止まり、後者は会社が自ら引いた。"
+    },
+    {
+      "heading": "📌 4. 日本企業では",
+      "body": "三井不動産は、東京都日野市の工場跡地に計画するデータセンターについて、2026年6月の住民説明会で、建物の最高の高さを72メートルから63.5メートルに下げると説明した。7月には、延べ床面積を約16万3,000平方メートルから約14万平方メートルに減らす案も市の審議会に示した。排熱が周辺の気温に与える影響は「解析中」とし、示さなかった。"
+    }
+  ],
+  "keywords": [
+    {
+      "term": "evaporative cooling",
+      "pos": "熟",
+      "ja": "蒸発冷却",
+      "gloss": "（＝水が蒸発するときに熱を奪う性質を使って冷やすこと）",
+      "example": {
+        "en": "Evaporative cooling works well in dry areas.",
+        "ja": "蒸発冷却は乾燥した地域でよく機能する。"
+      }
+    },
+    {
+      "term": "rezoning",
+      "pos": "名",
+      "ja": "（土地の）用途変更",
+      "gloss": "（＝住宅用・工業用など、土地の使い道の区分を変えること）",
+      "example": {
+        "en": "The city approved the rezoning of the old airport.",
+        "ja": "市は旧空港の用途変更を承認した。"
+      }
+    },
+    {
+      "term": "public notice",
+      "pos": "熟",
+      "ja": "公告",
+      "gloss": "（＝役所などが決定や会議の予定を広く知らせること）",
+      "example": {
+        "en": "A public notice about the road work was posted online.",
+        "ja": "道路工事についての公告がネット上に掲載された。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Botetourt County board approves new performance agreement with Google data centers",
+      "publisher": "Cardinal News",
+      "url": "https://cardinalnews.org/2026/12/29/botetourt-county-board-approves-new-performance-agreement-with-google/",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Botetourt County Economic Development Authority greenlights continued construction of Google data center",
+      "publisher": "WSLS",
+      "url": "https://www.wsls.com/news/local/2026/12/29/botetourt-county-economic-development-authority-greenlights-continued-construction-of-google-data-center/",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "QTS drops data center appeal, kills gigawatt PW Digital Gateway project in Virginia",
+      "publisher": "Data Center Dynamics",
+      "url": "https://www.datacenterdynamics.com/en/news/qts-drops-data-center-appeal-kills-gigawatt-pw-digital-gateway-project-in-virginia/",
+      "date": ""
+    },
+    {
+      "title": "Microsoft Cancels 244-Acre Caledonia Data Center",
+      "publisher": "TechRepublic",
+      "url": "https://www.techrepublic.com/article/news-microsoft-scraps-caledonia-data-center-plan/",
+      "date": ""
+    },
+    {
+      "title": "日野のデータセンター計画、高さ8メートル下げ　三井不動産が説明",
+      "publisher": "日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOCC160OU0W6A610C2000000/",
+      "date": ""
+    }
+  ]
+}
