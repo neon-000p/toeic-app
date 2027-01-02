@@ -494,5 +494,23 @@
       "url": "https://www.nikkei.com/article/DGXZQOCC160OU0W6A610C2000000/",
       "date": ""
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2027-01-02-1635/00.mp3",
+      "audio/2027-01-02-1635/01.mp3",
+      "audio/2027-01-02-1635/02.mp3",
+      "audio/2027-01-02-1635/03.mp3",
+      "audio/2027-01-02-1635/04.mp3",
+      "audio/2027-01-02-1635/05.mp3",
+      "audio/2027-01-02-1635/06.mp3",
+      "audio/2027-01-02-1635/07.mp3"
+    ],
+    "voice": "en-gb-podcaster-3",
+    "accent": "en-GB",
+    "bytes": 213376,
+    "model": "gemini-3.8-flash-tts",
+    "madeAt": "2027-01-02T07:39:36.295Z",
+    "trimmed": true
+  }
 }
