@@ -628,6 +628,24 @@
       if (!set[todayKey(cur)]) cur.setDate(cur.getDate() - 1); // 今日まだなら昨日から数える
       while (set[todayKey(cur)]) { n++; cur.setDate(cur.getDate() - 1); }
       return n;
+    },
+    /* 学習した日の一覧（古い順、"2026-09-12" の形）。カレンダー用 */
+    days: function () {
+      var days = read('days', []);
+      return (Array.isArray(days) ? days : []).filter(function (d, i, a) {
+        return /^\d{4}-\d{2}-\d{2}$/.test(d) && a.indexOf(d) === i;
+      }).sort();
+    },
+    /* これまでで一番長く続いた日数。残っている記録（最大400日ぶん）の中で数える */
+    bestStreak: function () {
+      var best = 0, n = 0, next = '';
+      Log.days().forEach(function (d) {
+        n = d === next ? n + 1 : 1;
+        if (n > best) best = n;
+        var p = d.split('-');
+        next = todayKey(new Date(+p[0], p[1] - 1, +p[2] + 1));
+      });
+      return best;
     }
   };
 

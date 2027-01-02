@@ -197,4 +197,16 @@ let have = 0, none = 0;
 assert(none / (have + none) < 0.05, '例文の見つからない語が多い: ' + none + '/' + (have + none));
 ok('例文の無い語に、元の教材から例文を補える（語注 ' + (have + none) + ' 語のうち、見つからないのは ' + none + ' 語）');
 
+/* 学習カレンダー（連続日数の元になる日の一覧と、最長の連続） */
+const setDays = d => { store['toeic.days'] = JSON.stringify(d); };
+setDays([]);
+assert.strictEqual(T.Log.bestStreak(), 0);
+setDays(['2026-03-01', '2026-02-27', '2026-02-28', '2026-02-28', 'x', '2025-12-31', '2026-01-01']);
+assert.strictEqual(T.Log.days().join(), '2025-12-31,2026-01-01,2026-02-27,2026-02-28,2026-03-01');
+assert.strictEqual(T.Log.bestStreak(), 3, '月をまたいでも続きとして数える');
+setDays([day(-5), day(-1), day(0)]);
+assert.strictEqual(T.Log.bestStreak(), 2);
+assert.strictEqual(T.Log.streak(), 2);
+ok('学習した日の一覧と最長の連続日数');
+
 console.log('\nすべて通りました');
