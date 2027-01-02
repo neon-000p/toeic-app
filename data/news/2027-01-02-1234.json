@@ -524,5 +524,25 @@
       "url": "https://xtech.nikkei.com/atcl/nxt/column/18/01157/071400165/",
       "date": ""
     }
-  ]
+  ],
+  "audio": {
+    "lines": [
+      "audio/2027-01-02-1234/00.mp3",
+      "audio/2027-01-02-1234/01.mp3",
+      "audio/2027-01-02-1234/02.mp3",
+      "audio/2027-01-02-1234/03.mp3",
+      "audio/2027-01-02-1234/04.mp3",
+      "audio/2027-01-02-1234/05.mp3",
+      "audio/2027-01-02-1234/06.mp3",
+      "audio/2027-01-02-1234/07.mp3",
+      "audio/2027-01-02-1234/08.mp3",
+      "audio/2027-01-02-1234/09.mp3"
+    ],
+    "voice": "Leda",
+    "accent": "en-US",
+    "bytes": 222104,
+    "model": "gemini-3.8-flash-tts",
+    "madeAt": "2027-01-02T03:35:32.792Z",
+    "trimmed": true
+  }
 }
